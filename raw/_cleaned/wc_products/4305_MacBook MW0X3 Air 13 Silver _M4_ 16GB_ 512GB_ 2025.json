@@ -1,0 +1,208 @@
+{
+  "name": "MacBook MW0X3 Air 13 Silver (M4, 16GB, 512GB) 2025",
+  "description": "MacBook Air 13″ 2025 года в классическом цвете Silver - это универсальный ноутбук, сочетающий лаконичный дизайн, высокую производительность и надёжность. Оснащённый процессором Apple M4, он обеспечивает быструю и стабильную работу в повседневных задачах, профессиональных приложениях и при активной многозадачности.\nКонфигурация с 16 ГБ оперативной памяти и 512 ГБ SSD предоставляет больше пространства для хранения данных и комфортную работу с крупными файлами, проектами и медиаконтентом. 13-дюймовый дисплей Retina с высокой детализацией и естественной цветопередачей отлично подходит как для работы с текстом и графикой, так и для просмотра видео.\nТонкий алюминиевый корпус, небольшой вес и длительное время автономной работы делают MacBook Air удобным выбором для офиса, учёбы и поездок. Цвет Silver подчёркивает фирменный стиль Apple и остаётся актуальным вне времени.",
+  "short_description": "MacBook Air 13″ 2025 года в классическом цвете Silver - это универсальный ноутбук, сочетающий лаконичный дизайн, высокую производительность и надёжность. Оснащённый процессором Apple M4, он обеспечивает быструю и стабильную работу в повседневных задачах, профессиональных приложениях и при активной многозадачности.",
+  "regular_price": "118990",
+  "sale_price": null,
+  "sku": "macbook-mw0x3-air-13-silver-m4-16gb-512gb-2025",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Ноутбуки > Apple > MacBook"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_32117_big.jpeg",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_32118_big.jpeg",
+    "photos/tr_PROPERTY_15/003_32122_big.jpeg",
+    "photos/tr_PROPERTY_15/004_32121_big.jpeg",
+    "photos/tr_PROPERTY_15/005_32120_big.jpeg",
+    "photos/tr_PROPERTY_15/006_32119_big.jpeg"
+  ],
+  "attributes": [
+    {
+      "name": "Модель",
+      "options": [
+        "MacBook Air 13″ (2025)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "Silver"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Процессор",
+      "options": [
+        "Apple M4"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Оперативная память",
+      "options": [
+        "16 ГБ"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Встроенная память",
+      "options": [
+        "512 ГБ SSD"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Экран",
+      "options": [
+        "13.6″ Retina, IPS, высокое разрешение"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Графика",
+      "options": [
+        "Встроенная графика Apple"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Клавиатура",
+      "options": [
+        "Magic Keyboard с подсветкой"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Трекпад",
+      "options": [
+        "Force Touch"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Аудио",
+      "options": [
+        "Стереодинамики, поддержка пространственного звука"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Камера",
+      "options": [
+        "HD-камера для видеозвонков"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Связь",
+      "options": [
+        "Wi-Fi, Bluetooth"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Порты",
+      "options": [
+        "USB-C / Thunderbolt, аудиоразъём 3.5 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Питание",
+      "options": [
+        "Встроенный аккумулятор, зарядка USB-C"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Операционная система",
+      "options": [
+        "macOS"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Материал корпуса",
+      "options": [
+        "Алюминий"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Комплектация",
+      "options": [
+        "MacBook Air, адаптер питания, USB-C кабель, документация"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 4305
+    },
+    {
+      "key": "product_key",
+      "value": "4305_MacBook MW0X3 Air 13 Silver _M4_ 16GB_ 512GB_ 2025"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "4305_MacBook MW0X3 Air 13 Silver _M4_ 16GB_ 512GB_ 2025\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "4305_MacBook MW0X3 Air 13 Silver _M4_ 16GB_ 512GB_ 2025\\raw\\page.html"
+    },
+    {
+      "key": "property_29_id",
+      "value": 46
+    },
+    {
+      "key": "property_31_id",
+      "value": 1445
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": null,
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

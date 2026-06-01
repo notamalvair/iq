@@ -1,0 +1,194 @@
+{
+  "name": "Samsung S26 Plus 12/256 Blue",
+  "description": "Samsung Galaxy S26 Plus 12 GB / 256 GB Blue - флагманский смартфон Samsung с большим 6.7″ дисплеем Dynamic AMOLED 2X и частотой обновления 120 Гц, обеспечивающим плавное изображение и яркие цвета. Смартфон оснащён мощным процессором нового поколения, поддержкой 5G-связи и тройной камерой для качественной фото- и видеосъёмки. Аккумулятор ёмкостью 4900 mAh поддерживает быструю проводную и беспроводную зарядку. Устройство защищено от воды и пыли по стандарту IP68 и работает на базе Android 16 с интерфейсом One UI 8.5.",
+  "short_description": "Samsung Galaxy S26 Plus 12 GB / 256 GB Blue - флагманский смартфон Samsung с большим 6.7″ дисплеем Dynamic AMOLED 2X и частотой обновления 120 Гц, обеспечивающим плавное изображение и яркие цвета. Смартфон оснащён мощным процессором нового поколения, поддержкой 5G-связи и тройной камерой для качественной фото- и видеосъёмки. Аккумулятор ёмкостью 4900 mAh поддерживает быструю проводную и беспроводную зарядку. Устройство защищено от воды и пыли по стандарту IP68 и работает на базе Android 16 с интерфейсом One UI 8.5.",
+  "regular_price": "89990",
+  "sale_price": "82990",
+  "sku": "samsung-s26-plus-12-256-blue",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Смартфоны > Samsung > Galaxy"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_21935_big.jpg",
+  "gallery": [],
+  "attributes": [
+    {
+      "name": "Модель",
+      "options": [
+        "Samsung Galaxy S26 Plus (2026)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "Blue (синий)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Память",
+      "options": [
+        "12 GB RAM / 256 GB ROM"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Тип дисплея",
+      "options": [
+        "Dynamic AMOLED 2X, 120 Hz"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Размер и параметры",
+      "options": [
+        "6.7″, QHD+ 3120 × 1440"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Процессор",
+      "options": [
+        "Snapdragon 8 Elite Gen 5 / Exynos 2600 (в зависимости от региона)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Операционная система",
+      "options": [
+        "Android 16 / One UI 8.5"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Связь",
+      "options": [
+        "5G / Wi-Fi 7 / Bluetooth 5.4 / NFC / GPS"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Основная камера",
+      "options": [
+        "50 MP (широк.) + 12 MP (ультраширок.) + 10 MP (телефото, 3× зум)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Фронтальная камера",
+      "options": [
+        "12 MP"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Особенности",
+      "options": [
+        "OIS, автофокус, ночной режим"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Видео",
+      "options": [
+        "Запись до 8K"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Емкость",
+      "options": [
+        "4900 mAh"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Зарядка",
+      "options": [
+        "Быстрая проводная 45W / беспроводная / реверсивная"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Размеры",
+      "options": [
+        "158.4 × 75.8 × 7.3 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Вес",
+      "options": [
+        "≈190 г"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Защита",
+      "options": [
+        "IP68 (влаго- и пылезащита)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 4587
+    },
+    {
+      "key": "product_key",
+      "value": "4587_Samsung S26 Plus 12_256 Blue"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "4587_Samsung S26 Plus 12_256 Blue\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "4587_Samsung S26 Plus 12_256 Blue\\raw\\page.html"
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": "≈190 г",
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

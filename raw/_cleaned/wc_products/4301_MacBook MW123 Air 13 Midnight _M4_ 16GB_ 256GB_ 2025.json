@@ -1,0 +1,199 @@
+{
+  "name": "MacBook MW123 Air 13 Midnight (M4, 16GB, 256GB) 2025",
+  "description": "MacBook Air 13″ 2025 года в цвете Midnight - это тонкий, лёгкий и по-настоящему быстрый ноутбук для работы, учёбы и творчества. Обновлённый чип Apple M4 обеспечивает высокую производительность и плавную работу системы даже при многозадачности, а 16 ГБ оперативной памяти позволяют комфортно работать с профессиональными приложениями, браузером и мультимедиа.\n13-дюймовый дисплей Retina радует чётким изображением, насыщенными цветами и комфортом для глаз, будь то работа с текстами, графикой или просмотр контента. Благодаря энергоэффективной архитектуре Apple Silicon ноутбук работает долго без подзарядки и остаётся практически бесшумным.\nMacBook Air сохраняет культовый минималистичный дизайн, прочный алюминиевый корпус и удобную клавиатуру с подсветкой. Это универсальное решение для тех, кто ценит мобильность, стабильность и экосистему Apple в современном исполнении.",
+  "short_description": "MacBook Air 13″ 2025 года в цвете Midnight - это тонкий, лёгкий и по-настоящему быстрый ноутбук для работы, учёбы и творчества. Обновлённый чип Apple M4 обеспечивает высокую производительность и плавную работу системы даже при многозадачности, а 16 ГБ оперативной памяти позволяют комфортно работать с профессиональными приложениями, браузером и мультимедиа.",
+  "regular_price": "90990",
+  "sale_price": null,
+  "sku": "macbook-mw123-air-13-midnight-m4-16gb-256gb-2025",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Ноутбуки > Apple > MacBook"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_32183_big.jpeg",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_32188_big.jpeg",
+    "photos/tr_PROPERTY_15/003_32187_big.jpeg",
+    "photos/tr_PROPERTY_15/004_32186_big.jpeg",
+    "photos/tr_PROPERTY_15/005_32185_big.jpeg",
+    "photos/tr_PROPERTY_15/006_32184_big.jpeg"
+  ],
+  "attributes": [
+    {
+      "name": "Модель",
+      "options": [
+        "MacBook Air 13″ (2025)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "Midnight"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Процессор",
+      "options": [
+        "Apple M4"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Оперативная память",
+      "options": [
+        "16 ГБ"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Встроенная память",
+      "options": [
+        "256 ГБ SSD"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Экран",
+      "options": [
+        "13.6″ Retina, высокое разрешение, IPS"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Графика",
+      "options": [
+        "Встроенный графический процессор Apple"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Клавиатура",
+      "options": [
+        "Magic Keyboard с подсветкой"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Аудио",
+      "options": [
+        "Стереодинамики, поддержка пространственного звучания"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Камера",
+      "options": [
+        "HD-камера для видеозвонков"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Связь",
+      "options": [
+        "Wi-Fi, Bluetooth"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Порты",
+      "options": [
+        "USB-C / Thunderbolt, аудио-разъём 3.5 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Питание",
+      "options": [
+        "Встроенный аккумулятор, зарядка USB-C"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Операционная система",
+      "options": [
+        "macOS"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Корпус",
+      "options": [
+        "Алюминий"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Комплектация",
+      "options": [
+        "MacBook Air, кабель USB-C, адаптер питания, документация"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 4301
+    },
+    {
+      "key": "product_key",
+      "value": "4301_MacBook MW123 Air 13 Midnight _M4_ 16GB_ 256GB_ 2025"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "4301_MacBook MW123 Air 13 Midnight _M4_ 16GB_ 256GB_ 2025\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "4301_MacBook MW123 Air 13 Midnight _M4_ 16GB_ 256GB_ 2025\\raw\\page.html"
+    },
+    {
+      "key": "property_29_id",
+      "value": 45
+    },
+    {
+      "key": "property_31_id",
+      "value": 1443
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": null,
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

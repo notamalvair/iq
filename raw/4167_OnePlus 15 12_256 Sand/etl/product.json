@@ -1,0 +1,349 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4167&WF=Y&find_section_section=320&lang=ru&type=catalog",
+    "product_id": "4167",
+    "fetched_at": "2026-04-02T11:18:00.310618+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: OnePlus 15 12/256 Sand - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: OnePlus 15 12/256 Sand - Редактирование",
+    "product_dir": "bitrix_export_output\\4167_OnePlus 15 12_256 Sand"
+  },
+  "stats": {
+    "field_count": 112,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 3
+  },
+  "fields": {
+    "autosave_id": "2b3df24d6df2acbcc709b4b96497b1d3a",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "OnePlus 15 12/256 Sand",
+    "CODE": "oneplus-15-12-256-sand",
+    "SORT": "500",
+    "PROP[15][7657719]": "10534",
+    "PROP[15][7657720]": "10535",
+    "PROP[15][7657721]": "10536",
+    "PROP[19][n0]": "",
+    "PROP[16][4167:16]": "OnePlus 15 12/256 Sand",
+    "PROP[20][4167:20][VALUE]": "",
+    "PROP_20__4167_20__VALUE__TYPE_": "text",
+    "PROP_20__4167_20__VALUE__TEXT_": "<p>\r\n\t OnePlus 15 12/256 Sand — смартфон‑флагман с актуальным набором аппаратных решений и продуманной конструкцией. Устройство оснащено крупным LTPO AMOLED‑экраном с высокой частотой обновления до 165 Гц, что обеспечивает плавное отображение интерфейса и видео на экране высокой чёткости.&nbsp;\r\n</p>\r\n<p>\r\n\t Аппарат построен на базе флагманской платформы Snapdragon 8 Elite Gen 5, которая обеспечивает высокую производительность как в повседневных задачах, так и в ресурсоёмких приложениях. Большой объём оперативной памяти (12 ГБ) и встроенного хранилища (256 ГБ) позволяют хранить значительное количество данных без необходимости внешних карт памяти.&nbsp;\r\n</p>\r\n<p>\r\n\t Смартфон оборудован тройной камерой с тремя 50 Мп сенсорами, что обеспечивает широкий спектр съёмки в различных условиях. Фронтальная камера с высоким разрешением подходит для видеосвязи и селфи. Ёмкий аккумулятор поддерживает быстрое проводное и беспроводное зарядное питание, обеспечивая длительное время работы без подзарядки.&nbsp;\r\n</p>\r\n<p>\r\n\t Цветовое исполнение Sand выполнено с использованием стойкого покрытия и отличается повышенной устойчивостью к царапинам и механическим воздействиям по сравнению с другими вариантами оформления корпуса.&nbsp;\r\n</p>",
+    "PROP[21][4167:21][VALUE]": "",
+    "PROP_21__4167_21__VALUE__TYPE_": "html",
+    "PROP_21__4167_21__VALUE__TEXT_": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tOnePlus 15\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tSand\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t12 ГБ RAM / 256 ГБ встроенной памяти\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Операционная система</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid 16 с OxygenOS 16\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t6.78″ LTPO AMOLED, 2772×1272, до 165 Гц, HDR10+\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tQualcomm Snapdragon 8 Elite Gen 5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Графика</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAdreno 840\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Камеры</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t50 Мп основной + 50 Мп широкоугольный + 50 Мп телеобъектив\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Фронтальная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t32 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Видео</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tЗапись до 8K и 4K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t5G, Wi‑Fi 7, Bluetooth 6, NFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСтереодинамики\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Батарея</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t7300 мА·ч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Зарядка</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tПроводная 120 W и беспроводная 50 W\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Защита</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tIP66/68/69/69K (влагозащита и пылезащита)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Габариты</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t161.4 × 76.7 × 8.1 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Вес</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈211 г\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8700591][VALUE][price]": "74990",
+    "PROP[78][8700591][VALUE][city]": "2350",
+    "PROP[78][8700591][VALUE][old_price]": "79990",
+    "PROP[78][8700592][VALUE][price]": "74990",
+    "PROP[78][8700592][VALUE][city]": "1372",
+    "PROP[78][8700592][VALUE][old_price]": "79990",
+    "PROP[78][8700593][VALUE][price]": "74990",
+    "PROP[78][8700593][VALUE][city]": "3182",
+    "PROP[78][8700593][VALUE][old_price]": "79990",
+    "PROP[78][8700594][VALUE][price]": "74990",
+    "PROP[78][8700594][VALUE][city]": "2752",
+    "PROP[78][8700594][VALUE][old_price]": "79990",
+    "PROP[78][8700595][VALUE][price]": "74990",
+    "PROP[78][8700595][VALUE][city]": "3054",
+    "PROP[78][8700595][VALUE][old_price]": "79990",
+    "PROP[78][8700596][VALUE][price]": "74990",
+    "PROP[78][8700596][VALUE][city]": "2314",
+    "PROP[78][8700596][VALUE][old_price]": "79990",
+    "PROP[78][8700597][VALUE][price]": "74990",
+    "PROP[78][8700597][VALUE][city]": "2345",
+    "PROP[78][8700597][VALUE][old_price]": "84990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "OnePlus 15 12/256GB Sand купить в Альметьевске | Магазин RBS",
+      "OnePlus 15 12/256GB Sand купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить OnePlus 15 12/256 ГБ в цвете Sand (песочный) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить OnePlus 15 12/256 ГБ в цвете Sand (песочный) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "OnePlus 15 12/256 ГБ Sand (Песочный)",
+      "OnePlus 15 12/256 ГБ Sand (Песочный)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "OnePlus 15 Sand 12/256GB | RBS Альметьевск",
+      "OnePlus 15 Sand 12/256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "oneplus-15-sand-12-256gb-#ELEMENT_ID#",
+      "oneplus-15-sand-12-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "OnePlus 15 Sand 12/256GB | RBS Альметьевск",
+      "OnePlus 15 Sand 12/256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "oneplus-15-sand-12-256gb-#ELEMENT_ID#",
+      "oneplus-15-sand-12-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "320",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "320",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "4167",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__4167_20__VALUE__TEXT_": {
+      "raw_html": "<p>\r\n\t OnePlus 15 12/256 Sand — смартфон‑флагман с актуальным набором аппаратных решений и продуманной конструкцией. Устройство оснащено крупным LTPO AMOLED‑экраном с высокой частотой обновления до 165 Гц, что обеспечивает плавное отображение интерфейса и видео на экране высокой чёткости.&nbsp;\r\n</p>\r\n<p>\r\n\t Аппарат построен на базе флагманской платформы Snapdragon 8 Elite Gen 5, которая обеспечивает высокую производительность как в повседневных задачах, так и в ресурсоёмких приложениях. Большой объём оперативной памяти (12 ГБ) и встроенного хранилища (256 ГБ) позволяют хранить значительное количество данных без необходимости внешних карт памяти.&nbsp;\r\n</p>\r\n<p>\r\n\t Смартфон оборудован тройной камерой с тремя 50 Мп сенсорами, что обеспечивает широкий спектр съёмки в различных условиях. Фронтальная камера с высоким разрешением подходит для видеосвязи и селфи. Ёмкий аккумулятор поддерживает быстрое проводное и беспроводное зарядное питание, обеспечивая длительное время работы без подзарядки.&nbsp;\r\n</p>\r\n<p>\r\n\t Цветовое исполнение Sand выполнено с использованием стойкого покрытия и отличается повышенной устойчивостью к царапинам и механическим воздействиям по сравнению с другими вариантами оформления корпуса.&nbsp;\r\n</p>",
+      "clean_text": "OnePlus 15 12/256 Sand — смартфон‑флагман с актуальным набором аппаратных решений и продуманной конструкцией. Устройство оснащено крупным LTPO AMOLED‑экраном с высокой частотой обновления до 165 Гц, что обеспечивает плавное отображение интерфейса и видео на экране высокой чёткости.\nАппарат построен на базе флагманской платформы Snapdragon 8 Elite Gen 5, которая обеспечивает высокую производительность как в повседневных задачах, так и в ресурсоёмких приложениях. Большой объём оперативной памяти (12 ГБ) и встроенного хранилища (256 ГБ) позволяют хранить значительное количество данных без необходимости внешних карт памяти.\nСмартфон оборудован тройной камерой с тремя 50 Мп сенсорами, что обеспечивает широкий спектр съёмки в различных условиях. Фронтальная камера с высоким разрешением подходит для видеосвязи и селфи. Ёмкий аккумулятор поддерживает быстрое проводное и беспроводное зарядное питание, обеспечивая длительное время работы без подзарядки.\nЦветовое исполнение Sand выполнено с использованием стойкого покрытия и отличается повышенной устойчивостью к царапинам и механическим воздействиям по сравнению с другими вариантами оформления корпуса."
+    },
+    "PROP_21__4167_21__VALUE__TEXT_": {
+      "raw_html": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tOnePlus 15\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tSand\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t12 ГБ RAM / 256 ГБ встроенной памяти\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Операционная система</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid 16 с OxygenOS 16\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t6.78″ LTPO AMOLED, 2772×1272, до 165 Гц, HDR10+\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tQualcomm Snapdragon 8 Elite Gen 5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Графика</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAdreno 840\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Камеры</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t50 Мп основной + 50 Мп широкоугольный + 50 Мп телеобъектив\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Фронтальная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t32 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Видео</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tЗапись до 8K и 4K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t5G, Wi‑Fi 7, Bluetooth 6, NFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСтереодинамики\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Батарея</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t7300 мА·ч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Зарядка</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tПроводная 120 W и беспроводная 50 W\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Защита</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tIP66/68/69/69K (влагозащита и пылезащита)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Габариты</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t161.4 × 76.7 × 8.1 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Вес</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈211 г\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Модель\nOnePlus 15\nЦвет\nSand\nПамять\n12 ГБ RAM / 256 ГБ встроенной памяти\nОперационная система\nAndroid 16 с OxygenOS 16\nЭкран\n6.78″ LTPO AMOLED, 2772×1272, до 165 Гц, HDR10+\nПроцессор\nQualcomm Snapdragon 8 Elite Gen 5\nГрафика\nAdreno 840\nКамеры\n50 Мп основной + 50 Мп широкоугольный + 50 Мп телеобъектив\nФронтальная камера\n32 Мп\nВидео\nЗапись до 8K и 4K\nСвязь\n5G, Wi‑Fi 7, Bluetooth 6, NFC\nАудио\nСтереодинамики\nБатарея\n7300 мА·ч\nЗарядка\nПроводная 120 W и беспроводная 50 W\nЗащита\nIP66/68/69/69K (влагозащита и пылезащита)\nГабариты\n161.4 × 76.7 × 8.1 мм\nВес\n≈211 г"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10534",
+          "name": "bfaa0b849700421082885ed91c5edaed.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "99510",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7657719]",
+          "real_url": "https://rbs-store.ru/upload/iblock/91a/ej0r3d7vyo4ziax04x8952r2w43eh1ii.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/91a/200_200_1/ej0r3d7vyo4ziax04x8952r2w43eh1ii.jpg"
+        },
+        {
+          "file_id": "10535",
+          "name": "2ef47ab9a82347ceac295e7877dcf213.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "91539",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7657720]",
+          "real_url": "https://rbs-store.ru/upload/iblock/0ae/9x184xwsxmmef830366xos2mq8p50imx.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/0ae/200_200_1/9x184xwsxmmef830366xos2mq8p50imx.jpg"
+        },
+        {
+          "file_id": "10536",
+          "name": "160d9fd7029b4149a2c5c876d9ceae70.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "113212",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7657721]",
+          "real_url": "https://rbs-store.ru/upload/iblock/e67/oc3qdmq81u4ug89rijgcq6ze3u0w5ujz.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/e67/200_200_1/oc3qdmq81u4ug89rijgcq6ze3u0w5ujz.jpg"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10534",
+          "name": "bfaa0b849700421082885ed91c5edaed.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "99510",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7657719]",
+          "real_url": "https://rbs-store.ru/upload/iblock/91a/ej0r3d7vyo4ziax04x8952r2w43eh1ii.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/91a/200_200_1/ej0r3d7vyo4ziax04x8952r2w43eh1ii.jpg",
+          "local_path": "photos/tr_PROPERTY_15/001_bfaa0b849700421082885ed91c5edaed.jpg"
+        },
+        {
+          "file_id": "10535",
+          "name": "2ef47ab9a82347ceac295e7877dcf213.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "91539",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7657720]",
+          "real_url": "https://rbs-store.ru/upload/iblock/0ae/9x184xwsxmmef830366xos2mq8p50imx.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/0ae/200_200_1/9x184xwsxmmef830366xos2mq8p50imx.jpg",
+          "local_path": "photos/tr_PROPERTY_15/002_2ef47ab9a82347ceac295e7877dcf213.jpg"
+        },
+        {
+          "file_id": "10536",
+          "name": "160d9fd7029b4149a2c5c876d9ceae70.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "113212",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7657721]",
+          "real_url": "https://rbs-store.ru/upload/iblock/e67/oc3qdmq81u4ug89rijgcq6ze3u0w5ujz.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/e67/200_200_1/oc3qdmq81u4ug89rijgcq6ze3u0w5ujz.jpg",
+          "local_path": "photos/tr_PROPERTY_15/003_160d9fd7029b4149a2c5c876d9ceae70.jpg"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/91a/ej0r3d7vyo4ziax04x8952r2w43eh1ii.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/91a/ej0r3d7vyo4ziax04x8952r2w43eh1ii.jpg",
+      "name": "bfaa0b849700421082885ed91c5edaed.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_bfaa0b849700421082885ed91c5edaed.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/0ae/9x184xwsxmmef830366xos2mq8p50imx.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/0ae/9x184xwsxmmef830366xos2mq8p50imx.jpg",
+      "name": "2ef47ab9a82347ceac295e7877dcf213.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_2ef47ab9a82347ceac295e7877dcf213.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/e67/oc3qdmq81u4ug89rijgcq6ze3u0w5ujz.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/e67/oc3qdmq81u4ug89rijgcq6ze3u0w5ujz.jpg",
+      "name": "160d9fd7029b4149a2c5c876d9ceae70.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_160d9fd7029b4149a2c5c876d9ceae70.jpg"
+    }
+  ],
+  "page_photo_candidates": []
+}

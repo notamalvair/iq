@@ -1,0 +1,411 @@
+{
+  "product_id": 4302,
+  "name": "MacBook MW0Y3 Air 13 Starlight (M4, 16GB, 256GB) 2025",
+  "code": "macbook-mw0y3-air-13-starlight-m4-16gb-256gb-2025-",
+  "active": true,
+  "sort": 500,
+  "product_key": "4302_MacBook MW0Y3 Air 13 Starlight _M4_ 16GB_ 256GB_ 2025",
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4302&WF=Y&find_section_section=350&lang=ru&type=catalog",
+    "fetched_at": "2026-04-02T11:21:15.357865+00:00",
+    "raw_html_path": "raw/page.html",
+    "product_dir": "bitrix_export_output\\4302_MacBook MW0Y3 Air 13 Starlight _M4_ 16GB_ 256GB_ 2025"
+  },
+  "document": {
+    "title": "Каталог: Элемент: MacBook MW0Y3 Air 13 Starlight (M4, 16GB, 256GB) 2025  - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: MacBook MW0Y3 Air 13 Starlight (M4, 16GB, 256GB) 2025  - Редактирование"
+  },
+  "sections": {
+    "section_ids": [
+      350
+    ],
+    "primary_section_id": 0,
+    "find_section_section": 350
+  },
+  "content": {
+    "preview_text": "",
+    "preview_text_type": "text",
+    "detail_text": "",
+    "detail_text_type": "text",
+    "marketing_html": "MacBook Air 13″ 2025 в цвете Starlight — это сочетание элегантного дизайна, высокой производительности и максимальной мобильности. Оснащённый новым процессором Apple M4, ноутбук обеспечивает быструю и стабильную работу в повседневных задачах, профессиональных приложениях и при многозадачности.<br>\r\n <br>\r\n Конфигурация с 16 ГБ оперативной памяти делает устройство отличным выбором для работы с документами, фото, видео и браузером без задержек, а 256 ГБ SSD гарантирует быстрый запуск системы и приложений. Яркий 13-дюймовый дисплей Retina передаёт чёткое изображение и натуральные цвета, обеспечивая комфорт при длительной работе.<br>\r\n <br>\r\nТонкий алюминиевый корпус, малый вес и длительное время автономной работы делают MacBook Air идеальным спутником для учёбы, бизнеса и путешествий. Цвет Starlight подчёркивает премиальность устройства и отлично вписывается в любой стиль.",
+    "marketing_text": "MacBook Air 13″ 2025 в цвете Starlight — это сочетание элегантного дизайна, высокой производительности и максимальной мобильности. Оснащённый новым процессором Apple M4, ноутбук обеспечивает быструю и стабильную работу в повседневных задачах, профессиональных приложениях и при многозадачности.\nКонфигурация с 16 ГБ оперативной памяти делает устройство отличным выбором для работы с документами, фото, видео и браузером без задержек, а 256 ГБ SSD гарантирует быстрый запуск системы и приложений. Яркий 13-дюймовый дисплей Retina передаёт чёткое изображение и натуральные цвета, обеспечивая комфорт при длительной работе.\nТонкий алюминиевый корпус, малый вес и длительное время автономной работы делают MacBook Air идеальным спутником для учёбы, бизнеса и путешествий. Цвет Starlight подчёркивает премиальность устройства и отлично вписывается в любой стиль.",
+    "specs_html": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tMacBook Air 13″ (2025)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tStarlight\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tApple M4\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Оперативная память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t16 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Встроенная память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t256 ГБ SSD\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t13.6″ Retina, IPS, высокое разрешение\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Графика</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенная графика Apple\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Клавиатура</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tMagic Keyboard с подсветкой\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Трекпад</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tForce Touch\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСтереодинамики, поддержка пространственного звука\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tHD-камера для видеосвязи\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWi-Fi, Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Порты</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tUSB-C / Thunderbolt, разъём 3.5 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Питание</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенный аккумулятор, зарядка USB-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Операционная система</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tmacOS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Материал корпуса</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tАлюминий\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Комплектация</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tMacBook Air, адаптер питания, USB-C кабель, документация\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "specs_text": "Модель\nMacBook Air 13″ (2025)\nЦвет\nStarlight\nПроцессор\nApple M4\nОперативная память\n16 ГБ\nВстроенная память\n256 ГБ SSD\nЭкран\n13.6″ Retina, IPS, высокое разрешение\nГрафика\nВстроенная графика Apple\nКлавиатура\nMagic Keyboard с подсветкой\nТрекпад\nForce Touch\nАудио\nСтереодинамики, поддержка пространственного звука\nКамера\nHD-камера для видеосвязи\nСвязь\nWi-Fi, Bluetooth\nПорты\nUSB-C / Thunderbolt, разъём 3.5 мм\nПитание\nВстроенный аккумулятор, зарядка USB-C\nОперационная система\nmacOS\nМатериал корпуса\nАлюминий\nКомплектация\nMacBook Air, адаптер питания, USB-C кабель, документация",
+    "spec_rows": [
+      {
+        "section": "",
+        "name": "Модель",
+        "value": "MacBook Air 13″ (2025)"
+      },
+      {
+        "section": "",
+        "name": "Цвет",
+        "value": "Starlight"
+      },
+      {
+        "section": "",
+        "name": "Процессор",
+        "value": "Apple M4"
+      },
+      {
+        "section": "",
+        "name": "Оперативная память",
+        "value": "16 ГБ"
+      },
+      {
+        "section": "",
+        "name": "Встроенная память",
+        "value": "256 ГБ SSD"
+      },
+      {
+        "section": "",
+        "name": "Экран",
+        "value": "13.6″ Retina, IPS, высокое разрешение"
+      },
+      {
+        "section": "",
+        "name": "Графика",
+        "value": "Встроенная графика Apple"
+      },
+      {
+        "section": "",
+        "name": "Клавиатура",
+        "value": "Magic Keyboard с подсветкой"
+      },
+      {
+        "section": "",
+        "name": "Трекпад",
+        "value": "Force Touch"
+      },
+      {
+        "section": "",
+        "name": "Аудио",
+        "value": "Стереодинамики, поддержка пространственного звука"
+      },
+      {
+        "section": "",
+        "name": "Камера",
+        "value": "HD-камера для видеосвязи"
+      },
+      {
+        "section": "",
+        "name": "Связь",
+        "value": "Wi-Fi, Bluetooth"
+      },
+      {
+        "section": "",
+        "name": "Порты",
+        "value": "USB-C / Thunderbolt, разъём 3.5 мм"
+      },
+      {
+        "section": "",
+        "name": "Питание",
+        "value": "Встроенный аккумулятор, зарядка USB-C"
+      },
+      {
+        "section": "",
+        "name": "Операционная система",
+        "value": "macOS"
+      },
+      {
+        "section": "",
+        "name": "Материал корпуса",
+        "value": "Алюминий"
+      },
+      {
+        "section": "",
+        "name": "Комплектация",
+        "value": "MacBook Air, адаптер питания, USB-C кабель, документация"
+      }
+    ]
+  },
+  "seo": {
+    "meta_title": "MacBook Air 13 M4 16GB 256GB Starlight (Звездный свет) купить в Альметьевске | Магазин RBS",
+    "meta_keywords": null,
+    "meta_description": "Купить MacBook Air 13 (M4, 16 ГБ, 256 ГБ) в цвете «Звездный свет» (Starlight) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+    "page_title": "MacBook Air 13 M4 16 ГБ 256 ГБ «Звездный свет» (Starlight) 2025",
+    "tags": ""
+  },
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/6e4/21fliyjg8y1qu77wevdtb0d97ztl3np5.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/6e4/21fliyjg8y1qu77wevdtb0d97ztl3np5.jpeg",
+      "name": "31951_big.jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_31951_big.jpeg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/4fb/qf83osu8llop2p7dw7lnzth56yr14ygy.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/4fb/qf83osu8llop2p7dw7lnzth56yr14ygy.jpeg",
+      "name": "31956_big.jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_31956_big.jpeg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/5e3/862n67xjmwyvn11n1eyh0bq84qteh3ud.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/5e3/862n67xjmwyvn11n1eyh0bq84qteh3ud.jpeg",
+      "name": "31955_big.jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_31955_big.jpeg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/06e/7rdznczr6cnzqxzz49we3pbu95hnasz6.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/06e/7rdznczr6cnzqxzz49we3pbu95hnasz6.jpeg",
+      "name": "31954_big.jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_31954_big.jpeg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/637/2o5va930j6jyemzufyg1e0ea43sp2zvz.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/637/2o5va930j6jyemzufyg1e0ea43sp2zvz.jpeg",
+      "name": "31953_big.jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/005_31953_big.jpeg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/26b/414839qwil3583fljljcqvz0fek04j36.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/26b/414839qwil3583fljljcqvz0fek04j36.jpeg",
+      "name": "31952_big.jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/006_31952_big.jpeg"
+    }
+  ],
+  "photo_file_ids": [
+    10633,
+    10634,
+    10635,
+    10636,
+    10637,
+    10638
+  ],
+  "pricing": {
+    "offers": [
+      {
+        "row_key": "8714060",
+        "city_id": 2350,
+        "price": 90990,
+        "old_price": 79990,
+        "discount": -11000
+      },
+      {
+        "row_key": "8714061",
+        "city_id": 1372,
+        "price": 90990,
+        "old_price": 79990,
+        "discount": -11000
+      },
+      {
+        "row_key": "8714062",
+        "city_id": 2752,
+        "price": 90990,
+        "old_price": 79990,
+        "discount": -11000
+      },
+      {
+        "row_key": "8714063",
+        "city_id": 3054,
+        "price": 90990,
+        "old_price": 79990,
+        "discount": -11000
+      },
+      {
+        "row_key": "8714064",
+        "city_id": 3182,
+        "price": 90990,
+        "old_price": 79990,
+        "discount": -11000
+      },
+      {
+        "row_key": "8714065",
+        "city_id": 2314,
+        "price": 90990,
+        "old_price": 79990,
+        "discount": -11000
+      }
+    ],
+    "min_price": 90990,
+    "max_price": 90990,
+    "cities": [
+      1372,
+      2314,
+      2350,
+      2752,
+      3054,
+      3182
+    ]
+  },
+  "relations": {
+    "property_30_ids": [],
+    "property_32_ids": [],
+    "property_29_id": 45,
+    "property_31_id": 1428
+  },
+  "flags": {
+    "property_18": [
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "properties": {
+    "html": {
+      "20": {
+        "type": "html",
+        "text": "MacBook Air 13″ 2025 в цвете Starlight — это сочетание элегантного дизайна, высокой производительности и максимальной мобильности. Оснащённый новым процессором Apple M4, ноутбук обеспечивает быструю и стабильную работу в повседневных задачах, профессиональных приложениях и при многозадачности.<br>\r\n <br>\r\n Конфигурация с 16 ГБ оперативной памяти делает устройство отличным выбором для работы с документами, фото, видео и браузером без задержек, а 256 ГБ SSD гарантирует быстрый запуск системы и приложений. Яркий 13-дюймовый дисплей Retina передаёт чёткое изображение и натуральные цвета, обеспечивая комфорт при длительной работе.<br>\r\n <br>\r\nТонкий алюминиевый корпус, малый вес и длительное время автономной работы делают MacBook Air идеальным спутником для учёбы, бизнеса и путешествий. Цвет Starlight подчёркивает премиальность устройства и отлично вписывается в любой стиль.",
+        "clean_text": "MacBook Air 13″ 2025 в цвете Starlight — это сочетание элегантного дизайна, высокой производительности и максимальной мобильности. Оснащённый новым процессором Apple M4, ноутбук обеспечивает быструю и стабильную работу в повседневных задачах, профессиональных приложениях и при многозадачности.\nКонфигурация с 16 ГБ оперативной памяти делает устройство отличным выбором для работы с документами, фото, видео и браузером без задержек, а 256 ГБ SSD гарантирует быстрый запуск системы и приложений. Яркий 13-дюймовый дисплей Retina передаёт чёткое изображение и натуральные цвета, обеспечивая комфорт при длительной работе.\nТонкий алюминиевый корпус, малый вес и длительное время автономной работы делают MacBook Air идеальным спутником для учёбы, бизнеса и путешествий. Цвет Starlight подчёркивает премиальность устройства и отлично вписывается в любой стиль."
+      },
+      "21": {
+        "type": "html",
+        "text": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tMacBook Air 13″ (2025)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tStarlight\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tApple M4\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Оперативная память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t16 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Встроенная память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t256 ГБ SSD\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t13.6″ Retina, IPS, высокое разрешение\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Графика</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенная графика Apple\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Клавиатура</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tMagic Keyboard с подсветкой\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Трекпад</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tForce Touch\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСтереодинамики, поддержка пространственного звука\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tHD-камера для видеосвязи\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWi-Fi, Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Порты</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tUSB-C / Thunderbolt, разъём 3.5 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Питание</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенный аккумулятор, зарядка USB-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Операционная система</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tmacOS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Материал корпуса</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tАлюминий\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Комплектация</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tMacBook Air, адаптер питания, USB-C кабель, документация\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+        "clean_text": "Модель\nMacBook Air 13″ (2025)\nЦвет\nStarlight\nПроцессор\nApple M4\nОперативная память\n16 ГБ\nВстроенная память\n256 ГБ SSD\nЭкран\n13.6″ Retina, IPS, высокое разрешение\nГрафика\nВстроенная графика Apple\nКлавиатура\nMagic Keyboard с подсветкой\nТрекпад\nForce Touch\nАудио\nСтереодинамики, поддержка пространственного звука\nКамера\nHD-камера для видеосвязи\nСвязь\nWi-Fi, Bluetooth\nПорты\nUSB-C / Thunderbolt, разъём 3.5 мм\nПитание\nВстроенный аккумулятор, зарядка USB-C\nОперационная система\nmacOS\nМатериал корпуса\nАлюминий\nКомплектация\nMacBook Air, адаптер питания, USB-C кабель, документация"
+      }
+    },
+    "generic": {
+      "16": [
+        "MacBook MW0Y3 Air 13 Starlight (M4, 16GB, 256GB) 2025"
+      ],
+      "29": [
+        "45"
+      ],
+      "31": [
+        "1428"
+      ]
+    },
+    "raw_field_count": 112
+  },
+  "system_fields": {
+    "autosave_id": "251e4f2dc0a37d8f020732e9304bc3a14",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "MacBook Air 13 M4 16GB 256GB Starlight (Звездный свет) купить в Альметьевске | Магазин RBS",
+      "MacBook Air 13 M4 16GB 256GB Starlight (Звездный свет) купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить MacBook Air 13 (M4, 16 ГБ, 256 ГБ) в цвете «Звездный свет» (Starlight) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить MacBook Air 13 (M4, 16 ГБ, 256 ГБ) в цвете «Звездный свет» (Starlight) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "MacBook Air 13 M4 16 ГБ 256 ГБ «Звездный свет» (Starlight) 2025",
+      "MacBook Air 13 M4 16 ГБ 256 ГБ «Звездный свет» (Starlight) 2025"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "MacBook Air 13 M4 Starlight 16GB 256GB | RBS Альметьевск",
+      "MacBook Air 13 M4 Starlight 16GB 256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "macbook-air-13-m4-starlight-16gb-256gb-#ELEMENT_ID#",
+      "macbook-air-13-m4-starlight-16gb-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "MacBook Air 13 M4 Starlight 16GB 256GB | RBS Альметьевск",
+      "MacBook Air 13 M4 Starlight 16GB 256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "macbook-air-13-m4-starlight-16gb-256gb-#ELEMENT_ID#",
+      "macbook-air-13-m4-starlight-16gb-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "ck_TAGS": false,
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "TMP_ID": "0"
+  },
+  "summary": {
+    "photo_count": 6,
+    "price_count": 6,
+    "generic_property_count": 3,
+    "spec_row_count": 17
+  }
+}

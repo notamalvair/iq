@@ -1,0 +1,485 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4176&WF=Y&find_section_section=331&lang=ru&type=catalog",
+    "product_id": "4176",
+    "fetched_at": "2026-04-02T11:19:12.612044+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Nintendo Switch 2 - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Nintendo Switch 2 - Редактирование",
+    "product_dir": "bitrix_export_output\\4176_Nintendo Switch 2"
+  },
+  "stats": {
+    "field_count": 116,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 7
+  },
+  "fields": {
+    "autosave_id": "28c7fdb1a1db01d46e27c11f2140f711b",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Nintendo Switch 2",
+    "CODE": "nintendo-switch-2",
+    "SORT": "500",
+    "PROP[15][7657995]": "10564",
+    "PROP[15][7657996]": "10565",
+    "PROP[15][7657997]": "10566",
+    "PROP[15][7657998]": "10567",
+    "PROP[15][7657999]": "10568",
+    "PROP[15][7658000]": "10569",
+    "PROP[15][7658001]": "10570",
+    "PROP[19][n0]": "",
+    "PROP[16][4176:16]": "Nintendo Switch 2",
+    "PROP[20][4176:20][VALUE]": "",
+    "PROP_20__4176_20__VALUE__TYPE_": "text",
+    "PROP_20__4176_20__VALUE__TEXT_": "Nintendo Switch 2 — игровая консоль следующего поколения от Nintendo, сочетающая портативный и стационарный режимы. Устройство предлагает более крупный и качественный дисплей, улучшенную графику и расширенные игровые возможности по сравнению с предыдущими моделями Switch. Консоль оснащена переработанными контроллерами и обновлённой платформой, что обеспечивает комфортную игру дома и на ходу. \r\nTom's Guide\r\n+1\r\n\r\nNintendo Switch 2 совместима с играми предыдущего поколения, а также поддерживает новые тайтлы с улучшенной производительностью и визуальными эффектами. Поддержка режима 4K при подключении к телевизору позволяет выводить контент высокого разрешения, а встроенные функции сетевого взаимодействия расширяют возможности онлайн‑игры и общения между игроками.",
+    "PROP[21][4176:21][VALUE]": "",
+    "PROP_21__4176_21__VALUE__TYPE_": "html",
+    "PROP_21__4176_21__VALUE__TEXT_": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tNintendo Switch 2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Тип устройства</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tИгровая консоль гибридного типа (портативная + стационарная)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t7.9″ LCD, 1080p, HDR, 120 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Разрешение при подключении к ТВ</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tДо 4K при 60 fps\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСпециальный Nvidia чип (кастом‑решение)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Оперативная память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t12 ГБ LPDDR5X (примерно)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Встроенная память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t256 ГБ UFS 3.1\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Интерфейсы</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t2× USB‑C, 1× HDMI (в док‑станции)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Беспроводные интерфейсы</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWi‑Fi 6, Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Контроллеры</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tJoy‑Con 2 с магнитным креплением и режимом «мыши» (в поддерживаемых играх)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Защита и конструкция</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСъёмные контроллеры, встроенные элементы управления\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Совместимость</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tПоддержка игр Nintendo Switch и новых Switch 2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Функции</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tOnline‑функции, GameChat, GameShare\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8700647][VALUE][price]": "49990",
+    "PROP[78][8700647][VALUE][city]": "2350",
+    "PROP[78][8700647][VALUE][old_price]": "49990",
+    "PROP[78][8700648][VALUE][price]": "49990",
+    "PROP[78][8700648][VALUE][city]": "1372",
+    "PROP[78][8700648][VALUE][old_price]": "49990",
+    "PROP[78][8700649][VALUE][price]": "49990",
+    "PROP[78][8700649][VALUE][city]": "3182",
+    "PROP[78][8700649][VALUE][old_price]": "49990",
+    "PROP[78][8700650][VALUE][price]": "49990",
+    "PROP[78][8700650][VALUE][city]": "2752",
+    "PROP[78][8700650][VALUE][old_price]": "49990",
+    "PROP[78][8700651][VALUE][price]": "49990",
+    "PROP[78][8700651][VALUE][city]": "3054",
+    "PROP[78][8700651][VALUE][old_price]": "49990",
+    "PROP[78][8700652][VALUE][price]": "49990",
+    "PROP[78][8700652][VALUE][city]": "2314",
+    "PROP[78][8700652][VALUE][old_price]": "49990",
+    "PROP[78][8700653][VALUE][price]": "49990",
+    "PROP[78][8700653][VALUE][city]": "2345",
+    "PROP[78][8700653][VALUE][old_price]": "59990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Nintendo Switch 2 купить в Альметьевске | Магазин RBS",
+      "Nintendo Switch 2 купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить игровую консоль Nintendo Switch 2 в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить игровую консоль Nintendo Switch 2 в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Nintendo Switch 2",
+      "Nintendo Switch 2"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Nintendo Switch 2 | RBS Альметьевск",
+      "Nintendo Switch 2 | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "nintendo-switch-2-#ELEMENT_ID#",
+      "nintendo-switch-2-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Nintendo Switch 2 | RBS Альметьевск",
+      "Nintendo Switch 2 | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "nintendo-switch-2-#ELEMENT_ID#",
+      "nintendo-switch-2-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "331",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "331",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "4176",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_21__4176_21__VALUE__TEXT_": {
+      "raw_html": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tNintendo Switch 2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Тип устройства</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tИгровая консоль гибридного типа (портативная + стационарная)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t7.9″ LCD, 1080p, HDR, 120 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Разрешение при подключении к ТВ</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tДо 4K при 60 fps\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСпециальный Nvidia чип (кастом‑решение)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Оперативная память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t12 ГБ LPDDR5X (примерно)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Встроенная память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t256 ГБ UFS 3.1\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Интерфейсы</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t2× USB‑C, 1× HDMI (в док‑станции)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Беспроводные интерфейсы</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWi‑Fi 6, Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Контроллеры</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tJoy‑Con 2 с магнитным креплением и режимом «мыши» (в поддерживаемых играх)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Защита и конструкция</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСъёмные контроллеры, встроенные элементы управления\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Совместимость</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tПоддержка игр Nintendo Switch и новых Switch 2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Функции</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tOnline‑функции, GameChat, GameShare\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Модель\nNintendo Switch 2\nТип устройства\nИгровая консоль гибридного типа (портативная + стационарная)\nЭкран\n7.9″ LCD, 1080p, HDR, 120 Гц\nРазрешение при подключении к ТВ\nДо 4K при 60 fps\nПроцессор\nСпециальный Nvidia чип (кастом‑решение)\nОперативная память\n12 ГБ LPDDR5X (примерно)\nВстроенная память\n256 ГБ UFS 3.1\nИнтерфейсы\n2× USB‑C, 1× HDMI (в док‑станции)\nБеспроводные интерфейсы\nWi‑Fi 6, Bluetooth\nКонтроллеры\nJoy‑Con 2 с магнитным креплением и режимом «мыши» (в поддерживаемых играх)\nЗащита и конструкция\nСъёмные контроллеры, встроенные элементы управления\nСовместимость\nПоддержка игр Nintendo Switch и новых Switch 2\nФункции\nOnline‑функции, GameChat, GameShare"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10564",
+          "name": "6255c660f6834e9ca6bbe78ef7e7ec9e.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "104164",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7657995]",
+          "real_url": "https://rbs-store.ru/upload/iblock/955/vsiydejwetx0palu9092yvy8q7gvl8qv.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/955/200_200_1/vsiydejwetx0palu9092yvy8q7gvl8qv.jpg"
+        },
+        {
+          "file_id": "10565",
+          "name": "cbd360af6bcb4d7d8152c3b9b74e9417.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "43678",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7657996]",
+          "real_url": "https://rbs-store.ru/upload/iblock/c5a/keqtlb14mcaeut2sa1ynggg5gspjj9nk.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/c5a/200_200_1/keqtlb14mcaeut2sa1ynggg5gspjj9nk.jpg"
+        },
+        {
+          "file_id": "10566",
+          "name": "3b2661c5f73a492fa41b18e810bb7fd1.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "51814",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7657997]",
+          "real_url": "https://rbs-store.ru/upload/iblock/f52/dn4gssxtq21ogh1sz77294t75sz94o2f.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/f52/200_200_1/dn4gssxtq21ogh1sz77294t75sz94o2f.jpg"
+        },
+        {
+          "file_id": "10567",
+          "name": "57534ede1bee44eeb79c81efa9108fb1.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "36631",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7657998]",
+          "real_url": "https://rbs-store.ru/upload/iblock/96c/b9kae01ekncst735ai4m2bp296dd85xq.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/96c/200_200_1/b9kae01ekncst735ai4m2bp296dd85xq.jpg"
+        },
+        {
+          "file_id": "10568",
+          "name": "4746d2b6eb9a4df9a55660a9f6272d76.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "51346",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7657999]",
+          "real_url": "https://rbs-store.ru/upload/iblock/42a/62f1h3jhx37vnd9n5gcb18k9sgbxyov9.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/42a/200_200_1/62f1h3jhx37vnd9n5gcb18k9sgbxyov9.jpg"
+        },
+        {
+          "file_id": "10569",
+          "name": "ce53d7cbfe6a44aa8acb9678765b2bf1.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "35854",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7658000]",
+          "real_url": "https://rbs-store.ru/upload/iblock/014/7y37tuxfeqm6x4cp7a1m7lz0c9ox25zx.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/014/200_200_1/7y37tuxfeqm6x4cp7a1m7lz0c9ox25zx.jpg"
+        },
+        {
+          "file_id": "10570",
+          "name": "020cce3850234b7ea19f3ff2c7eadde9.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "36358",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7658001]",
+          "real_url": "https://rbs-store.ru/upload/iblock/1a4/aultfk7sq2a12ro8u2kae4i3k5wp3003.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/1a4/200_200_1/aultfk7sq2a12ro8u2kae4i3k5wp3003.jpg"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10564",
+          "name": "6255c660f6834e9ca6bbe78ef7e7ec9e.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "104164",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7657995]",
+          "real_url": "https://rbs-store.ru/upload/iblock/955/vsiydejwetx0palu9092yvy8q7gvl8qv.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/955/200_200_1/vsiydejwetx0palu9092yvy8q7gvl8qv.jpg",
+          "local_path": "photos/tr_PROPERTY_15/001_6255c660f6834e9ca6bbe78ef7e7ec9e.jpg"
+        },
+        {
+          "file_id": "10565",
+          "name": "cbd360af6bcb4d7d8152c3b9b74e9417.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "43678",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7657996]",
+          "real_url": "https://rbs-store.ru/upload/iblock/c5a/keqtlb14mcaeut2sa1ynggg5gspjj9nk.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/c5a/200_200_1/keqtlb14mcaeut2sa1ynggg5gspjj9nk.jpg",
+          "local_path": "photos/tr_PROPERTY_15/002_cbd360af6bcb4d7d8152c3b9b74e9417.jpg"
+        },
+        {
+          "file_id": "10566",
+          "name": "3b2661c5f73a492fa41b18e810bb7fd1.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "51814",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7657997]",
+          "real_url": "https://rbs-store.ru/upload/iblock/f52/dn4gssxtq21ogh1sz77294t75sz94o2f.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/f52/200_200_1/dn4gssxtq21ogh1sz77294t75sz94o2f.jpg",
+          "local_path": "photos/tr_PROPERTY_15/003_3b2661c5f73a492fa41b18e810bb7fd1.jpg"
+        },
+        {
+          "file_id": "10567",
+          "name": "57534ede1bee44eeb79c81efa9108fb1.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "36631",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7657998]",
+          "real_url": "https://rbs-store.ru/upload/iblock/96c/b9kae01ekncst735ai4m2bp296dd85xq.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/96c/200_200_1/b9kae01ekncst735ai4m2bp296dd85xq.jpg",
+          "local_path": "photos/tr_PROPERTY_15/004_57534ede1bee44eeb79c81efa9108fb1.jpg"
+        },
+        {
+          "file_id": "10568",
+          "name": "4746d2b6eb9a4df9a55660a9f6272d76.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "51346",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7657999]",
+          "real_url": "https://rbs-store.ru/upload/iblock/42a/62f1h3jhx37vnd9n5gcb18k9sgbxyov9.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/42a/200_200_1/62f1h3jhx37vnd9n5gcb18k9sgbxyov9.jpg",
+          "local_path": "photos/tr_PROPERTY_15/005_4746d2b6eb9a4df9a55660a9f6272d76.jpg"
+        },
+        {
+          "file_id": "10569",
+          "name": "ce53d7cbfe6a44aa8acb9678765b2bf1.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "35854",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7658000]",
+          "real_url": "https://rbs-store.ru/upload/iblock/014/7y37tuxfeqm6x4cp7a1m7lz0c9ox25zx.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/014/200_200_1/7y37tuxfeqm6x4cp7a1m7lz0c9ox25zx.jpg",
+          "local_path": "photos/tr_PROPERTY_15/006_ce53d7cbfe6a44aa8acb9678765b2bf1.jpg"
+        },
+        {
+          "file_id": "10570",
+          "name": "020cce3850234b7ea19f3ff2c7eadde9.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "36358",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7658001]",
+          "real_url": "https://rbs-store.ru/upload/iblock/1a4/aultfk7sq2a12ro8u2kae4i3k5wp3003.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/1a4/200_200_1/aultfk7sq2a12ro8u2kae4i3k5wp3003.jpg",
+          "local_path": "photos/tr_PROPERTY_15/007_020cce3850234b7ea19f3ff2c7eadde9.jpg"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/955/vsiydejwetx0palu9092yvy8q7gvl8qv.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/955/vsiydejwetx0palu9092yvy8q7gvl8qv.jpg",
+      "name": "6255c660f6834e9ca6bbe78ef7e7ec9e.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_6255c660f6834e9ca6bbe78ef7e7ec9e.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/c5a/keqtlb14mcaeut2sa1ynggg5gspjj9nk.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/c5a/keqtlb14mcaeut2sa1ynggg5gspjj9nk.jpg",
+      "name": "cbd360af6bcb4d7d8152c3b9b74e9417.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_cbd360af6bcb4d7d8152c3b9b74e9417.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/f52/dn4gssxtq21ogh1sz77294t75sz94o2f.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/f52/dn4gssxtq21ogh1sz77294t75sz94o2f.jpg",
+      "name": "3b2661c5f73a492fa41b18e810bb7fd1.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_3b2661c5f73a492fa41b18e810bb7fd1.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/96c/b9kae01ekncst735ai4m2bp296dd85xq.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/96c/b9kae01ekncst735ai4m2bp296dd85xq.jpg",
+      "name": "57534ede1bee44eeb79c81efa9108fb1.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_57534ede1bee44eeb79c81efa9108fb1.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/42a/62f1h3jhx37vnd9n5gcb18k9sgbxyov9.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/42a/62f1h3jhx37vnd9n5gcb18k9sgbxyov9.jpg",
+      "name": "4746d2b6eb9a4df9a55660a9f6272d76.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/005_4746d2b6eb9a4df9a55660a9f6272d76.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/014/7y37tuxfeqm6x4cp7a1m7lz0c9ox25zx.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/014/7y37tuxfeqm6x4cp7a1m7lz0c9ox25zx.jpg",
+      "name": "ce53d7cbfe6a44aa8acb9678765b2bf1.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/006_ce53d7cbfe6a44aa8acb9678765b2bf1.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/1a4/aultfk7sq2a12ro8u2kae4i3k5wp3003.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/1a4/aultfk7sq2a12ro8u2kae4i3k5wp3003.jpg",
+      "name": "020cce3850234b7ea19f3ff2c7eadde9.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/007_020cce3850234b7ea19f3ff2c7eadde9.jpg"
+    }
+  ],
+  "page_photo_candidates": []
+}

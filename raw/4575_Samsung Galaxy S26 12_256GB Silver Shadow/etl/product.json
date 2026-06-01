@@ -1,0 +1,272 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4575&WF=Y&find_section_section=354&lang=ru&type=catalog",
+    "product_id": "4575",
+    "fetched_at": "2026-04-02T11:25:29.077750+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Samsung Galaxy S26 12/256GB Silver Shadow - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Samsung Galaxy S26 12/256GB Silver Shadow - Редактирование",
+    "product_dir": "bitrix_export_output\\4575_Samsung Galaxy S26 12_256GB Silver Shadow"
+  },
+  "stats": {
+    "field_count": 107,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 1
+  },
+  "fields": {
+    "autosave_id": "2834343cc99bc44e79d43c4c5cef6fb8b",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Samsung Galaxy S26 12/256GB Silver Shadow",
+    "CODE": "samsung-galaxy-s26-12-256gb-silver-shadow",
+    "SORT": "500",
+    "PROP[15][8709447]": "10755",
+    "PROP[19][n0]": "",
+    "PROP[16][4575:16]": "Samsung Galaxy S26 12/256GB Silver Shadow",
+    "PROP[20][4575:20][VALUE]": "",
+    "PROP_20__4575_20__VALUE__TYPE_": "html",
+    "PROP_20__4575_20__VALUE__TEXT_": "Samsung Galaxy S26 12 GB / 256 GB Silver Shadow\r\nФлагманский смартфон Samsung Galaxy S26 в цвете Silver Shadow с 12 GB оперативной памяти и 256 GB встроенного хранилища. Оснащён 6.3″ Dynamic AMOLED 2X дисплеем с частотой обновления 120 Hz, мощным процессором, 5G‑связью и тройной камерой для фото и видео высокого качества. Устройство защищено по стандарту IP68, поддерживает быструю проводную и беспроводную зарядку и работает под управлением Android 16 с интерфейсом One UI.",
+    "PROP[21][4575:21][VALUE]": "",
+    "PROP_21__4575_21__VALUE__TYPE_": "html",
+    "PROP_21__4575_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tОсновные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\tМодель\r\n\t</td>\r\n\t<td>\r\n\t\tSamsung Galaxy S26 (2026)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет\r\n\t</td>\r\n\t<td>\r\n\t\tSilver Shadow (серебристый)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПамять\r\n\t</td>\r\n\t<td>\r\n\t\t12 GB RAM / 256 GB ROM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tЭкран\r\n\t</td>\r\n\t<td>\r\n\t\tТип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\tDynamic AMOLED 2X, 120 Hz\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазмер и параметры\r\n\t</td>\r\n\t<td>\r\n\t\t6.3″, FHD+ 2340×1080\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tПроизводительность\r\n\t</td>\r\n\t<td>\r\n\t\tПроцессор\r\n\t</td>\r\n\t<td>\r\n\t\tSnapdragon 8 Elite Gen 5 / Exynos 2600* (в зависимости от региона)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tОперационная система\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid 16, One UI 8.5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСвязь\r\n\t</td>\r\n\t<td>\r\n\t\t5G / Wi‑Fi / Bluetooth / NFC / GPS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\tКамера\r\n\t</td>\r\n\t<td>\r\n\t\tОсновная камера\r\n\t</td>\r\n\t<td>\r\n\t\t50 MP (широк.) + 12 MP (ультраширок.) + 10 MP (телефото)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tФронтальная камера\r\n\t</td>\r\n\t<td>\r\n\t\t12 MP\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВозможности\r\n\t</td>\r\n\t<td>\r\n\t\tOIS, автофокус, запись до 8K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВидео\r\n\t</td>\r\n\t<td>\r\n\t\t8K@30fps / 4K@60fps\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tБатарея\r\n\t</td>\r\n\t<td>\r\n\t\tЕмкость\r\n\t</td>\r\n\t<td>\r\n\t\t≈4300 mAh\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЗарядка\r\n\t</td>\r\n\t<td>\r\n\t\tПроводная 25 W / Беспроводная / Реверсивная\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tКорпус\r\n\t</td>\r\n\t<td>\r\n\t\tРазмеры\r\n\t</td>\r\n\t<td>\r\n\t\t149.6 × 71.7 × 7.2 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t≈167 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tДополнительно\r\n\t</td>\r\n\t<td>\r\n\t\tЗащита\r\n\t</td>\r\n\t<td>\r\n\t\tIP68 (влаго‑ и пылезащита)\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8733528][VALUE][price]": "71990",
+    "PROP[78][8733528][VALUE][city]": "2350",
+    "PROP[78][8733528][VALUE][old_price]": "79990",
+    "PROP[78][8733529][VALUE][price]": "71990",
+    "PROP[78][8733529][VALUE][city]": "1372",
+    "PROP[78][8733529][VALUE][old_price]": "79990",
+    "PROP[78][8733530][VALUE][price]": "71990",
+    "PROP[78][8733530][VALUE][city]": "3182",
+    "PROP[78][8733530][VALUE][old_price]": "79990",
+    "PROP[78][8733531][VALUE][price]": "71990",
+    "PROP[78][8733531][VALUE][city]": "2752",
+    "PROP[78][8733531][VALUE][old_price]": "79990",
+    "PROP[78][8733532][VALUE][price]": "71990",
+    "PROP[78][8733532][VALUE][city]": "3054",
+    "PROP[78][8733532][VALUE][old_price]": "79990",
+    "PROP[78][8733533][VALUE][price]": "71990",
+    "PROP[78][8733533][VALUE][city]": "2314",
+    "PROP[78][8733533][VALUE][old_price]": "79990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Samsung Galaxy S26 5G 12/256GB Silver Shadow (Серебристая тень) купить в Альметьевске | Магазин RBS",
+      "Samsung Galaxy S26 5G 12/256GB Silver Shadow (Серебристая тень) купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Samsung Galaxy S26 5G 12/256 ГБ в цвете Silver Shadow (серебристая тень) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Samsung Galaxy S26 5G 12/256 ГБ в цвете Silver Shadow (серебристая тень) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Samsung Galaxy S26 5G 12/256 ГБ Silver Shadow (Серебристая тень)",
+      "Samsung Galaxy S26 5G 12/256 ГБ Silver Shadow (Серебристая тень)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Samsung Galaxy S26 5G Silver Shadow 12/256GB | RBS Альметьевск",
+      "Samsung Galaxy S26 5G Silver Shadow 12/256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "samsung-galaxy-s26-5g-silver-shadow-12-256gb-#ELEMENT_ID#",
+      "samsung-galaxy-s26-5g-silver-shadow-12-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Samsung Galaxy S26 5G Silver Shadow 12/256GB | RBS Альметьевск",
+      "Samsung Galaxy S26 5G Silver Shadow 12/256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "samsung-galaxy-s26-5g-silver-shadow-12-256gb-#ELEMENT_ID#",
+      "samsung-galaxy-s26-5g-silver-shadow-12-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "354",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "354",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "4575",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_21__4575_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tОсновные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\tМодель\r\n\t</td>\r\n\t<td>\r\n\t\tSamsung Galaxy S26 (2026)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет\r\n\t</td>\r\n\t<td>\r\n\t\tSilver Shadow (серебристый)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПамять\r\n\t</td>\r\n\t<td>\r\n\t\t12 GB RAM / 256 GB ROM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tЭкран\r\n\t</td>\r\n\t<td>\r\n\t\tТип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\tDynamic AMOLED 2X, 120 Hz\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазмер и параметры\r\n\t</td>\r\n\t<td>\r\n\t\t6.3″, FHD+ 2340×1080\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tПроизводительность\r\n\t</td>\r\n\t<td>\r\n\t\tПроцессор\r\n\t</td>\r\n\t<td>\r\n\t\tSnapdragon 8 Elite Gen 5 / Exynos 2600* (в зависимости от региона)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tОперационная система\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid 16, One UI 8.5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСвязь\r\n\t</td>\r\n\t<td>\r\n\t\t5G / Wi‑Fi / Bluetooth / NFC / GPS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\tКамера\r\n\t</td>\r\n\t<td>\r\n\t\tОсновная камера\r\n\t</td>\r\n\t<td>\r\n\t\t50 MP (широк.) + 12 MP (ультраширок.) + 10 MP (телефото)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tФронтальная камера\r\n\t</td>\r\n\t<td>\r\n\t\t12 MP\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВозможности\r\n\t</td>\r\n\t<td>\r\n\t\tOIS, автофокус, запись до 8K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВидео\r\n\t</td>\r\n\t<td>\r\n\t\t8K@30fps / 4K@60fps\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tБатарея\r\n\t</td>\r\n\t<td>\r\n\t\tЕмкость\r\n\t</td>\r\n\t<td>\r\n\t\t≈4300 mAh\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЗарядка\r\n\t</td>\r\n\t<td>\r\n\t\tПроводная 25 W / Беспроводная / Реверсивная\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tКорпус\r\n\t</td>\r\n\t<td>\r\n\t\tРазмеры\r\n\t</td>\r\n\t<td>\r\n\t\t149.6 × 71.7 × 7.2 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t≈167 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tДополнительно\r\n\t</td>\r\n\t<td>\r\n\t\tЗащита\r\n\t</td>\r\n\t<td>\r\n\t\tIP68 (влаго‑ и пылезащита)\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nМодель\nSamsung Galaxy S26 (2026)\nЦвет\nSilver Shadow (серебристый)\nПамять\n12 GB RAM / 256 GB ROM\nЭкран\nТип дисплея\nDynamic AMOLED 2X, 120 Hz\nРазмер и параметры\n6.3″, FHD+ 2340×1080\nПроизводительность\nПроцессор\nSnapdragon 8 Elite Gen 5 / Exynos 2600* (в зависимости от региона)\nОперационная система\nAndroid 16, One UI 8.5\nСвязь\n5G / Wi‑Fi / Bluetooth / NFC / GPS\nКамера\nОсновная камера\n50 MP (широк.) + 12 MP (ультраширок.) + 10 MP (телефото)\nФронтальная камера\n12 MP\nВозможности\nOIS, автофокус, запись до 8K\nВидео\n8K@30fps / 4K@60fps\nБатарея\nЕмкость\n≈4300 mAh\nЗарядка\nПроводная 25 W / Беспроводная / Реверсивная\nКорпус\nРазмеры\n149.6 × 71.7 × 7.2 мм\nВес\n≈167 г\nДополнительно\nЗащита\nIP68 (влаго‑ и пылезащита)"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10755",
+          "name": "au_galaxy_s26_s942_578622_sm_s942bzsfats_550887689.png",
+          "description": "",
+          "type": "image/png",
+          "size": "140515",
+          "width": "332",
+          "height": "400",
+          "input_name": "PROP[15][8709447]",
+          "real_url": "https://rbs-store.ru/upload/iblock/323/x1yfwum79zu8mmtp9zn9mx73gbbbny83.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/323/200_200_1/x1yfwum79zu8mmtp9zn9mx73gbbbny83.png"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10755",
+          "name": "au_galaxy_s26_s942_578622_sm_s942bzsfats_550887689.png",
+          "description": "",
+          "type": "image/png",
+          "size": "140515",
+          "width": "332",
+          "height": "400",
+          "input_name": "PROP[15][8709447]",
+          "real_url": "https://rbs-store.ru/upload/iblock/323/x1yfwum79zu8mmtp9zn9mx73gbbbny83.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/323/200_200_1/x1yfwum79zu8mmtp9zn9mx73gbbbny83.png",
+          "local_path": "photos/tr_PROPERTY_15/001_au_galaxy_s26_s942_578622_sm_s942bzsfats_550887689.png"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/323/x1yfwum79zu8mmtp9zn9mx73gbbbny83.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/323/x1yfwum79zu8mmtp9zn9mx73gbbbny83.png",
+      "name": "au_galaxy_s26_s942_578622_sm_s942bzsfats_550887689.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_au_galaxy_s26_s942_578622_sm_s942bzsfats_550887689.png"
+    }
+  ],
+  "page_photo_candidates": []
+}

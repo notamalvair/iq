@@ -1,0 +1,370 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=2888&WF=Y&find_section_section=304&lang=ru&type=catalog",
+    "product_id": "2888",
+    "fetched_at": "2026-04-02T11:05:00.516400+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Фен Dyson Supersonic HD15 (Prussian Blue/Copper) (с кейсом) - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Фен Dyson Supersonic HD15 (Prussian Blue/Copper) (с кейсом) - Редактирование",
+    "product_dir": "bitrix_export_output\\2888_Фен Dyson Supersonic HD15 _Prussian Blue_Copper_ _с кейсом"
+  },
+  "stats": {
+    "field_count": 133,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 3
+  },
+  "fields": {
+    "autosave_id": "2fd4c3532735ff935171ce07c882a8707",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Фен Dyson Supersonic HD15 (Prussian Blue/Copper) (с кейсом)",
+    "CODE": "fen-dyson-supersonic-hd15-prussian-blue-copper-s-keysom",
+    "SORT": "662",
+    "PROP[15][3886295]": "10002",
+    "PROP[15][3886296]": "10003",
+    "PROP[15][3886297]": "10004",
+    "PROP[19][n0]": "",
+    "PROP[16][2888:16]": "Фен Dyson Supersonic HD15 (Prussian Blue/Copper) (с кейсом)",
+    "PROP[20][2888:20][VALUE]": "",
+    "PROP_20__2888_20__VALUE__TYPE_": "html",
+    "PROP_20__2888_20__VALUE__TEXT_": "<p>\r\n\t Dyson Supersonic HD15 это фен нового поколения, который стал популярным среди профессионалов и домашних пользователей. Благодаря своей инновационной технологии, он обеспечивает быструю и эффективную сушку волос, не повреждая их. Он отличается высокой мощностью 1600 Вт и почти полным отсутствием шума (уровень не более 77 дБ). Благодаря этому, процесс сушки волос занимает всего несколько минут. Вы можете настроить фен в соответствии с вашим типом волос. У него есть три режима скорости и 4 режима температуры от 28 до 100 градусов. Фен также оснащен ионизацией, которая защищает ваши волосы от пушения.\r\n</p>\r\n<p>\r\n\t Фен Дайсон Суперсоник 15 поставляется с пятью насадками, которые позволяют придавать объем, создавать различные локоны и выбирать направление потока воздуха. Вы можете настроить температуру и скорость обдува с помощью кнопочной панели. Мотор фена встроен в рукоятку, что делает его использование еще более удобным. Еще одна особенность - узкий поток воздуха, позволяющий обрабатывать каждую прядь отдельно, не затрагивая остальные. Диффузор фена обеспечивает плавную циркуляцию воздуха вокруг волос, что позволяет их бережно высушивать, максимально приближаясь к естественному процессу.\r\n</p>\r\n<p>\r\n\t Фен также оснащен насадкой для укладки толстых прядей и для бережного ухода за тонкими и ломкими волосами, а также для проблемной кожи головы. Гаджет оснащен 2,8-метровым кабелем, защитой от перегрева, обдувом прохладным воздухом со скоростью 110 тысяч оборотов в минуту, датчиком температуры. Фен Dyson Supersonic HD15 - это не просто инструмент для сушки волос, это истинный помощник в создании идеального образа.\r\n</p>",
+    "PROP[21][2888:21][VALUE]": "",
+    "PROP_21__2888_21__VALUE__TYPE_": "html",
+    "PROP_21__2888_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Синий и медный\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Высота, мм\r\n\t</td>\r\n\t<td>\r\n\t\t 400\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Длина, мм\r\n\t</td>\r\n\t<td>\r\n\t\t 230\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ширина, мм\r\n\t</td>\r\n\t<td>\r\n\t\t 150\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Конструкция\r\n\t</td>\r\n\t<td>\r\n\t\t Тип питания\r\n\t</td>\r\n\t<td>\r\n\t\t От сети\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Малайзия\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8718857][VALUE][price]": "38990",
+    "PROP[78][8718857][VALUE][city]": "1372",
+    "PROP[78][8718857][VALUE][old_price]": "44990",
+    "PROP[78][8718858][VALUE][price]": "38990",
+    "PROP[78][8718858][VALUE][city]": "2752",
+    "PROP[78][8718858][VALUE][old_price]": "44990",
+    "PROP[78][8718859][VALUE][price]": "38990",
+    "PROP[78][8718859][VALUE][city]": "2314",
+    "PROP[78][8718859][VALUE][old_price]": "44990",
+    "PROP[78][8718860][VALUE][price]": "34990",
+    "PROP[78][8718860][VALUE][city]": "2315",
+    "PROP[78][8718860][VALUE][old_price]": "41990",
+    "PROP[78][8718861][VALUE][price]": "38990",
+    "PROP[78][8718861][VALUE][city]": "3054",
+    "PROP[78][8718861][VALUE][old_price]": "44990",
+    "PROP[78][8718862][VALUE][price]": "44990",
+    "PROP[78][8718862][VALUE][city]": "2345",
+    "PROP[78][8718862][VALUE][old_price]": "54990",
+    "PROP[78][8718863][VALUE][price]": "38990",
+    "PROP[78][8718863][VALUE][city]": "3182",
+    "PROP[78][8718863][VALUE][old_price]": "44990",
+    "PROP[78][8718864][VALUE][price]": "38990",
+    "PROP[78][8718864][VALUE][city]": "2349",
+    "PROP[78][8718864][VALUE][old_price]": "45990",
+    "PROP[78][8718865][VALUE][price]": "38990",
+    "PROP[78][8718865][VALUE][city]": "2344",
+    "PROP[78][8718865][VALUE][old_price]": "45990",
+    "PROP[78][8718866][VALUE][price]": "38990",
+    "PROP[78][8718866][VALUE][city]": "3012",
+    "PROP[78][8718866][VALUE][old_price]": "45990",
+    "PROP[78][8718867][VALUE][price]": "38990",
+    "PROP[78][8718867][VALUE][city]": "3108",
+    "PROP[78][8718867][VALUE][old_price]": "45990",
+    "PROP[78][8718868][VALUE][price]": "38990",
+    "PROP[78][8718868][VALUE][city]": "2350",
+    "PROP[78][8718868][VALUE][old_price]": "44990",
+    "PROP[78][8718869][VALUE][price]": "38990",
+    "PROP[78][8718869][VALUE][city]": "3319",
+    "PROP[78][8718869][VALUE][old_price]": "45990",
+    "PROP[78][8718870][VALUE][price]": "38990",
+    "PROP[78][8718870][VALUE][city]": "2347",
+    "PROP[78][8718870][VALUE][old_price]": "45990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Фен Dyson Supersonic HD15 Prussian Blue Copper с кейсом купить в Альметьевске | Магазин RBS",
+      "Фен Dyson Supersonic HD15 Prussian Blue Copper с кейсом купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить фен Dyson Supersonic HD15 в цвете Prussian Blue/Copper с кейсом в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить фен Dyson Supersonic HD15 в цвете Prussian Blue/Copper с кейсом в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Dyson Supersonic HD15 Prussian Blue / Copper (Прусский синий / Медь) с кейсом",
+      "Dyson Supersonic HD15 Prussian Blue / Copper (Прусский синий / Медь) с кейсом"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Dyson Supersonic HD15 Prussian Blue Copper с кейсом | RBS Альметьевск",
+      "Dyson Supersonic HD15 Prussian Blue Copper с кейсом | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "dyson-supersonic-hd15-prussian-blue-copper-with-case-#ELEMENT_ID#",
+      "dyson-supersonic-hd15-prussian-blue-copper-with-case-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Dyson Supersonic HD15 Prussian Blue Copper с кейсом | RBS Альметьевск",
+      "Dyson Supersonic HD15 Prussian Blue Copper с кейсом | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "dyson-supersonic-hd15-prussian-blue-copper-with-case-#ELEMENT_ID#",
+      "dyson-supersonic-hd15-prussian-blue-copper-with-case-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "304",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "304",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "2888",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__2888_20__VALUE__TEXT_": {
+      "raw_html": "<p>\r\n\t Dyson Supersonic HD15 это фен нового поколения, который стал популярным среди профессионалов и домашних пользователей. Благодаря своей инновационной технологии, он обеспечивает быструю и эффективную сушку волос, не повреждая их. Он отличается высокой мощностью 1600 Вт и почти полным отсутствием шума (уровень не более 77 дБ). Благодаря этому, процесс сушки волос занимает всего несколько минут. Вы можете настроить фен в соответствии с вашим типом волос. У него есть три режима скорости и 4 режима температуры от 28 до 100 градусов. Фен также оснащен ионизацией, которая защищает ваши волосы от пушения.\r\n</p>\r\n<p>\r\n\t Фен Дайсон Суперсоник 15 поставляется с пятью насадками, которые позволяют придавать объем, создавать различные локоны и выбирать направление потока воздуха. Вы можете настроить температуру и скорость обдува с помощью кнопочной панели. Мотор фена встроен в рукоятку, что делает его использование еще более удобным. Еще одна особенность - узкий поток воздуха, позволяющий обрабатывать каждую прядь отдельно, не затрагивая остальные. Диффузор фена обеспечивает плавную циркуляцию воздуха вокруг волос, что позволяет их бережно высушивать, максимально приближаясь к естественному процессу.\r\n</p>\r\n<p>\r\n\t Фен также оснащен насадкой для укладки толстых прядей и для бережного ухода за тонкими и ломкими волосами, а также для проблемной кожи головы. Гаджет оснащен 2,8-метровым кабелем, защитой от перегрева, обдувом прохладным воздухом со скоростью 110 тысяч оборотов в минуту, датчиком температуры. Фен Dyson Supersonic HD15 - это не просто инструмент для сушки волос, это истинный помощник в создании идеального образа.\r\n</p>",
+      "clean_text": "Dyson Supersonic HD15 это фен нового поколения, который стал популярным среди профессионалов и домашних пользователей. Благодаря своей инновационной технологии, он обеспечивает быструю и эффективную сушку волос, не повреждая их. Он отличается высокой мощностью 1600 Вт и почти полным отсутствием шума (уровень не более 77 дБ). Благодаря этому, процесс сушки волос занимает всего несколько минут. Вы можете настроить фен в соответствии с вашим типом волос. У него есть три режима скорости и 4 режима температуры от 28 до 100 градусов. Фен также оснащен ионизацией, которая защищает ваши волосы от пушения.\nФен Дайсон Суперсоник 15 поставляется с пятью насадками, которые позволяют придавать объем, создавать различные локоны и выбирать направление потока воздуха. Вы можете настроить температуру и скорость обдува с помощью кнопочной панели. Мотор фена встроен в рукоятку, что делает его использование еще более удобным. Еще одна особенность - узкий поток воздуха, позволяющий обрабатывать каждую прядь отдельно, не затрагивая остальные. Диффузор фена обеспечивает плавную циркуляцию воздуха вокруг волос, что позволяет их бережно высушивать, максимально приближаясь к естественному процессу.\nФен также оснащен насадкой для укладки толстых прядей и для бережного ухода за тонкими и ломкими волосами, а также для проблемной кожи головы. Гаджет оснащен 2,8-метровым кабелем, защитой от перегрева, обдувом прохладным воздухом со скоростью 110 тысяч оборотов в минуту, датчиком температуры. Фен Dyson Supersonic HD15 - это не просто инструмент для сушки волос, это истинный помощник в создании идеального образа."
+    },
+    "PROP_21__2888_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Синий и медный\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Высота, мм\r\n\t</td>\r\n\t<td>\r\n\t\t 400\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Длина, мм\r\n\t</td>\r\n\t<td>\r\n\t\t 230\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ширина, мм\r\n\t</td>\r\n\t<td>\r\n\t\t 150\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Конструкция\r\n\t</td>\r\n\t<td>\r\n\t\t Тип питания\r\n\t</td>\r\n\t<td>\r\n\t\t От сети\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Малайзия\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Заводские данные\nЦвет\nСиний и медный\nВысота, мм\n400\nДлина, мм\n230\nШирина, мм\n150\nКонструкция\nТип питания\nОт сети\nКорпус\nСтрана производителя\nМалайзия\nГарантия, мес\n12"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10002",
+          "name": "Снимок экрана 2025-05-11 в 23.05.05.png",
+          "description": "",
+          "type": "image/png",
+          "size": "445593",
+          "width": "1058",
+          "height": "832",
+          "input_name": "PROP[15][3886295]",
+          "real_url": "https://rbs-store.ru/upload/iblock/2cf/qxl70k47q0ikaoj0rhjbtzriz206dyfn.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/2cf/200_200_1/qxl70k47q0ikaoj0rhjbtzriz206dyfn.png"
+        },
+        {
+          "file_id": "10003",
+          "name": "Снимок экрана 2025-05-11 в 23.05.10.png",
+          "description": "",
+          "type": "image/png",
+          "size": "388059",
+          "width": "1058",
+          "height": "832",
+          "input_name": "PROP[15][3886296]",
+          "real_url": "https://rbs-store.ru/upload/iblock/f62/vw690bn45u504rnkdh6xzuzdhzrfj2j0.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/f62/200_200_1/vw690bn45u504rnkdh6xzuzdhzrfj2j0.png"
+        },
+        {
+          "file_id": "10004",
+          "name": "Снимок экрана 2025-05-11 в 23.05.13.png",
+          "description": "",
+          "type": "image/png",
+          "size": "249190",
+          "width": "1058",
+          "height": "832",
+          "input_name": "PROP[15][3886297]",
+          "real_url": "https://rbs-store.ru/upload/iblock/21a/lc5nm3butyqr3m4exncl8wvi3dl5757e.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/21a/200_200_1/lc5nm3butyqr3m4exncl8wvi3dl5757e.png"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10002",
+          "name": "Снимок экрана 2025-05-11 в 23.05.05.png",
+          "description": "",
+          "type": "image/png",
+          "size": "445593",
+          "width": "1058",
+          "height": "832",
+          "input_name": "PROP[15][3886295]",
+          "real_url": "https://rbs-store.ru/upload/iblock/2cf/qxl70k47q0ikaoj0rhjbtzriz206dyfn.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/2cf/200_200_1/qxl70k47q0ikaoj0rhjbtzriz206dyfn.png",
+          "local_path": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-05-11 в 23.05.05.png"
+        },
+        {
+          "file_id": "10003",
+          "name": "Снимок экрана 2025-05-11 в 23.05.10.png",
+          "description": "",
+          "type": "image/png",
+          "size": "388059",
+          "width": "1058",
+          "height": "832",
+          "input_name": "PROP[15][3886296]",
+          "real_url": "https://rbs-store.ru/upload/iblock/f62/vw690bn45u504rnkdh6xzuzdhzrfj2j0.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/f62/200_200_1/vw690bn45u504rnkdh6xzuzdhzrfj2j0.png",
+          "local_path": "photos/tr_PROPERTY_15/002_Снимок экрана 2025-05-11 в 23.05.10.png"
+        },
+        {
+          "file_id": "10004",
+          "name": "Снимок экрана 2025-05-11 в 23.05.13.png",
+          "description": "",
+          "type": "image/png",
+          "size": "249190",
+          "width": "1058",
+          "height": "832",
+          "input_name": "PROP[15][3886297]",
+          "real_url": "https://rbs-store.ru/upload/iblock/21a/lc5nm3butyqr3m4exncl8wvi3dl5757e.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/21a/200_200_1/lc5nm3butyqr3m4exncl8wvi3dl5757e.png",
+          "local_path": "photos/tr_PROPERTY_15/003_Снимок экрана 2025-05-11 в 23.05.13.png"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/2cf/qxl70k47q0ikaoj0rhjbtzriz206dyfn.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/2cf/qxl70k47q0ikaoj0rhjbtzriz206dyfn.png",
+      "name": "Снимок экрана 2025-05-11 в 23.05.05.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-05-11 в 23.05.05.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/f62/vw690bn45u504rnkdh6xzuzdhzrfj2j0.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/f62/vw690bn45u504rnkdh6xzuzdhzrfj2j0.png",
+      "name": "Снимок экрана 2025-05-11 в 23.05.10.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_Снимок экрана 2025-05-11 в 23.05.10.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/21a/lc5nm3butyqr3m4exncl8wvi3dl5757e.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/21a/lc5nm3butyqr3m4exncl8wvi3dl5757e.png",
+      "name": "Снимок экрана 2025-05-11 в 23.05.13.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_Снимок экрана 2025-05-11 в 23.05.13.png"
+    }
+  ],
+  "page_photo_candidates": []
+}

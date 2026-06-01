@@ -1,0 +1,548 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=2866&WF=Y&find_section_section=290&lang=ru&type=catalog",
+    "product_id": "2866",
+    "fetched_at": "2026-04-02T11:04:52.360588+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Vivoactive 5 Ivory/Cream gold - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Vivoactive 5 Ivory/Cream gold - Редактирование",
+    "product_dir": "bitrix_export_output\\2866_Vivoactive 5 Ivory_Cream gold"
+  },
+  "stats": {
+    "field_count": 141,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 8
+  },
+  "fields": {
+    "autosave_id": "2e1069771fefe7219a7f52e523e4dd2c7",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Vivoactive 5 Ivory/Cream gold",
+    "CODE": "vivoactive-5-ivory-cream-gold",
+    "SORT": "661",
+    "PROP[15][3871067]": "9990",
+    "PROP[15][3871068]": "9991",
+    "PROP[15][3871069]": "9992",
+    "PROP[15][3871070]": "9993",
+    "PROP[15][3871071]": "9994",
+    "PROP[15][3871072]": "9995",
+    "PROP[15][3871073]": "9996",
+    "PROP[15][3871074]": "9997",
+    "PROP[19][n0]": "",
+    "PROP[16][2866:16]": "Vivoactive 5 Ivory/Cream gold",
+    "PROP[20][2866:20][VALUE]": "",
+    "PROP_20__2866_20__VALUE__TYPE_": "html",
+    "PROP_20__2866_20__VALUE__TEXT_": "<h3>Часы знают всю правду о вас</h3>\r\n<p>\r\n\t Модель vivoactive 5 с расширенными функциями для отслеживания параметров здоровья и спорта - это не просто спортивные смарт-часы. Это ваш личный тренер, который будет поддерживать вас в достижении каждой цели.\r\n</p>\r\n <br>\r\n <br>\r\n <img src=\"https://www.garmin.ru/images/catalog/svg/AMOLED_Display.svg\">&nbsp;Яркий сенсорный дисплей AMOLED 1,2”<br>\r\n <img src=\"https://www.garmin.ru/images/catalog/svg/Battery_Life.svg\">&nbsp;Период работы батареи до 11 дней в режиме смарт-часов<br>\r\n <img src=\"https://www.garmin.ru/images/catalog/svg/Heart_Rate_Sensors.svg\">&nbsp;Подробные данные о здоровье и велнесе<br>\r\n <img src=\"https://www.garmin.ru/images/catalog/svg/Health-And-Fitness-Monitoring.svg\">&nbsp;Улучшенные спортивные функции<br>\r\n <img src=\"https://www.garmin.ru/images/catalog/svg/Garmin_Connect.svg\">&nbsp;Совместимость с приложением Garmin Connect на смартфонах iPhone и Android<br>\r\n <img src=\"https://www.garmin.ru/images/catalog/svg/Music.svg\">&nbsp;Подключаемые функции – музыка и бесконтактные платежи Garmin PayTM\r\n<h3>Вам это понравится</h3>\r\n<h3>Отслеживание уровня энергии Body BatteryTM</h3>\r\n<p>\r\n\t Наблюдайте за уровнями вашей энергии в течение дня. При этом вы будете знать, когда ваш организм хорошо заряжен и готов к активности, а когда энергия иссякла, и вам требуется освежающий сон. Кроме того, часы предоставят дополнительные данные о том, как качество сна, дневной сон, активность и стрессовые ситуации влияют на уровень вашей энергии.\r\n</p>\r\n<p>\r\n <br>\r\n</p>\r\n<h3>Тренер по сну</h3>\r\n<p>\r\n\t Получайте баллы сна и персональные рекомендации по требуемому количеству сна, а также советы по улучшению сна. Устройство отслеживает различные стадии ночного и дневного сна и записывает несколько видов данных во время сна (например, статус вариабельности частоты пульса) для лучшей оценки состояния вашего здоровья.\r\n</p>\r\n<h3>Встроенные спортивные приложения</h3>\r\n<p>\r\n\t Отслеживайте все типы занятий с помощью более 30 встроенных спортивных приложений для закрытых помещений и улицы, включая ходьбу, бег, велоспорт, плавание в бассейне, занятия для пользователей на кресле-коляске и т.д.\r\n</p>\r\n<p>\r\n <br>\r\n</p>\r\n<h3>Польза от тренировки и время восстановления</h3>\r\n<p>\r\n\t Благодаря устройству вы можете лучше понять влияние каждой тренировки на ваш организм, а также узнать время, необходимое для восстановления до следующей интенсивной тренировки.\r\n</p>\r\n<p>\r\n <br>\r\n</p>\r\n<h3>Утренний отчет</h3>\r\n<p>\r\n\t Сразу же после пробуждения вы получите краткую информацию о сне, восстановлении, состоянии вариабельности частоты пульса, календарь на день и многое другое. Вы можете настроить типы данных, которые хотите включить в ежедневный утренний отчет.\r\n</p>\r\n<p>\r\n <br>\r\n</p>\r\n<h3>Интеллектуальные оповещения и обмен текстовыми сообщениями</h3>\r\n<p>\r\n\t Просматривайте электронные письма, текстовые сообщения и предупреждения на экране спортивных часов при сопряжении со смартфоном iPhone или Android. При использовании телефона Android вы можете отвечать на текстовые сообщения с помощью экранной клавиатуры.\r\n</p>\r\n<h3>Часы помогут вам сохранить отличную форму</h3>\r\n<h3>Здоровье</h3>\r\n<hr style=\"height: 0px;\">\r\n <img alt=\"Отслеживание дневного сна\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/Nap-Detection.svg\">&nbsp;Отслеживание дневного сна\r\n<p>\r\n\t Часы автоматически отслеживают или записывают дневной сон, чтобы определить, как он влияет на ваш организм. Кроме того, устройство подскажет идеальную длительность и время дневного сна.\r\n</p>\r\n <img alt=\"Статус вариабельности частоты пульса\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/HRV-STATUS.svg\">&nbsp;Статус вариабельности частоты пульса\r\n<p>\r\n\t Вариабельность частоты пульса во время сна поможет получить более глубокое понимание общего состояния здоровья.\r\n</p>\r\n <img alt=\"Частота пульса на запястье\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/WristHeartRate.svg\">&nbsp;Частота пульса на запястье\r\n<p>\r\n\t Спортивные смарт-часы Venu 3 непрерывно измеряют вашу частоту пульса, чтобы у вас были показания в любой момент, днем и ночью1.\r\n</p>\r\n <img alt=\"Отслеживание стресса\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/Health_And_Fitness_Tracking.svg\">&nbsp;Отслеживание стресса\r\n<p>\r\n\t Узнайте, каким был ваш день: спокойным, сбалансированным или полным стресса.\r\n</p>\r\n <img alt=\"Отслеживание женского здоровья\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/MCT.svg\">&nbsp;Отслеживание женского здоровья\r\n<p>\r\n\t Отслеживайте ваш менструальный цикл или беременность для получения рекомендаций по упражнениям и питанию.\r\n</p>\r\n <img alt=\"Снимок здоровья\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/health-snapshot.svg\">&nbsp;Снимок здоровья\r\n<p>\r\n\t Запишите 2-минутную сессию для регистрации основных показателей здоровья. Устройство создаст на основе этих данных отчет, который можно переслать вашему доктору.\r\n</p>\r\n <img src=\"https://www.garmin.ru/images/catalog/vivoactive5/Pulseox.svg\" alt=\"Пульсоксиметр\">&nbsp;Пульсоксиметр\r\n<p>\r\n\t Устройство отслеживает уровень насыщения крови кислородом и во время сна2, и пока вы бодрствуете.\r\n</p>\r\n <img src=\"https://www.garmin.ru/images/catalog/vivoactive5/Meditation.svg\" alt=\"Медитация\">&nbsp;Медитация\r\n<p>\r\n\t Занятие медитацией с пошаговыми инструкциями поможет снизить стресс и тревогу.\r\n</p>\r\n <img alt=\"Дыхательные упражнения\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/Mindful-Breathing.svg\">&nbsp;Дыхательные упражнения\r\n<p>\r\n\t Начните выполнять дыхательное упражнение для отслеживания уровня стресса и параметров дыхания.\r\n</p>\r\n <img alt=\"Уровень водного баланса\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/hyrdation.svg\">&nbsp;Уровень водного баланса\r\n<p>\r\n\t Записывайте выпиваемую в течение дня жидкость и получайте напоминания о необходимости поддерживать водный баланс.\r\n</p>\r\n <img src=\"https://www.garmin.ru/images/catalog/vivoactive5/respiration.svg\" alt=\"Дыхание\">&nbsp;Дыхание\r\n<p>\r\n\t Узнайте, как вы дышите днем и ночью.\r\n</p>\r\n<h3>Спорт</h3>\r\n<hr style=\"height: 0px;\">\r\n <img alt=\"Режим кресла-коляски\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/Wheelchair-Mode.svg\">&nbsp;Режим кресла-коляски\r\n<p>\r\n\t Устройство отслеживает количество толчков руками за день1, а также выдает предупреждения о смещении веса, предлагает спортивные приложения и тренировки для пользователей в кресле-коляске.\r\n</p>\r\n <img alt=\"Тренер Garmin\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/Garmin_Coach.svg\">&nbsp;Тренер Garmin\r\n<p>\r\n\t Получайте бесплатные адаптивные тренировочные планы для подготовки к забегам на дистанцию 5 км, 10 км и полумарафон от экспертных тренеров.\r\n</p>\r\n <img alt=\"Спортивный возраст\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/Fitness-Age.svg\">&nbsp;Спортивный возраст\r\n<p>\r\n\t Оцените вашу спортивную форму относительно вашего реального возраста.\r\n</p>\r\n <img alt=\"Создание тренировки\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/Workout-Creation.svg\">&nbsp;Создание тренировки\r\n<p>\r\n\t Создайте пошаговую тренировку, используя базу данных из более 1600 упражнений в приложении Garmin Connect, и затем передайте ее непосредственно на ваши спортивные часы.\r\n</p>\r\n <img alt=\"Звуковые подсказки для занятий\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/SPEAKER.svg\">&nbsp;Звуковые подсказки для занятий\r\n<p>\r\n\t Настраивайте звуковые подсказки для тренировок в режиме бег или ходьба, выдаваемые непосредственно часами.\r\n</p>\r\n <img alt=\"Создание интервальных тренировок\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/Interval-Creation.svg\">&nbsp;Создание интервальных тренировок\r\n<p>\r\n\t Создавайте собственные интервальные тренировки для режимов бега и велоспорта.\r\n</p>\r\n <img alt=\"Ощущаемое усилие\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/Percieved-Exertion.svg\">&nbsp;Ощущаемое усилие\r\n<p>\r\n\t Записываете уровень ощущаемого усилия после каждой тренировки.\r\n</p>\r\n <img alt=\"Минуты интенсивных занятий\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/intensity-minutes.svg\">&nbsp;Минуты интенсивных занятий\r\n<p>\r\n\t Отслеживайте минуты интенсивных занятий с умеренным или высоким уровнем усилий.\r\n</p>\r\n <img alt=\"Отслеживание активности\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/track-fitness.svg\">&nbsp;Отслеживание активности\r\n<p>\r\n\t Отслеживайте ежедневное количество шагов, сожженные калории, этажи подъема (недоступно для режима кресла-коляски) и прочее с помощью спортивных часов1.\r\n</p>\r\n <img alt=\"VO2 max\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/VO2_Max.svg\">&nbsp;VO2 max\r\n<p>\r\n\t Узнайте текущий уровень вашей спортивной формы и отслеживайте изменения во времени для задания целей, оценки прогресса и прочих задач (недоступно для режима кресла-коляски).\r\n</p>\r\n<h3>Подключаемые функции</h3>\r\n<hr style=\"height: 0px;\">\r\n <img alt=\"Приложение Garmin Connect\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/Garmin_Connect1.svg\">&nbsp;Приложение Garmin Connect\r\n<p>\r\n\t Просмотр информации о здоровье и спорте, общение с друзьями и многое другое.\r\n</p>\r\n <img alt=\"Система бесконтактных платежей Garmin Pay\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/Garmin_Pay.svg\">&nbsp;Система бесконтактных платежей Garmin PayTM\r\n<p>\r\n\t Удобная оплата покупок и проезда на транспортных системах провайдеров-участников.\r\n</p>\r\n <img src=\"https://www.garmin.ru/images/catalog/vivoactive5/Music1.svg\" alt=\"Музыка\">&nbsp;Музыка\r\n<p>\r\n\t Загружайте песни и списки воспроизведения из вашей учетной записи Spotify, Deezer или Amazon Music для прослушивания музыки без телефона.\r\n</p>\r\n <img alt=\"Безопасность и слежение\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/assistance.svg\">&nbsp;Безопасность и слежение\r\n<p>\r\n\t Если вы не чувствуете себя в безопасности, или часы зарегистрировали инцидент, устройство передаст сообщение с вашими актуальными координатами3.\r\n</p>\r\n <img alt=\"Просмотр фотографий\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/VIEW-PHOTO-FROM-WATCH.svg\">&nbsp;Просмотр фотографий\r\n<p>\r\n\t При использовании телефона Android вы можете просматривать присланные вам фотографии непосредственно на экране часов.\r\n</p>\r\n <img alt=\"Магазин Connect IQ\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/CONNECT-IQ-STORE.svg\">&nbsp;Магазин Connect IQTM\r\n<p>\r\n\t Добавляйте циферблаты, поля данных и приложения на сопряженные часы\r\n</p>\r\n <img alt=\"Два размера шрифта\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/Two-Font-Sizes.svg\">&nbsp;Два размера шрифта\r\n<p>\r\n\t Выбирайте мелкий или крупный шрифт для комфортного считывания данных.\r\n</p>\r\n <br>\r\n<p>\r\n</p>\r\n <br>\r\n <br>\r\n <br>\r\n <br>",
+    "PROP[21][2866:21][VALUE]": "",
+    "PROP_21__2866_21__VALUE__TYPE_": "html",
+    "PROP_21__2866_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t Vivoactive 5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t «Ivory»<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Размер дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t 1.2”\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ремешок\r\n\t</td>\r\n\t<td>\r\n\t\t Силикон\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Общие\r\n\t</td>\r\n\t<td>\r\n\t\t Датчики\r\n\t</td>\r\n\t<td>\r\n\t\t<dl style=\"width: 407.5px;\">\r\n\t\t\t<dd style=\"width: 203.75px;\">GPS, ГЛОНАСС, Galileo, Пульсометр на запястье, Garmin Elevate™, Барометрический альтиметр, Компас, Гироскоп, Акселерометр, Термометр, Пульсоксиметр – насыщение крови кислородом</dd>\r\n\t\t</dl>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Модель процессора\r\n\t</td>\r\n\t<td>\r\n\t\t Vivoactive 5<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Беспроводная сеть и сотовая связь\r\n\t</td>\r\n\t<td>\r\n\t\t Bluetooth&nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Телефонные звонки по Bluetooth\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t Amoled\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Сенсорный дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 390 x 390&nbsp;Пикс\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стекло\r\n\t</td>\r\n\t<td>\r\n\t\t<dl style=\"width: 407.5px;\">\r\n\t\t\t<dd style=\"width: 203.75px;\">Стекло Corning® Gorilla® 3</dd>\r\n\t\t</dl>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Аккумулятор\r\n\t</td>\r\n\t<td>\r\n\t\t Время работы без GPS\r\n\t</td>\r\n\t<td>\r\n\t\t 11&nbsp;дней\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал ремешка\r\n\t</td>\r\n\t<td>\r\n\t\t Силикон\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет корпуса\r\n\t</td>\r\n\t<td>\r\n\t\t «Ivory»\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Материал корпуса\r\n\t</td>\r\n\t<td>\r\n\t\t<dl style=\"width: 407.5px;\">\r\n\t\t\t<dd style=\"width: 203.75px;\">Армированный пластик</dd>\r\n\t\t</dl>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t26 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t Водонепроницаемость 5 бар\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t Кабель для зарядки&nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Тайвань\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Срок службы\r\n\t</td>\r\n\t<td>\r\n\t\t 12 мес\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][2866:31]": "1448",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8699377][VALUE][price]": "26990",
+    "PROP[78][8699377][VALUE][city]": "1372",
+    "PROP[78][8699377][VALUE][old_price]": "31990",
+    "PROP[78][8699378][VALUE][price]": "26990",
+    "PROP[78][8699378][VALUE][city]": "2752",
+    "PROP[78][8699378][VALUE][old_price]": "31990",
+    "PROP[78][8699379][VALUE][price]": "26990",
+    "PROP[78][8699379][VALUE][city]": "2314",
+    "PROP[78][8699379][VALUE][old_price]": "31990",
+    "PROP[78][8699380][VALUE][price]": "26990",
+    "PROP[78][8699380][VALUE][city]": "2315",
+    "PROP[78][8699380][VALUE][old_price]": "33990",
+    "PROP[78][8699381][VALUE][price]": "26990",
+    "PROP[78][8699381][VALUE][city]": "2347",
+    "PROP[78][8699381][VALUE][old_price]": "33990",
+    "PROP[78][8699382][VALUE][price]": "26990",
+    "PROP[78][8699382][VALUE][city]": "2345",
+    "PROP[78][8699382][VALUE][old_price]": "36990",
+    "PROP[78][8699383][VALUE][price]": "24990",
+    "PROP[78][8699383][VALUE][city]": "2346",
+    "PROP[78][8699383][VALUE][old_price]": "32490",
+    "PROP[78][8699384][VALUE][price]": "26990",
+    "PROP[78][8699384][VALUE][city]": "2344",
+    "PROP[78][8699384][VALUE][old_price]": "33990",
+    "PROP[78][8699385][VALUE][price]": "26990",
+    "PROP[78][8699385][VALUE][city]": "3054",
+    "PROP[78][8699385][VALUE][old_price]": "31990",
+    "PROP[78][8699386][VALUE][price]": "26990",
+    "PROP[78][8699386][VALUE][city]": "3182",
+    "PROP[78][8699386][VALUE][old_price]": "31990",
+    "PROP[78][8699387][VALUE][price]": "26990",
+    "PROP[78][8699387][VALUE][city]": "2349",
+    "PROP[78][8699387][VALUE][old_price]": "33990",
+    "PROP[78][8699388][VALUE][price]": "26990",
+    "PROP[78][8699388][VALUE][city]": "3012",
+    "PROP[78][8699388][VALUE][old_price]": "33990",
+    "PROP[78][8699389][VALUE][price]": "26990",
+    "PROP[78][8699389][VALUE][city]": "3108",
+    "PROP[78][8699389][VALUE][old_price]": "33990",
+    "PROP[78][8699390][VALUE][price]": "26990",
+    "PROP[78][8699390][VALUE][city]": "2350",
+    "PROP[78][8699390][VALUE][old_price]": "31990",
+    "PROP[78][8699391][VALUE][price]": "26990",
+    "PROP[78][8699391][VALUE][city]": "3319",
+    "PROP[78][8699391][VALUE][old_price]": "33990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Garmin Vivoactive 5 Ivory Cream Gold купить в Альметьевске | Магазин RBS",
+      "Garmin Vivoactive 5 Ivory Cream Gold купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Garmin Vivoactive 5 в цвете Ivory/Cream Gold в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Garmin Vivoactive 5 в цвете Ivory/Cream Gold в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Garmin Vivoactive 5 Ivory/Cream Gold (Слоновая кость/Кремовый золотой)",
+      "Garmin Vivoactive 5 Ivory/Cream Gold (Слоновая кость/Кремовый золотой)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Garmin Vivoactive 5 Ivory Cream Gold | RBS Альметьевск",
+      "Garmin Vivoactive 5 Ivory Cream Gold | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "garmin-vivoactive-5-ivory-cream-gold-#ELEMENT_ID#",
+      "garmin-vivoactive-5-ivory-cream-gold-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Garmin Vivoactive 5 Ivory Cream Gold | RBS Альметьевск",
+      "Garmin Vivoactive 5 Ivory Cream Gold | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "garmin-vivoactive-5-ivory-cream-gold-#ELEMENT_ID#",
+      "garmin-vivoactive-5-ivory-cream-gold-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "290",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "290",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "2866",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__2866_20__VALUE__TEXT_": {
+      "raw_html": "<h3>Часы знают всю правду о вас</h3>\r\n<p>\r\n\t Модель vivoactive 5 с расширенными функциями для отслеживания параметров здоровья и спорта - это не просто спортивные смарт-часы. Это ваш личный тренер, который будет поддерживать вас в достижении каждой цели.\r\n</p>\r\n <br>\r\n <br>\r\n <img src=\"https://www.garmin.ru/images/catalog/svg/AMOLED_Display.svg\">&nbsp;Яркий сенсорный дисплей AMOLED 1,2”<br>\r\n <img src=\"https://www.garmin.ru/images/catalog/svg/Battery_Life.svg\">&nbsp;Период работы батареи до 11 дней в режиме смарт-часов<br>\r\n <img src=\"https://www.garmin.ru/images/catalog/svg/Heart_Rate_Sensors.svg\">&nbsp;Подробные данные о здоровье и велнесе<br>\r\n <img src=\"https://www.garmin.ru/images/catalog/svg/Health-And-Fitness-Monitoring.svg\">&nbsp;Улучшенные спортивные функции<br>\r\n <img src=\"https://www.garmin.ru/images/catalog/svg/Garmin_Connect.svg\">&nbsp;Совместимость с приложением Garmin Connect на смартфонах iPhone и Android<br>\r\n <img src=\"https://www.garmin.ru/images/catalog/svg/Music.svg\">&nbsp;Подключаемые функции – музыка и бесконтактные платежи Garmin PayTM\r\n<h3>Вам это понравится</h3>\r\n<h3>Отслеживание уровня энергии Body BatteryTM</h3>\r\n<p>\r\n\t Наблюдайте за уровнями вашей энергии в течение дня. При этом вы будете знать, когда ваш организм хорошо заряжен и готов к активности, а когда энергия иссякла, и вам требуется освежающий сон. Кроме того, часы предоставят дополнительные данные о том, как качество сна, дневной сон, активность и стрессовые ситуации влияют на уровень вашей энергии.\r\n</p>\r\n<p>\r\n <br>\r\n</p>\r\n<h3>Тренер по сну</h3>\r\n<p>\r\n\t Получайте баллы сна и персональные рекомендации по требуемому количеству сна, а также советы по улучшению сна. Устройство отслеживает различные стадии ночного и дневного сна и записывает несколько видов данных во время сна (например, статус вариабельности частоты пульса) для лучшей оценки состояния вашего здоровья.\r\n</p>\r\n<h3>Встроенные спортивные приложения</h3>\r\n<p>\r\n\t Отслеживайте все типы занятий с помощью более 30 встроенных спортивных приложений для закрытых помещений и улицы, включая ходьбу, бег, велоспорт, плавание в бассейне, занятия для пользователей на кресле-коляске и т.д.\r\n</p>\r\n<p>\r\n <br>\r\n</p>\r\n<h3>Польза от тренировки и время восстановления</h3>\r\n<p>\r\n\t Благодаря устройству вы можете лучше понять влияние каждой тренировки на ваш организм, а также узнать время, необходимое для восстановления до следующей интенсивной тренировки.\r\n</p>\r\n<p>\r\n <br>\r\n</p>\r\n<h3>Утренний отчет</h3>\r\n<p>\r\n\t Сразу же после пробуждения вы получите краткую информацию о сне, восстановлении, состоянии вариабельности частоты пульса, календарь на день и многое другое. Вы можете настроить типы данных, которые хотите включить в ежедневный утренний отчет.\r\n</p>\r\n<p>\r\n <br>\r\n</p>\r\n<h3>Интеллектуальные оповещения и обмен текстовыми сообщениями</h3>\r\n<p>\r\n\t Просматривайте электронные письма, текстовые сообщения и предупреждения на экране спортивных часов при сопряжении со смартфоном iPhone или Android. При использовании телефона Android вы можете отвечать на текстовые сообщения с помощью экранной клавиатуры.\r\n</p>\r\n<h3>Часы помогут вам сохранить отличную форму</h3>\r\n<h3>Здоровье</h3>\r\n<hr style=\"height: 0px;\">\r\n <img alt=\"Отслеживание дневного сна\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/Nap-Detection.svg\">&nbsp;Отслеживание дневного сна\r\n<p>\r\n\t Часы автоматически отслеживают или записывают дневной сон, чтобы определить, как он влияет на ваш организм. Кроме того, устройство подскажет идеальную длительность и время дневного сна.\r\n</p>\r\n <img alt=\"Статус вариабельности частоты пульса\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/HRV-STATUS.svg\">&nbsp;Статус вариабельности частоты пульса\r\n<p>\r\n\t Вариабельность частоты пульса во время сна поможет получить более глубокое понимание общего состояния здоровья.\r\n</p>\r\n <img alt=\"Частота пульса на запястье\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/WristHeartRate.svg\">&nbsp;Частота пульса на запястье\r\n<p>\r\n\t Спортивные смарт-часы Venu 3 непрерывно измеряют вашу частоту пульса, чтобы у вас были показания в любой момент, днем и ночью1.\r\n</p>\r\n <img alt=\"Отслеживание стресса\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/Health_And_Fitness_Tracking.svg\">&nbsp;Отслеживание стресса\r\n<p>\r\n\t Узнайте, каким был ваш день: спокойным, сбалансированным или полным стресса.\r\n</p>\r\n <img alt=\"Отслеживание женского здоровья\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/MCT.svg\">&nbsp;Отслеживание женского здоровья\r\n<p>\r\n\t Отслеживайте ваш менструальный цикл или беременность для получения рекомендаций по упражнениям и питанию.\r\n</p>\r\n <img alt=\"Снимок здоровья\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/health-snapshot.svg\">&nbsp;Снимок здоровья\r\n<p>\r\n\t Запишите 2-минутную сессию для регистрации основных показателей здоровья. Устройство создаст на основе этих данных отчет, который можно переслать вашему доктору.\r\n</p>\r\n <img src=\"https://www.garmin.ru/images/catalog/vivoactive5/Pulseox.svg\" alt=\"Пульсоксиметр\">&nbsp;Пульсоксиметр\r\n<p>\r\n\t Устройство отслеживает уровень насыщения крови кислородом и во время сна2, и пока вы бодрствуете.\r\n</p>\r\n <img src=\"https://www.garmin.ru/images/catalog/vivoactive5/Meditation.svg\" alt=\"Медитация\">&nbsp;Медитация\r\n<p>\r\n\t Занятие медитацией с пошаговыми инструкциями поможет снизить стресс и тревогу.\r\n</p>\r\n <img alt=\"Дыхательные упражнения\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/Mindful-Breathing.svg\">&nbsp;Дыхательные упражнения\r\n<p>\r\n\t Начните выполнять дыхательное упражнение для отслеживания уровня стресса и параметров дыхания.\r\n</p>\r\n <img alt=\"Уровень водного баланса\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/hyrdation.svg\">&nbsp;Уровень водного баланса\r\n<p>\r\n\t Записывайте выпиваемую в течение дня жидкость и получайте напоминания о необходимости поддерживать водный баланс.\r\n</p>\r\n <img src=\"https://www.garmin.ru/images/catalog/vivoactive5/respiration.svg\" alt=\"Дыхание\">&nbsp;Дыхание\r\n<p>\r\n\t Узнайте, как вы дышите днем и ночью.\r\n</p>\r\n<h3>Спорт</h3>\r\n<hr style=\"height: 0px;\">\r\n <img alt=\"Режим кресла-коляски\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/Wheelchair-Mode.svg\">&nbsp;Режим кресла-коляски\r\n<p>\r\n\t Устройство отслеживает количество толчков руками за день1, а также выдает предупреждения о смещении веса, предлагает спортивные приложения и тренировки для пользователей в кресле-коляске.\r\n</p>\r\n <img alt=\"Тренер Garmin\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/Garmin_Coach.svg\">&nbsp;Тренер Garmin\r\n<p>\r\n\t Получайте бесплатные адаптивные тренировочные планы для подготовки к забегам на дистанцию 5 км, 10 км и полумарафон от экспертных тренеров.\r\n</p>\r\n <img alt=\"Спортивный возраст\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/Fitness-Age.svg\">&nbsp;Спортивный возраст\r\n<p>\r\n\t Оцените вашу спортивную форму относительно вашего реального возраста.\r\n</p>\r\n <img alt=\"Создание тренировки\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/Workout-Creation.svg\">&nbsp;Создание тренировки\r\n<p>\r\n\t Создайте пошаговую тренировку, используя базу данных из более 1600 упражнений в приложении Garmin Connect, и затем передайте ее непосредственно на ваши спортивные часы.\r\n</p>\r\n <img alt=\"Звуковые подсказки для занятий\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/SPEAKER.svg\">&nbsp;Звуковые подсказки для занятий\r\n<p>\r\n\t Настраивайте звуковые подсказки для тренировок в режиме бег или ходьба, выдаваемые непосредственно часами.\r\n</p>\r\n <img alt=\"Создание интервальных тренировок\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/Interval-Creation.svg\">&nbsp;Создание интервальных тренировок\r\n<p>\r\n\t Создавайте собственные интервальные тренировки для режимов бега и велоспорта.\r\n</p>\r\n <img alt=\"Ощущаемое усилие\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/Percieved-Exertion.svg\">&nbsp;Ощущаемое усилие\r\n<p>\r\n\t Записываете уровень ощущаемого усилия после каждой тренировки.\r\n</p>\r\n <img alt=\"Минуты интенсивных занятий\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/intensity-minutes.svg\">&nbsp;Минуты интенсивных занятий\r\n<p>\r\n\t Отслеживайте минуты интенсивных занятий с умеренным или высоким уровнем усилий.\r\n</p>\r\n <img alt=\"Отслеживание активности\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/track-fitness.svg\">&nbsp;Отслеживание активности\r\n<p>\r\n\t Отслеживайте ежедневное количество шагов, сожженные калории, этажи подъема (недоступно для режима кресла-коляски) и прочее с помощью спортивных часов1.\r\n</p>\r\n <img alt=\"VO2 max\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/VO2_Max.svg\">&nbsp;VO2 max\r\n<p>\r\n\t Узнайте текущий уровень вашей спортивной формы и отслеживайте изменения во времени для задания целей, оценки прогресса и прочих задач (недоступно для режима кресла-коляски).\r\n</p>\r\n<h3>Подключаемые функции</h3>\r\n<hr style=\"height: 0px;\">\r\n <img alt=\"Приложение Garmin Connect\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/Garmin_Connect1.svg\">&nbsp;Приложение Garmin Connect\r\n<p>\r\n\t Просмотр информации о здоровье и спорте, общение с друзьями и многое другое.\r\n</p>\r\n <img alt=\"Система бесконтактных платежей Garmin Pay\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/Garmin_Pay.svg\">&nbsp;Система бесконтактных платежей Garmin PayTM\r\n<p>\r\n\t Удобная оплата покупок и проезда на транспортных системах провайдеров-участников.\r\n</p>\r\n <img src=\"https://www.garmin.ru/images/catalog/vivoactive5/Music1.svg\" alt=\"Музыка\">&nbsp;Музыка\r\n<p>\r\n\t Загружайте песни и списки воспроизведения из вашей учетной записи Spotify, Deezer или Amazon Music для прослушивания музыки без телефона.\r\n</p>\r\n <img alt=\"Безопасность и слежение\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/assistance.svg\">&nbsp;Безопасность и слежение\r\n<p>\r\n\t Если вы не чувствуете себя в безопасности, или часы зарегистрировали инцидент, устройство передаст сообщение с вашими актуальными координатами3.\r\n</p>\r\n <img alt=\"Просмотр фотографий\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/VIEW-PHOTO-FROM-WATCH.svg\">&nbsp;Просмотр фотографий\r\n<p>\r\n\t При использовании телефона Android вы можете просматривать присланные вам фотографии непосредственно на экране часов.\r\n</p>\r\n <img alt=\"Магазин Connect IQ\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/CONNECT-IQ-STORE.svg\">&nbsp;Магазин Connect IQTM\r\n<p>\r\n\t Добавляйте циферблаты, поля данных и приложения на сопряженные часы\r\n</p>\r\n <img alt=\"Два размера шрифта\" src=\"https://www.garmin.ru/images/catalog/vivoactive5/Two-Font-Sizes.svg\">&nbsp;Два размера шрифта\r\n<p>\r\n\t Выбирайте мелкий или крупный шрифт для комфортного считывания данных.\r\n</p>\r\n <br>\r\n<p>\r\n</p>\r\n <br>\r\n <br>\r\n <br>\r\n <br>",
+      "clean_text": "Часы знают всю правду о вас\nМодель vivoactive 5 с расширенными функциями для отслеживания параметров здоровья и спорта - это не просто спортивные смарт-часы. Это ваш личный тренер, который будет поддерживать вас в достижении каждой цели.\nЯркий сенсорный дисплей AMOLED 1,2”\nПериод работы батареи до 11 дней в режиме смарт-часов\nПодробные данные о здоровье и велнесе\nУлучшенные спортивные функции\nСовместимость с приложением Garmin Connect на смартфонах iPhone и Android\nПодключаемые функции – музыка и бесконтактные платежи Garmin PayTM\nВам это понравится\nОтслеживание уровня энергии Body BatteryTM\nНаблюдайте за уровнями вашей энергии в течение дня. При этом вы будете знать, когда ваш организм хорошо заряжен и готов к активности, а когда энергия иссякла, и вам требуется освежающий сон. Кроме того, часы предоставят дополнительные данные о том, как качество сна, дневной сон, активность и стрессовые ситуации влияют на уровень вашей энергии.\nТренер по сну\nПолучайте баллы сна и персональные рекомендации по требуемому количеству сна, а также советы по улучшению сна. Устройство отслеживает различные стадии ночного и дневного сна и записывает несколько видов данных во время сна (например, статус вариабельности частоты пульса) для лучшей оценки состояния вашего здоровья.\nВстроенные спортивные приложения\nОтслеживайте все типы занятий с помощью более 30 встроенных спортивных приложений для закрытых помещений и улицы, включая ходьбу, бег, велоспорт, плавание в бассейне, занятия для пользователей на кресле-коляске и т.д.\nПольза от тренировки и время восстановления\nБлагодаря устройству вы можете лучше понять влияние каждой тренировки на ваш организм, а также узнать время, необходимое для восстановления до следующей интенсивной тренировки.\nУтренний отчет\nСразу же после пробуждения вы получите краткую информацию о сне, восстановлении, состоянии вариабельности частоты пульса, календарь на день и многое другое. Вы можете настроить типы данных, которые хотите включить в ежедневный утренний отчет.\nИнтеллектуальные оповещения и обмен текстовыми сообщениями\nПросматривайте электронные письма, текстовые сообщения и предупреждения на экране спортивных часов при сопряжении со смартфоном iPhone или Android. При использовании телефона Android вы можете отвечать на текстовые сообщения с помощью экранной клавиатуры.\nЧасы помогут вам сохранить отличную форму\nЗдоровье\nОтслеживание дневного сна\nЧасы автоматически отслеживают или записывают дневной сон, чтобы определить, как он влияет на ваш организм. Кроме того, устройство подскажет идеальную длительность и время дневного сна.\nСтатус вариабельности частоты пульса\nВариабельность частоты пульса во время сна поможет получить более глубокое понимание общего состояния здоровья.\nЧастота пульса на запястье\nСпортивные смарт-часы Venu 3 непрерывно измеряют вашу частоту пульса, чтобы у вас были показания в любой момент, днем и ночью1.\nОтслеживание стресса\nУзнайте, каким был ваш день: спокойным, сбалансированным или полным стресса.\nОтслеживание женского здоровья\nОтслеживайте ваш менструальный цикл или беременность для получения рекомендаций по упражнениям и питанию.\nСнимок здоровья\nЗапишите 2-минутную сессию для регистрации основных показателей здоровья. Устройство создаст на основе этих данных отчет, который можно переслать вашему доктору.\nПульсоксиметр\nУстройство отслеживает уровень насыщения крови кислородом и во время сна2, и пока вы бодрствуете.\nМедитация\nЗанятие медитацией с пошаговыми инструкциями поможет снизить стресс и тревогу.\nДыхательные упражнения\nНачните выполнять дыхательное упражнение для отслеживания уровня стресса и параметров дыхания.\nУровень водного баланса\nЗаписывайте выпиваемую в течение дня жидкость и получайте напоминания о необходимости поддерживать водный баланс.\nДыхание\nУзнайте, как вы дышите днем и ночью.\nСпорт\nРежим кресла-коляски\nУстройство отслеживает количество толчков руками за день1, а также выдает предупреждения о смещении веса, предлагает спортивные приложения и тренировки для пользователей в кресле-коляске.\nТренер Garmin\nПолучайте бесплатные адаптивные тренировочные планы для подготовки к забегам на дистанцию 5 км, 10 км и полумарафон от экспертных тренеров.\nСпортивный возраст\nОцените вашу спортивную форму относительно вашего реального возраста.\nСоздание тренировки\nСоздайте пошаговую тренировку, используя базу данных из более 1600 упражнений в приложении Garmin Connect, и затем передайте ее непосредственно на ваши спортивные часы.\nЗвуковые подсказки для занятий\nНастраивайте звуковые подсказки для тренировок в режиме бег или ходьба, выдаваемые непосредственно часами.\nСоздание интервальных тренировок\nСоздавайте собственные интервальные тренировки для режимов бега и велоспорта.\nОщущаемое усилие\nЗаписываете уровень ощущаемого усилия после каждой тренировки.\nМинуты интенсивных занятий\nОтслеживайте минуты интенсивных занятий с умеренным или высоким уровнем усилий.\nОтслеживание активности\nОтслеживайте ежедневное количество шагов, сожженные калории, этажи подъема (недоступно для режима кресла-коляски) и прочее с помощью спортивных часов1.\nVO2 max\nУзнайте текущий уровень вашей спортивной формы и отслеживайте изменения во времени для задания целей, оценки прогресса и прочих задач (недоступно для режима кресла-коляски).\nПодключаемые функции\nПриложение Garmin Connect\nПросмотр информации о здоровье и спорте, общение с друзьями и многое другое.\nСистема бесконтактных платежей Garmin PayTM\nУдобная оплата покупок и проезда на транспортных системах провайдеров-участников.\nМузыка\nЗагружайте песни и списки воспроизведения из вашей учетной записи Spotify, Deezer или Amazon Music для прослушивания музыки без телефона.\nБезопасность и слежение\nЕсли вы не чувствуете себя в безопасности, или часы зарегистрировали инцидент, устройство передаст сообщение с вашими актуальными координатами3.\nПросмотр фотографий\nПри использовании телефона Android вы можете просматривать присланные вам фотографии непосредственно на экране часов.\nМагазин Connect IQTM\nДобавляйте циферблаты, поля данных и приложения на сопряженные часы\nДва размера шрифта\nВыбирайте мелкий или крупный шрифт для комфортного считывания данных."
+    },
+    "PROP_21__2866_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t Vivoactive 5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t «Ivory»<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Размер дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t 1.2”\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ремешок\r\n\t</td>\r\n\t<td>\r\n\t\t Силикон\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Общие\r\n\t</td>\r\n\t<td>\r\n\t\t Датчики\r\n\t</td>\r\n\t<td>\r\n\t\t<dl style=\"width: 407.5px;\">\r\n\t\t\t<dd style=\"width: 203.75px;\">GPS, ГЛОНАСС, Galileo, Пульсометр на запястье, Garmin Elevate™, Барометрический альтиметр, Компас, Гироскоп, Акселерометр, Термометр, Пульсоксиметр – насыщение крови кислородом</dd>\r\n\t\t</dl>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Модель процессора\r\n\t</td>\r\n\t<td>\r\n\t\t Vivoactive 5<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Беспроводная сеть и сотовая связь\r\n\t</td>\r\n\t<td>\r\n\t\t Bluetooth&nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Телефонные звонки по Bluetooth\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t Amoled\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Сенсорный дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 390 x 390&nbsp;Пикс\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стекло\r\n\t</td>\r\n\t<td>\r\n\t\t<dl style=\"width: 407.5px;\">\r\n\t\t\t<dd style=\"width: 203.75px;\">Стекло Corning® Gorilla® 3</dd>\r\n\t\t</dl>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Аккумулятор\r\n\t</td>\r\n\t<td>\r\n\t\t Время работы без GPS\r\n\t</td>\r\n\t<td>\r\n\t\t 11&nbsp;дней\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал ремешка\r\n\t</td>\r\n\t<td>\r\n\t\t Силикон\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет корпуса\r\n\t</td>\r\n\t<td>\r\n\t\t «Ivory»\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Материал корпуса\r\n\t</td>\r\n\t<td>\r\n\t\t<dl style=\"width: 407.5px;\">\r\n\t\t\t<dd style=\"width: 203.75px;\">Армированный пластик</dd>\r\n\t\t</dl>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t26 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t Водонепроницаемость 5 бар\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t Кабель для зарядки&nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Тайвань\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Срок службы\r\n\t</td>\r\n\t<td>\r\n\t\t 12 мес\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nСерия\nVivoactive 5\nЦвет\n«Ivory»\nРазмер дисплея\n1.2”\nРемешок\nСиликон\nОбщие\nДатчики\nGPS, ГЛОНАСС, Galileo, Пульсометр на запястье, Garmin Elevate™, Барометрический альтиметр, Компас, Гироскоп, Акселерометр, Термометр, Пульсоксиметр – насыщение крови кислородом\nПроцессор\nМодель процессора\nVivoactive 5\nСвязь\nБеспроводная сеть и сотовая связь\nBluetooth\nТелефонные звонки по Bluetooth\nДа\nДисплей\nТип дисплея\nAmoled\nСенсорный дисплей\nДа\nРазрешение\n390 x 390 Пикс\nСтекло\nСтекло Corning® Gorilla® 3\nАккумулятор\nВремя работы без GPS\n11 дней\nКорпус\nМатериал ремешка\nСиликон\nЦвет корпуса\n«Ivory»\nМатериал корпуса\nАрмированный пластик\nВес\n26 г\nДополнительно\nЗащита\nВодонепроницаемость 5 бар\nКомплектация\nВ комплекте\nКабель для зарядки\nЗаводские данные\nСтрана производителя\nТайвань\nСрок службы\n12 мес"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "9990",
+          "name": "Снимок экрана 2025-05-05 в 23.07.19.png",
+          "description": "",
+          "type": "image/png",
+          "size": "220284",
+          "width": "582",
+          "height": "597",
+          "input_name": "PROP[15][3871067]",
+          "real_url": "https://rbs-store.ru/upload/iblock/2f1/rkg0dsfe4ht1mploxsj1a5239d6klaan.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/2f1/200_200_1/rkg0dsfe4ht1mploxsj1a5239d6klaan.png"
+        },
+        {
+          "file_id": "9991",
+          "name": "Снимок экрана 2025-05-05 в 23.07.21.png",
+          "description": "",
+          "type": "image/png",
+          "size": "164899",
+          "width": "582",
+          "height": "557",
+          "input_name": "PROP[15][3871068]",
+          "real_url": "https://rbs-store.ru/upload/iblock/e45/bm342pgi7jp902184y0taq8zb5b7hgmc.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/e45/200_200_1/bm342pgi7jp902184y0taq8zb5b7hgmc.png"
+        },
+        {
+          "file_id": "9992",
+          "name": "Снимок экрана 2025-05-05 в 23.07.23.png",
+          "description": "",
+          "type": "image/png",
+          "size": "173571",
+          "width": "582",
+          "height": "557",
+          "input_name": "PROP[15][3871069]",
+          "real_url": "https://rbs-store.ru/upload/iblock/c98/d2ovyypw3kfewv6qbrq4f556u7dd4lpt.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/c98/200_200_1/d2ovyypw3kfewv6qbrq4f556u7dd4lpt.png"
+        },
+        {
+          "file_id": "9993",
+          "name": "Снимок экрана 2025-05-05 в 23.07.25.png",
+          "description": "",
+          "type": "image/png",
+          "size": "217202",
+          "width": "582",
+          "height": "557",
+          "input_name": "PROP[15][3871070]",
+          "real_url": "https://rbs-store.ru/upload/iblock/928/5rv0tuzyg3rqgnfukmioldko3s1s4033.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/928/200_200_1/5rv0tuzyg3rqgnfukmioldko3s1s4033.png"
+        },
+        {
+          "file_id": "9994",
+          "name": "Снимок экрана 2025-05-05 в 23.07.27.png",
+          "description": "",
+          "type": "image/png",
+          "size": "152394",
+          "width": "582",
+          "height": "557",
+          "input_name": "PROP[15][3871071]",
+          "real_url": "https://rbs-store.ru/upload/iblock/f97/sjd5w6gj56umfmkmnc8t2g5xvvg2ch64.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/f97/200_200_1/sjd5w6gj56umfmkmnc8t2g5xvvg2ch64.png"
+        },
+        {
+          "file_id": "9995",
+          "name": "Снимок экрана 2025-05-05 в 23.07.30.png",
+          "description": "",
+          "type": "image/png",
+          "size": "160546",
+          "width": "596",
+          "height": "591",
+          "input_name": "PROP[15][3871072]",
+          "real_url": "https://rbs-store.ru/upload/iblock/7c9/4dz87gtujfe365t0ekia49jrwfa50op0.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/7c9/200_200_1/4dz87gtujfe365t0ekia49jrwfa50op0.png"
+        },
+        {
+          "file_id": "9996",
+          "name": "Снимок экрана 2025-05-05 в 23.07.32.png",
+          "description": "",
+          "type": "image/png",
+          "size": "231108",
+          "width": "582",
+          "height": "575",
+          "input_name": "PROP[15][3871073]",
+          "real_url": "https://rbs-store.ru/upload/iblock/13f/mwq8pkq59wrkbj4xadf5zntnvl1doho6.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/13f/200_200_1/mwq8pkq59wrkbj4xadf5zntnvl1doho6.png"
+        },
+        {
+          "file_id": "9997",
+          "name": "Снимок экрана 2025-05-05 в 23.07.35.png",
+          "description": "",
+          "type": "image/png",
+          "size": "154156",
+          "width": "582",
+          "height": "581",
+          "input_name": "PROP[15][3871074]",
+          "real_url": "https://rbs-store.ru/upload/iblock/306/c403d9e93jlfvw1o3j30y2rdskz0i3ev.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/306/200_200_1/c403d9e93jlfvw1o3j30y2rdskz0i3ev.png"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "9990",
+          "name": "Снимок экрана 2025-05-05 в 23.07.19.png",
+          "description": "",
+          "type": "image/png",
+          "size": "220284",
+          "width": "582",
+          "height": "597",
+          "input_name": "PROP[15][3871067]",
+          "real_url": "https://rbs-store.ru/upload/iblock/2f1/rkg0dsfe4ht1mploxsj1a5239d6klaan.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/2f1/200_200_1/rkg0dsfe4ht1mploxsj1a5239d6klaan.png",
+          "local_path": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-05-05 в 23.07.19.png"
+        },
+        {
+          "file_id": "9991",
+          "name": "Снимок экрана 2025-05-05 в 23.07.21.png",
+          "description": "",
+          "type": "image/png",
+          "size": "164899",
+          "width": "582",
+          "height": "557",
+          "input_name": "PROP[15][3871068]",
+          "real_url": "https://rbs-store.ru/upload/iblock/e45/bm342pgi7jp902184y0taq8zb5b7hgmc.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/e45/200_200_1/bm342pgi7jp902184y0taq8zb5b7hgmc.png",
+          "local_path": "photos/tr_PROPERTY_15/002_Снимок экрана 2025-05-05 в 23.07.21.png"
+        },
+        {
+          "file_id": "9992",
+          "name": "Снимок экрана 2025-05-05 в 23.07.23.png",
+          "description": "",
+          "type": "image/png",
+          "size": "173571",
+          "width": "582",
+          "height": "557",
+          "input_name": "PROP[15][3871069]",
+          "real_url": "https://rbs-store.ru/upload/iblock/c98/d2ovyypw3kfewv6qbrq4f556u7dd4lpt.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/c98/200_200_1/d2ovyypw3kfewv6qbrq4f556u7dd4lpt.png",
+          "local_path": "photos/tr_PROPERTY_15/003_Снимок экрана 2025-05-05 в 23.07.23.png"
+        },
+        {
+          "file_id": "9993",
+          "name": "Снимок экрана 2025-05-05 в 23.07.25.png",
+          "description": "",
+          "type": "image/png",
+          "size": "217202",
+          "width": "582",
+          "height": "557",
+          "input_name": "PROP[15][3871070]",
+          "real_url": "https://rbs-store.ru/upload/iblock/928/5rv0tuzyg3rqgnfukmioldko3s1s4033.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/928/200_200_1/5rv0tuzyg3rqgnfukmioldko3s1s4033.png",
+          "local_path": "photos/tr_PROPERTY_15/004_Снимок экрана 2025-05-05 в 23.07.25.png"
+        },
+        {
+          "file_id": "9994",
+          "name": "Снимок экрана 2025-05-05 в 23.07.27.png",
+          "description": "",
+          "type": "image/png",
+          "size": "152394",
+          "width": "582",
+          "height": "557",
+          "input_name": "PROP[15][3871071]",
+          "real_url": "https://rbs-store.ru/upload/iblock/f97/sjd5w6gj56umfmkmnc8t2g5xvvg2ch64.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/f97/200_200_1/sjd5w6gj56umfmkmnc8t2g5xvvg2ch64.png",
+          "local_path": "photos/tr_PROPERTY_15/005_Снимок экрана 2025-05-05 в 23.07.27.png"
+        },
+        {
+          "file_id": "9995",
+          "name": "Снимок экрана 2025-05-05 в 23.07.30.png",
+          "description": "",
+          "type": "image/png",
+          "size": "160546",
+          "width": "596",
+          "height": "591",
+          "input_name": "PROP[15][3871072]",
+          "real_url": "https://rbs-store.ru/upload/iblock/7c9/4dz87gtujfe365t0ekia49jrwfa50op0.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/7c9/200_200_1/4dz87gtujfe365t0ekia49jrwfa50op0.png",
+          "local_path": "photos/tr_PROPERTY_15/006_Снимок экрана 2025-05-05 в 23.07.30.png"
+        },
+        {
+          "file_id": "9996",
+          "name": "Снимок экрана 2025-05-05 в 23.07.32.png",
+          "description": "",
+          "type": "image/png",
+          "size": "231108",
+          "width": "582",
+          "height": "575",
+          "input_name": "PROP[15][3871073]",
+          "real_url": "https://rbs-store.ru/upload/iblock/13f/mwq8pkq59wrkbj4xadf5zntnvl1doho6.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/13f/200_200_1/mwq8pkq59wrkbj4xadf5zntnvl1doho6.png",
+          "local_path": "photos/tr_PROPERTY_15/007_Снимок экрана 2025-05-05 в 23.07.32.png"
+        },
+        {
+          "file_id": "9997",
+          "name": "Снимок экрана 2025-05-05 в 23.07.35.png",
+          "description": "",
+          "type": "image/png",
+          "size": "154156",
+          "width": "582",
+          "height": "581",
+          "input_name": "PROP[15][3871074]",
+          "real_url": "https://rbs-store.ru/upload/iblock/306/c403d9e93jlfvw1o3j30y2rdskz0i3ev.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/306/200_200_1/c403d9e93jlfvw1o3j30y2rdskz0i3ev.png",
+          "local_path": "photos/tr_PROPERTY_15/008_Снимок экрана 2025-05-05 в 23.07.35.png"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/2f1/rkg0dsfe4ht1mploxsj1a5239d6klaan.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/2f1/rkg0dsfe4ht1mploxsj1a5239d6klaan.png",
+      "name": "Снимок экрана 2025-05-05 в 23.07.19.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-05-05 в 23.07.19.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/e45/bm342pgi7jp902184y0taq8zb5b7hgmc.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/e45/bm342pgi7jp902184y0taq8zb5b7hgmc.png",
+      "name": "Снимок экрана 2025-05-05 в 23.07.21.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_Снимок экрана 2025-05-05 в 23.07.21.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/c98/d2ovyypw3kfewv6qbrq4f556u7dd4lpt.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/c98/d2ovyypw3kfewv6qbrq4f556u7dd4lpt.png",
+      "name": "Снимок экрана 2025-05-05 в 23.07.23.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_Снимок экрана 2025-05-05 в 23.07.23.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/928/5rv0tuzyg3rqgnfukmioldko3s1s4033.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/928/5rv0tuzyg3rqgnfukmioldko3s1s4033.png",
+      "name": "Снимок экрана 2025-05-05 в 23.07.25.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_Снимок экрана 2025-05-05 в 23.07.25.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/f97/sjd5w6gj56umfmkmnc8t2g5xvvg2ch64.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/f97/sjd5w6gj56umfmkmnc8t2g5xvvg2ch64.png",
+      "name": "Снимок экрана 2025-05-05 в 23.07.27.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/005_Снимок экрана 2025-05-05 в 23.07.27.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/7c9/4dz87gtujfe365t0ekia49jrwfa50op0.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/7c9/4dz87gtujfe365t0ekia49jrwfa50op0.png",
+      "name": "Снимок экрана 2025-05-05 в 23.07.30.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/006_Снимок экрана 2025-05-05 в 23.07.30.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/13f/mwq8pkq59wrkbj4xadf5zntnvl1doho6.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/13f/mwq8pkq59wrkbj4xadf5zntnvl1doho6.png",
+      "name": "Снимок экрана 2025-05-05 в 23.07.32.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/007_Снимок экрана 2025-05-05 в 23.07.32.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/306/c403d9e93jlfvw1o3j30y2rdskz0i3ev.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/306/c403d9e93jlfvw1o3j30y2rdskz0i3ev.png",
+      "name": "Снимок экрана 2025-05-05 в 23.07.35.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/008_Снимок экрана 2025-05-05 в 23.07.35.png"
+    }
+  ],
+  "page_photo_candidates": []
+}

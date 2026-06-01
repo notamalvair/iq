@@ -1,0 +1,320 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=3279&WF=Y&find_section_section=306&lang=ru&type=catalog",
+    "product_id": "3279",
+    "fetched_at": "2026-04-02T11:09:31.851549+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Пылесос Dyson v15s Detect Absolute беспроводной Yellow/Blue (Реплика) - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Пылесос Dyson v15s Detect Absolute беспроводной Yellow/Blue (Реплика) - Редактирование",
+    "product_dir": "bitrix_export_output\\3279_Пылесос Dyson v15s Detect Absolute беспроводной Yellow_Blue _Реплика"
+  },
+  "stats": {
+    "field_count": 126,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 2
+  },
+  "fields": {
+    "autosave_id": "28c53b6153d12e2fb6d1f8a84bd8e7906",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Пылесос Dyson v15s Detect Absolute беспроводной Yellow/Blue (Реплика)",
+    "CODE": "pylesos-dyson-v15s-detect-absolute-besprovodnoy-yellow-blue-",
+    "SORT": "500",
+    "PROP[15][6204595]": "10220",
+    "PROP[15][6204596]": "10221",
+    "PROP[19][n0]": "",
+    "PROP[16][3279:16]": "Пылесос Dyson v15s Detect Absolute беспроводной Yellow/Blue  (Реплика)",
+    "PROP[20][3279:20][VALUE]": "",
+    "PROP_20__3279_20__VALUE__TYPE_": "text",
+    "PROP_20__3279_20__VALUE__TEXT_": "Усовершенствованный V15s с дуометром для анализа пыли. Автоматическая адаптация режимов, время работы 60 минут, желто-синий дизайн, полный набор насадок.",
+    "PROP[21][3279:21][VALUE]": "",
+    "PROP_21__3279_21__VALUE__TYPE_": "text",
+    "PROP_21__3279_21__VALUE__TEXT_": "Тип уборки :Сухая\r\nМакс. уровень шума : 89 дБ\r\nПотребляемая мощность :660 Bт\r\nВес :3,5 кг\r\nВремя зарядки аккумулятора :270 мин\r\nВремя работы от аккумулятора :60 мин\r\nМощность всасывания :220 Вт\r\nОбъем пылесборника :0,76 л\r\nГабариты (ДхШхВ) :250 х 266 х 1260 мм",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8713588][VALUE][price]": "30990",
+    "PROP[78][8713588][VALUE][city]": "",
+    "PROP[78][8713588][VALUE][old_price]": "45990",
+    "PROP[78][8713589][VALUE][price]": "35990",
+    "PROP[78][8713589][VALUE][city]": "2350",
+    "PROP[78][8713589][VALUE][old_price]": "40990",
+    "PROP[78][8713590][VALUE][price]": "35990",
+    "PROP[78][8713590][VALUE][city]": "1372",
+    "PROP[78][8713590][VALUE][old_price]": "40990",
+    "PROP[78][8713591][VALUE][price]": "35990",
+    "PROP[78][8713591][VALUE][city]": "3182",
+    "PROP[78][8713591][VALUE][old_price]": "40990",
+    "PROP[78][8713592][VALUE][price]": "35990",
+    "PROP[78][8713592][VALUE][city]": "2752",
+    "PROP[78][8713592][VALUE][old_price]": "40990",
+    "PROP[78][8713593][VALUE][price]": "35990",
+    "PROP[78][8713593][VALUE][city]": "3054",
+    "PROP[78][8713593][VALUE][old_price]": "40990",
+    "PROP[78][8713594][VALUE][price]": "35990",
+    "PROP[78][8713594][VALUE][city]": "2314",
+    "PROP[78][8713594][VALUE][old_price]": "40990",
+    "PROP[78][8713595][VALUE][price]": "40990",
+    "PROP[78][8713595][VALUE][city]": "2345",
+    "PROP[78][8713595][VALUE][old_price]": "50990",
+    "PROP[78][8713596][VALUE][price]": "34990",
+    "PROP[78][8713596][VALUE][city]": "3319",
+    "PROP[78][8713596][VALUE][old_price]": "45990",
+    "PROP[78][8713597][VALUE][price]": "34990",
+    "PROP[78][8713597][VALUE][city]": "2344",
+    "PROP[78][8713597][VALUE][old_price]": "45990",
+    "PROP[78][8713598][VALUE][price]": "29990",
+    "PROP[78][8713598][VALUE][city]": "2347",
+    "PROP[78][8713598][VALUE][old_price]": "45990",
+    "PROP[78][8713599][VALUE][price]": "34990",
+    "PROP[78][8713599][VALUE][city]": "2349",
+    "PROP[78][8713599][VALUE][old_price]": "45990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Пылесос Dyson V15s Detect Absolute беспроводной Yellow Blue купить в Альметьевске | Магазин RBS",
+      "Пылесос Dyson V15s Detect Absolute беспроводной Yellow Blue купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить беспроводной пылесос Dyson V15s Detect Absolute в цвете Yellow/Blue в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить беспроводной пылесос Dyson V15s Detect Absolute в цвете Yellow/Blue в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Dyson V15s Detect Absolute беспроводной Yellow / Blue (Желтый / Синий)",
+      "Dyson V15s Detect Absolute беспроводной Yellow / Blue (Желтый / Синий)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Dyson V15s Detect Absolute беспроводной Yellow Blue | RBS Альметьевск",
+      "Dyson V15s Detect Absolute беспроводной Yellow Blue | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "dyson-v15s-detect-absolute-cordless-yellow-blue-#ELEMENT_ID#",
+      "dyson-v15s-detect-absolute-cordless-yellow-blue-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Dyson V15s Detect Absolute беспроводной Yellow Blue | RBS Альметьевск",
+      "Dyson V15s Detect Absolute беспроводной Yellow Blue | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "dyson-v15s-detect-absolute-cordless-yellow-blue-#ELEMENT_ID#",
+      "dyson-v15s-detect-absolute-cordless-yellow-blue-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "306",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "306",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "3279",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {},
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10220",
+          "name": "1_19.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "105959",
+          "width": "1300",
+          "height": "1300",
+          "input_name": "PROP[15][6204595]",
+          "real_url": "https://rbs-store.ru/upload/iblock/b85/o0bz7015rs9dr2gd90nvkjo2cip3107a.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/b85/200_200_1/o0bz7015rs9dr2gd90nvkjo2cip3107a.jpg"
+        },
+        {
+          "file_id": "10221",
+          "name": "06.11_2_.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "57260",
+          "width": "980",
+          "height": "980",
+          "input_name": "PROP[15][6204596]",
+          "real_url": "https://rbs-store.ru/upload/iblock/de6/lnjww74jy7kd4vmclozqb64bh70exgw5.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/de6/200_200_1/lnjww74jy7kd4vmclozqb64bh70exgw5.jpg"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10220",
+          "name": "1_19.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "105959",
+          "width": "1300",
+          "height": "1300",
+          "input_name": "PROP[15][6204595]",
+          "real_url": "https://rbs-store.ru/upload/iblock/b85/o0bz7015rs9dr2gd90nvkjo2cip3107a.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/b85/200_200_1/o0bz7015rs9dr2gd90nvkjo2cip3107a.jpg",
+          "local_path": "photos/tr_PROPERTY_15/001_1_19.jpg"
+        },
+        {
+          "file_id": "10221",
+          "name": "06.11_2_.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "57260",
+          "width": "980",
+          "height": "980",
+          "input_name": "PROP[15][6204596]",
+          "real_url": "https://rbs-store.ru/upload/iblock/de6/lnjww74jy7kd4vmclozqb64bh70exgw5.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/de6/200_200_1/lnjww74jy7kd4vmclozqb64bh70exgw5.jpg",
+          "local_path": "photos/tr_PROPERTY_15/002_06.11_2_.jpg"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/b85/o0bz7015rs9dr2gd90nvkjo2cip3107a.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/b85/o0bz7015rs9dr2gd90nvkjo2cip3107a.jpg",
+      "name": "1_19.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_1_19.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/de6/lnjww74jy7kd4vmclozqb64bh70exgw5.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/de6/lnjww74jy7kd4vmclozqb64bh70exgw5.jpg",
+      "name": "06.11_2_.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_06.11_2_.jpg"
+    }
+  ],
+  "page_photo_candidates": []
+}

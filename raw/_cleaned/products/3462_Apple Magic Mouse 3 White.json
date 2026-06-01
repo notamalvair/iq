@@ -1,0 +1,299 @@
+{
+  "product_id": 3462,
+  "product_key": "3462_Apple Magic Mouse 3 White",
+  "name": "Apple Magic Mouse 3 White",
+  "code": "apple-magic-mouse-3-white",
+  "active": true,
+  "sort": 500,
+  "description": "Apple Magic Mouse 3 (белый) - элегантность и функциональность\nApple Magic Mouse 3 - это беспроводная и перезаряжаемая мышь с улучшенным дизайном и функциональностью. Она оснащена Multi-Touch поверхностью, позволяющей выполнять жесты, такие как прокрутка и перелистывание страниц, а также поддерживает подключение через USB-C, что упрощает зарядку и подключение.\n⸻\nОсновные особенности:\n• Беспроводное подключение: Использует Bluetooth для подключения к Mac и iPad.\n• Перезаряжаемая батарея: Встроенная литий-полимерная батарея обеспечивает длительное использование без необходимости замены батареек.\n• Multi-Touch поверхность: Позволяет выполнять различные жесты для управления курсором и взаимодействия с интерфейсом.\n• USB-C порт: Для зарядки и подключения, что обеспечивает универсальность и совместимость с современными устройствами.\n• Совместимость: Работает с Mac с macOS 15.1 или новее и iPad с iPadOS 18.1 или новее.",
+  "specifications_text": "Характеристика: Описание\nМодель: Apple Magic Mouse 3\nЦвет: Белый (White)\nПодключение: Bluetooth и USB-C\nПорт: USB-C для зарядки\nЗарядка: Через USB-C кабель, встроенная литий-полимерная батарея\nБатарея: Встроенная, обеспечивает длительное использование без замены\nРазмеры (Ш×Г×В): 5,71 × 11,35 × 2,16 см\nВес: 99 г\nЖесты: Поддержка Multi-Touch: прокрутка, перелистывание, масштабирование\nСовместимость: Mac с macOS 15.1 или новее, iPad с iPadOS 18.1 или новее\nКомплектация: Magic Mouse 3, USB-C Charge Cable",
+  "specifications": [
+    {
+      "section": "",
+      "name": "Характеристика",
+      "value": "Описание"
+    },
+    {
+      "section": "",
+      "name": "Модель",
+      "value": "Apple Magic Mouse 3"
+    },
+    {
+      "section": "",
+      "name": "Цвет",
+      "value": "Белый (White)"
+    },
+    {
+      "section": "",
+      "name": "Подключение",
+      "value": "Bluetooth и USB-C"
+    },
+    {
+      "section": "",
+      "name": "Порт",
+      "value": "USB-C для зарядки"
+    },
+    {
+      "section": "",
+      "name": "Зарядка",
+      "value": "Через USB-C кабель, встроенная литий-полимерная батарея"
+    },
+    {
+      "section": "",
+      "name": "Батарея",
+      "value": "Встроенная, обеспечивает длительное использование без замены"
+    },
+    {
+      "section": "",
+      "name": "Размеры (Ш×Г×В)",
+      "value": "5,71 × 11,35 × 2,16 см"
+    },
+    {
+      "section": "",
+      "name": "Вес",
+      "value": "99 г"
+    },
+    {
+      "section": "",
+      "name": "Жесты",
+      "value": "Поддержка Multi-Touch: прокрутка, перелистывание, масштабирование"
+    },
+    {
+      "section": "",
+      "name": "Совместимость",
+      "value": "Mac с macOS 15.1 или новее, iPad с iPadOS 18.1 или новее"
+    },
+    {
+      "section": "",
+      "name": "Комплектация",
+      "value": "Magic Mouse 3, USB-C Charge Cable"
+    }
+  ],
+  "category_path": [
+    "Электроника",
+    "Планшеты",
+    "Apple",
+    "iPad"
+  ],
+  "categories": [
+    "Электроника > Планшеты > Apple > iPad"
+  ],
+  "prices": [
+    {
+      "city_id": null,
+      "price": 9990,
+      "old_price": null
+    },
+    {
+      "city_id": "2350",
+      "price": 10990,
+      "old_price": 10990
+    },
+    {
+      "city_id": "1372",
+      "price": 10990,
+      "old_price": 10990
+    },
+    {
+      "city_id": "3182",
+      "price": 10990,
+      "old_price": 10990
+    },
+    {
+      "city_id": "2752",
+      "price": 10990,
+      "old_price": 10990
+    },
+    {
+      "city_id": "3054",
+      "price": 10990,
+      "old_price": 10990
+    },
+    {
+      "city_id": "2344",
+      "price": 9990,
+      "old_price": 15990
+    },
+    {
+      "city_id": "2314",
+      "price": 10990,
+      "old_price": 10990
+    },
+    {
+      "city_id": "2347",
+      "price": 9990,
+      "old_price": 15990
+    },
+    {
+      "city_id": "2345",
+      "price": 10990,
+      "old_price": 20990
+    }
+  ],
+  "relations": {
+    "property_29_id": null,
+    "property_31_id": 1442,
+    "property_30_ids": [],
+    "property_32_ids": []
+  },
+  "photos": [
+    "photos/tr_PROPERTY_15/001_19886000.png.webp"
+  ],
+  "source": {
+    "product_json_path": "3462_Apple Magic Mouse 3 White\\etl\\product.json",
+    "page_html_path": "3462_Apple Magic Mouse 3 White\\raw\\page.html"
+  },
+  "woocommerce": {
+    "name": "Apple Magic Mouse 3 White",
+    "description": "Apple Magic Mouse 3 (белый) - элегантность и функциональность\nApple Magic Mouse 3 - это беспроводная и перезаряжаемая мышь с улучшенным дизайном и функциональностью. Она оснащена Multi-Touch поверхностью, позволяющей выполнять жесты, такие как прокрутка и перелистывание страниц, а также поддерживает подключение через USB-C, что упрощает зарядку и подключение.\n⸻\nОсновные особенности:\n• Беспроводное подключение: Использует Bluetooth для подключения к Mac и iPad.\n• Перезаряжаемая батарея: Встроенная литий-полимерная батарея обеспечивает длительное использование без необходимости замены батареек.\n• Multi-Touch поверхность: Позволяет выполнять различные жесты для управления курсором и взаимодействия с интерфейсом.\n• USB-C порт: Для зарядки и подключения, что обеспечивает универсальность и совместимость с современными устройствами.\n• Совместимость: Работает с Mac с macOS 15.1 или новее и iPad с iPadOS 18.1 или новее.",
+    "short_description": "Apple Magic Mouse 3 (белый) - элегантность и функциональность",
+    "regular_price": "9990",
+    "sale_price": null,
+    "sku": "apple-magic-mouse-3-white",
+    "stock_quantity": null,
+    "categories": [
+      "Электроника > Планшеты > Apple > iPad"
+    ],
+    "image": "photos/tr_PROPERTY_15/001_19886000.png.webp",
+    "gallery": [],
+    "attributes": [
+      {
+        "name": "Характеристика",
+        "options": [
+          "Описание"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 1
+      },
+      {
+        "name": "Модель",
+        "options": [
+          "Apple Magic Mouse 3"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 2
+      },
+      {
+        "name": "Цвет",
+        "options": [
+          "Белый (White)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 3
+      },
+      {
+        "name": "Подключение",
+        "options": [
+          "Bluetooth и USB-C"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 4
+      },
+      {
+        "name": "Порт",
+        "options": [
+          "USB-C для зарядки"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 5
+      },
+      {
+        "name": "Зарядка",
+        "options": [
+          "Через USB-C кабель, встроенная литий-полимерная батарея"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 6
+      },
+      {
+        "name": "Батарея",
+        "options": [
+          "Встроенная, обеспечивает длительное использование без замены"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 7
+      },
+      {
+        "name": "Размеры (Ш×Г×В)",
+        "options": [
+          "5,71 × 11,35 × 2,16 см"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 8
+      },
+      {
+        "name": "Вес",
+        "options": [
+          "99 г"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 9
+      },
+      {
+        "name": "Жесты",
+        "options": [
+          "Поддержка Multi-Touch: прокрутка, перелистывание, масштабирование"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 10
+      },
+      {
+        "name": "Совместимость",
+        "options": [
+          "Mac с macOS 15.1 или новее, iPad с iPadOS 18.1 или новее"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 11
+      },
+      {
+        "name": "Комплектация",
+        "options": [
+          "Magic Mouse 3, USB-C Charge Cable"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 12
+      }
+    ],
+    "meta": [
+      {
+        "key": "source_product_id",
+        "value": 3462
+      },
+      {
+        "key": "product_key",
+        "value": "3462_Apple Magic Mouse 3 White"
+      },
+      {
+        "key": "source_product_json_path",
+        "value": "3462_Apple Magic Mouse 3 White\\etl\\product.json"
+      },
+      {
+        "key": "source_page_html_path",
+        "value": "3462_Apple Magic Mouse 3 White\\raw\\page.html"
+      },
+      {
+        "key": "property_31_id",
+        "value": 1442
+      }
+    ],
+    "tags": [],
+    "status": "publish",
+    "weight": "99 г",
+    "length": null,
+    "width": null,
+    "height": null,
+    "mapping_source": "mapping.php"
+  }
+}

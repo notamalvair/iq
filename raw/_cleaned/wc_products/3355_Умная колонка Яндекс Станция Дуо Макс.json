@@ -1,0 +1,405 @@
+{
+  "name": "Умная колонка Яндекс Станция Дуо Макс",
+  "description": "Умная колонка Яндекс.Станция Дуо Макс YNDX-00055BIE выполнена в бежевом корпусе из пластика и ткани. Она оснащена контурной LED-подсветкой. Одна из особенностей модели - поворотный сенсорный экран FullHD для просмотра мультимедиа, ответов Алисы и управления устройствами умного дома. Камера 13 Мп с углом обзора 120° позволяет общаться по видеосвязи. Благодаря 8 разнонаправленным микрофонам голос распознается четко даже в шумной обстановке.\nАкустическая система с 4 широкополосными динамиками и сабвуфером мощностью 60 Вт воспроизводит сбалансированный звук. Яндекс.Станция Дуо Макс YNDX-00055BIE поддерживает беспроводные технологии Wi-Fi, Zigbee и Bluetooth. Голосовой помощник Алиса работает с нейросетью YandexGPT. Она способна удерживать контекст из разговора и задавать вопросы, если необходимо уточнение. С помощью Алисы можно включать музыку, слушать сказки, заказывать продукты, вызывать такси, ставить будильник. Мультимедийный контент из сервисов Яндекс, Букмейт, Кинопоиск доступен при активной подписке Плюс",
+  "short_description": "Умная колонка Яндекс.Станция Дуо Макс YNDX-00055BIE выполнена в бежевом корпусе из пластика и ткани. Она оснащена контурной LED-подсветкой. Одна из особенностей модели - поворотный сенсорный экран FullHD для просмотра мультимедиа, ответов Алисы и управления устройствами умного дома. Камера 13 Мп с углом обзора 120° позволяет общаться по видеосвязи. Благодаря 8 разнонаправленным микрофонам голос распознается четко даже в шумной обстановке.",
+  "regular_price": "45990",
+  "sale_price": "39990",
+  "sku": "umnaya-kolonka-yandeks-stantsiya-duo-maks-",
+  "stock_quantity": null,
+  "categories": [
+    "Умный дом > Умные колонки > Яндекс"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_276126b5680376b885ab52f2de745c6f32a9eba6c4004fc667e8d97590b644b3.jpg.webp",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_fca92d18ff99c6d52b7b4d37a4f5c63316d5d5e60e67ad1a2c3459df0b99ffee.jpg.webp",
+    "photos/tr_PROPERTY_15/003_20c4b4762237903c083aa1d2721a435710c31c6a2e0aa4b4e6fb20c49914eac7.jpg.webp"
+  ],
+  "attributes": [
+    {
+      "name": "Модель",
+      "options": [
+        "Яндекс Станция Дуо Макс с Zigbee"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Мощность",
+      "options": [
+        "~ 60 Вт (1 низкочастотный динамик 100 мм + 2 широкополосных 50 мм + 2 пассивных излучателя)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Цвета",
+      "options": [
+        "Чёрный, бежевый, зелёный, бордо"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Вес",
+      "options": [
+        "~ 3,3 кг"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Тип дисплея",
+      "options": [
+        "Сенсорный экран Full HD 10,5″ поворотный, разрешение 1920×1200 пикселей"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Отображаемая информация / работа экрана",
+      "options": [
+        "Видео, веб-страницы, виджеты, звонки через Telegram; интерфейс Алисы"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Управление громкостью",
+      "options": [
+        "Физические кнопки-качельки на верхней панели"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Пульт ДУ",
+      "options": [
+        "Нет"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Сенсорное управление",
+      "options": [
+        "Сенсорный экран, сенсорные кнопки на корпусе (отключение микрофонов, шторка камеры)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Акустическая система",
+      "options": [
+        "2 широкополосных динамика + сабвуфер + пассивные излучатели (формат 2.1)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Технологии звука",
+      "options": [
+        "Адаптация звука под помещение (Room Correction)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Частотный диапазон",
+      "options": [
+        "~ 60-20 000 Гц"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Радионяня",
+      "options": [
+        "Нет"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Внешние подключения",
+      "options": [
+        "Bluetooth, Wi-Fi; USB-C для питания"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Особенности",
+      "options": [
+        "Поворотный экран, видеозвонки, шторка камеры"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Количество",
+      "options": [
+        "8 микрофонов"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Радиус действия",
+      "options": [
+        "До ~ 10 метров"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    },
+    {
+      "name": "Управление",
+      "options": [
+        "Физическая кнопка отключения микрофонов; механическая шторка для камеры",
+        "Голосовое и сенсорное управление через Zigbee"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 18
+    },
+    {
+      "name": "Беспроводные интерфейсы",
+      "options": [
+        "Wi-Fi (2,4/5 ГГц, b/g/n/ac/ax), Bluetooth 5.2 BLE"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 19
+    },
+    {
+      "name": "Протокол умного дома",
+      "options": [
+        "Zigbee 3.0 (встроенный хаб)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 20
+    },
+    {
+      "name": "Разъемы",
+      "options": [
+        "USB Type-C для питания"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 21
+    },
+    {
+      "name": "Особенности Zigbee / умного дома",
+      "options": [
+        "Управление голосом, сценарии, локальная работа без интернета"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 22
+    },
+    {
+      "name": "Телевизор",
+      "options": [
+        "Нет, видео выводится только на встроенный экран"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 23
+    },
+    {
+      "name": "Тип питания",
+      "options": [
+        "Сетевой адаптер"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 24
+    },
+    {
+      "name": "Разъем питания",
+      "options": [
+        "USB Type-C"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 25
+    },
+    {
+      "name": "Мощность адаптера",
+      "options": [
+        "~ 20 В, 3,25 А"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 26
+    },
+    {
+      "name": "Операционная система",
+      "options": [
+        "YaOS X"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 27
+    },
+    {
+      "name": "Видео",
+      "options": [
+        "Просмотр видео на встроенном экране, веб-контент, видеозвонки"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 28
+    },
+    {
+      "name": "Контент",
+      "options": [
+        "Яндекс Музыка, Кинопоиск, веб-сервисы, YouTube"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 29
+    },
+    {
+      "name": "Голосовой помощник",
+      "options": [
+        "Алиса с поддержкой YandexGPT"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 30
+    },
+    {
+      "name": "Мультизадачность",
+      "options": [
+        "-"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 31
+    },
+    {
+      "name": "Звонки",
+      "options": [
+        "Видеозвонки через Telegram, звонки между станциями и из приложения"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 32
+    },
+    {
+      "name": "Совместимость",
+      "options": [
+        "Устройства, поддерживающие Zigbee"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 33
+    },
+    {
+      "name": "Автоматизация",
+      "options": [
+        "Сценарии и расписания в приложении \"Дом с Алисой\""
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 34
+    },
+    {
+      "name": "Локальная работа",
+      "options": [
+        "Работа умного дома без интернета"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 35
+    },
+    {
+      "name": "Основная",
+      "options": [
+        "Колонка, блок питания, документация"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 36
+    },
+    {
+      "name": "Дополнительно",
+      "options": [
+        "Шторка камеры встроена, кабель питания USB-C"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 37
+    },
+    {
+      "name": "Гарантия",
+      "options": [
+        "1 год"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 38
+    },
+    {
+      "name": "Защита",
+      "options": [
+        "IP-рейтинг не заявлен"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 39
+    },
+    {
+      "name": "Страна производства",
+      "options": [
+        "Россия"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 40
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 3355
+    },
+    {
+      "key": "product_key",
+      "value": "3355_Умная колонка Яндекс Станция Дуо Макс"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "3355_Умная колонка Яндекс Станция Дуо Макс\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "3355_Умная колонка Яндекс Станция Дуо Макс\\raw\\page.html"
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": "~ 3,3 кг",
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

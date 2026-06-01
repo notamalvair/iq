@@ -1,0 +1,208 @@
+{
+  "name": "MacBook MW0Y3 Air 13 Starlight (M4, 16GB, 256GB) 2025",
+  "description": "MacBook Air 13″ 2025 в цвете Starlight - это сочетание элегантного дизайна, высокой производительности и максимальной мобильности. Оснащённый новым процессором Apple M4, ноутбук обеспечивает быструю и стабильную работу в повседневных задачах, профессиональных приложениях и при многозадачности.\nКонфигурация с 16 ГБ оперативной памяти делает устройство отличным выбором для работы с документами, фото, видео и браузером без задержек, а 256 ГБ SSD гарантирует быстрый запуск системы и приложений. Яркий 13-дюймовый дисплей Retina передаёт чёткое изображение и натуральные цвета, обеспечивая комфорт при длительной работе.\nТонкий алюминиевый корпус, малый вес и длительное время автономной работы делают MacBook Air идеальным спутником для учёбы, бизнеса и путешествий. Цвет Starlight подчёркивает премиальность устройства и отлично вписывается в любой стиль.",
+  "short_description": "MacBook Air 13″ 2025 в цвете Starlight - это сочетание элегантного дизайна, высокой производительности и максимальной мобильности. Оснащённый новым процессором Apple M4, ноутбук обеспечивает быструю и стабильную работу в повседневных задачах, профессиональных приложениях и при многозадачности.",
+  "regular_price": "90990",
+  "sale_price": null,
+  "sku": "macbook-mw0y3-air-13-starlight-m4-16gb-256gb-2025-",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Ноутбуки > Apple > MacBook"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_31951_big.jpeg",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_31956_big.jpeg",
+    "photos/tr_PROPERTY_15/003_31955_big.jpeg",
+    "photos/tr_PROPERTY_15/004_31954_big.jpeg",
+    "photos/tr_PROPERTY_15/005_31953_big.jpeg",
+    "photos/tr_PROPERTY_15/006_31952_big.jpeg"
+  ],
+  "attributes": [
+    {
+      "name": "Модель",
+      "options": [
+        "MacBook Air 13″ (2025)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "Starlight"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Процессор",
+      "options": [
+        "Apple M4"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Оперативная память",
+      "options": [
+        "16 ГБ"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Встроенная память",
+      "options": [
+        "256 ГБ SSD"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Экран",
+      "options": [
+        "13.6″ Retina, IPS, высокое разрешение"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Графика",
+      "options": [
+        "Встроенная графика Apple"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Клавиатура",
+      "options": [
+        "Magic Keyboard с подсветкой"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Трекпад",
+      "options": [
+        "Force Touch"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Аудио",
+      "options": [
+        "Стереодинамики, поддержка пространственного звука"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Камера",
+      "options": [
+        "HD-камера для видеосвязи"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Связь",
+      "options": [
+        "Wi-Fi, Bluetooth"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Порты",
+      "options": [
+        "USB-C / Thunderbolt, разъём 3.5 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Питание",
+      "options": [
+        "Встроенный аккумулятор, зарядка USB-C"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Операционная система",
+      "options": [
+        "macOS"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Материал корпуса",
+      "options": [
+        "Алюминий"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Комплектация",
+      "options": [
+        "MacBook Air, адаптер питания, USB-C кабель, документация"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 4302
+    },
+    {
+      "key": "product_key",
+      "value": "4302_MacBook MW0Y3 Air 13 Starlight _M4_ 16GB_ 256GB_ 2025"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "4302_MacBook MW0Y3 Air 13 Starlight _M4_ 16GB_ 256GB_ 2025\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "4302_MacBook MW0Y3 Air 13 Starlight _M4_ 16GB_ 256GB_ 2025\\raw\\page.html"
+    },
+    {
+      "key": "property_29_id",
+      "value": 45
+    },
+    {
+      "key": "property_31_id",
+      "value": 1428
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": null,
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

@@ -1,0 +1,405 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=2897&WF=Y&find_section_section=291&lang=ru&type=catalog",
+    "product_id": "2897",
+    "fetched_at": "2026-04-02T11:06:12.714282+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Forerunner 265 Music Aqua - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Forerunner 265 Music Aqua - Редактирование",
+    "product_dir": "bitrix_export_output\\2897_Forerunner 265 Music Aqua"
+  },
+  "stats": {
+    "field_count": 134,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 4
+  },
+  "fields": {
+    "autosave_id": "24c3b74cc7949b450d513a4723fdfd60a",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Forerunner 265 Music Aqua",
+    "CODE": "forerunner-265-music-aqua",
+    "SORT": "672",
+    "PROP[15][3888326]": "10033",
+    "PROP[15][3888327]": "10034",
+    "PROP[15][3888328]": "10035",
+    "PROP[15][3888329]": "10036",
+    "PROP[19][n0]": "",
+    "PROP[16][2897:16]": "Forerunner 265 Music Aqua",
+    "PROP[20][2897:20][VALUE]": "",
+    "PROP_20__2897_20__VALUE__TYPE_": "html",
+    "PROP_20__2897_20__VALUE__TEXT_": "<h3>Утренний отчет</h3>\r\n<p>\r\n\t После вашего пробуждения получайте параметры сна, перспективы тренировок, состояние вариабельности частоты пульса, прогноз погоды и прочее. Вы можете настраивать этот отчет, чтобы он включал только интересующую вас информацию.\r\n</p>\r\n<h3>Виджет соревнований</h3>\r\n<p>\r\n\t Подготовьтесь к следующим соревнованиям (забегу на 10 км или марафону), используя советы, персонализированные ежедневные рекомендованные тренировки и прогноз результата вашего забега, основанные на данных трассы, погодных условиях и ваших показателях.\r\n</p>\r\n<h3>Ежедневные рекомендованные тренировки</h3>\r\n<p>\r\n\t Получайте тренировки, созданные специально для вас. Эти тренировки корректируются после каждой пробежки в соответствии с вашими показателями и состоянием восстановления. Кроме того, данная функция учитывает соревнования, записанные в календаре Garmin Connect<sup>TM</sup>.\r\n</p>\r\n<h3>Готовность к тренировкам</h3>\r\n<p>\r\n\t После вашего пробуждения устройство выдаст баллы готовности к тренировкам, основанные на качестве сна, восстановлению, тренировочной нагрузке и прочим факторам. Таким образом, вы сможете выбрать соответствующую нагрузку для занятий.\r\n</p>\r\n<h3>Статус тренировки</h3>\r\n<p>\r\n\t Устройство использует такие индикаторы, как состояние вариабельности частоты пульса, ваши недавние пробежки и спортивные показатели, для общей оценки вашего тренировочного процесса. Вы сможете определить, проходят ли тренировки продуктивно, находитесь ли вы на пике формы или даете себе слишком высокую нагрузку.\r\n</p>\r\n<h3>Состояние вариабельности частоты пульса</h3>\r\n<p>\r\n\t Этот показатель поможет вам лучше понять общее состояние вашего здоровья, восстановления и эффективности тренировок во время сна. Данные основаны на технологии, разработанной нашей командой Firstbeat Analytics<sup>TM</sup>.\r\n</p>",
+    "PROP[21][2897:21][VALUE]": "",
+    "PROP_21__2897_21__VALUE__TYPE_": "html",
+    "PROP_21__2897_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t Forerunner 265\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Бирюзовый\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Размер дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t 1.3”\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ремешок\r\n\t</td>\r\n\t<td>\r\n\t\t Силикон\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Общие\r\n\t</td>\r\n\t<td>\r\n\t\t Датчики\r\n\t</td>\r\n\t<td>\r\n\t\t<dl style=\"width: 407.5px;\">\r\n\t\t\t<dd>\r\n\t\t\t<div>\r\n\t\t\t\t GPS, ГЛОНАСС, Galileo, Пульсометр на запястье, Garmin Elevate™, Барометрический альтиметр, Компас, Гироскоп, Акселерометр, Термометр, Пульсоксиметр – насыщение крови кислородом\r\n\t\t\t</div>\r\n </dd>\r\n\t\t</dl>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Модель процессора\r\n\t</td>\r\n\t<td>\r\n\t\t<div>\r\n\t\t\tForerunner 265\r\n\t\t</div>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Беспроводная сеть и сотовая связь\r\n\t</td>\r\n\t<td>\r\n\t\t Bluetooth&nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Телефонные звонки по Bluetooth\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t Amoled\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Сенсорный дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 416 x 416&nbsp;Пикс\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стекло\r\n\t</td>\r\n\t<td>\r\n\t\t<dl>\r\n\t\t\t<dd>\r\n\t\t\t<div>\r\n\t\t\t\t Стекло Corning® Gorilla®&nbsp;\r\n\t\t\t</div>\r\n </dd>\r\n\t\t</dl>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Аккумулятор\r\n\t</td>\r\n\t<td>\r\n\t\t Время работы без GPS\r\n\t</td>\r\n\t<td>\r\n\t\t 13&nbsp;дней\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал ремешка\r\n\t</td>\r\n\t<td>\r\n\t\t Силикон\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет корпуса\r\n\t</td>\r\n\t<td>\r\n\t\t бирюзовый\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Материал корпуса\r\n\t</td>\r\n\t<td>\r\n\t\t<dl style=\"width: 407.5px;\">\r\n\t\t\t<dd>\r\n\t\t\t<div>\r\n\t\t\t\t армированный волокнами полимер<br>\r\n\t\t\t</div>\r\n </dd>\r\n\t\t</dl>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t 46 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t Водонепроницаемость 5 АТМ - 50 м\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\tзарядное устройство и документация\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Срок службы\r\n\t</td>\r\n\t<td>\r\n\t\t 12 мес\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      false,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8699518][VALUE][price]": "46990",
+    "PROP[78][8699518][VALUE][city]": "1372",
+    "PROP[78][8699518][VALUE][old_price]": "46990",
+    "PROP[78][8699519][VALUE][price]": "46990",
+    "PROP[78][8699519][VALUE][city]": "2752",
+    "PROP[78][8699519][VALUE][old_price]": "46990",
+    "PROP[78][8699520][VALUE][price]": "46990",
+    "PROP[78][8699520][VALUE][city]": "2314",
+    "PROP[78][8699520][VALUE][old_price]": "46990",
+    "PROP[78][8699521][VALUE][price]": "38990",
+    "PROP[78][8699521][VALUE][city]": "2315",
+    "PROP[78][8699521][VALUE][old_price]": "45990",
+    "PROP[78][8699522][VALUE][price]": "46990",
+    "PROP[78][8699522][VALUE][city]": "3054",
+    "PROP[78][8699522][VALUE][old_price]": "46990",
+    "PROP[78][8699523][VALUE][price]": "46990",
+    "PROP[78][8699523][VALUE][city]": "2345",
+    "PROP[78][8699523][VALUE][old_price]": "56990",
+    "PROP[78][8699524][VALUE][price]": "46990",
+    "PROP[78][8699524][VALUE][city]": "3182",
+    "PROP[78][8699524][VALUE][old_price]": "46990",
+    "PROP[78][8699525][VALUE][price]": "38990",
+    "PROP[78][8699525][VALUE][city]": "2349",
+    "PROP[78][8699525][VALUE][old_price]": "45990",
+    "PROP[78][8699526][VALUE][price]": "38990",
+    "PROP[78][8699526][VALUE][city]": "2344",
+    "PROP[78][8699526][VALUE][old_price]": "45990",
+    "PROP[78][8699527][VALUE][price]": "38990",
+    "PROP[78][8699527][VALUE][city]": "3012",
+    "PROP[78][8699527][VALUE][old_price]": "45990",
+    "PROP[78][8699528][VALUE][price]": "38990",
+    "PROP[78][8699528][VALUE][city]": "3108",
+    "PROP[78][8699528][VALUE][old_price]": "45990",
+    "PROP[78][8699529][VALUE][price]": "46990",
+    "PROP[78][8699529][VALUE][city]": "2350",
+    "PROP[78][8699529][VALUE][old_price]": "46990",
+    "PROP[78][8699530][VALUE][price]": "38990",
+    "PROP[78][8699530][VALUE][city]": "3319",
+    "PROP[78][8699530][VALUE][old_price]": "45990",
+    "PROP[78][8699531][VALUE][price]": "38990",
+    "PROP[78][8699531][VALUE][city]": "2347",
+    "PROP[78][8699531][VALUE][old_price]": "45990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Garmin Forerunner 265 Music Aqua купить в Альметьевске | Магазин RBS",
+      "Garmin Forerunner 265 Music Aqua купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Garmin Forerunner 265 Music в цвете Aqua в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Garmin Forerunner 265 Music в цвете Aqua в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Garmin Forerunner 265 Music Aqua (Бирюзовый)",
+      "Garmin Forerunner 265 Music Aqua (Бирюзовый)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Garmin Forerunner 265 Music Aqua | RBS Альметьевск",
+      "Garmin Forerunner 265 Music Aqua | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "garmin-forerunner-265-music-aqua-#ELEMENT_ID#",
+      "garmin-forerunner-265-music-aqua-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Garmin Forerunner 265 Music Aqua | RBS Альметьевск",
+      "Garmin Forerunner 265 Music Aqua | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "garmin-forerunner-265-music-aqua-#ELEMENT_ID#",
+      "garmin-forerunner-265-music-aqua-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "291",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "291",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "2897",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__2897_20__VALUE__TEXT_": {
+      "raw_html": "<h3>Утренний отчет</h3>\r\n<p>\r\n\t После вашего пробуждения получайте параметры сна, перспективы тренировок, состояние вариабельности частоты пульса, прогноз погоды и прочее. Вы можете настраивать этот отчет, чтобы он включал только интересующую вас информацию.\r\n</p>\r\n<h3>Виджет соревнований</h3>\r\n<p>\r\n\t Подготовьтесь к следующим соревнованиям (забегу на 10 км или марафону), используя советы, персонализированные ежедневные рекомендованные тренировки и прогноз результата вашего забега, основанные на данных трассы, погодных условиях и ваших показателях.\r\n</p>\r\n<h3>Ежедневные рекомендованные тренировки</h3>\r\n<p>\r\n\t Получайте тренировки, созданные специально для вас. Эти тренировки корректируются после каждой пробежки в соответствии с вашими показателями и состоянием восстановления. Кроме того, данная функция учитывает соревнования, записанные в календаре Garmin Connect<sup>TM</sup>.\r\n</p>\r\n<h3>Готовность к тренировкам</h3>\r\n<p>\r\n\t После вашего пробуждения устройство выдаст баллы готовности к тренировкам, основанные на качестве сна, восстановлению, тренировочной нагрузке и прочим факторам. Таким образом, вы сможете выбрать соответствующую нагрузку для занятий.\r\n</p>\r\n<h3>Статус тренировки</h3>\r\n<p>\r\n\t Устройство использует такие индикаторы, как состояние вариабельности частоты пульса, ваши недавние пробежки и спортивные показатели, для общей оценки вашего тренировочного процесса. Вы сможете определить, проходят ли тренировки продуктивно, находитесь ли вы на пике формы или даете себе слишком высокую нагрузку.\r\n</p>\r\n<h3>Состояние вариабельности частоты пульса</h3>\r\n<p>\r\n\t Этот показатель поможет вам лучше понять общее состояние вашего здоровья, восстановления и эффективности тренировок во время сна. Данные основаны на технологии, разработанной нашей командой Firstbeat Analytics<sup>TM</sup>.\r\n</p>",
+      "clean_text": "Утренний отчет\nПосле вашего пробуждения получайте параметры сна, перспективы тренировок, состояние вариабельности частоты пульса, прогноз погоды и прочее. Вы можете настраивать этот отчет, чтобы он включал только интересующую вас информацию.\nВиджет соревнований\nПодготовьтесь к следующим соревнованиям (забегу на 10 км или марафону), используя советы, персонализированные ежедневные рекомендованные тренировки и прогноз результата вашего забега, основанные на данных трассы, погодных условиях и ваших показателях.\nЕжедневные рекомендованные тренировки\nПолучайте тренировки, созданные специально для вас. Эти тренировки корректируются после каждой пробежки в соответствии с вашими показателями и состоянием восстановления. Кроме того, данная функция учитывает соревнования, записанные в календаре Garmin Connect\nTM\n.\nГотовность к тренировкам\nПосле вашего пробуждения устройство выдаст баллы готовности к тренировкам, основанные на качестве сна, восстановлению, тренировочной нагрузке и прочим факторам. Таким образом, вы сможете выбрать соответствующую нагрузку для занятий.\nСтатус тренировки\nУстройство использует такие индикаторы, как состояние вариабельности частоты пульса, ваши недавние пробежки и спортивные показатели, для общей оценки вашего тренировочного процесса. Вы сможете определить, проходят ли тренировки продуктивно, находитесь ли вы на пике формы или даете себе слишком высокую нагрузку.\nСостояние вариабельности частоты пульса\nЭтот показатель поможет вам лучше понять общее состояние вашего здоровья, восстановления и эффективности тренировок во время сна. Данные основаны на технологии, разработанной нашей командой Firstbeat Analytics\nTM\n."
+    },
+    "PROP_21__2897_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t Forerunner 265\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Бирюзовый\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Размер дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t 1.3”\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ремешок\r\n\t</td>\r\n\t<td>\r\n\t\t Силикон\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Общие\r\n\t</td>\r\n\t<td>\r\n\t\t Датчики\r\n\t</td>\r\n\t<td>\r\n\t\t<dl style=\"width: 407.5px;\">\r\n\t\t\t<dd>\r\n\t\t\t<div>\r\n\t\t\t\t GPS, ГЛОНАСС, Galileo, Пульсометр на запястье, Garmin Elevate™, Барометрический альтиметр, Компас, Гироскоп, Акселерометр, Термометр, Пульсоксиметр – насыщение крови кислородом\r\n\t\t\t</div>\r\n </dd>\r\n\t\t</dl>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Модель процессора\r\n\t</td>\r\n\t<td>\r\n\t\t<div>\r\n\t\t\tForerunner 265\r\n\t\t</div>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Беспроводная сеть и сотовая связь\r\n\t</td>\r\n\t<td>\r\n\t\t Bluetooth&nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Телефонные звонки по Bluetooth\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t Amoled\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Сенсорный дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 416 x 416&nbsp;Пикс\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стекло\r\n\t</td>\r\n\t<td>\r\n\t\t<dl>\r\n\t\t\t<dd>\r\n\t\t\t<div>\r\n\t\t\t\t Стекло Corning® Gorilla®&nbsp;\r\n\t\t\t</div>\r\n </dd>\r\n\t\t</dl>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Аккумулятор\r\n\t</td>\r\n\t<td>\r\n\t\t Время работы без GPS\r\n\t</td>\r\n\t<td>\r\n\t\t 13&nbsp;дней\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал ремешка\r\n\t</td>\r\n\t<td>\r\n\t\t Силикон\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет корпуса\r\n\t</td>\r\n\t<td>\r\n\t\t бирюзовый\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Материал корпуса\r\n\t</td>\r\n\t<td>\r\n\t\t<dl style=\"width: 407.5px;\">\r\n\t\t\t<dd>\r\n\t\t\t<div>\r\n\t\t\t\t армированный волокнами полимер<br>\r\n\t\t\t</div>\r\n </dd>\r\n\t\t</dl>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t 46 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t Водонепроницаемость 5 АТМ - 50 м\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\tзарядное устройство и документация\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Срок службы\r\n\t</td>\r\n\t<td>\r\n\t\t 12 мес\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nСерия\nForerunner 265\nЦвет\nБирюзовый\nРазмер дисплея\n1.3”\nРемешок\nСиликон\nОбщие\nДатчики\nGPS, ГЛОНАСС, Galileo, Пульсометр на запястье, Garmin Elevate™, Барометрический альтиметр, Компас, Гироскоп, Акселерометр, Термометр, Пульсоксиметр – насыщение крови кислородом\nПроцессор\nМодель процессора\nForerunner 265\nСвязь\nБеспроводная сеть и сотовая связь\nBluetooth\nТелефонные звонки по Bluetooth\nДа\nДисплей\nТип дисплея\nAmoled\nСенсорный дисплей\nДа\nРазрешение\n416 x 416 Пикс\nСтекло\nСтекло Corning® Gorilla®\nАккумулятор\nВремя работы без GPS\n13 дней\nКорпус\nМатериал ремешка\nСиликон\nЦвет корпуса\nбирюзовый\nМатериал корпуса\nармированный волокнами полимер\nВес\n46 г\nДополнительно\nЗащита\nВодонепроницаемость 5 АТМ - 50 м\nКомплектация\nВ комплекте\nзарядное устройство и документация\nЗаводские данные\nСтрана производителя\nКитай\nСрок службы\n12 мес"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10033",
+          "name": "Снимок экрана 2025-05-12 в 00.02.46.png",
+          "description": "",
+          "type": "image/png",
+          "size": "614957",
+          "width": "778",
+          "height": "838",
+          "input_name": "PROP[15][3888326]",
+          "real_url": "https://rbs-store.ru/upload/iblock/88a/64srqndv4w2080r232yis4jr1jar52l8.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/88a/200_200_1/64srqndv4w2080r232yis4jr1jar52l8.png"
+        },
+        {
+          "file_id": "10034",
+          "name": "Снимок экрана 2025-05-12 в 00.03.00.png",
+          "description": "",
+          "type": "image/png",
+          "size": "457426",
+          "width": "778",
+          "height": "838",
+          "input_name": "PROP[15][3888327]",
+          "real_url": "https://rbs-store.ru/upload/iblock/876/wf6nrhkm79szfqi8qfpgu9k65nc8psxm.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/876/200_200_1/wf6nrhkm79szfqi8qfpgu9k65nc8psxm.png"
+        },
+        {
+          "file_id": "10035",
+          "name": "Снимок экрана 2025-05-12 в 00.03.03.png",
+          "description": "",
+          "type": "image/png",
+          "size": "650245",
+          "width": "778",
+          "height": "838",
+          "input_name": "PROP[15][3888328]",
+          "real_url": "https://rbs-store.ru/upload/iblock/edc/yeauznamq0f6m0fyxx83g3cpwk5jon4a.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/edc/200_200_1/yeauznamq0f6m0fyxx83g3cpwk5jon4a.png"
+        },
+        {
+          "file_id": "10036",
+          "name": "Снимок экрана 2025-05-12 в 00.03.09.png",
+          "description": "",
+          "type": "image/png",
+          "size": "494764",
+          "width": "834",
+          "height": "838",
+          "input_name": "PROP[15][3888329]",
+          "real_url": "https://rbs-store.ru/upload/iblock/656/3bafs7hg59b22bvkcoiacj8rebnsu4xz.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/656/200_200_1/3bafs7hg59b22bvkcoiacj8rebnsu4xz.png"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10033",
+          "name": "Снимок экрана 2025-05-12 в 00.02.46.png",
+          "description": "",
+          "type": "image/png",
+          "size": "614957",
+          "width": "778",
+          "height": "838",
+          "input_name": "PROP[15][3888326]",
+          "real_url": "https://rbs-store.ru/upload/iblock/88a/64srqndv4w2080r232yis4jr1jar52l8.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/88a/200_200_1/64srqndv4w2080r232yis4jr1jar52l8.png",
+          "local_path": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-05-12 в 00.02.46.png"
+        },
+        {
+          "file_id": "10034",
+          "name": "Снимок экрана 2025-05-12 в 00.03.00.png",
+          "description": "",
+          "type": "image/png",
+          "size": "457426",
+          "width": "778",
+          "height": "838",
+          "input_name": "PROP[15][3888327]",
+          "real_url": "https://rbs-store.ru/upload/iblock/876/wf6nrhkm79szfqi8qfpgu9k65nc8psxm.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/876/200_200_1/wf6nrhkm79szfqi8qfpgu9k65nc8psxm.png",
+          "local_path": "photos/tr_PROPERTY_15/002_Снимок экрана 2025-05-12 в 00.03.00.png"
+        },
+        {
+          "file_id": "10035",
+          "name": "Снимок экрана 2025-05-12 в 00.03.03.png",
+          "description": "",
+          "type": "image/png",
+          "size": "650245",
+          "width": "778",
+          "height": "838",
+          "input_name": "PROP[15][3888328]",
+          "real_url": "https://rbs-store.ru/upload/iblock/edc/yeauznamq0f6m0fyxx83g3cpwk5jon4a.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/edc/200_200_1/yeauznamq0f6m0fyxx83g3cpwk5jon4a.png",
+          "local_path": "photos/tr_PROPERTY_15/003_Снимок экрана 2025-05-12 в 00.03.03.png"
+        },
+        {
+          "file_id": "10036",
+          "name": "Снимок экрана 2025-05-12 в 00.03.09.png",
+          "description": "",
+          "type": "image/png",
+          "size": "494764",
+          "width": "834",
+          "height": "838",
+          "input_name": "PROP[15][3888329]",
+          "real_url": "https://rbs-store.ru/upload/iblock/656/3bafs7hg59b22bvkcoiacj8rebnsu4xz.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/656/200_200_1/3bafs7hg59b22bvkcoiacj8rebnsu4xz.png",
+          "local_path": "photos/tr_PROPERTY_15/004_Снимок экрана 2025-05-12 в 00.03.09.png"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/88a/64srqndv4w2080r232yis4jr1jar52l8.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/88a/64srqndv4w2080r232yis4jr1jar52l8.png",
+      "name": "Снимок экрана 2025-05-12 в 00.02.46.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-05-12 в 00.02.46.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/876/wf6nrhkm79szfqi8qfpgu9k65nc8psxm.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/876/wf6nrhkm79szfqi8qfpgu9k65nc8psxm.png",
+      "name": "Снимок экрана 2025-05-12 в 00.03.00.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_Снимок экрана 2025-05-12 в 00.03.00.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/edc/yeauznamq0f6m0fyxx83g3cpwk5jon4a.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/edc/yeauznamq0f6m0fyxx83g3cpwk5jon4a.png",
+      "name": "Снимок экрана 2025-05-12 в 00.03.03.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_Снимок экрана 2025-05-12 в 00.03.03.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/656/3bafs7hg59b22bvkcoiacj8rebnsu4xz.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/656/3bafs7hg59b22bvkcoiacj8rebnsu4xz.png",
+      "name": "Снимок экрана 2025-05-12 в 00.03.09.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_Снимок экрана 2025-05-12 в 00.03.09.png"
+    }
+  ],
+  "page_photo_candidates": []
+}

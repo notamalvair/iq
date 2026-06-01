@@ -1,0 +1,371 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=2890&WF=Y&find_section_section=304&lang=ru&type=catalog",
+    "product_id": "2890",
+    "fetched_at": "2026-04-02T11:05:20.476639+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Фен HD17 Supersonic R Pro Ceramic Pink/ Rose Gold (без кейса) - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Фен HD17 Supersonic R Pro Ceramic Pink/ Rose Gold (без кейса) - Редактирование",
+    "product_dir": "bitrix_export_output\\2890_Фен HD17 Supersonic R Pro Ceramic Pink_ Rose Gold _без кейса"
+  },
+  "stats": {
+    "field_count": 134,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 3
+  },
+  "fields": {
+    "autosave_id": "289256c5dbccb0f98bea405501327cf93",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Фен HD17 Supersonic R Pro Ceramic Pink/ Rose Gold (без кейса)",
+    "CODE": "fen-hd17-supersonic-r-pro-ceramic-pink-rose-gold-bez-keysa",
+    "SORT": "664",
+    "PROP[15][3886315]": "10010",
+    "PROP[15][3886316]": "10011",
+    "PROP[15][3886317]": "10012",
+    "PROP[19][n0]": "",
+    "PROP[16][2890:16]": "Фен HD17 Supersonic R Pro Ceramic Pink/ Rose Gold (без кейса)",
+    "PROP[20][2890:20][VALUE]": "",
+    "PROP_20__2890_20__VALUE__TYPE_": "html",
+    "PROP_20__2890_20__VALUE__TEXT_": "<h3>Мощность и лёгкость в идеальном балансе</h3>\r\n<p>\r\n\t Фен Dyson Supersonic r™ — это технологический шедевр, сочетающий в себе невероятную мощность и лёгкость. С обновлённым дизайном и весом всего 325 г, он идеально подходит для быстрой и комфортной укладки без усталости.\r\n</p>\r\n<h3>Инновации в действии</h3>\r\n<p>\r\n\t Встроенный двигатель Dyson Hyperdymium™ развивает скорость до 110 000 об/мин, создавая управляемый поток воздуха высокой точности. Благодаря 10 нагревательным пластинам, фен обеспечивает равномерный прогрев по всей длине, помогая создавать укладки профессионального уровня.\r\n</p>\r\n<h3>Интеллектуальный подход к уходу за волосами</h3>\r\n<p>\r\n\t Пять интеллектуальных насадок с RFID-чипами запоминают ваши предпочтения по температуре и скорости. А антистатический эффект делает волосы гладкими, уменьшая пушистость до 46% и придавая им естественное сияние.\r\n</p>\r\n<h3>Идеален для всех типов волос</h3>\r\n<p>\r\n\t Разработанный с учётом различных типов волос — от прямых до волнистых — этот фен легко справляется с любыми задачами: от быстрой сушки до точной укладки. Dyson Supersonic r™ — профессиональный инструмент, с которым каждый день начинается красиво.\r\n</p>",
+    "PROP[21][2890:21][VALUE]": "",
+    "PROP_21__2890_21__VALUE__TYPE_": "html",
+    "PROP_21__2890_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Розовый\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Высота, мм\r\n\t</td>\r\n\t<td>\r\n\t\t 55\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Длина, мм\r\n\t</td>\r\n\t<td>\r\n\t\t 285\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ширина, мм\r\n\t</td>\r\n\t<td>\r\n\t\t 108\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Конструкция\r\n\t</td>\r\n\t<td>\r\n\t\t Тип питания\r\n\t</td>\r\n\t<td>\r\n\t\t От сети\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Насадки&nbsp;\r\n\t</td>\r\n\t<td>\r\n\t\t Насадка концентратор, насадка для бережного высушивания, профессиональный концетратор, мощная воздушная насадка, разглаживающая насадка, разлетающееся крепление, мягкое наложение воздуха&nbsp; &nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      false,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][2890:31]": "1418",
+    "PROP[32][3886352]": "2891",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8718885][VALUE][price]": "39990",
+    "PROP[78][8718885][VALUE][city]": "1372",
+    "PROP[78][8718885][VALUE][old_price]": "48990",
+    "PROP[78][8718886][VALUE][price]": "39990",
+    "PROP[78][8718886][VALUE][city]": "2752",
+    "PROP[78][8718886][VALUE][old_price]": "48990",
+    "PROP[78][8718887][VALUE][price]": "39990",
+    "PROP[78][8718887][VALUE][city]": "2314",
+    "PROP[78][8718887][VALUE][old_price]": "48990",
+    "PROP[78][8718888][VALUE][price]": "36990",
+    "PROP[78][8718888][VALUE][city]": "2315",
+    "PROP[78][8718888][VALUE][old_price]": "43990",
+    "PROP[78][8718889][VALUE][price]": "39990",
+    "PROP[78][8718889][VALUE][city]": "3054",
+    "PROP[78][8718889][VALUE][old_price]": "48990",
+    "PROP[78][8718890][VALUE][price]": "48990",
+    "PROP[78][8718890][VALUE][city]": "2345",
+    "PROP[78][8718890][VALUE][old_price]": "58990",
+    "PROP[78][8718891][VALUE][price]": "39990",
+    "PROP[78][8718891][VALUE][city]": "3182",
+    "PROP[78][8718891][VALUE][old_price]": "48990",
+    "PROP[78][8718892][VALUE][price]": "39990",
+    "PROP[78][8718892][VALUE][city]": "2349",
+    "PROP[78][8718892][VALUE][old_price]": "46990",
+    "PROP[78][8718893][VALUE][price]": "39990",
+    "PROP[78][8718893][VALUE][city]": "2344",
+    "PROP[78][8718893][VALUE][old_price]": "46990",
+    "PROP[78][8718894][VALUE][price]": "39990",
+    "PROP[78][8718894][VALUE][city]": "3012",
+    "PROP[78][8718894][VALUE][old_price]": "46990",
+    "PROP[78][8718895][VALUE][price]": "39990",
+    "PROP[78][8718895][VALUE][city]": "3108",
+    "PROP[78][8718895][VALUE][old_price]": "46990",
+    "PROP[78][8718896][VALUE][price]": "39990",
+    "PROP[78][8718896][VALUE][city]": "2350",
+    "PROP[78][8718896][VALUE][old_price]": "48990",
+    "PROP[78][8718897][VALUE][price]": "39990",
+    "PROP[78][8718897][VALUE][city]": "3319",
+    "PROP[78][8718897][VALUE][old_price]": "46990",
+    "PROP[78][8718898][VALUE][price]": "39990",
+    "PROP[78][8718898][VALUE][city]": "2347",
+    "PROP[78][8718898][VALUE][old_price]": "46990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Фен Dyson Supersonic R Pro HD17 Ceramic Pink Rose Gold купить в Альметьевске | Магазин RBS",
+      "Фен Dyson Supersonic R Pro HD17 Ceramic Pink Rose Gold купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить фен Dyson Supersonic R Pro HD17 в цвете Ceramic Pink/Rose Gold в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить фен Dyson Supersonic R Pro HD17 в цвете Ceramic Pink/Rose Gold в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Dyson Supersonic R Pro HD17 Ceramic Pink / Rose Gold (Керамический розовый / Розовое золото)",
+      "Dyson Supersonic R Pro HD17 Ceramic Pink / Rose Gold (Керамический розовый / Розовое золото)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Dyson Supersonic R Pro HD17 Ceramic Pink Rose Gold | RBS Альметьевск",
+      "Dyson Supersonic R Pro HD17 Ceramic Pink Rose Gold | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "dyson-supersonic-r-pro-hd17-ceramic-pink-rose-gold-#ELEMENT_ID#",
+      "dyson-supersonic-r-pro-hd17-ceramic-pink-rose-gold-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Dyson Supersonic R Pro HD17 Ceramic Pink Rose Gold | RBS Альметьевск",
+      "Dyson Supersonic R Pro HD17 Ceramic Pink Rose Gold | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "dyson-supersonic-r-pro-hd17-ceramic-pink-rose-gold-#ELEMENT_ID#",
+      "dyson-supersonic-r-pro-hd17-ceramic-pink-rose-gold-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "304",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "304",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "2890",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__2890_20__VALUE__TEXT_": {
+      "raw_html": "<h3>Мощность и лёгкость в идеальном балансе</h3>\r\n<p>\r\n\t Фен Dyson Supersonic r™ — это технологический шедевр, сочетающий в себе невероятную мощность и лёгкость. С обновлённым дизайном и весом всего 325 г, он идеально подходит для быстрой и комфортной укладки без усталости.\r\n</p>\r\n<h3>Инновации в действии</h3>\r\n<p>\r\n\t Встроенный двигатель Dyson Hyperdymium™ развивает скорость до 110 000 об/мин, создавая управляемый поток воздуха высокой точности. Благодаря 10 нагревательным пластинам, фен обеспечивает равномерный прогрев по всей длине, помогая создавать укладки профессионального уровня.\r\n</p>\r\n<h3>Интеллектуальный подход к уходу за волосами</h3>\r\n<p>\r\n\t Пять интеллектуальных насадок с RFID-чипами запоминают ваши предпочтения по температуре и скорости. А антистатический эффект делает волосы гладкими, уменьшая пушистость до 46% и придавая им естественное сияние.\r\n</p>\r\n<h3>Идеален для всех типов волос</h3>\r\n<p>\r\n\t Разработанный с учётом различных типов волос — от прямых до волнистых — этот фен легко справляется с любыми задачами: от быстрой сушки до точной укладки. Dyson Supersonic r™ — профессиональный инструмент, с которым каждый день начинается красиво.\r\n</p>",
+      "clean_text": "Мощность и лёгкость в идеальном балансе\nФен Dyson Supersonic r™ — это технологический шедевр, сочетающий в себе невероятную мощность и лёгкость. С обновлённым дизайном и весом всего 325 г, он идеально подходит для быстрой и комфортной укладки без усталости.\nИнновации в действии\nВстроенный двигатель Dyson Hyperdymium™ развивает скорость до 110 000 об/мин, создавая управляемый поток воздуха высокой точности. Благодаря 10 нагревательным пластинам, фен обеспечивает равномерный прогрев по всей длине, помогая создавать укладки профессионального уровня.\nИнтеллектуальный подход к уходу за волосами\nПять интеллектуальных насадок с RFID-чипами запоминают ваши предпочтения по температуре и скорости. А антистатический эффект делает волосы гладкими, уменьшая пушистость до 46% и придавая им естественное сияние.\nИдеален для всех типов волос\nРазработанный с учётом различных типов волос — от прямых до волнистых — этот фен легко справляется с любыми задачами: от быстрой сушки до точной укладки. Dyson Supersonic r™ — профессиональный инструмент, с которым каждый день начинается красиво."
+    },
+    "PROP_21__2890_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Розовый\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Высота, мм\r\n\t</td>\r\n\t<td>\r\n\t\t 55\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Длина, мм\r\n\t</td>\r\n\t<td>\r\n\t\t 285\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ширина, мм\r\n\t</td>\r\n\t<td>\r\n\t\t 108\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Конструкция\r\n\t</td>\r\n\t<td>\r\n\t\t Тип питания\r\n\t</td>\r\n\t<td>\r\n\t\t От сети\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Насадки&nbsp;\r\n\t</td>\r\n\t<td>\r\n\t\t Насадка концентратор, насадка для бережного высушивания, профессиональный концетратор, мощная воздушная насадка, разглаживающая насадка, разлетающееся крепление, мягкое наложение воздуха&nbsp; &nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Заводские данные\nЦвет\nРозовый\nВысота, мм\n55\nДлина, мм\n285\nШирина, мм\n108\nКонструкция\nТип питания\nОт сети\nКорпус\nНасадки\nНасадка концентратор, насадка для бережного высушивания, профессиональный концетратор, мощная воздушная насадка, разглаживающая насадка, разлетающееся крепление, мягкое наложение воздуха\nГарантия, мес\n12"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10010",
+          "name": "Снимок экрана 2025-05-11 в 23.16.33.png",
+          "description": "",
+          "type": "image/png",
+          "size": "226406",
+          "width": "832",
+          "height": "832",
+          "input_name": "PROP[15][3886315]",
+          "real_url": "https://rbs-store.ru/upload/iblock/f94/19bfe390uguofdsyjbpndcbp6k62gtwq.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/f94/200_200_1/19bfe390uguofdsyjbpndcbp6k62gtwq.png"
+        },
+        {
+          "file_id": "10011",
+          "name": "Снимок экрана 2025-05-11 в 23.16.27.png",
+          "description": "",
+          "type": "image/png",
+          "size": "163753",
+          "width": "832",
+          "height": "832",
+          "input_name": "PROP[15][3886316]",
+          "real_url": "https://rbs-store.ru/upload/iblock/fb3/gnm75updz3sjnrtbigz3q48ccbs9henq.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/fb3/200_200_1/gnm75updz3sjnrtbigz3q48ccbs9henq.png"
+        },
+        {
+          "file_id": "10012",
+          "name": "Снимок экрана 2025-05-11 в 23.16.29.png",
+          "description": "",
+          "type": "image/png",
+          "size": "129478",
+          "width": "832",
+          "height": "832",
+          "input_name": "PROP[15][3886317]",
+          "real_url": "https://rbs-store.ru/upload/iblock/55b/mrpstq6qjys25f0ywsf36p7tosevu8u9.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/55b/200_200_1/mrpstq6qjys25f0ywsf36p7tosevu8u9.png"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10010",
+          "name": "Снимок экрана 2025-05-11 в 23.16.33.png",
+          "description": "",
+          "type": "image/png",
+          "size": "226406",
+          "width": "832",
+          "height": "832",
+          "input_name": "PROP[15][3886315]",
+          "real_url": "https://rbs-store.ru/upload/iblock/f94/19bfe390uguofdsyjbpndcbp6k62gtwq.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/f94/200_200_1/19bfe390uguofdsyjbpndcbp6k62gtwq.png",
+          "local_path": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-05-11 в 23.16.33.png"
+        },
+        {
+          "file_id": "10011",
+          "name": "Снимок экрана 2025-05-11 в 23.16.27.png",
+          "description": "",
+          "type": "image/png",
+          "size": "163753",
+          "width": "832",
+          "height": "832",
+          "input_name": "PROP[15][3886316]",
+          "real_url": "https://rbs-store.ru/upload/iblock/fb3/gnm75updz3sjnrtbigz3q48ccbs9henq.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/fb3/200_200_1/gnm75updz3sjnrtbigz3q48ccbs9henq.png",
+          "local_path": "photos/tr_PROPERTY_15/002_Снимок экрана 2025-05-11 в 23.16.27.png"
+        },
+        {
+          "file_id": "10012",
+          "name": "Снимок экрана 2025-05-11 в 23.16.29.png",
+          "description": "",
+          "type": "image/png",
+          "size": "129478",
+          "width": "832",
+          "height": "832",
+          "input_name": "PROP[15][3886317]",
+          "real_url": "https://rbs-store.ru/upload/iblock/55b/mrpstq6qjys25f0ywsf36p7tosevu8u9.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/55b/200_200_1/mrpstq6qjys25f0ywsf36p7tosevu8u9.png",
+          "local_path": "photos/tr_PROPERTY_15/003_Снимок экрана 2025-05-11 в 23.16.29.png"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/f94/19bfe390uguofdsyjbpndcbp6k62gtwq.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/f94/19bfe390uguofdsyjbpndcbp6k62gtwq.png",
+      "name": "Снимок экрана 2025-05-11 в 23.16.33.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-05-11 в 23.16.33.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/fb3/gnm75updz3sjnrtbigz3q48ccbs9henq.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/fb3/gnm75updz3sjnrtbigz3q48ccbs9henq.png",
+      "name": "Снимок экрана 2025-05-11 в 23.16.27.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_Снимок экрана 2025-05-11 в 23.16.27.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/55b/mrpstq6qjys25f0ywsf36p7tosevu8u9.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/55b/mrpstq6qjys25f0ywsf36p7tosevu8u9.png",
+      "name": "Снимок экрана 2025-05-11 в 23.16.29.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_Снимок экрана 2025-05-11 в 23.16.29.png"
+    }
+  ],
+  "page_photo_candidates": []
+}

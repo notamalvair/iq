@@ -1,0 +1,108 @@
+{
+  "name": "Фен HD18 Supersonic R Pro Vinca Blue /Topaz Orange",
+  "description": "Мощность и лёгкость в идеальном балансе\nФен Dyson Supersonic r™ - это технологический шедевр, сочетающий в себе невероятную мощность и лёгкость. С обновлённым дизайном и весом всего 325 г, он идеально подходит для быстрой и комфортной укладки без усталости.\nИнновации в действии\nВстроенный двигатель Dyson Hyperdymium™ развивает скорость до 110 000 об/мин, создавая управляемый поток воздуха высокой точности. Благодаря 10 нагревательным пластинам, фен обеспечивает равномерный прогрев по всей длине, помогая создавать укладки профессионального уровня.\nИнтеллектуальный подход к уходу за волосами\nПять интеллектуальных насадок с RFID-чипами запоминают ваши предпочтения по температуре и скорости. А антистатический эффект делает волосы гладкими, уменьшая пушистость до 46% и придавая им естественное сияние.\nИдеален для всех типов волос\nРазработанный с учётом различных типов волос - от прямых до волнистых - этот фен легко справляется с любыми задачами: от быстрой сушки до точной укладки. Dyson Supersonic r™ - профессиональный инструмент, с которым каждый день начинается красиво.",
+  "short_description": "Мощность и лёгкость в идеальном балансе",
+  "regular_price": "46990",
+  "sale_price": "40990",
+  "sku": "fen-hd18-supersonic-r-pro-vinca-blue-topaz-orange-",
+  "stock_quantity": null,
+  "categories": [
+    "Красота и уход > Фены > Dyson"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-05-11 в 23.25.14.png",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_Снимок экрана 2025-05-11 в 23.25.17.png",
+    "photos/tr_PROPERTY_15/003_Снимок экрана 2025-05-11 в 23.25.19.png",
+    "photos/tr_PROPERTY_15/004_Снимок экрана 2025-05-11 в 23.25.22.png"
+  ],
+  "attributes": [
+    {
+      "name": "Цвет",
+      "options": [
+        "Синий и черный"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Высота, мм",
+      "options": [
+        "55"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Длина, мм",
+      "options": [
+        "285"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Ширина, мм",
+      "options": [
+        "108"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Тип питания",
+      "options": [
+        "От сети"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Насадки",
+      "options": [
+        "Насадка концентратор, насадка для бережного высушивания, профессиональный концетратор, мощная воздушная насадка, разглаживающая насадка, разлетающееся крепление, мягкое наложение воздуха"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Гарантия, мес",
+      "options": [
+        "12"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 2892
+    },
+    {
+      "key": "product_key",
+      "value": "2892_Фен HD18 Supersonic R Pro Vinca Blue _Topaz Orange"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "2892_Фен HD18 Supersonic R Pro Vinca Blue _Topaz Orange\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "2892_Фен HD18 Supersonic R Pro Vinca Blue _Topaz Orange\\raw\\page.html"
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": null,
+  "length": "285",
+  "width": "108",
+  "height": "55",
+  "mapping_source": "mapping.php"
+}

@@ -1,0 +1,374 @@
+{
+  "product_id": 3463,
+  "name": "AirTag",
+  "code": "airtag",
+  "active": true,
+  "sort": 500,
+  "product_key": "3463_AirTag",
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=3463&WF=Y&find_section_section=309&lang=ru&type=catalog",
+    "fetched_at": "2026-04-02T11:15:05.528024+00:00",
+    "raw_html_path": "raw/page.html",
+    "product_dir": "bitrix_export_output\\3463_AirTag"
+  },
+  "document": {
+    "title": "Каталог: Элемент: AirTag - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: AirTag - Редактирование"
+  },
+  "sections": {
+    "section_ids": [
+      309
+    ],
+    "primary_section_id": 0,
+    "find_section_section": 309
+  },
+  "content": {
+    "preview_text": "",
+    "preview_text_type": "text",
+    "detail_text": "",
+    "detail_text_type": "text",
+    "marketing_html": "Apple AirTag — надежный трекер для ваших вещей<br>\r\n <br>\r\n Apple AirTag — компактное устройство для отслеживания личных предметов. С ним вы всегда будете знать местоположение ключей, сумки, рюкзака или других вещей прямо на вашем iPhone или iPad через приложение «Локатор». AirTag оснащён современными технологиями, включая Bluetooth, NFC и Ultra-Wideband (UWB) для точного позиционирования.<br>\r\n <br>\r\n Ключевые особенности:<br>\r\n • Точное отслеживание: с помощью чипа U1 и технологии Ultra-Wideband (UWB) для устройств iPhone 11 и новее.<br>\r\n • Простота использования: мгновенное подключение к iPhone или iPad, настройка за секунды.<br>\r\n • Защита от воды и пыли: IP67 — погружение до 1 метра на 30 минут.<br>\r\n • Долгая работа: сменная батарейка CR2032 обеспечивает до 12 месяцев работы.<br>\r\n • Функции безопасности: уведомления о неизвестных AirTag поблизости и возможность воспроизведения звука для поиска.",
+    "marketing_text": "Apple AirTag — надежный трекер для ваших вещей\nApple AirTag — компактное устройство для отслеживания личных предметов. С ним вы всегда будете знать местоположение ключей, сумки, рюкзака или других вещей прямо на вашем iPhone или iPad через приложение «Локатор». AirTag оснащён современными технологиями, включая Bluetooth, NFC и Ultra-Wideband (UWB) для точного позиционирования.\nКлючевые особенности:\n• Точное отслеживание: с помощью чипа U1 и технологии Ultra-Wideband (UWB) для устройств iPhone 11 и новее.\n• Простота использования: мгновенное подключение к iPhone или iPad, настройка за секунды.\n• Защита от воды и пыли: IP67 — погружение до 1 метра на 30 минут.\n• Долгая работа: сменная батарейка CR2032 обеспечивает до 12 месяцев работы.\n• Функции безопасности: уведомления о неизвестных AirTag поблизости и возможность воспроизведения звука для поиска.",
+    "specs_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\tХарактеристика\r\n\t</td>\r\n\t<td>\r\n\t\tОписание\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМодель\r\n\t</td>\r\n\t<td>\r\n\t\tApple AirTag\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет\r\n\t</td>\r\n\t<td>\r\n\t\tБелый (White)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазмеры\r\n\t</td>\r\n\t<td>\r\n\t\tДиаметр: 31,9 мм; Толщина: 8 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t11 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМатериалы\r\n\t</td>\r\n\t<td>\r\n\t\tЛицевая сторона: глянцевый пластик с логотипом Apple; Задняя крышка: нержавеющая сталь\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПитание\r\n\t</td>\r\n\t<td>\r\n\t\tСменная батарейка CR2032 (до 12 месяцев работы)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПодключение\r\n\t</td>\r\n\t<td>\r\n\t\tBluetooth LE, NFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТехнология定位\r\n\t</td>\r\n\t<td>\r\n\t\tUltra-Wideband (UWB) с чипом U1\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСовместимость\r\n\t</td>\r\n\t<td>\r\n\t\tiPhone с iOS 14.5 и выше, iPad с iPadOS 14.5 и выше\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПриложение\r\n\t</td>\r\n\t<td>\r\n\t\tЛокатор (Find My)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЗащита\r\n\t</td>\r\n\t<td>\r\n\t\tIP67 — пыль и вода (погружение до 1 м на 30 минут)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tФункции безопасности\r\n\t</td>\r\n\t<td>\r\n\t\tОповещения при обнаружении неизвестного AirTag; воспроизведение звука для поиска\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tКомплектация\r\n\t</td>\r\n\t<td>\r\n\t\tAirTag, батарейка CR2032, документация\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "specs_text": "Характеристика\nОписание\nМодель\nApple AirTag\nЦвет\nБелый (White)\nРазмеры\nДиаметр: 31,9 мм; Толщина: 8 мм\nВес\n11 г\nМатериалы\nЛицевая сторона: глянцевый пластик с логотипом Apple; Задняя крышка: нержавеющая сталь\nПитание\nСменная батарейка CR2032 (до 12 месяцев работы)\nПодключение\nBluetooth LE, NFC\nТехнология定位\nUltra-Wideband (UWB) с чипом U1\nСовместимость\niPhone с iOS 14.5 и выше, iPad с iPadOS 14.5 и выше\nПриложение\nЛокатор (Find My)\nЗащита\nIP67 — пыль и вода (погружение до 1 м на 30 минут)\nФункции безопасности\nОповещения при обнаружении неизвестного AirTag; воспроизведение звука для поиска\nКомплектация\nAirTag, батарейка CR2032, документация",
+    "spec_rows": [
+      {
+        "section": "",
+        "name": "Характеристика",
+        "value": "Описание"
+      },
+      {
+        "section": "",
+        "name": "Модель",
+        "value": "Apple AirTag"
+      },
+      {
+        "section": "",
+        "name": "Цвет",
+        "value": "Белый (White)"
+      },
+      {
+        "section": "",
+        "name": "Размеры",
+        "value": "Диаметр: 31,9 мм; Толщина: 8 мм"
+      },
+      {
+        "section": "",
+        "name": "Вес",
+        "value": "11 г"
+      },
+      {
+        "section": "",
+        "name": "Материалы",
+        "value": "Лицевая сторона: глянцевый пластик с логотипом Apple; Задняя крышка: нержавеющая сталь"
+      },
+      {
+        "section": "",
+        "name": "Питание",
+        "value": "Сменная батарейка CR2032 (до 12 месяцев работы)"
+      },
+      {
+        "section": "",
+        "name": "Подключение",
+        "value": "Bluetooth LE, NFC"
+      },
+      {
+        "section": "",
+        "name": "Технология定位",
+        "value": "Ultra-Wideband (UWB) с чипом U1"
+      },
+      {
+        "section": "",
+        "name": "Совместимость",
+        "value": "iPhone с iOS 14.5 и выше, iPad с iPadOS 14.5 и выше"
+      },
+      {
+        "section": "",
+        "name": "Приложение",
+        "value": "Локатор (Find My)"
+      },
+      {
+        "section": "",
+        "name": "Защита",
+        "value": "IP67 — пыль и вода (погружение до 1 м на 30 минут)"
+      },
+      {
+        "section": "",
+        "name": "Функции безопасности",
+        "value": "Оповещения при обнаружении неизвестного AirTag; воспроизведение звука для поиска"
+      },
+      {
+        "section": "",
+        "name": "Комплектация",
+        "value": "AirTag, батарейка CR2032, документация"
+      }
+    ]
+  },
+  "seo": {
+    "meta_title": "Apple AirTag купить в Альметьевске | Магазин RBS",
+    "meta_keywords": null,
+    "meta_description": "Купить Apple AirTag для отслеживания вещей в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+    "page_title": "Apple AirTag",
+    "tags": ""
+  },
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/7e6/cgemhrpeyppjqfcyl617olwmq4hacdh4.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/7e6/cgemhrpeyppjqfcyl617olwmq4hacdh4.webp",
+      "name": "42664542.png.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_42664542.png.webp"
+    }
+  ],
+  "photo_file_ids": [
+    10393
+  ],
+  "pricing": {
+    "offers": [
+      {
+        "row_key": "8704809",
+        "city_id": null,
+        "price": 4490,
+        "old_price": null,
+        "discount": null
+      },
+      {
+        "row_key": "8704810",
+        "city_id": 2350,
+        "price": 4990,
+        "old_price": 5990,
+        "discount": 1000
+      },
+      {
+        "row_key": "8704811",
+        "city_id": 1372,
+        "price": 4990,
+        "old_price": 5990,
+        "discount": 1000
+      },
+      {
+        "row_key": "8704812",
+        "city_id": 3182,
+        "price": 4990,
+        "old_price": 5990,
+        "discount": 1000
+      },
+      {
+        "row_key": "8704813",
+        "city_id": 2752,
+        "price": 4990,
+        "old_price": 5990,
+        "discount": 1000
+      },
+      {
+        "row_key": "8704814",
+        "city_id": 3054,
+        "price": 4990,
+        "old_price": 5990,
+        "discount": 1000
+      },
+      {
+        "row_key": "8704815",
+        "city_id": 2344,
+        "price": 4490,
+        "old_price": 6490,
+        "discount": 2000
+      },
+      {
+        "row_key": "8704816",
+        "city_id": 2314,
+        "price": 4990,
+        "old_price": 5990,
+        "discount": 1000
+      },
+      {
+        "row_key": "8704817",
+        "city_id": 2347,
+        "price": 4490,
+        "old_price": 6490,
+        "discount": 2000
+      },
+      {
+        "row_key": "8704818",
+        "city_id": 2345,
+        "price": 5990,
+        "old_price": 15990,
+        "discount": 10000
+      }
+    ],
+    "min_price": 4490,
+    "max_price": 5990,
+    "cities": [
+      1372,
+      2314,
+      2344,
+      2345,
+      2347,
+      2350,
+      2752,
+      3054,
+      3182
+    ]
+  },
+  "relations": {
+    "property_30_ids": [],
+    "property_32_ids": [],
+    "property_29_id": null,
+    "property_31_id": 1442
+  },
+  "flags": {
+    "property_18": [
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "properties": {
+    "html": {
+      "20": {
+        "type": "html",
+        "text": "Apple AirTag — надежный трекер для ваших вещей<br>\r\n <br>\r\n Apple AirTag — компактное устройство для отслеживания личных предметов. С ним вы всегда будете знать местоположение ключей, сумки, рюкзака или других вещей прямо на вашем iPhone или iPad через приложение «Локатор». AirTag оснащён современными технологиями, включая Bluetooth, NFC и Ultra-Wideband (UWB) для точного позиционирования.<br>\r\n <br>\r\n Ключевые особенности:<br>\r\n • Точное отслеживание: с помощью чипа U1 и технологии Ultra-Wideband (UWB) для устройств iPhone 11 и новее.<br>\r\n • Простота использования: мгновенное подключение к iPhone или iPad, настройка за секунды.<br>\r\n • Защита от воды и пыли: IP67 — погружение до 1 метра на 30 минут.<br>\r\n • Долгая работа: сменная батарейка CR2032 обеспечивает до 12 месяцев работы.<br>\r\n • Функции безопасности: уведомления о неизвестных AirTag поблизости и возможность воспроизведения звука для поиска.",
+        "clean_text": "Apple AirTag — надежный трекер для ваших вещей\nApple AirTag — компактное устройство для отслеживания личных предметов. С ним вы всегда будете знать местоположение ключей, сумки, рюкзака или других вещей прямо на вашем iPhone или iPad через приложение «Локатор». AirTag оснащён современными технологиями, включая Bluetooth, NFC и Ultra-Wideband (UWB) для точного позиционирования.\nКлючевые особенности:\n• Точное отслеживание: с помощью чипа U1 и технологии Ultra-Wideband (UWB) для устройств iPhone 11 и новее.\n• Простота использования: мгновенное подключение к iPhone или iPad, настройка за секунды.\n• Защита от воды и пыли: IP67 — погружение до 1 метра на 30 минут.\n• Долгая работа: сменная батарейка CR2032 обеспечивает до 12 месяцев работы.\n• Функции безопасности: уведомления о неизвестных AirTag поблизости и возможность воспроизведения звука для поиска."
+      },
+      "21": {
+        "type": "html",
+        "text": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\tХарактеристика\r\n\t</td>\r\n\t<td>\r\n\t\tОписание\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМодель\r\n\t</td>\r\n\t<td>\r\n\t\tApple AirTag\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет\r\n\t</td>\r\n\t<td>\r\n\t\tБелый (White)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазмеры\r\n\t</td>\r\n\t<td>\r\n\t\tДиаметр: 31,9 мм; Толщина: 8 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t11 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМатериалы\r\n\t</td>\r\n\t<td>\r\n\t\tЛицевая сторона: глянцевый пластик с логотипом Apple; Задняя крышка: нержавеющая сталь\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПитание\r\n\t</td>\r\n\t<td>\r\n\t\tСменная батарейка CR2032 (до 12 месяцев работы)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПодключение\r\n\t</td>\r\n\t<td>\r\n\t\tBluetooth LE, NFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТехнология定位\r\n\t</td>\r\n\t<td>\r\n\t\tUltra-Wideband (UWB) с чипом U1\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСовместимость\r\n\t</td>\r\n\t<td>\r\n\t\tiPhone с iOS 14.5 и выше, iPad с iPadOS 14.5 и выше\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПриложение\r\n\t</td>\r\n\t<td>\r\n\t\tЛокатор (Find My)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЗащита\r\n\t</td>\r\n\t<td>\r\n\t\tIP67 — пыль и вода (погружение до 1 м на 30 минут)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tФункции безопасности\r\n\t</td>\r\n\t<td>\r\n\t\tОповещения при обнаружении неизвестного AirTag; воспроизведение звука для поиска\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tКомплектация\r\n\t</td>\r\n\t<td>\r\n\t\tAirTag, батарейка CR2032, документация\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+        "clean_text": "Характеристика\nОписание\nМодель\nApple AirTag\nЦвет\nБелый (White)\nРазмеры\nДиаметр: 31,9 мм; Толщина: 8 мм\nВес\n11 г\nМатериалы\nЛицевая сторона: глянцевый пластик с логотипом Apple; Задняя крышка: нержавеющая сталь\nПитание\nСменная батарейка CR2032 (до 12 месяцев работы)\nПодключение\nBluetooth LE, NFC\nТехнология定位\nUltra-Wideband (UWB) с чипом U1\nСовместимость\niPhone с iOS 14.5 и выше, iPad с iPadOS 14.5 и выше\nПриложение\nЛокатор (Find My)\nЗащита\nIP67 — пыль и вода (погружение до 1 м на 30 минут)\nФункции безопасности\nОповещения при обнаружении неизвестного AirTag; воспроизведение звука для поиска\nКомплектация\nAirTag, батарейка CR2032, документация"
+      }
+    },
+    "generic": {
+      "16": [
+        "AirTag"
+      ],
+      "31": [
+        "1442"
+      ]
+    },
+    "raw_field_count": 119
+  },
+  "system_fields": {
+    "autosave_id": "26bf1d65ffec4e0fc396ff11058ec823e",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Apple AirTag купить в Альметьевске | Магазин RBS",
+      "Apple AirTag купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Apple AirTag для отслеживания вещей в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Apple AirTag для отслеживания вещей в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Apple AirTag",
+      "Apple AirTag"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple AirTag | RBS Альметьевск",
+      "Apple AirTag | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-airtag-#ELEMENT_ID#",
+      "apple-airtag-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple AirTag | RBS Альметьевск",
+      "Apple AirTag | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-airtag-#ELEMENT_ID#",
+      "apple-airtag-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "ck_TAGS": false,
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "TMP_ID": "0"
+  },
+  "summary": {
+    "photo_count": 1,
+    "price_count": 10,
+    "generic_property_count": 2,
+    "spec_row_count": 14
+  }
+}

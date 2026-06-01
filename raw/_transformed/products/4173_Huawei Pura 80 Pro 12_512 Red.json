@@ -1,0 +1,388 @@
+{
+  "product_id": 4173,
+  "name": "Huawei Pura 80 Pro 12/512 Red",
+  "code": "huawei-pura-80-pro-12-512-red",
+  "active": true,
+  "sort": 500,
+  "product_key": "4173_Huawei Pura 80 Pro 12_512 Red",
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4173&WF=Y&find_section_section=323&lang=ru&type=catalog",
+    "fetched_at": "2026-04-02T11:18:46.657363+00:00",
+    "raw_html_path": "raw/page.html",
+    "product_dir": "bitrix_export_output\\4173_Huawei Pura 80 Pro 12_512 Red"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Huawei Pura 80 Pro 12/512 Red - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Huawei Pura 80 Pro 12/512 Red - Редактирование"
+  },
+  "sections": {
+    "section_ids": [
+      323
+    ],
+    "primary_section_id": 0,
+    "find_section_section": 323
+  },
+  "content": {
+    "preview_text": "",
+    "preview_text_type": "text",
+    "detail_text": "",
+    "detail_text_type": "text",
+    "marketing_html": "Huawei Pura 80 Pro 12/512 Red — это флагманский смартфон с современными аппаратными характеристиками и камерой, ориентированной на универсальную съёмку. Устройство оснащено крупным OLED‑экраном с адаптивной частотой обновления до 120 Гц и высокой плотностью пикселей, что обеспечивает плавное отображение интерфейса и контента. <br>\r\n HUAWEI<br>\r\n <br>\r\n Модель работает под управлением системы EMUI 15.0 и комплектуется 12 ГБ оперативной памяти в сочетании с 512 ГБ встроенного хранилища, что обеспечивает достаточный объём для приложений, фото и видео. <br>\r\n HUAWEI<br>\r\n <br>\r\n Основная камера включает три модуля с различными фокусными расстояниями и оптической стабилизацией, что расширяет возможности съёмки при различных условиях освещения. Фронтальная камера позволяет делать селфи и участвовать в видеозвонках. <br>\r\n HUAWEI<br>\r\n <br>\r\nЦветовое исполнение Red подчёркивает современный внешний вид корпуса и делает устройство заметным на фоне стандартных чёрных и серебристых моделей.",
+    "marketing_text": "Huawei Pura 80 Pro 12/512 Red — это флагманский смартфон с современными аппаратными характеристиками и камерой, ориентированной на универсальную съёмку. Устройство оснащено крупным OLED‑экраном с адаптивной частотой обновления до 120 Гц и высокой плотностью пикселей, что обеспечивает плавное отображение интерфейса и контента.\nHUAWEI\nМодель работает под управлением системы EMUI 15.0 и комплектуется 12 ГБ оперативной памяти в сочетании с 512 ГБ встроенного хранилища, что обеспечивает достаточный объём для приложений, фото и видео.\nHUAWEI\nОсновная камера включает три модуля с различными фокусными расстояниями и оптической стабилизацией, что расширяет возможности съёмки при различных условиях освещения. Фронтальная камера позволяет делать селфи и участвовать в видеозвонках.\nHUAWEI\nЦветовое исполнение Red подчёркивает современный внешний вид корпуса и делает устройство заметным на фоне стандартных чёрных и серебристых моделей.",
+    "specs_html": "<table class=\"product-specs\">\r\n  <tbody>\r\n    <tr>\r\n      <td><strong>Модель</strong></td>\r\n      <td>Huawei Pura 80 Pro</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Цвет</strong></td>\r\n      <td>Red</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Операционная система</strong></td>\r\n      <td>EMUI 15.0</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Память</strong></td>\r\n      <td>12 ГБ RAM / 512 ГБ встроенной памяти</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Экран</strong></td>\r\n      <td>6.8″ LTPO OLED, 2848 × 1276, адаптивные 1–120 Гц</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Процессор</strong></td>\r\n      <td>Kirin 9020 (восьмиядерный)</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Основная камера</strong></td>\r\n      <td>50 Мп (1″ сенсор, OIS) + 40 Мп (ультраширокая) + 48 Мп (телефото, OIS)</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Фронтальная камера</strong></td>\r\n      <td>13 Мп</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Видео</strong></td>\r\n      <td>Запись до 4K UHD</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Связь</strong></td>\r\n      <td>5G, Wi‑Fi 6/7, Bluetooth 5.2, NFC</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Навигация</strong></td>\r\n      <td>GPS, GLONASS, BDS, GALILEO, QZSS, NavIC</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Батарея</strong></td>\r\n      <td>5170 мА·ч</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Зарядка</strong></td>\r\n      <td>SuperCharge до 100 W (проводная), до 80 W (беспроводная)</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Защита корпуса</strong></td>\r\n      <td>IP68 / IP69 (влаго‑ и пыле‑ защита)</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Габариты</strong></td>\r\n      <td>163 × 76.1 × 8.3 мм</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Вес</strong></td>\r\n      <td>≈219 г</td>\r\n    </tr>\r\n  </tbody>\r\n</table>",
+    "specs_text": "Модель\nHuawei Pura 80 Pro\nЦвет\nRed\nОперационная система\nEMUI 15.0\nПамять\n12 ГБ RAM / 512 ГБ встроенной памяти\nЭкран\n6.8″ LTPO OLED, 2848 × 1276, адаптивные 1–120 Гц\nПроцессор\nKirin 9020 (восьмиядерный)\nОсновная камера\n50 Мп (1″ сенсор, OIS) + 40 Мп (ультраширокая) + 48 Мп (телефото, OIS)\nФронтальная камера\n13 Мп\nВидео\nЗапись до 4K UHD\nСвязь\n5G, Wi‑Fi 6/7, Bluetooth 5.2, NFC\nНавигация\nGPS, GLONASS, BDS, GALILEO, QZSS, NavIC\nБатарея\n5170 мА·ч\nЗарядка\nSuperCharge до 100 W (проводная), до 80 W (беспроводная)\nЗащита корпуса\nIP68 / IP69 (влаго‑ и пыле‑ защита)\nГабариты\n163 × 76.1 × 8.3 мм\nВес\n≈219 г",
+    "spec_rows": [
+      {
+        "section": "",
+        "name": "Модель",
+        "value": "Huawei Pura 80 Pro"
+      },
+      {
+        "section": "",
+        "name": "Цвет",
+        "value": "Red"
+      },
+      {
+        "section": "",
+        "name": "Операционная система",
+        "value": "EMUI 15.0"
+      },
+      {
+        "section": "",
+        "name": "Память",
+        "value": "12 ГБ RAM / 512 ГБ встроенной памяти"
+      },
+      {
+        "section": "",
+        "name": "Экран",
+        "value": "6.8″ LTPO OLED, 2848 × 1276, адаптивные 1–120 Гц"
+      },
+      {
+        "section": "",
+        "name": "Процессор",
+        "value": "Kirin 9020 (восьмиядерный)"
+      },
+      {
+        "section": "",
+        "name": "Основная камера",
+        "value": "50 Мп (1″ сенсор, OIS) + 40 Мп (ультраширокая) + 48 Мп (телефото, OIS)"
+      },
+      {
+        "section": "",
+        "name": "Фронтальная камера",
+        "value": "13 Мп"
+      },
+      {
+        "section": "",
+        "name": "Видео",
+        "value": "Запись до 4K UHD"
+      },
+      {
+        "section": "",
+        "name": "Связь",
+        "value": "5G, Wi‑Fi 6/7, Bluetooth 5.2, NFC"
+      },
+      {
+        "section": "",
+        "name": "Навигация",
+        "value": "GPS, GLONASS, BDS, GALILEO, QZSS, NavIC"
+      },
+      {
+        "section": "",
+        "name": "Батарея",
+        "value": "5170 мА·ч"
+      },
+      {
+        "section": "",
+        "name": "Зарядка",
+        "value": "SuperCharge до 100 W (проводная), до 80 W (беспроводная)"
+      },
+      {
+        "section": "",
+        "name": "Защита корпуса",
+        "value": "IP68 / IP69 (влаго‑ и пыле‑ защита)"
+      },
+      {
+        "section": "",
+        "name": "Габариты",
+        "value": "163 × 76.1 × 8.3 мм"
+      },
+      {
+        "section": "",
+        "name": "Вес",
+        "value": "≈219 г"
+      }
+    ]
+  },
+  "seo": {
+    "meta_title": "Huawei Pura 80 Pro 12/512GB Red купить в Альметьевске | Магазин RBS",
+    "meta_keywords": null,
+    "meta_description": "Купить Huawei Pura 80 Pro 12/512 ГБ в красном цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+    "page_title": "Huawei Pura 80 Pro 12/512 ГБ Red (Красный)",
+    "tags": ""
+  },
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/20c/biytlktsfa38m1q7bfhbxtty91pjl71r.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/20c/biytlktsfa38m1q7bfhbxtty91pjl71r.jpg",
+      "name": "29539_big.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_29539_big.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/bd5/r675b68hpaj2j57bbcuwof6zq0f02pps.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/bd5/r675b68hpaj2j57bbcuwof6zq0f02pps.jpg",
+      "name": "29540_big.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_29540_big.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/192/o74wvhsoho88n1pqbulgkx9ic3cy61b4.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/192/o74wvhsoho88n1pqbulgkx9ic3cy61b4.jpg",
+      "name": "29541_big.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_29541_big.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/539/1odcpw2k8hq6puwssbqn5b355hj2mkaq.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/539/1odcpw2k8hq6puwssbqn5b355hj2mkaq.jpg",
+      "name": "29542_big.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_29542_big.jpg"
+    }
+  ],
+  "photo_file_ids": [
+    10550,
+    10551,
+    10552,
+    10553
+  ],
+  "pricing": {
+    "offers": [
+      {
+        "row_key": "8700633",
+        "city_id": 2350,
+        "price": 66990,
+        "old_price": 76990,
+        "discount": 10000
+      },
+      {
+        "row_key": "8700634",
+        "city_id": 1372,
+        "price": 66990,
+        "old_price": 76990,
+        "discount": 10000
+      },
+      {
+        "row_key": "8700635",
+        "city_id": 3182,
+        "price": 66990,
+        "old_price": 76990,
+        "discount": 10000
+      },
+      {
+        "row_key": "8700636",
+        "city_id": 2752,
+        "price": 66990,
+        "old_price": 76990,
+        "discount": 10000
+      },
+      {
+        "row_key": "8700637",
+        "city_id": 3054,
+        "price": 66990,
+        "old_price": 76990,
+        "discount": 10000
+      },
+      {
+        "row_key": "8700638",
+        "city_id": 2314,
+        "price": 66990,
+        "old_price": 76990,
+        "discount": 10000
+      },
+      {
+        "row_key": "8700639",
+        "city_id": 2345,
+        "price": 66990,
+        "old_price": 76990,
+        "discount": 10000
+      }
+    ],
+    "min_price": 66990,
+    "max_price": 66990,
+    "cities": [
+      1372,
+      2314,
+      2345,
+      2350,
+      2752,
+      3054,
+      3182
+    ]
+  },
+  "relations": {
+    "property_30_ids": [],
+    "property_32_ids": [],
+    "property_29_id": null,
+    "property_31_id": null
+  },
+  "flags": {
+    "property_18": [
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "properties": {
+    "html": {
+      "20": {
+        "type": "html",
+        "text": "Huawei Pura 80 Pro 12/512 Red — это флагманский смартфон с современными аппаратными характеристиками и камерой, ориентированной на универсальную съёмку. Устройство оснащено крупным OLED‑экраном с адаптивной частотой обновления до 120 Гц и высокой плотностью пикселей, что обеспечивает плавное отображение интерфейса и контента. <br>\r\n HUAWEI<br>\r\n <br>\r\n Модель работает под управлением системы EMUI 15.0 и комплектуется 12 ГБ оперативной памяти в сочетании с 512 ГБ встроенного хранилища, что обеспечивает достаточный объём для приложений, фото и видео. <br>\r\n HUAWEI<br>\r\n <br>\r\n Основная камера включает три модуля с различными фокусными расстояниями и оптической стабилизацией, что расширяет возможности съёмки при различных условиях освещения. Фронтальная камера позволяет делать селфи и участвовать в видеозвонках. <br>\r\n HUAWEI<br>\r\n <br>\r\nЦветовое исполнение Red подчёркивает современный внешний вид корпуса и делает устройство заметным на фоне стандартных чёрных и серебристых моделей.",
+        "clean_text": "Huawei Pura 80 Pro 12/512 Red — это флагманский смартфон с современными аппаратными характеристиками и камерой, ориентированной на универсальную съёмку. Устройство оснащено крупным OLED‑экраном с адаптивной частотой обновления до 120 Гц и высокой плотностью пикселей, что обеспечивает плавное отображение интерфейса и контента.\nHUAWEI\nМодель работает под управлением системы EMUI 15.0 и комплектуется 12 ГБ оперативной памяти в сочетании с 512 ГБ встроенного хранилища, что обеспечивает достаточный объём для приложений, фото и видео.\nHUAWEI\nОсновная камера включает три модуля с различными фокусными расстояниями и оптической стабилизацией, что расширяет возможности съёмки при различных условиях освещения. Фронтальная камера позволяет делать селфи и участвовать в видеозвонках.\nHUAWEI\nЦветовое исполнение Red подчёркивает современный внешний вид корпуса и делает устройство заметным на фоне стандартных чёрных и серебристых моделей."
+      },
+      "21": {
+        "type": "html",
+        "text": "<table class=\"product-specs\">\r\n  <tbody>\r\n    <tr>\r\n      <td><strong>Модель</strong></td>\r\n      <td>Huawei Pura 80 Pro</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Цвет</strong></td>\r\n      <td>Red</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Операционная система</strong></td>\r\n      <td>EMUI 15.0</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Память</strong></td>\r\n      <td>12 ГБ RAM / 512 ГБ встроенной памяти</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Экран</strong></td>\r\n      <td>6.8″ LTPO OLED, 2848 × 1276, адаптивные 1–120 Гц</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Процессор</strong></td>\r\n      <td>Kirin 9020 (восьмиядерный)</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Основная камера</strong></td>\r\n      <td>50 Мп (1″ сенсор, OIS) + 40 Мп (ультраширокая) + 48 Мп (телефото, OIS)</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Фронтальная камера</strong></td>\r\n      <td>13 Мп</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Видео</strong></td>\r\n      <td>Запись до 4K UHD</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Связь</strong></td>\r\n      <td>5G, Wi‑Fi 6/7, Bluetooth 5.2, NFC</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Навигация</strong></td>\r\n      <td>GPS, GLONASS, BDS, GALILEO, QZSS, NavIC</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Батарея</strong></td>\r\n      <td>5170 мА·ч</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Зарядка</strong></td>\r\n      <td>SuperCharge до 100 W (проводная), до 80 W (беспроводная)</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Защита корпуса</strong></td>\r\n      <td>IP68 / IP69 (влаго‑ и пыле‑ защита)</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Габариты</strong></td>\r\n      <td>163 × 76.1 × 8.3 мм</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Вес</strong></td>\r\n      <td>≈219 г</td>\r\n    </tr>\r\n  </tbody>\r\n</table>",
+        "clean_text": "Модель\nHuawei Pura 80 Pro\nЦвет\nRed\nОперационная система\nEMUI 15.0\nПамять\n12 ГБ RAM / 512 ГБ встроенной памяти\nЭкран\n6.8″ LTPO OLED, 2848 × 1276, адаптивные 1–120 Гц\nПроцессор\nKirin 9020 (восьмиядерный)\nОсновная камера\n50 Мп (1″ сенсор, OIS) + 40 Мп (ультраширокая) + 48 Мп (телефото, OIS)\nФронтальная камера\n13 Мп\nВидео\nЗапись до 4K UHD\nСвязь\n5G, Wi‑Fi 6/7, Bluetooth 5.2, NFC\nНавигация\nGPS, GLONASS, BDS, GALILEO, QZSS, NavIC\nБатарея\n5170 мА·ч\nЗарядка\nSuperCharge до 100 W (проводная), до 80 W (беспроводная)\nЗащита корпуса\nIP68 / IP69 (влаго‑ и пыле‑ защита)\nГабариты\n163 × 76.1 × 8.3 мм\nВес\n≈219 г"
+      }
+    },
+    "generic": {
+      "16": [
+        "Huawei Pura 80 Pro 12/512 Red"
+      ]
+    },
+    "raw_field_count": 113
+  },
+  "system_fields": {
+    "autosave_id": "2ecb673fef563119fbf7f3b33aa1528b4",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Huawei Pura 80 Pro 12/512GB Red купить в Альметьевске | Магазин RBS",
+      "Huawei Pura 80 Pro 12/512GB Red купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Huawei Pura 80 Pro 12/512 ГБ в красном цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Huawei Pura 80 Pro 12/512 ГБ в красном цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Huawei Pura 80 Pro 12/512 ГБ Red (Красный)",
+      "Huawei Pura 80 Pro 12/512 ГБ Red (Красный)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Huawei Pura 80 Pro Red 12/512GB | RBS Альметьевск",
+      "Huawei Pura 80 Pro Red 12/512GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "huawei-pura-80-pro-red-12-512gb-#ELEMENT_ID#",
+      "huawei-pura-80-pro-red-12-512gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Huawei Pura 80 Pro Red 12/512GB | RBS Альметьевск",
+      "Huawei Pura 80 Pro Red 12/512GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "huawei-pura-80-pro-red-12-512gb-#ELEMENT_ID#",
+      "huawei-pura-80-pro-red-12-512gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "ck_TAGS": false,
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "TMP_ID": "0"
+  },
+  "summary": {
+    "photo_count": 4,
+    "price_count": 7,
+    "generic_property_count": 1,
+    "spec_row_count": 16
+  }
+}

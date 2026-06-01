@@ -1,0 +1,360 @@
+{
+  "product_id": 4310,
+  "product_key": "4310_MacBook MW1L3 Air 15 Midnight _M4_ 16GB_ 256GB_ 2025",
+  "name": "MacBook MW1L3 Air 15 Midnight (M4, 16GB, 256GB) 2025",
+  "code": "macbook-mw1l3-air-15-midnight-m4-16gb-256gb-2025",
+  "active": true,
+  "sort": 500,
+  "description": "MacBook Air 15″ 2025 в цвете Midnight - это идеальный баланс между размером экрана и портативностью. Благодаря мощному чипу Apple M4 этот ноутбук легко справляется с повседневными задачами, рабочими проектами и мультимедиа, обеспечивая быструю и плавную работу системы.\nОбъём 16 ГБ оперативной памяти позволяет одновременно запускать множество приложений без потерь в производительности, а 256 ГБ SSD обеспечивает быстрый доступ к файлам и приложениям. 15-дюймовый дисплей Retina с широкой цветовой гаммой делает просмотр видео, редактирование фото и работу с текстом особенно комфортными и детальными.\nЛёгкий и тонкий корпус из алюминия обеспечивает мобильность и стильный внешний вид, а длительное время автономной работы позволяет оставаться продуктивным вне зависимости от места. Цвет Midnight придаёт устройству элегантности и универсальности.",
+  "specifications_text": "Модель: MacBook Air 15″ (2025)\nЦвет: Midnight\nПроцессор: Apple M4\nОперативная память: 16 ГБ\nВстроенная память: 256 ГБ SSD\nЭкран: 15.3″ Retina, IPS, высокое разрешение\nГрафика: Встроенная графика Apple\nКлавиатура: Magic Keyboard с подсветкой\nТрекпад: Force Touch\nАудио: Стереодинамики с пространственным звуком\nКамера: HD-камера для видеосвязи\nСвязь: Wi-Fi, Bluetooth\nПорты: USB-C/Thunderbolt, аудио-разъём 3.5 мм\nПитание: Встроенный аккумулятор, зарядка USB-C\nОперационная система: macOS\nМатериал корпуса: Алюминий\nКомплектация: MacBook Air, адаптер питания, USB-C кабель, документация",
+  "specifications": [
+    {
+      "section": "",
+      "name": "Модель",
+      "value": "MacBook Air 15″ (2025)"
+    },
+    {
+      "section": "",
+      "name": "Цвет",
+      "value": "Midnight"
+    },
+    {
+      "section": "",
+      "name": "Процессор",
+      "value": "Apple M4"
+    },
+    {
+      "section": "",
+      "name": "Оперативная память",
+      "value": "16 ГБ"
+    },
+    {
+      "section": "",
+      "name": "Встроенная память",
+      "value": "256 ГБ SSD"
+    },
+    {
+      "section": "",
+      "name": "Экран",
+      "value": "15.3″ Retina, IPS, высокое разрешение"
+    },
+    {
+      "section": "",
+      "name": "Графика",
+      "value": "Встроенная графика Apple"
+    },
+    {
+      "section": "",
+      "name": "Клавиатура",
+      "value": "Magic Keyboard с подсветкой"
+    },
+    {
+      "section": "",
+      "name": "Трекпад",
+      "value": "Force Touch"
+    },
+    {
+      "section": "",
+      "name": "Аудио",
+      "value": "Стереодинамики с пространственным звуком"
+    },
+    {
+      "section": "",
+      "name": "Камера",
+      "value": "HD-камера для видеосвязи"
+    },
+    {
+      "section": "",
+      "name": "Связь",
+      "value": "Wi-Fi, Bluetooth"
+    },
+    {
+      "section": "",
+      "name": "Порты",
+      "value": "USB-C/Thunderbolt, аудио-разъём 3.5 мм"
+    },
+    {
+      "section": "",
+      "name": "Питание",
+      "value": "Встроенный аккумулятор, зарядка USB-C"
+    },
+    {
+      "section": "",
+      "name": "Операционная система",
+      "value": "macOS"
+    },
+    {
+      "section": "",
+      "name": "Материал корпуса",
+      "value": "Алюминий"
+    },
+    {
+      "section": "",
+      "name": "Комплектация",
+      "value": "MacBook Air, адаптер питания, USB-C кабель, документация"
+    }
+  ],
+  "category_path": [
+    "Электроника",
+    "Ноутбуки",
+    "Apple",
+    "MacBook"
+  ],
+  "categories": [
+    "Электроника > Ноутбуки > Apple > MacBook"
+  ],
+  "prices": [
+    {
+      "city_id": "2350",
+      "price": 121990,
+      "old_price": 115990
+    },
+    {
+      "city_id": "1372",
+      "price": 121990,
+      "old_price": 115990
+    },
+    {
+      "city_id": "2752",
+      "price": 121990,
+      "old_price": 115990
+    },
+    {
+      "city_id": "3054",
+      "price": 121990,
+      "old_price": 115990
+    },
+    {
+      "city_id": "3182",
+      "price": 121990,
+      "old_price": 115990
+    },
+    {
+      "city_id": "2314",
+      "price": 121990,
+      "old_price": 115990
+    }
+  ],
+  "relations": {
+    "property_29_id": 45,
+    "property_31_id": null,
+    "property_30_ids": [],
+    "property_32_ids": []
+  },
+  "photos": [
+    "photos/tr_PROPERTY_15/001_32201_big.jpeg",
+    "photos/tr_PROPERTY_15/002_32202_big.jpeg",
+    "photos/tr_PROPERTY_15/003_32206_big.jpeg",
+    "photos/tr_PROPERTY_15/004_32205_big.jpeg",
+    "photos/tr_PROPERTY_15/005_32204_big.jpeg",
+    "photos/tr_PROPERTY_15/006_32203_big.jpeg"
+  ],
+  "source": {
+    "product_json_path": "4310_MacBook MW1L3 Air 15 Midnight _M4_ 16GB_ 256GB_ 2025\\etl\\product.json",
+    "page_html_path": "4310_MacBook MW1L3 Air 15 Midnight _M4_ 16GB_ 256GB_ 2025\\raw\\page.html"
+  },
+  "woocommerce": {
+    "name": "MacBook MW1L3 Air 15 Midnight (M4, 16GB, 256GB) 2025",
+    "description": "MacBook Air 15″ 2025 в цвете Midnight - это идеальный баланс между размером экрана и портативностью. Благодаря мощному чипу Apple M4 этот ноутбук легко справляется с повседневными задачами, рабочими проектами и мультимедиа, обеспечивая быструю и плавную работу системы.\nОбъём 16 ГБ оперативной памяти позволяет одновременно запускать множество приложений без потерь в производительности, а 256 ГБ SSD обеспечивает быстрый доступ к файлам и приложениям. 15-дюймовый дисплей Retina с широкой цветовой гаммой делает просмотр видео, редактирование фото и работу с текстом особенно комфортными и детальными.\nЛёгкий и тонкий корпус из алюминия обеспечивает мобильность и стильный внешний вид, а длительное время автономной работы позволяет оставаться продуктивным вне зависимости от места. Цвет Midnight придаёт устройству элегантности и универсальности.",
+    "short_description": "MacBook Air 15″ 2025 в цвете Midnight - это идеальный баланс между размером экрана и портативностью. Благодаря мощному чипу Apple M4 этот ноутбук легко справляется с повседневными задачами, рабочими проектами и мультимедиа, обеспечивая быструю и плавную работу системы.",
+    "regular_price": "121990",
+    "sale_price": null,
+    "sku": "macbook-mw1l3-air-15-midnight-m4-16gb-256gb-2025",
+    "stock_quantity": null,
+    "categories": [
+      "Электроника > Ноутбуки > Apple > MacBook"
+    ],
+    "image": "photos/tr_PROPERTY_15/001_32201_big.jpeg",
+    "gallery": [
+      "photos/tr_PROPERTY_15/002_32202_big.jpeg",
+      "photos/tr_PROPERTY_15/003_32206_big.jpeg",
+      "photos/tr_PROPERTY_15/004_32205_big.jpeg",
+      "photos/tr_PROPERTY_15/005_32204_big.jpeg",
+      "photos/tr_PROPERTY_15/006_32203_big.jpeg"
+    ],
+    "attributes": [
+      {
+        "name": "Модель",
+        "options": [
+          "MacBook Air 15″ (2025)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 1
+      },
+      {
+        "name": "Цвет",
+        "options": [
+          "Midnight"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 2
+      },
+      {
+        "name": "Процессор",
+        "options": [
+          "Apple M4"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 3
+      },
+      {
+        "name": "Оперативная память",
+        "options": [
+          "16 ГБ"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 4
+      },
+      {
+        "name": "Встроенная память",
+        "options": [
+          "256 ГБ SSD"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 5
+      },
+      {
+        "name": "Экран",
+        "options": [
+          "15.3″ Retina, IPS, высокое разрешение"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 6
+      },
+      {
+        "name": "Графика",
+        "options": [
+          "Встроенная графика Apple"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 7
+      },
+      {
+        "name": "Клавиатура",
+        "options": [
+          "Magic Keyboard с подсветкой"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 8
+      },
+      {
+        "name": "Трекпад",
+        "options": [
+          "Force Touch"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 9
+      },
+      {
+        "name": "Аудио",
+        "options": [
+          "Стереодинамики с пространственным звуком"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 10
+      },
+      {
+        "name": "Камера",
+        "options": [
+          "HD-камера для видеосвязи"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 11
+      },
+      {
+        "name": "Связь",
+        "options": [
+          "Wi-Fi, Bluetooth"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 12
+      },
+      {
+        "name": "Порты",
+        "options": [
+          "USB-C/Thunderbolt, аудио-разъём 3.5 мм"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 13
+      },
+      {
+        "name": "Питание",
+        "options": [
+          "Встроенный аккумулятор, зарядка USB-C"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 14
+      },
+      {
+        "name": "Операционная система",
+        "options": [
+          "macOS"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 15
+      },
+      {
+        "name": "Материал корпуса",
+        "options": [
+          "Алюминий"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 16
+      },
+      {
+        "name": "Комплектация",
+        "options": [
+          "MacBook Air, адаптер питания, USB-C кабель, документация"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 17
+      }
+    ],
+    "meta": [
+      {
+        "key": "source_product_id",
+        "value": 4310
+      },
+      {
+        "key": "product_key",
+        "value": "4310_MacBook MW1L3 Air 15 Midnight _M4_ 16GB_ 256GB_ 2025"
+      },
+      {
+        "key": "source_product_json_path",
+        "value": "4310_MacBook MW1L3 Air 15 Midnight _M4_ 16GB_ 256GB_ 2025\\etl\\product.json"
+      },
+      {
+        "key": "source_page_html_path",
+        "value": "4310_MacBook MW1L3 Air 15 Midnight _M4_ 16GB_ 256GB_ 2025\\raw\\page.html"
+      },
+      {
+        "key": "property_29_id",
+        "value": 45
+      }
+    ],
+    "tags": [],
+    "status": "publish",
+    "weight": null,
+    "length": null,
+    "width": null,
+    "height": null,
+    "mapping_source": "mapping.php"
+  }
+}

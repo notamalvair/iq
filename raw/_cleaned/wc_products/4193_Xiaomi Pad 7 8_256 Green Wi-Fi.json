@@ -1,0 +1,196 @@
+{
+  "name": "Xiaomi Pad 7 8/256 Green Wi-Fi",
+  "description": "Xiaomi Pad 7 с 8 ГБ оперативной памяти и 256 ГБ встроенного хранилища - это сбалансированный планшет для повседневных задач, мультимедиа и работы с приложениями. Модель оснащена 11,2-дюймовым IPS-экраном с разрешением 3200×2136 px и адаптивной частотой обновления до 144 Гц - изображение выглядит чётким, а прокрутка интерфейса плавной.\nЗа быстродействие отвечает Qualcomm Snapdragon 7+ Gen 3 с графическим ускорителем Adreno 732, что обеспечивает достаточную производительность для большинства приложений, веб-браузинга и видеоконтента.\nПланшет оснащён 13 Мп основной камерой и 8 Мп фронтальной, что подходит для фото и видеосвязи, включая запись видео в 4K.\nМодель поддерживает современные стандарты беспроводной связи: Wi-Fi 6E и Bluetooth 5.4, а звук воспроизводят четыре стереодинамика.\nАвтономность обеспечивает аккумулятор ёмкостью 8850 мА·ч с поддержкой 45 Вт быстрой зарядки, что позволяет планшету работать в течение длительного времени без подзарядки.",
+  "short_description": "Xiaomi Pad 7 с 8 ГБ оперативной памяти и 256 ГБ встроенного хранилища - это сбалансированный планшет для повседневных задач, мультимедиа и работы с приложениями. Модель оснащена 11,2-дюймовым IPS-экраном с разрешением 3200×2136 px и адаптивной частотой обновления до 144 Гц - изображение выглядит чётким, а прокрутка интерфейса плавной.",
+  "regular_price": "35990",
+  "sale_price": null,
+  "sku": "xiaomi-pad-7-8-256-green-wi-fi",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Планшеты > Xiaomi"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_8f28183f04d04df6935dd91e552d38f706ba98749ac4c19157913bdeb4c9149d.jpg.webp",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_fdd16151c7b5d9fc9ed7fd5d2192d944d8817116b10686c05dec7f24b2084a61.jpg.webp"
+  ],
+  "attributes": [
+    {
+      "name": "Модель",
+      "options": [
+        "Xiaomi Pad 7"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "Green"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Память",
+      "options": [
+        "8 ГБ RAM / 256 ГБ встроенной памяти"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Операционная система",
+      "options": [
+        "Android 15 с HyperOS 2"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Экран",
+      "options": [
+        "11.2″ IPS, 3200×2136, 144 Гц"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Процессор",
+      "options": [
+        "Qualcomm Snapdragon 7+ Gen 3"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Графика",
+      "options": [
+        "Adreno 732"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Основная камера",
+      "options": [
+        "13 Мп"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Фронтальная камера",
+      "options": [
+        "8 Мп"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Видео",
+      "options": [
+        "Запись до 4K"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Связь",
+      "options": [
+        "Wi-Fi 6E, Bluetooth 5.4"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Аудио",
+      "options": [
+        "4 стереодинамика"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Аккумулятор",
+      "options": [
+        "8850 мА·ч"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Зарядка",
+      "options": [
+        "45 W быстрая зарядка"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Защита корпуса",
+      "options": [
+        "Нет специализированной защиты"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Габариты",
+      "options": [
+        "≈251.2 × 173.4 × 6.2 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Вес",
+      "options": [
+        "≈500 г"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 4193
+    },
+    {
+      "key": "product_key",
+      "value": "4193_Xiaomi Pad 7 8_256 Green Wi-Fi"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "4193_Xiaomi Pad 7 8_256 Green Wi-Fi\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "4193_Xiaomi Pad 7 8_256 Green Wi-Fi\\raw\\page.html"
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": "≈500 г",
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

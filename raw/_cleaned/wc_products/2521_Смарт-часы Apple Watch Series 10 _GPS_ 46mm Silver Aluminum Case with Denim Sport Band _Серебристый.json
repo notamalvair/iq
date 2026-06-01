@@ -1,0 +1,235 @@
+{
+  "name": "Смарт-часы Apple Watch Series 10 (GPS) 46mm Silver Aluminum Case with Denim Sport Band (Серебристый)",
+  "description": "Партнер по тренировкам, который всегда рядом\nТренируйтесь как никогда раньше с помощью приложения Workout, содержащего расширенные показатели и представления, которые помогут вам управлять вашими тренировками. Приложения Карты и Компас помогут вам оставаться на правильном пути.\nВ приложении Активность вы можете установить цели Движения, Упражнений и много другого с помощью колец Activity. И как личный тренер на запястье, Apple Watch будут мотивировать вас закрывать кольца каждый день.\nИдеальны для плавания\nApple Watch SE имеют рейтинг водонепроницаемости, позволяющий погружаться на глубину до 50 метров. Отслеживайте свои тренировки в бассейне. Составьте маршрут в открытом водоеме. Независимо от того, плаваете ли вы или занимаетесь серфингом, за попадание воды можно не переживать.\nСледите за своими эмоциями\nСледите за эмоциональным состоянием и устойчивостью к негативным факторам с помощью приложения Осознанность. Выберите, как вы себя чувствуете в данный момент или в течение дня. Все хранится конфиденциально на ваших Apple Watch. А затем используйте приложение Здоровье на iPhone, чтобы отслеживать тенденции с течением времени.\nОпределение аварий. Надеемся, вам никогда не пригодится\nApple Watch SE могут понять, если вы попали в серьезную автомобильную аварию. Новая функция Определение аварий может автоматически подключить вас к экстренным службам, сообщить диспетчерам ваше местоположение и уведомить ваши контакты в критических ситуациях.\nОтслеживайте здоровье своего сердца, не пропуская ни одного стука.\nПроверьте частоту сердечных сокращений в любое время с помощью приложения Сердце. И получайте уведомления о высоком или низком пульсе или нерегулярном ритме.\nСледите за сном\nПриложение Сон отслеживает ваш сон, работая с вашим iPhone, чтобы помочь вам создать расписание и режим сна для достижения ваших целей. Посмотрите, сколько времени вы провели на разных этапах сна. Отслеживайте тенденции сна, чтобы увидеть, насколько последовательно вы достигаете своих целей. Единственное, чего часы не сделают - не посчитают овец за вас.",
+  "short_description": "Партнер по тренировкам, который всегда рядом",
+  "regular_price": "40990",
+  "sale_price": "35990",
+  "sku": "smart-chasy-apple-watch-series-10-gps-46mm-silver-aluminum-case-with-denim-sport-band-serebristyy",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Смартфоны > Apple > iPhone"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-07 в 02.10.08.png",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_Снимок экрана 2025-04-07 в 02.10.17.png",
+    "photos/tr_PROPERTY_15/003_Снимок экрана 2025-04-07 в 02.10.24.png"
+  ],
+  "attributes": [
+    {
+      "name": "Серия",
+      "options": [
+        "Watch Series 10"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "«Silver»"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Циферблат",
+      "options": [
+        "46 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Вес (алюминий)",
+      "options": [
+        "35,3 гр"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Датчики",
+      "options": [
+        "Электрический датчик сердечного ритма / Оптический датчик сердечного ритма третьего поколения / Датчик температуры / Компас / Постоянно включенный высотомер / Акселерометр с высокой перегрузкой / Гироскоп с высоким динамическим диапазоном / Датчик внешней освещенности / Глубиномер / Датчик температуры воды"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Уведомления",
+      "options": [
+        "Входящие вызовы / Пропущенные вызовы / SMS/MMS / Электронная почта"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Модель процессора",
+      "options": [
+        "S10 SiP"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Беспроводная сеть и сотовая связь",
+      "options": [
+        "Wi-Fi (802.11n)/ Bluetooth 5.3"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Тип дисплея",
+      "options": [
+        "Всегда включённый дисплей OLED LTPO3 с технологией Retina"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Сенсорный дисплей",
+      "options": [
+        "Да"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Яркость",
+      "options": [
+        "до 2000 нит"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Разрешение",
+      "options": [
+        "374×446 Пикс"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Стекло",
+      "options": [
+        "Сапфировое стекло"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Тип аккумулятора",
+      "options": [
+        "Li-Ion"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Время автономной работы",
+      "options": [
+        "До 18 часов"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Поддержка беспроводной зарядки AirPower",
+      "options": [
+        "Да"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Защита",
+      "options": [
+        "Водонепроницаемость на глубине до 50 м, защита от пыли (IP6X)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    },
+    {
+      "name": "В комплекте",
+      "options": [
+        "Кабель USB-C с магнитным креплением для быстрой зарядки"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 18
+    },
+    {
+      "name": "Страна производителя",
+      "options": [
+        "Китай"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 19
+    },
+    {
+      "name": "Срок службы",
+      "options": [
+        "12 мес"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 20
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 2521
+    },
+    {
+      "key": "product_key",
+      "value": "2521_Смарт-часы Apple Watch Series 10 _GPS_ 46mm Silver Aluminum Case with Denim Sport Band _Серебристый"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "2521_Смарт-часы Apple Watch Series 10 _GPS_ 46mm Silver Aluminum Case with Denim Sport Band _Серебристый\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "2521_Смарт-часы Apple Watch Series 10 _GPS_ 46mm Silver Aluminum Case with Denim Sport Band _Серебристый\\raw\\page.html"
+    },
+    {
+      "key": "property_31_id",
+      "value": 1445
+    },
+    {
+      "key": "property_32_ids",
+      "value": [
+        2519,
+        2520
+      ]
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": null,
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

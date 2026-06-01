@@ -1,0 +1,135 @@
+{
+  "name": "WAYFARER GEN 2 SHINY BLACK G15 GREEN S50 [M]",
+  "description": "WAYFARER GEN 2 SHINY BLACK G15 GREEN S50 [M]\nКультовая форма в современном исполнении. Очки Wayfarer Gen 2 - это обновлённая версия легендарного дизайна, который остаётся актуальным вне времени и трендов.\nГлянцевая чёрная оправа выглядит стильно и универсально, легко сочетается как с повседневной одеждой, так и с более строгими образами. Линзы G-15 зелёного цвета обеспечивают естественную цветопередачу, эффективно снижают яркость солнечного света и повышают визуальный комфорт даже при длительном ношении.\nСредний размер 50 [M] подходит большинству типов лица, обеспечивая удобную посадку без давления и скольжения. Лёгкая, но прочная конструкция делает эти очки практичным выбором для города, путешествий и активного образа жизни.\nПреимущества модели:\n• классический дизайн Wayfarer в обновлённой версии Gen 2\n• глянцевая чёрная оправа - универсальный и стильный вариант\n• зелёные линзы G-15 с комфортной защитой от солнца\n• естественная цветопередача без искажений\n• оптимальный размер для повседневного ношения\nWAYFARER GEN 2 - это выбор тех, кто ценит узнаваемый стиль, комфорт и проверенное качество в каждой детали.",
+  "short_description": "WAYFARER GEN 2 SHINY BLACK G15 GREEN S50 [M]",
+  "regular_price": "59990",
+  "sale_price": "47990",
+  "sku": "wayfarer-gen-2-shiny-black-g15-green-s50-m",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Носимые устройства > Умные очки"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_327216bd61ef4196a9ea842315a99a2a.jpg",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_c68568450a7d401f970a45703f14de5a.jpg",
+    "photos/tr_PROPERTY_15/003_0da8da56188444a782ea8ef993db7656.jpg",
+    "photos/tr_PROPERTY_15/004_ad7dbf9079684a9da5edaf7f5ee74a0a.jpg"
+  ],
+  "attributes": [
+    {
+      "name": "Модель",
+      "options": [
+        "Wayfarer Gen 2"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Цвет оправы",
+      "options": [
+        "Чёрный глянцевый (Shiny Black)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Цвет линз",
+      "options": [
+        "Зелёный (G15 Green)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Размер",
+      "options": [
+        "50 [M]"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Тип линз",
+      "options": [
+        "Солнцезащитные"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Защита от UV",
+      "options": [
+        "100% UV400"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Особенности",
+      "options": [
+        "Естественная цветопередача, снижение бликов"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Материал оправы",
+      "options": [
+        "Пластик"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Форма",
+      "options": [
+        "Wayfarer"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Тип",
+      "options": [
+        "Унисекс"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 4147
+    },
+    {
+      "key": "product_key",
+      "value": "4147_WAYFARER GEN 2 SHINY BLACK G15 GREEN S50 _M"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "4147_WAYFARER GEN 2 SHINY BLACK G15 GREEN S50 _M\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "4147_WAYFARER GEN 2 SHINY BLACK G15 GREEN S50 _M\\raw\\page.html"
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": null,
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

@@ -1,0 +1,515 @@
+{
+  "name": "Apple iPhone 13 128GB Midnight",
+  "description": "Представляем режим «Киноэффект»\nВ кино часто используется специальный приём - перевод фокуса. Он позволяет переключать внимание зрителя с одного объекта в кадре на другой.\nТеперь такая возможность появилась и на iPhone.\nШикарные снимки получаются сами собой.\nНочной режим автоматически регулирует параметры съёмки. Даже при слабом освещении получаются яркие, чёткие фотографии с невероятно насыщенными цветами.\nРежим «Портрет» художественно размывает фон, чтобы привлечь больше внимания к объекту съёмки. Шесть эффектов освещения откроют широкий простор для творчества.\nТеперь режим Smart HDR 4 распознаёт до четырёх людей в кадре и оптимизирует контрастность, освещение и даже тон кожи индиви­дуально. С ним каждый будет выглядеть наилучшим образом.\nСнимайте в своей уникальной манере.\nФотографи­ческие стили усиливают и приглушают цвета, сохраняя оттенок кожи естественным. Фотографические стили позволяют сделать ваши фото более вырази­тель­ными. Но, в отличие от фильтров, стили применяются индивидуально для каждой области фотографии, не изменяя тон кожи людей.\nДисплей Super Retina XDR\nДисплей OLED стал на 28% ярче - до 800 кд/м². На нём всё хорошо видно даже в самый солнечный день. А яркость при просмотре контента в HDR достигает 1200 кд/м². Вы сможете различить мельчайшие оттенки чёрного и белого - как и всех остальных цветов. При этом дисплей расходует заряд аккумулятора ещё более экономно, чем прежде.\nШирокий цветовой охват дисплея iPhone 13 соответствует стандартам киноиндустрии, которые помогают создателям фильмов добиваться максимально точной цветопередачи. Поэтому изображение на экране выглядит абсолютно естественно.\nДисплей Super Retina XDR отличается невероятно высокой плотностью пикселей - фотографии, видео и текст выглядят поразительно чётко. А благодаря уменьшенной площади камеры TrueDepth на дисплее теперь больше места для изображения.\nЕщё больше заряда\niPhone 13 работает от аккумулятора до 2,5 часа дольше.\niPhone 13 mini - до 1,5 часа дольше\nA15 Bionic\nСверхбыстрый чип A15 Bionic обеспечивает работу режима «Киноэффект», Фотографических стилей и других функций. Secure Enclave защищает персональные данные, в том числе Face ID и контакты. А ещё новый чип увеличивает время работы от аккумулятора.\nСкорость работы процессора до 50% выше, чем у многих других смартфонов\nОбработка графики до 30% быстрее, чем у многих других смартфонов\nНа связи. В моменте.\nВ iOS 15 вы можете делиться с собеседниками фильмами, музыкой и другим контентом с вашего экрана прямо во время разговора по FaceTime. Уведомления легко настроить так, чтобы видеть только актуальные на данный момент и фокуси­роваться на главном. А чтобы мгновенно отправить электронное письмо, сделать звонок или проложить маршрут, достаточно коснуться соответствующего текста на фото.",
+  "short_description": "Представляем режим «Киноэффект»",
+  "regular_price": "49990",
+  "sale_price": "35990",
+  "sku": "apple-iphone-13-128gb-midnight",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Смартфоны > Apple > iPhone"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_orig _1_.webp",
+  "gallery": [],
+  "attributes": [
+    {
+      "name": "Серия",
+      "options": [
+        "iPhone 13"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Память",
+      "options": [
+        "128 ГБ"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "«Тёмная ночь»"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Процессор",
+      "options": [
+        "A15 Bionic"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Диагональ",
+      "options": [
+        "6,1"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Разрешение",
+      "options": [
+        "2532x1170"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Яркость",
+      "options": [
+        "800 кд/м²"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Контрастность",
+      "options": [
+        "2000000:1"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Плотность пикселей на дюйм",
+      "options": [
+        "460 пикс/дюйм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Тип дисплея",
+      "options": [
+        "OLED"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Технологии дисплея",
+      "options": [
+        "True Tone"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Разрешение камеры",
+      "options": [
+        "12 Мп"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Тип объектива",
+      "options": [
+        "Широкоугольный / Сверхширокоугольный"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Диафрагма",
+      "options": [
+        "Основная: ƒ/1.6, сверхшироко­угольная: ƒ/2.4"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Стабилизация изображения",
+      "options": [
+        "Оптическая стабилизация изображения сдвигом матрицы"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Зум (фото)",
+      "options": [
+        "Оптический 2x / Цифровой 5х"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Количество линз",
+      "options": [
+        "Пятилинзовый / Семилинзовый"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    },
+    {
+      "name": "Защита объектива",
+      "options": [
+        "Сапфировое стекло"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 18
+    },
+    {
+      "name": "Функции камеры",
+      "options": [
+        "Вспышка True Tone с функцией Slow Sync / Ночной режим / Панорамная съёмка"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 19
+    },
+    {
+      "name": "Разрешение видео",
+      "options": [
+        "HDR-видео в стандарте Dolby Vision до 60 кадров/с / 4K с частотой 24, 25, 30 или 60 кадров/с"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 20
+    },
+    {
+      "name": "Разрешение замедленного видео",
+      "options": [
+        "HD-видео 1080р c частотой 120 кадров/с или 240 кадров/с"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 21
+    },
+    {
+      "name": "Зум (видео)",
+      "options": [
+        "Цифровой 3х / Оптический 2x (на уменьшение)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 22
+    },
+    {
+      "name": "Функции видео",
+      "options": [
+        "Режим «Таймлапс» со стабилизацией изображения / Функция QuickTake"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 23
+    },
+    {
+      "name": "Разрешение фронтальной камеры",
+      "options": [
+        "12 Мп"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 24
+    },
+    {
+      "name": "Диафрагма фронтальной камеры",
+      "options": [
+        "ƒ/2.2"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 25
+    },
+    {
+      "name": "Разрешение видео фронтальной камеры",
+      "options": [
+        "HDR-видео в стандарте Dolby Vision с частотой до 30 кадров/с"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 26
+    },
+    {
+      "name": "Функции фронтальной камеры",
+      "options": [
+        "Вспышка Retina Flash / Технология Deep Fusion / Портретное освещение"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 27
+    },
+    {
+      "name": "Сотовая и беспроводная сеть",
+      "options": [
+        "5G (sub-6 GHz) / Gigabit Class LTE / Wi-Fi 6 (802.11ax)/WLAN / Bluetooth 5.0"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 28
+    },
+    {
+      "name": "Навигация",
+      "options": [
+        "GPS / ГЛОНАСС / Galileo / QZSS / BeiDou"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 29
+    },
+    {
+      "name": "Разъём",
+      "options": [
+        "Lightning"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 30
+    },
+    {
+      "name": "SIM-карта",
+      "options": [
+        "dual-SIM"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 31
+    },
+    {
+      "name": "Тип аккумулятора",
+      "options": [
+        "Li-Ion"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 32
+    },
+    {
+      "name": "Зарядка",
+      "options": [
+        "От сети / От компьютера / Беспроводная"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 33
+    },
+    {
+      "name": "Воспроизведение видео",
+      "options": [
+        "До 19 часов"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 34
+    },
+    {
+      "name": "Просмотр видео в режиме стриминга",
+      "options": [
+        "До 16 часов"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 35
+    },
+    {
+      "name": "Воспроизведение аудио",
+      "options": [
+        "До 75 часов"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 36
+    },
+    {
+      "name": "Материал",
+      "options": [
+        "Алюминий"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 37
+    },
+    {
+      "name": "Высота",
+      "options": [
+        "146,7 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 38
+    },
+    {
+      "name": "Ширина",
+      "options": [
+        "71,5 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 39
+    },
+    {
+      "name": "Толщина",
+      "options": [
+        "7,7 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 40
+    },
+    {
+      "name": "Вес",
+      "options": [
+        "173 г"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 41
+    },
+    {
+      "name": "Поддержка MagSafe",
+      "options": [
+        "Да"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 42
+    },
+    {
+      "name": "Тип разблокировки",
+      "options": [
+        "Face ID"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 43
+    },
+    {
+      "name": "Кнопка Action",
+      "options": [
+        "Да"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 44
+    },
+    {
+      "name": "Датчики",
+      "options": [
+        "Трёхосевой гироскоп / Акселерометр / Барометр / Датчик приближения"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 45
+    },
+    {
+      "name": "Защита от воды",
+      "options": [
+        "До 30 минут при погружении до 6 метров"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 46
+    },
+    {
+      "name": "Доп. возможности",
+      "options": [
+        "Apple Pay / Siri"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 47
+    },
+    {
+      "name": "Страна производителя",
+      "options": [
+        "Китай"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 48
+    },
+    {
+      "name": "Гарантия, мес",
+      "options": [
+        "12"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 49
+    },
+    {
+      "name": "Срок службы, мес",
+      "options": [
+        "12"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 50
+    },
+    {
+      "name": "В комплекте",
+      "options": [
+        "Кабель Lightning / USB-C"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 51
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 2414
+    },
+    {
+      "key": "product_key",
+      "value": "2414_Apple iPhone 13 128GB Midnight"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "2414_Apple iPhone 13 128GB Midnight\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "2414_Apple iPhone 13 128GB Midnight\\raw\\page.html"
+    },
+    {
+      "key": "property_29_id",
+      "value": 44
+    },
+    {
+      "key": "property_31_id",
+      "value": 1429
+    },
+    {
+      "key": "property_32_ids",
+      "value": [
+        2418,
+        2417
+      ]
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": "173 г",
+  "length": null,
+  "width": "71,5 мм",
+  "height": "146,7 мм",
+  "mapping_source": "mapping.php"
+}

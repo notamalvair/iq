@@ -1,0 +1,42 @@
+{
+  "name": "Пылесос Dyson v15s Detect Absolute беспроводной Yellow/Blue (Реплика)",
+  "description": "Усовершенствованный V15s с дуометром для анализа пыли. Автоматическая адаптация режимов, время работы 60 минут, желто-синий дизайн, полный набор насадок.",
+  "short_description": "Усовершенствованный V15s с дуометром для анализа пыли. Автоматическая адаптация режимов, время работы 60 минут, желто-синий дизайн, полный набор насадок.",
+  "regular_price": "45990",
+  "sale_price": "30990",
+  "sku": "pylesos-dyson-v15s-detect-absolute-besprovodnoy-yellow-blue-",
+  "stock_quantity": null,
+  "categories": [
+    "Бытовая техника > Пылесосы > Dyson"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_1_19.jpg",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_06.11_2_.jpg"
+  ],
+  "attributes": [],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 3279
+    },
+    {
+      "key": "product_key",
+      "value": "3279_Пылесос Dyson v15s Detect Absolute беспроводной Yellow_Blue _Реплика"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "3279_Пылесос Dyson v15s Detect Absolute беспроводной Yellow_Blue _Реплика\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "3279_Пылесос Dyson v15s Detect Absolute беспроводной Yellow_Blue _Реплика\\raw\\page.html"
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": null,
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

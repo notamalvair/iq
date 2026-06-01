@@ -1,0 +1,475 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=3189&WF=Y&find_section_section=294&lang=ru&type=catalog",
+    "product_id": "3189",
+    "fetched_at": "2026-04-02T11:07:29.215781+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Смартфон Samsung Galaxy Flip7 FE 5G 8/256GB, чёрный - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Смартфон Samsung Galaxy Flip7 FE 5G 8/256GB, чёрный - Редактирование",
+    "product_dir": "bitrix_export_output\\3189_Смартфон Samsung Galaxy Flip7 FE 5G 8_256GB_ чёрный"
+  },
+  "stats": {
+    "field_count": 136,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 6
+  },
+  "fields": {
+    "autosave_id": "2498572658e558b4cc9689d2e94f19a35",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Смартфон Samsung Galaxy Flip7 FE 5G 8/256GB, чёрный",
+    "CODE": "smartfon-samsung-galaxy-flip7-fe-5g-8-256gb-chyernyy",
+    "SORT": "500",
+    "PROP[15][4055558]": "10135",
+    "PROP[15][4055559]": "10136",
+    "PROP[15][4055560]": "10137",
+    "PROP[15][4055561]": "10138",
+    "PROP[15][4055562]": "10139",
+    "PROP[15][4055563]": "10140",
+    "PROP[19][n0]": "",
+    "PROP[16][3189:16]": "Смартфон Samsung Galaxy Flip7 FE 5G 8/256GB, чёрный",
+    "PROP[20][3189:20][VALUE]": "",
+    "PROP_20__3189_20__VALUE__TYPE_": "html",
+    "PROP_20__3189_20__VALUE__TEXT_": "Смартфон Samsung F7FE Black выполнен в складном форм-факторе Flip с корпусом из металла и закаленного стекла. Конструкция обеспечивает компактность в сложенном состоянии и раскрывается в полноразмерный экран. Защита от влаги и пыли соответствует стандарту IP48.<br>\r\n <br>\r\n • Камера 50 МП с технологией ProVisual<br>\r\n Основная двойная камера фиксирует детализированные изображения с точной цветопередачей, включая оттенки кожи и текстуры. Ночной режим автоматически активируется при слабом освещении, снижая шум и повышая резкость. Функция FlexMode позволяет снимать без рук под любым углом, Dual Preview выводит изображение на внешний экран для контроля композиции.<br>\r\n <br>\r\n • Внешний экран с персонализацией<br>\r\n Панель Now Bar на 3,4-дюймовом Super AMOLED-дисплее предоставляет быстрый доступ к уведомлениям, управлению музыкой и сводке «Мой день» (погода, активность). One UI 8 позволяет настраивать виджеты, обои и мультиоконные компоновки без раскрытия смартфона.<br>\r\n <br>\r\n • Производительность Exynos 2400<br>\r\n Десятиядерный процессор (до 3,21 ГГц) в сочетании с оперативной памятью LPDDR5X обеспечивает плавную работу Android 16 и приложений. Архитектура включает энергоэффективные ядра Cortex-A520, оптимизирующие расход батареи.<br>\r\n <br>\r\n • Защита данных Knox Vault<br>\r\n Персональная информация обрабатывается локально благодаря модулю Personal Data Engine. Knox Matrix создаёт единую экосистему безопасности для всех подключённых устройств, контролируя доступ к конфиденциальным данным.<br>\r\n <br>\r\nУстройство оснащено 6,7-дюймовым складным Dynamic AMOLED 2X-экраном разрешением 2640х1080 пикселей с частотой обновления 120 Гц, аккумулятором 4000 мА*ч с поддержкой беспроводной зарядки 15 Вт и быстрой зарядки 25 Вт. Беспроводные коммуникации представлены модулям Wi-Fi 6E, Bluetooth 5.4, NFC. Модель поддерживает подключение к мобильным сетям стандартов вплоть до 5G. Объём встроенной памяти — 256 Гб.",
+    "PROP[21][3189:21][VALUE]": "",
+    "PROP_21__3189_21__VALUE__TYPE_": "html",
+    "PROP_21__3189_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t Samsung Galaxy Flip7 FE\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 128\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Белый\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t 10 ядер\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t 6,7&nbsp;дюйма&nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 2640&nbsp;х&nbsp;1080&nbsp;пикселей\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота основного экрана\r\n\t</td>\r\n\t<td>\r\n\t\t 120 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип основного экрана\r\n\t</td>\r\n\t<td>\r\n\t\t Dynamic AMOLED 2X\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение основного экрана\r\n\t</td>\r\n\t<td>\r\n\t\t 2640&nbsp;×&nbsp;1080&nbsp;пикселей&nbsp;(FHD+)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение камеры\r\n\t</td>\r\n\t<td>\r\n\t\t 50 MП + 120 MП&nbsp;+ 10,0 MП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Диафрагма\r\n\t</td>\r\n\t<td>\r\n\t\t F1.8,&nbsp;F2.2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Замедленное движение\r\n\t</td>\r\n\t<td>\r\n\t\t 240 кадров в секунду&nbsp;(1080p)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зум&nbsp;\r\n\t</td>\r\n\t<td>\r\n\t\t 10-кратным цифровым зумом&nbsp;(x)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции камеры\r\n\t</td>\r\n\t<td>\r\n\t\t Автофокус\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Фронтальная камера\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t 12,0 MП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Диафрагма фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t F2.2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Связь и подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Сотовая и беспроводная сеть\r\n\t</td>\r\n\t<td>\r\n\t\t Функция NFC/ Smart Switch/ Wi-Fi Direct / Bluetooth v5.4\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Системы геолокации\r\n\t</td>\r\n\t<td>\r\n\t\t GPS, ГЛОНАСС, Beidou, Galileo, QZSS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разъём\r\n\t</td>\r\n\t<td>\r\n\t\t USB Type-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t SIM-карта\r\n\t</td>\r\n\t<td>\r\n\t\t Две SIM-карты\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Время работы\r\n\t</td>\r\n\t<td>\r\n\t\t Воспроизведение видео\r\n\t</td>\r\n\t<td>\r\n\t\t До 24 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Емкость аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\t 4000 мАч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал\r\n\t</td>\r\n\t<td>\r\n\t\t Металл и стекло\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Высота\r\n\t</td>\r\n\t<td>\r\n\t\t 165,1&nbsp;мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ширина\r\n\t</td>\r\n\t<td>\r\n\t\t 71,9&nbsp;мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Толщина\r\n\t</td>\r\n\t<td>\r\n\t\t 6,9&nbsp;мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t 187 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"6\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Поддержка S Pen\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип разблокировки\r\n\t</td>\r\n\t<td>\r\n\t\t Распознание лица / Отпечаток пальца\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Кнопка Action\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Датчики\r\n\t</td>\r\n\t<td>\r\n\t\t G-сенсор (акселерометр) / гироскоп / датчик освещенности, барометр / датчик Холла / датчик отпечатков пальцев / геомагнитный датчик / датчик присутствия\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита от воды\r\n\t</td>\r\n\t<td>\r\n\t\t Влагозащита по стандарту IP48\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Доп. возможности\r\n\t</td>\r\n\t<td>\r\n\t\t Cистема камер Quad Tele / процессор камеры ProVisual / поддержка стeреозвука / поддержка Galaxy Wearables / поддержка Samsung DeX / поддержка SmartThings / поддержка стриминг звука для слуховых аппаратов (ASHA) / функция Super HDR / функция «Синхронный перевод» / функция «Vision Booster» / искусственный интеллект Galaxy AI\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Вьетнам\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Срок службы, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t S/ Flip7 FE / USB – C кабель\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][3189:31]": "113",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8703401][VALUE][price]": "76990",
+    "PROP[78][8703401][VALUE][city]": "",
+    "PROP[78][8703401][VALUE][old_price]": "94990",
+    "PROP[78][8703402][VALUE][price]": "75990",
+    "PROP[78][8703402][VALUE][city]": "3182",
+    "PROP[78][8703402][VALUE][old_price]": "98990",
+    "PROP[78][8703403][VALUE][price]": "75990",
+    "PROP[78][8703403][VALUE][city]": "1372",
+    "PROP[78][8703403][VALUE][old_price]": "98990",
+    "PROP[78][8703404][VALUE][price]": "75990",
+    "PROP[78][8703404][VALUE][city]": "2752",
+    "PROP[78][8703404][VALUE][old_price]": "98990",
+    "PROP[78][8703405][VALUE][price]": "75990",
+    "PROP[78][8703405][VALUE][city]": "3054",
+    "PROP[78][8703405][VALUE][old_price]": "98990",
+    "PROP[78][8703406][VALUE][price]": "75990",
+    "PROP[78][8703406][VALUE][city]": "2314",
+    "PROP[78][8703406][VALUE][old_price]": "98990",
+    "PROP[78][8703407][VALUE][price]": "76990",
+    "PROP[78][8703407][VALUE][city]": "2349",
+    "PROP[78][8703407][VALUE][old_price]": "94990",
+    "PROP[78][8703408][VALUE][price]": "76990",
+    "PROP[78][8703408][VALUE][city]": "2344",
+    "PROP[78][8703408][VALUE][old_price]": "94990",
+    "PROP[78][8703409][VALUE][price]": "76990",
+    "PROP[78][8703409][VALUE][city]": "3012",
+    "PROP[78][8703409][VALUE][old_price]": "94990",
+    "PROP[78][8703410][VALUE][price]": "76990",
+    "PROP[78][8703410][VALUE][city]": "3108",
+    "PROP[78][8703410][VALUE][old_price]": "94990",
+    "PROP[78][8703411][VALUE][price]": "75990",
+    "PROP[78][8703411][VALUE][city]": "2350",
+    "PROP[78][8703411][VALUE][old_price]": "98990",
+    "PROP[78][8703412][VALUE][price]": "98990",
+    "PROP[78][8703412][VALUE][city]": "2345",
+    "PROP[78][8703412][VALUE][old_price]": "108990",
+    "PROP[78][8703413][VALUE][price]": "76990",
+    "PROP[78][8703413][VALUE][city]": "3319",
+    "PROP[78][8703413][VALUE][old_price]": "94990",
+    "PROP[78][8703414][VALUE][price]": "76990",
+    "PROP[78][8703414][VALUE][city]": "2347",
+    "PROP[78][8703414][VALUE][old_price]": "94990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Samsung Galaxy Z Flip7 FE 5G 8/256GB Black купить в Альметьевске | Магазин RBS",
+      "Samsung Galaxy Z Flip7 FE 5G 8/256GB Black купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Samsung Galaxy Z Flip7 FE 5G 8/256 ГБ в черном цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Samsung Galaxy Z Flip7 FE 5G 8/256 ГБ в черном цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Samsung Galaxy Z Flip7 FE 5G 8/256 ГБ Черный",
+      "Samsung Galaxy Z Flip7 FE 5G 8/256 ГБ Черный"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Samsung Galaxy Z Flip7 FE 5G Black 8/256GB | RBS Альметьевск",
+      "Samsung Galaxy Z Flip7 FE 5G Black 8/256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "samsung-galaxy-z-flip7-fe-5g-black-8-256gb-#ELEMENT_ID#",
+      "samsung-galaxy-z-flip7-fe-5g-black-8-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Samsung Galaxy Z Flip7 FE 5G Black 8/256GB | RBS Альметьевск",
+      "Samsung Galaxy Z Flip7 FE 5G Black 8/256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "samsung-galaxy-z-flip7-fe-5g-black-8-256gb-#ELEMENT_ID#",
+      "samsung-galaxy-z-flip7-fe-5g-black-8-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "294",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "294",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "3189",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__3189_20__VALUE__TEXT_": {
+      "raw_html": "Смартфон Samsung F7FE Black выполнен в складном форм-факторе Flip с корпусом из металла и закаленного стекла. Конструкция обеспечивает компактность в сложенном состоянии и раскрывается в полноразмерный экран. Защита от влаги и пыли соответствует стандарту IP48.<br>\r\n <br>\r\n • Камера 50 МП с технологией ProVisual<br>\r\n Основная двойная камера фиксирует детализированные изображения с точной цветопередачей, включая оттенки кожи и текстуры. Ночной режим автоматически активируется при слабом освещении, снижая шум и повышая резкость. Функция FlexMode позволяет снимать без рук под любым углом, Dual Preview выводит изображение на внешний экран для контроля композиции.<br>\r\n <br>\r\n • Внешний экран с персонализацией<br>\r\n Панель Now Bar на 3,4-дюймовом Super AMOLED-дисплее предоставляет быстрый доступ к уведомлениям, управлению музыкой и сводке «Мой день» (погода, активность). One UI 8 позволяет настраивать виджеты, обои и мультиоконные компоновки без раскрытия смартфона.<br>\r\n <br>\r\n • Производительность Exynos 2400<br>\r\n Десятиядерный процессор (до 3,21 ГГц) в сочетании с оперативной памятью LPDDR5X обеспечивает плавную работу Android 16 и приложений. Архитектура включает энергоэффективные ядра Cortex-A520, оптимизирующие расход батареи.<br>\r\n <br>\r\n • Защита данных Knox Vault<br>\r\n Персональная информация обрабатывается локально благодаря модулю Personal Data Engine. Knox Matrix создаёт единую экосистему безопасности для всех подключённых устройств, контролируя доступ к конфиденциальным данным.<br>\r\n <br>\r\nУстройство оснащено 6,7-дюймовым складным Dynamic AMOLED 2X-экраном разрешением 2640х1080 пикселей с частотой обновления 120 Гц, аккумулятором 4000 мА*ч с поддержкой беспроводной зарядки 15 Вт и быстрой зарядки 25 Вт. Беспроводные коммуникации представлены модулям Wi-Fi 6E, Bluetooth 5.4, NFC. Модель поддерживает подключение к мобильным сетям стандартов вплоть до 5G. Объём встроенной памяти — 256 Гб.",
+      "clean_text": "Смартфон Samsung F7FE Black выполнен в складном форм-факторе Flip с корпусом из металла и закаленного стекла. Конструкция обеспечивает компактность в сложенном состоянии и раскрывается в полноразмерный экран. Защита от влаги и пыли соответствует стандарту IP48.\n• Камера 50 МП с технологией ProVisual\nОсновная двойная камера фиксирует детализированные изображения с точной цветопередачей, включая оттенки кожи и текстуры. Ночной режим автоматически активируется при слабом освещении, снижая шум и повышая резкость. Функция FlexMode позволяет снимать без рук под любым углом, Dual Preview выводит изображение на внешний экран для контроля композиции.\n• Внешний экран с персонализацией\nПанель Now Bar на 3,4-дюймовом Super AMOLED-дисплее предоставляет быстрый доступ к уведомлениям, управлению музыкой и сводке «Мой день» (погода, активность). One UI 8 позволяет настраивать виджеты, обои и мультиоконные компоновки без раскрытия смартфона.\n• Производительность Exynos 2400\nДесятиядерный процессор (до 3,21 ГГц) в сочетании с оперативной памятью LPDDR5X обеспечивает плавную работу Android 16 и приложений. Архитектура включает энергоэффективные ядра Cortex-A520, оптимизирующие расход батареи.\n• Защита данных Knox Vault\nПерсональная информация обрабатывается локально благодаря модулю Personal Data Engine. Knox Matrix создаёт единую экосистему безопасности для всех подключённых устройств, контролируя доступ к конфиденциальным данным.\nУстройство оснащено 6,7-дюймовым складным Dynamic AMOLED 2X-экраном разрешением 2640х1080 пикселей с частотой обновления 120 Гц, аккумулятором 4000 мА*ч с поддержкой беспроводной зарядки 15 Вт и быстрой зарядки 25 Вт. Беспроводные коммуникации представлены модулям Wi-Fi 6E, Bluetooth 5.4, NFC. Модель поддерживает подключение к мобильным сетям стандартов вплоть до 5G. Объём встроенной памяти — 256 Гб."
+    },
+    "PROP_21__3189_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t Samsung Galaxy Flip7 FE\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 128\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Белый\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t 10 ядер\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t 6,7&nbsp;дюйма&nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 2640&nbsp;х&nbsp;1080&nbsp;пикселей\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота основного экрана\r\n\t</td>\r\n\t<td>\r\n\t\t 120 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип основного экрана\r\n\t</td>\r\n\t<td>\r\n\t\t Dynamic AMOLED 2X\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение основного экрана\r\n\t</td>\r\n\t<td>\r\n\t\t 2640&nbsp;×&nbsp;1080&nbsp;пикселей&nbsp;(FHD+)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение камеры\r\n\t</td>\r\n\t<td>\r\n\t\t 50 MП + 120 MП&nbsp;+ 10,0 MП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Диафрагма\r\n\t</td>\r\n\t<td>\r\n\t\t F1.8,&nbsp;F2.2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Замедленное движение\r\n\t</td>\r\n\t<td>\r\n\t\t 240 кадров в секунду&nbsp;(1080p)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зум&nbsp;\r\n\t</td>\r\n\t<td>\r\n\t\t 10-кратным цифровым зумом&nbsp;(x)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции камеры\r\n\t</td>\r\n\t<td>\r\n\t\t Автофокус\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Фронтальная камера\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t 12,0 MП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Диафрагма фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t F2.2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Связь и подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Сотовая и беспроводная сеть\r\n\t</td>\r\n\t<td>\r\n\t\t Функция NFC/ Smart Switch/ Wi-Fi Direct / Bluetooth v5.4\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Системы геолокации\r\n\t</td>\r\n\t<td>\r\n\t\t GPS, ГЛОНАСС, Beidou, Galileo, QZSS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разъём\r\n\t</td>\r\n\t<td>\r\n\t\t USB Type-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t SIM-карта\r\n\t</td>\r\n\t<td>\r\n\t\t Две SIM-карты\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Время работы\r\n\t</td>\r\n\t<td>\r\n\t\t Воспроизведение видео\r\n\t</td>\r\n\t<td>\r\n\t\t До 24 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Емкость аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\t 4000 мАч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал\r\n\t</td>\r\n\t<td>\r\n\t\t Металл и стекло\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Высота\r\n\t</td>\r\n\t<td>\r\n\t\t 165,1&nbsp;мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ширина\r\n\t</td>\r\n\t<td>\r\n\t\t 71,9&nbsp;мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Толщина\r\n\t</td>\r\n\t<td>\r\n\t\t 6,9&nbsp;мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t 187 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"6\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Поддержка S Pen\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип разблокировки\r\n\t</td>\r\n\t<td>\r\n\t\t Распознание лица / Отпечаток пальца\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Кнопка Action\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Датчики\r\n\t</td>\r\n\t<td>\r\n\t\t G-сенсор (акселерометр) / гироскоп / датчик освещенности, барометр / датчик Холла / датчик отпечатков пальцев / геомагнитный датчик / датчик присутствия\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита от воды\r\n\t</td>\r\n\t<td>\r\n\t\t Влагозащита по стандарту IP48\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Доп. возможности\r\n\t</td>\r\n\t<td>\r\n\t\t Cистема камер Quad Tele / процессор камеры ProVisual / поддержка стeреозвука / поддержка Galaxy Wearables / поддержка Samsung DeX / поддержка SmartThings / поддержка стриминг звука для слуховых аппаратов (ASHA) / функция Super HDR / функция «Синхронный перевод» / функция «Vision Booster» / искусственный интеллект Galaxy AI\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Вьетнам\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Срок службы, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t S/ Flip7 FE / USB – C кабель\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nСерия\nSamsung Galaxy Flip7 FE\nПамять\n128\nЦвет\nБелый\nПроцессор\nПроцессор\n10 ядер\nДисплей\nДиагональ\n6,7 дюйма\nРазрешение\n2640 х 1080 пикселей\nЧастота основного экрана\n120 Гц\nТип основного экрана\nDynamic AMOLED 2X\nРазрешение основного экрана\n2640 × 1080 пикселей (FHD+)\nКамера\nРазрешение камеры\n50 MП + 120 MП + 10,0 MП\nДиафрагма\nF1.8, F2.2\nЗамедленное движение\n240 кадров в секунду (1080p)\nЗум\n10-кратным цифровым зумом (x)\nФункции камеры\nАвтофокус\nФронтальная камера\nРазрешение фронтальной камеры\n12,0 MП\nДиафрагма фронтальной камеры\nF2.2\nСвязь и подключение\nСотовая и беспроводная сеть\nФункция NFC/ Smart Switch/ Wi-Fi Direct / Bluetooth v5.4\nСистемы геолокации\nGPS, ГЛОНАСС, Beidou, Galileo, QZSS\nРазъём\nUSB Type-C\nSIM-карта\nДве SIM-карты\nВремя работы\nВоспроизведение видео\nДо 24 часов\nЕмкость аккумулятора\n4000 мАч\nКорпус\nМатериал\nМеталл и стекло\nВысота\n165,1 мм\nШирина\n71,9 мм\nТолщина\n6,9 мм\nВес\n187 г\nДополнительно\nПоддержка S Pen\nДа\nТип разблокировки\nРаспознание лица / Отпечаток пальца\nКнопка Action\nДа\nДатчики\nG-сенсор (акселерометр) / гироскоп / датчик освещенности, барометр / датчик Холла / датчик отпечатков пальцев / геомагнитный датчик / датчик присутствия\nЗащита от воды\nВлагозащита по стандарту IP48\nДоп. возможности\nCистема камер Quad Tele / процессор камеры ProVisual / поддержка стeреозвука / поддержка Galaxy Wearables / поддержка Samsung DeX / поддержка SmartThings / поддержка стриминг звука для слуховых аппаратов (ASHA) / функция Super HDR / функция «Синхронный перевод» / функция «Vision Booster» / искусственный интеллект Galaxy AI\nЗаводские данные\nСтрана производителя\nВьетнам\nГарантия, мес\n12\nСрок службы, мес\n12\nКомплектация\nВ комплекте\nS/ Flip7 FE / USB – C кабель"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10135",
+          "name": "yt0hj9rf3xscrpt0dlwjvys3p5ap4ccf.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "69072",
+          "width": "959",
+          "height": "1204",
+          "input_name": "PROP[15][4055558]",
+          "real_url": "https://rbs-store.ru/upload/iblock/9d8/2k42pchma5ivjrsre0mh562eud53dugp.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/9d8/200_200_1/2k42pchma5ivjrsre0mh562eud53dugp.jpg"
+        },
+        {
+          "file_id": "10136",
+          "name": "66ohfinedisbai333tnoat9rwzmomh0h.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "25940",
+          "width": "1253",
+          "height": "265",
+          "input_name": "PROP[15][4055559]",
+          "real_url": "https://rbs-store.ru/upload/iblock/295/7m2v87hh1d3o3du3ktvjmm8zpukpahus.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/295/200_200_1/7m2v87hh1d3o3du3ktvjmm8zpukpahus.jpg"
+        },
+        {
+          "file_id": "10137",
+          "name": "ymwd7pwlhmdbcpaokqauqf60gz2vrtc9.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "152231",
+          "width": "1254",
+          "height": "2760",
+          "input_name": "PROP[15][4055560]",
+          "real_url": "https://rbs-store.ru/upload/iblock/9ca/cpkyr3i229keuerny1nmb2j9e1i0prud.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/9ca/200_200_1/cpkyr3i229keuerny1nmb2j9e1i0prud.jpg"
+        },
+        {
+          "file_id": "10138",
+          "name": "0861cmextvbw5ywqv3tqkbq72be2ktnn.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "98703",
+          "width": "1256",
+          "height": "1414",
+          "input_name": "PROP[15][4055561]",
+          "real_url": "https://rbs-store.ru/upload/iblock/1be/on3tq1oi9jeg0az93kejuv8en04118im.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/1be/200_200_1/on3tq1oi9jeg0az93kejuv8en04118im.jpg"
+        },
+        {
+          "file_id": "10139",
+          "name": "aghocqj9lo2idjk2m356s0zgxux84mjr.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "146859",
+          "width": "1256",
+          "height": "2760",
+          "input_name": "PROP[15][4055562]",
+          "real_url": "https://rbs-store.ru/upload/iblock/d5b/mxrcm6aumt6tnscthcp9k8p28j343nbh.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/d5b/200_200_1/mxrcm6aumt6tnscthcp9k8p28j343nbh.jpg"
+        },
+        {
+          "file_id": "10140",
+          "name": "8iksydof1gdq1xy7d67xyfi9c9glgsam.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "181091",
+          "width": "2091",
+          "height": "2398",
+          "input_name": "PROP[15][4055563]",
+          "real_url": "https://rbs-store.ru/upload/iblock/d83/8kwcwbcyy2i6g7zyxh88p7zk9q77b1qs.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/d83/200_200_1/8kwcwbcyy2i6g7zyxh88p7zk9q77b1qs.jpg"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10135",
+          "name": "yt0hj9rf3xscrpt0dlwjvys3p5ap4ccf.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "69072",
+          "width": "959",
+          "height": "1204",
+          "input_name": "PROP[15][4055558]",
+          "real_url": "https://rbs-store.ru/upload/iblock/9d8/2k42pchma5ivjrsre0mh562eud53dugp.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/9d8/200_200_1/2k42pchma5ivjrsre0mh562eud53dugp.jpg",
+          "local_path": "photos/tr_PROPERTY_15/001_yt0hj9rf3xscrpt0dlwjvys3p5ap4ccf.jpg"
+        },
+        {
+          "file_id": "10136",
+          "name": "66ohfinedisbai333tnoat9rwzmomh0h.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "25940",
+          "width": "1253",
+          "height": "265",
+          "input_name": "PROP[15][4055559]",
+          "real_url": "https://rbs-store.ru/upload/iblock/295/7m2v87hh1d3o3du3ktvjmm8zpukpahus.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/295/200_200_1/7m2v87hh1d3o3du3ktvjmm8zpukpahus.jpg",
+          "local_path": "photos/tr_PROPERTY_15/002_66ohfinedisbai333tnoat9rwzmomh0h.jpg"
+        },
+        {
+          "file_id": "10137",
+          "name": "ymwd7pwlhmdbcpaokqauqf60gz2vrtc9.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "152231",
+          "width": "1254",
+          "height": "2760",
+          "input_name": "PROP[15][4055560]",
+          "real_url": "https://rbs-store.ru/upload/iblock/9ca/cpkyr3i229keuerny1nmb2j9e1i0prud.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/9ca/200_200_1/cpkyr3i229keuerny1nmb2j9e1i0prud.jpg",
+          "local_path": "photos/tr_PROPERTY_15/003_ymwd7pwlhmdbcpaokqauqf60gz2vrtc9.jpg"
+        },
+        {
+          "file_id": "10138",
+          "name": "0861cmextvbw5ywqv3tqkbq72be2ktnn.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "98703",
+          "width": "1256",
+          "height": "1414",
+          "input_name": "PROP[15][4055561]",
+          "real_url": "https://rbs-store.ru/upload/iblock/1be/on3tq1oi9jeg0az93kejuv8en04118im.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/1be/200_200_1/on3tq1oi9jeg0az93kejuv8en04118im.jpg",
+          "local_path": "photos/tr_PROPERTY_15/004_0861cmextvbw5ywqv3tqkbq72be2ktnn.jpg"
+        },
+        {
+          "file_id": "10139",
+          "name": "aghocqj9lo2idjk2m356s0zgxux84mjr.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "146859",
+          "width": "1256",
+          "height": "2760",
+          "input_name": "PROP[15][4055562]",
+          "real_url": "https://rbs-store.ru/upload/iblock/d5b/mxrcm6aumt6tnscthcp9k8p28j343nbh.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/d5b/200_200_1/mxrcm6aumt6tnscthcp9k8p28j343nbh.jpg",
+          "local_path": "photos/tr_PROPERTY_15/005_aghocqj9lo2idjk2m356s0zgxux84mjr.jpg"
+        },
+        {
+          "file_id": "10140",
+          "name": "8iksydof1gdq1xy7d67xyfi9c9glgsam.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "181091",
+          "width": "2091",
+          "height": "2398",
+          "input_name": "PROP[15][4055563]",
+          "real_url": "https://rbs-store.ru/upload/iblock/d83/8kwcwbcyy2i6g7zyxh88p7zk9q77b1qs.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/d83/200_200_1/8kwcwbcyy2i6g7zyxh88p7zk9q77b1qs.jpg",
+          "local_path": "photos/tr_PROPERTY_15/006_8iksydof1gdq1xy7d67xyfi9c9glgsam.jpg"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/9d8/2k42pchma5ivjrsre0mh562eud53dugp.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/9d8/2k42pchma5ivjrsre0mh562eud53dugp.jpg",
+      "name": "yt0hj9rf3xscrpt0dlwjvys3p5ap4ccf.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_yt0hj9rf3xscrpt0dlwjvys3p5ap4ccf.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/295/7m2v87hh1d3o3du3ktvjmm8zpukpahus.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/295/7m2v87hh1d3o3du3ktvjmm8zpukpahus.jpg",
+      "name": "66ohfinedisbai333tnoat9rwzmomh0h.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_66ohfinedisbai333tnoat9rwzmomh0h.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/9ca/cpkyr3i229keuerny1nmb2j9e1i0prud.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/9ca/cpkyr3i229keuerny1nmb2j9e1i0prud.jpg",
+      "name": "ymwd7pwlhmdbcpaokqauqf60gz2vrtc9.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_ymwd7pwlhmdbcpaokqauqf60gz2vrtc9.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/1be/on3tq1oi9jeg0az93kejuv8en04118im.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/1be/on3tq1oi9jeg0az93kejuv8en04118im.jpg",
+      "name": "0861cmextvbw5ywqv3tqkbq72be2ktnn.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_0861cmextvbw5ywqv3tqkbq72be2ktnn.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/d5b/mxrcm6aumt6tnscthcp9k8p28j343nbh.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/d5b/mxrcm6aumt6tnscthcp9k8p28j343nbh.jpg",
+      "name": "aghocqj9lo2idjk2m356s0zgxux84mjr.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/005_aghocqj9lo2idjk2m356s0zgxux84mjr.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/d83/8kwcwbcyy2i6g7zyxh88p7zk9q77b1qs.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/d83/8kwcwbcyy2i6g7zyxh88p7zk9q77b1qs.jpg",
+      "name": "8iksydof1gdq1xy7d67xyfi9c9glgsam.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/006_8iksydof1gdq1xy7d67xyfi9c9glgsam.jpg"
+    }
+  ],
+  "page_photo_candidates": []
+}

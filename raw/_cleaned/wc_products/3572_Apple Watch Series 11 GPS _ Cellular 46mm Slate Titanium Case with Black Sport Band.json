@@ -1,0 +1,233 @@
+{
+  "name": "Apple Watch Series 11 GPS + Cellular 46mm Slate Titanium Case with Black Sport Band",
+  "description": "Apple Watch Series 11 GPS + Cellular 46mm Slate Titanium - премиум-класс, скорость и независимость\nApple Watch Series 11 GPS + Cellular 46mm в корпусе из титана цвета Slate - это идеальный выбор для тех, кто хочет максимум технологий и стиля.\nМодуль Cellular позволяет совершать звонки, отправлять сообщения и использовать интернет прямо с часов, без необходимости держать iPhone рядом.\n• Корпус из титана Slate - прочный, лёгкий и устойчивый к царапинам.\n• Мощный чип Apple S11 SiP обеспечивает плавную и быструю работу.\n• Сотовая версия (eSIM) - звонки и уведомления без телефона.\n• Большой OLED LTPO Retina-дисплей 46 мм с яркостью до 2000 нит.\n• Продвинутая система датчиков: ЭКГ, SpO₂, пульс, сон, температура тела.\n• Защита WR50 и IP6X - часы не боятся воды и пыли.\n• До 36 часов автономной работы и поддержка быстрой зарядки.\nApple Watch Series 11 GPS + Cellular 46mm - это умные часы нового поколения для тех, кто ценит свободу, функциональность и надёжность.",
+  "short_description": "Apple Watch Series 11 GPS + Cellular 46mm Slate Titanium - премиум-класс, скорость и независимость",
+  "regular_price": "99990",
+  "sale_price": "81990",
+  "sku": "-apple-watch-series-11-gps-cellular-46mm-slate-titanium-case-with-black-sport-band",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Смартфоны > Apple > iPhone"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_optimize _1_.webp",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_optimize _2_.webp",
+    "photos/tr_PROPERTY_15/003_optimize _3_.webp"
+  ],
+  "attributes": [
+    {
+      "name": "Серия",
+      "options": [
+        "Watch Series 11"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Цвет корпуса",
+      "options": [
+        "Slate Titanium (титан Slate)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Циферблат",
+      "options": [
+        "46 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Вес (титан)",
+      "options": [
+        "36,8 г"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Датчики",
+      "options": [
+        "Электрический и оптический датчики сердечного ритма 4 поколения / ЭКГ / SpO₂ / Датчик температуры / Компас / Постоянно включённый высотомер / Акселерометр / Гироскоп / Датчик освещённости"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Уведомления",
+      "options": [
+        "Входящие и пропущенные вызовы / Сообщения / Почта / Приложения"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Модель процессора",
+      "options": [
+        "Apple S11 SiP"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Модуль связи",
+      "options": [
+        "Wi-Fi (802.11n) / Bluetooth 5.3 / GPS / Cellular (eSIM)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Тип дисплея",
+      "options": [
+        "Всегда включённый OLED LTPO Retina"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Сенсорный дисплей",
+      "options": [
+        "Да"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Яркость",
+      "options": [
+        "до 2000 нит"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Разрешение",
+      "options": [
+        "484×540 пикселей"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Стекло",
+      "options": [
+        "Сапфировое"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Тип аккумулятора",
+      "options": [
+        "Li-Ion"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Время автономной работы",
+      "options": [
+        "До 36 часов"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Поддержка беспроводной зарядки",
+      "options": [
+        "Да, магнитная зарядка USB-C"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Материал ремешка",
+      "options": [
+        "Black Sport Band (чёрный спортивный силикон)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    },
+    {
+      "name": "Защита",
+      "options": [
+        "Водонепроницаемость до 50 м, защита от пыли (IP6X)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 18
+    },
+    {
+      "name": "В комплекте",
+      "options": [
+        "Apple Watch, ремешок, кабель USB-C с магнитным креплением, коробка"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 19
+    },
+    {
+      "name": "Страна производителя",
+      "options": [
+        "Китай"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 20
+    },
+    {
+      "name": "Гарантия",
+      "options": [
+        "12 месяцев"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 21
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 3572
+    },
+    {
+      "key": "product_key",
+      "value": "3572_Apple Watch Series 11 GPS _ Cellular 46mm Slate Titanium Case with Black Sport Band"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "3572_Apple Watch Series 11 GPS _ Cellular 46mm Slate Titanium Case with Black Sport Band\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "3572_Apple Watch Series 11 GPS _ Cellular 46mm Slate Titanium Case with Black Sport Band\\raw\\page.html"
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": null,
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

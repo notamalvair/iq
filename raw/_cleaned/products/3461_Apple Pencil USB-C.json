@@ -1,0 +1,313 @@
+{
+  "product_id": 3461,
+  "product_key": "3461_Apple Pencil USB-C",
+  "name": "Apple Pencil USB-C",
+  "code": "apple-pencil-usb-c",
+  "active": true,
+  "sort": 500,
+  "description": "Apple Pencil (USB-C) - точность и удобство\nApple Pencil (USB-C) - функциональный стилус для iPad с портом USB-C. Идеален для рисования, заметок, аннотирования документов и любых задач, требующих точного ввода.\nКлючевые особенности\n• Точность и чувствительность: низкая задержка и поддержка наклона, что делает использование максимально естественным.\n• Подключение и зарядка: через USB-C кабель, удобно использовать один кабель для iPad и стилуса.\n• Магнитное крепление: прикрепляется к боковой стороне iPad для хранения и автоматического перехода в спящий режим.\n• Совместимость: iPad с iPadOS 17.1.1 и новее, включая iPad Pro 11”, iPad Pro 12,9” (3-го поколения и новее), iPad Air (4-го поколения и новее), iPad mini (6-го поколения) и iPad (10-го поколения).",
+  "specifications_text": "Характеристика: Описание\nМодель: Apple Pencil (USB-C)\nДизайн: Эргономичный, матовый корпус\nВес: 20,7 г\nДлина: 166 мм\nТолщина: 8,9 мм\nСовместимость: iPad с USB-C, iPadOS 17.1.1 и новее (iPad Pro 11\", iPad Pro 12,9\" 3-го поколения и новее, iPad Air 4-го поколения и новее, iPad mini 6-го поколения, iPad 10-го поколения)\nПодключение: USB-C\nЗарядка: Через USB-C кабель, магнитное крепление для хранения и спящего режима\nВремя работы: До 12 часов использования после полной зарядки\nЧувствительность к нажатию: Поддержка более 4 000 уровней давления\nНаклон/угол наклона: Да, поддержка теней и эффектов при рисовании\nПрименение: Рисование, заметки, чертежи, работа с документами и графикой",
+  "specifications": [
+    {
+      "section": "",
+      "name": "Характеристика",
+      "value": "Описание"
+    },
+    {
+      "section": "",
+      "name": "Модель",
+      "value": "Apple Pencil (USB-C)"
+    },
+    {
+      "section": "",
+      "name": "Дизайн",
+      "value": "Эргономичный, матовый корпус"
+    },
+    {
+      "section": "",
+      "name": "Вес",
+      "value": "20,7 г"
+    },
+    {
+      "section": "",
+      "name": "Длина",
+      "value": "166 мм"
+    },
+    {
+      "section": "",
+      "name": "Толщина",
+      "value": "8,9 мм"
+    },
+    {
+      "section": "",
+      "name": "Совместимость",
+      "value": "iPad с USB-C, iPadOS 17.1.1 и новее (iPad Pro 11\", iPad Pro 12,9\" 3-го поколения и новее, iPad Air 4-го поколения и новее, iPad mini 6-го поколения, iPad 10-го поколения)"
+    },
+    {
+      "section": "",
+      "name": "Подключение",
+      "value": "USB-C"
+    },
+    {
+      "section": "",
+      "name": "Зарядка",
+      "value": "Через USB-C кабель, магнитное крепление для хранения и спящего режима"
+    },
+    {
+      "section": "",
+      "name": "Время работы",
+      "value": "До 12 часов использования после полной зарядки"
+    },
+    {
+      "section": "",
+      "name": "Чувствительность к нажатию",
+      "value": "Поддержка более 4 000 уровней давления"
+    },
+    {
+      "section": "",
+      "name": "Наклон/угол наклона",
+      "value": "Да, поддержка теней и эффектов при рисовании"
+    },
+    {
+      "section": "",
+      "name": "Применение",
+      "value": "Рисование, заметки, чертежи, работа с документами и графикой"
+    }
+  ],
+  "category_path": [
+    "Электроника",
+    "Планшеты",
+    "Apple",
+    "iPad"
+  ],
+  "categories": [
+    "Электроника > Планшеты > Apple > iPad"
+  ],
+  "prices": [
+    {
+      "city_id": null,
+      "price": 10990,
+      "old_price": null
+    },
+    {
+      "city_id": "2350",
+      "price": 13990,
+      "old_price": 13990
+    },
+    {
+      "city_id": "1372",
+      "price": 13990,
+      "old_price": 13990
+    },
+    {
+      "city_id": "3182",
+      "price": 13990,
+      "old_price": 13990
+    },
+    {
+      "city_id": "2752",
+      "price": 13990,
+      "old_price": 13990
+    },
+    {
+      "city_id": "3054",
+      "price": 13990,
+      "old_price": 13990
+    },
+    {
+      "city_id": "2344",
+      "price": 10990,
+      "old_price": 13990
+    },
+    {
+      "city_id": "2314",
+      "price": 13990,
+      "old_price": 13990
+    },
+    {
+      "city_id": "2347",
+      "price": 10990,
+      "old_price": 13990
+    },
+    {
+      "city_id": "2345",
+      "price": 13990,
+      "old_price": 23990
+    }
+  ],
+  "relations": {
+    "property_29_id": null,
+    "property_31_id": 1442,
+    "property_30_ids": [],
+    "property_32_ids": []
+  },
+  "photos": [
+    "photos/tr_PROPERTY_15/001_45124383.png.webp"
+  ],
+  "source": {
+    "product_json_path": "3461_Apple Pencil USB-C\\etl\\product.json",
+    "page_html_path": "3461_Apple Pencil USB-C\\raw\\page.html"
+  },
+  "woocommerce": {
+    "name": "Apple Pencil USB-C",
+    "description": "Apple Pencil (USB-C) - точность и удобство\nApple Pencil (USB-C) - функциональный стилус для iPad с портом USB-C. Идеален для рисования, заметок, аннотирования документов и любых задач, требующих точного ввода.\nКлючевые особенности\n• Точность и чувствительность: низкая задержка и поддержка наклона, что делает использование максимально естественным.\n• Подключение и зарядка: через USB-C кабель, удобно использовать один кабель для iPad и стилуса.\n• Магнитное крепление: прикрепляется к боковой стороне iPad для хранения и автоматического перехода в спящий режим.\n• Совместимость: iPad с iPadOS 17.1.1 и новее, включая iPad Pro 11”, iPad Pro 12,9” (3-го поколения и новее), iPad Air (4-го поколения и новее), iPad mini (6-го поколения) и iPad (10-го поколения).",
+    "short_description": "Apple Pencil (USB-C) - точность и удобство",
+    "regular_price": "10990",
+    "sale_price": null,
+    "sku": "apple-pencil-usb-c",
+    "stock_quantity": null,
+    "categories": [
+      "Электроника > Планшеты > Apple > iPad"
+    ],
+    "image": "photos/tr_PROPERTY_15/001_45124383.png.webp",
+    "gallery": [],
+    "attributes": [
+      {
+        "name": "Характеристика",
+        "options": [
+          "Описание"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 1
+      },
+      {
+        "name": "Модель",
+        "options": [
+          "Apple Pencil (USB-C)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 2
+      },
+      {
+        "name": "Дизайн",
+        "options": [
+          "Эргономичный, матовый корпус"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 3
+      },
+      {
+        "name": "Вес",
+        "options": [
+          "20,7 г"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 4
+      },
+      {
+        "name": "Длина",
+        "options": [
+          "166 мм"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 5
+      },
+      {
+        "name": "Толщина",
+        "options": [
+          "8,9 мм"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 6
+      },
+      {
+        "name": "Совместимость",
+        "options": [
+          "iPad с USB-C, iPadOS 17.1.1 и новее (iPad Pro 11\", iPad Pro 12,9\" 3-го поколения и новее, iPad Air 4-го поколения и новее, iPad mini 6-го поколения, iPad 10-го поколения)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 7
+      },
+      {
+        "name": "Подключение",
+        "options": [
+          "USB-C"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 8
+      },
+      {
+        "name": "Зарядка",
+        "options": [
+          "Через USB-C кабель, магнитное крепление для хранения и спящего режима"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 9
+      },
+      {
+        "name": "Время работы",
+        "options": [
+          "До 12 часов использования после полной зарядки"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 10
+      },
+      {
+        "name": "Чувствительность к нажатию",
+        "options": [
+          "Поддержка более 4 000 уровней давления"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 11
+      },
+      {
+        "name": "Наклон/угол наклона",
+        "options": [
+          "Да, поддержка теней и эффектов при рисовании"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 12
+      },
+      {
+        "name": "Применение",
+        "options": [
+          "Рисование, заметки, чертежи, работа с документами и графикой"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 13
+      }
+    ],
+    "meta": [
+      {
+        "key": "source_product_id",
+        "value": 3461
+      },
+      {
+        "key": "product_key",
+        "value": "3461_Apple Pencil USB-C"
+      },
+      {
+        "key": "source_product_json_path",
+        "value": "3461_Apple Pencil USB-C\\etl\\product.json"
+      },
+      {
+        "key": "source_page_html_path",
+        "value": "3461_Apple Pencil USB-C\\raw\\page.html"
+      },
+      {
+        "key": "property_31_id",
+        "value": 1442
+      }
+    ],
+    "tags": [],
+    "status": "publish",
+    "weight": "20,7 г",
+    "length": "166 мм",
+    "width": null,
+    "height": null,
+    "mapping_source": "mapping.php"
+  }
+}

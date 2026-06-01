@@ -1,0 +1,288 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=3460&WF=Y&find_section_section=309&lang=ru&type=catalog",
+    "product_id": "3460",
+    "fetched_at": "2026-04-02T11:14:50.375067+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Apple Pencil 2 gen - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Apple Pencil 2 gen - Редактирование",
+    "product_dir": "bitrix_export_output\\3460_Apple Pencil 2 gen"
+  },
+  "stats": {
+    "field_count": 119,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 1
+  },
+  "fields": {
+    "autosave_id": "2af97735207048eb4a9fae6269168574c",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Apple Pencil 2 gen",
+    "CODE": "apple-pencil-2-gen",
+    "SORT": "500",
+    "PROP[15][7402112]": "10390",
+    "PROP[19][n0]": "",
+    "PROP[16][3460:16]": "Apple Pencil 2 gen",
+    "PROP[20][3460:20][VALUE]": "",
+    "PROP_20__3460_20__VALUE__TYPE_": "html",
+    "PROP_20__3460_20__VALUE__TEXT_": "Apple Pencil 2 (Gen 2) — точность, удобство и скорость<br>\r\n <br>\r\n Ключевые преимущества<br>\r\n <br>\r\n Apple Pencil 2-го поколения — идеальный инструмент для рисования, заметок и работы с iPad. Он сочетает точность, быстрый отклик и удобное управление, подходя как для творчества, так и для учебы или работы с документами.<br>\r\n <br>\r\n Дизайн и комфорт<br>\r\n • Эргономичный матовый корпус, приятный на ощупь и удобный для длительного использования.<br>\r\n • Лёгкий: вес всего 20,7 г, идеально сбалансирован для рисования и письма.<br>\r\n • Магнитное крепление к iPad для удобного хранения и беспроводной зарядки.<br>\r\n <br>\r\n Функции и технологии<br>\r\n • Высокая чувствительность к нажатию — поддержка более 4 000 уровней давления для точного ввода.<br>\r\n • Определение наклона — позволяет создавать тени и эффекты при рисовании.<br>\r\n • Двойное касание (Double-Tap) — быстрое переключение между инструментами в поддерживаемых приложениях.<br>\r\n • Полная совместимость с современными функциями iPadOS для заметок, черчения и графики.<br>\r\n <br>\r\n Зарядка и совместимость<br>\r\n • Беспроводная зарядка через магнитное крепление на iPad.<br>\r\n • Полная зарядка занимает 15–20 минут, что обеспечивает до 12 часов использования.<br>\r\n • Совместимость с iPad Pro 11”, iPad Pro 12,9” (3-го поколения и новее), iPad Air (4-го поколения и новее).",
+    "PROP[21][3460:21][VALUE]": "",
+    "PROP_21__3460_21__VALUE__TYPE_": "html",
+    "PROP_21__3460_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\tХарактеристика\r\n\t</td>\r\n\t<td>\r\n\t\tОписание\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМодель\r\n\t</td>\r\n\t<td>\r\n\t\tApple Pencil 2 (Gen 2)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tДизайн\r\n\t</td>\r\n\t<td>\r\n\t\tМатовый, эргономичный, сбалансированный\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t20,7 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tДлина\r\n\t</td>\r\n\t<td>\r\n\t\t166 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТолщина\r\n\t</td>\r\n\t<td>\r\n\t\t8,9 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСовместимость\r\n\t</td>\r\n\t<td>\r\n\t\tiPad Pro 11\", iPad Pro 12,9\" (3-го поколения и новее), iPad Air (4-го поколения и новее)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЗарядка\r\n\t</td>\r\n\t<td>\r\n\t\tБеспроводная через магнитное крепление на iPad\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВремя полной зарядки\r\n\t</td>\r\n\t<td>\r\n\t\t15–20 минут\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВремя работы\r\n\t</td>\r\n\t<td>\r\n\t\tДо 12 часов непрерывного использования\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЧувствительность к нажатию\r\n\t</td>\r\n\t<td>\r\n\t\tБолее 4 000 уровней давления\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tНаклон/угол наклона\r\n\t</td>\r\n\t<td>\r\n\t\tДа, поддержка теней и эффектов при рисовании\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tДвойное касание (Double-Tap)\r\n\t</td>\r\n\t<td>\r\n\t\tДа, переключение между инструментами в поддерживаемых приложениях\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tХранение\r\n\t</td>\r\n\t<td>\r\n\t\tМагнитное крепление на iPad\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПрименение\r\n\t</td>\r\n\t<td>\r\n\t\tРисование, заметки, чертежи, графика, работа с документами\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][3460:31]": "1442",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8700419][VALUE][price]": "11990",
+    "PROP[78][8700419][VALUE][city]": "",
+    "PROP[78][8700419][VALUE][old_price]": "",
+    "PROP[78][8700420][VALUE][price]": "16990",
+    "PROP[78][8700420][VALUE][city]": "2350",
+    "PROP[78][8700420][VALUE][old_price]": "16990",
+    "PROP[78][8700421][VALUE][price]": "16990",
+    "PROP[78][8700421][VALUE][city]": "1372",
+    "PROP[78][8700421][VALUE][old_price]": "16990",
+    "PROP[78][8700422][VALUE][price]": "16990",
+    "PROP[78][8700422][VALUE][city]": "3182",
+    "PROP[78][8700422][VALUE][old_price]": "16990",
+    "PROP[78][8700423][VALUE][price]": "16990",
+    "PROP[78][8700423][VALUE][city]": "2752",
+    "PROP[78][8700423][VALUE][old_price]": "16990",
+    "PROP[78][8700424][VALUE][price]": "16990",
+    "PROP[78][8700424][VALUE][city]": "3054",
+    "PROP[78][8700424][VALUE][old_price]": "16990",
+    "PROP[78][8700425][VALUE][price]": "11990",
+    "PROP[78][8700425][VALUE][city]": "2344",
+    "PROP[78][8700425][VALUE][old_price]": "14990",
+    "PROP[78][8700426][VALUE][price]": "16990",
+    "PROP[78][8700426][VALUE][city]": "2314",
+    "PROP[78][8700426][VALUE][old_price]": "16990",
+    "PROP[78][8700427][VALUE][price]": "11990",
+    "PROP[78][8700427][VALUE][city]": "2347",
+    "PROP[78][8700427][VALUE][old_price]": "14990",
+    "PROP[78][8700428][VALUE][price]": "16990",
+    "PROP[78][8700428][VALUE][city]": "2345",
+    "PROP[78][8700428][VALUE][old_price]": "26990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Apple Pencil 2 поколения купить в Альметьевске | Магазин RBS",
+      "Apple Pencil 2 поколения купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Apple Pencil 2 поколения для iPad в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Apple Pencil 2 поколения для iPad в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Apple Pencil 2 поколения",
+      "Apple Pencil 2 поколения"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple Pencil 2 поколения | RBS Альметьевск",
+      "Apple Pencil 2 поколения | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-pencil-2nd-gen-#ELEMENT_ID#",
+      "apple-pencil-2nd-gen-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple Pencil 2 поколения | RBS Альметьевск",
+      "Apple Pencil 2 поколения | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-pencil-2nd-gen-#ELEMENT_ID#",
+      "apple-pencil-2nd-gen-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "309",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "309",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "3460",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__3460_20__VALUE__TEXT_": {
+      "raw_html": "Apple Pencil 2 (Gen 2) — точность, удобство и скорость<br>\r\n <br>\r\n Ключевые преимущества<br>\r\n <br>\r\n Apple Pencil 2-го поколения — идеальный инструмент для рисования, заметок и работы с iPad. Он сочетает точность, быстрый отклик и удобное управление, подходя как для творчества, так и для учебы или работы с документами.<br>\r\n <br>\r\n Дизайн и комфорт<br>\r\n • Эргономичный матовый корпус, приятный на ощупь и удобный для длительного использования.<br>\r\n • Лёгкий: вес всего 20,7 г, идеально сбалансирован для рисования и письма.<br>\r\n • Магнитное крепление к iPad для удобного хранения и беспроводной зарядки.<br>\r\n <br>\r\n Функции и технологии<br>\r\n • Высокая чувствительность к нажатию — поддержка более 4 000 уровней давления для точного ввода.<br>\r\n • Определение наклона — позволяет создавать тени и эффекты при рисовании.<br>\r\n • Двойное касание (Double-Tap) — быстрое переключение между инструментами в поддерживаемых приложениях.<br>\r\n • Полная совместимость с современными функциями iPadOS для заметок, черчения и графики.<br>\r\n <br>\r\n Зарядка и совместимость<br>\r\n • Беспроводная зарядка через магнитное крепление на iPad.<br>\r\n • Полная зарядка занимает 15–20 минут, что обеспечивает до 12 часов использования.<br>\r\n • Совместимость с iPad Pro 11”, iPad Pro 12,9” (3-го поколения и новее), iPad Air (4-го поколения и новее).",
+      "clean_text": "Apple Pencil 2 (Gen 2) — точность, удобство и скорость\nКлючевые преимущества\nApple Pencil 2-го поколения — идеальный инструмент для рисования, заметок и работы с iPad. Он сочетает точность, быстрый отклик и удобное управление, подходя как для творчества, так и для учебы или работы с документами.\nДизайн и комфорт\n• Эргономичный матовый корпус, приятный на ощупь и удобный для длительного использования.\n• Лёгкий: вес всего 20,7 г, идеально сбалансирован для рисования и письма.\n• Магнитное крепление к iPad для удобного хранения и беспроводной зарядки.\nФункции и технологии\n• Высокая чувствительность к нажатию — поддержка более 4 000 уровней давления для точного ввода.\n• Определение наклона — позволяет создавать тени и эффекты при рисовании.\n• Двойное касание (Double-Tap) — быстрое переключение между инструментами в поддерживаемых приложениях.\n• Полная совместимость с современными функциями iPadOS для заметок, черчения и графики.\nЗарядка и совместимость\n• Беспроводная зарядка через магнитное крепление на iPad.\n• Полная зарядка занимает 15–20 минут, что обеспечивает до 12 часов использования.\n• Совместимость с iPad Pro 11”, iPad Pro 12,9” (3-го поколения и новее), iPad Air (4-го поколения и новее)."
+    },
+    "PROP_21__3460_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\tХарактеристика\r\n\t</td>\r\n\t<td>\r\n\t\tОписание\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМодель\r\n\t</td>\r\n\t<td>\r\n\t\tApple Pencil 2 (Gen 2)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tДизайн\r\n\t</td>\r\n\t<td>\r\n\t\tМатовый, эргономичный, сбалансированный\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t20,7 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tДлина\r\n\t</td>\r\n\t<td>\r\n\t\t166 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТолщина\r\n\t</td>\r\n\t<td>\r\n\t\t8,9 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСовместимость\r\n\t</td>\r\n\t<td>\r\n\t\tiPad Pro 11\", iPad Pro 12,9\" (3-го поколения и новее), iPad Air (4-го поколения и новее)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЗарядка\r\n\t</td>\r\n\t<td>\r\n\t\tБеспроводная через магнитное крепление на iPad\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВремя полной зарядки\r\n\t</td>\r\n\t<td>\r\n\t\t15–20 минут\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВремя работы\r\n\t</td>\r\n\t<td>\r\n\t\tДо 12 часов непрерывного использования\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЧувствительность к нажатию\r\n\t</td>\r\n\t<td>\r\n\t\tБолее 4 000 уровней давления\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tНаклон/угол наклона\r\n\t</td>\r\n\t<td>\r\n\t\tДа, поддержка теней и эффектов при рисовании\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tДвойное касание (Double-Tap)\r\n\t</td>\r\n\t<td>\r\n\t\tДа, переключение между инструментами в поддерживаемых приложениях\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tХранение\r\n\t</td>\r\n\t<td>\r\n\t\tМагнитное крепление на iPad\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПрименение\r\n\t</td>\r\n\t<td>\r\n\t\tРисование, заметки, чертежи, графика, работа с документами\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Характеристика\nОписание\nМодель\nApple Pencil 2 (Gen 2)\nДизайн\nМатовый, эргономичный, сбалансированный\nВес\n20,7 г\nДлина\n166 мм\nТолщина\n8,9 мм\nСовместимость\niPad Pro 11\", iPad Pro 12,9\" (3-го поколения и новее), iPad Air (4-го поколения и новее)\nЗарядка\nБеспроводная через магнитное крепление на iPad\nВремя полной зарядки\n15–20 минут\nВремя работы\nДо 12 часов непрерывного использования\nЧувствительность к нажатию\nБолее 4 000 уровней давления\nНаклон/угол наклона\nДа, поддержка теней и эффектов при рисовании\nДвойное касание (Double-Tap)\nДа, переключение между инструментами в поддерживаемых приложениях\nХранение\nМагнитное крепление на iPad\nПрименение\nРисование, заметки, чертежи, графика, работа с документами"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10390",
+          "name": "45124383.png.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "4406",
+          "width": "1561",
+          "height": "1080",
+          "input_name": "PROP[15][7402112]",
+          "real_url": "https://rbs-store.ru/upload/iblock/822/jc68pum47ou1g1grtsv9c9mzr652ot8v.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/822/200_200_1/jc68pum47ou1g1grtsv9c9mzr652ot8v.webp"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10390",
+          "name": "45124383.png.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "4406",
+          "width": "1561",
+          "height": "1080",
+          "input_name": "PROP[15][7402112]",
+          "real_url": "https://rbs-store.ru/upload/iblock/822/jc68pum47ou1g1grtsv9c9mzr652ot8v.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/822/200_200_1/jc68pum47ou1g1grtsv9c9mzr652ot8v.webp",
+          "local_path": "photos/tr_PROPERTY_15/001_45124383.png.webp"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/822/jc68pum47ou1g1grtsv9c9mzr652ot8v.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/822/jc68pum47ou1g1grtsv9c9mzr652ot8v.webp",
+      "name": "45124383.png.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_45124383.png.webp"
+    }
+  ],
+  "page_photo_candidates": []
+}

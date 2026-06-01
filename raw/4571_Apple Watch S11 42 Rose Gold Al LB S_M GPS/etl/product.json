@@ -1,0 +1,342 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4571&WF=Y&find_section_section=313&lang=ru&type=catalog",
+    "product_id": "4571",
+    "fetched_at": "2026-04-02T11:25:10.978738+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Apple Watch S11 42 Rose Gold Al LB S/M GPS - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Apple Watch S11 42 Rose Gold Al LB S/M GPS - Редактирование",
+    "product_dir": "bitrix_export_output\\4571_Apple Watch S11 42 Rose Gold Al LB S_M GPS"
+  },
+  "stats": {
+    "field_count": 109,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 3
+  },
+  "fields": {
+    "autosave_id": "2a4c5d1ba6c8269a2487f7878045597aa",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Apple Watch S11 42 Rose Gold Al LB S/M GPS",
+    "CODE": "apple-watch-s11-42-rose-gold-al-lb-s-m-gps",
+    "SORT": "500",
+    "PROP[15][8709413]": "10750",
+    "PROP[15][8709414]": "10748",
+    "PROP[15][8709415]": "10749",
+    "PROP[19][n0]": "",
+    "PROP[16][4571:16]": "Apple Watch S11 42 Rose Gold Al LB S/M GPS",
+    "PROP[20][4571:20][VALUE]": "",
+    "PROP_20__4571_20__VALUE__TYPE_": "html",
+    "PROP_20__4571_20__VALUE__TEXT_": "Apple Watch Series 11 42 мм Rose Gold, S/M, 2025\r\nСмарт‑часы Apple с корпусом 42 мм в цвете Rose Gold. OLED Always‑On дисплей, расширенные функции здоровья и активности, интегрированный GPS, уведомления, звонки и приложения при подключении к iPhone. Водонепроницаемость до 50 м, защита от пыли (IP6X). До 24 ч автономной работы в стандартном режиме. Ремешок S/M подходит для среднего запястья.",
+    "PROP[21][4571:21][VALUE]": "",
+    "PROP_21__4571_21__VALUE__TYPE_": "html",
+    "PROP_21__4571_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\tОсновные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\tСерия\r\n\t</td>\r\n\t<td>\r\n\t\tWatch Series 11 2025\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет\r\n\t</td>\r\n\t<td>\r\n\t\tRose Gold\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦиферблат\r\n\t</td>\r\n\t<td>\r\n\t\t42 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазмер ремешка\r\n\t</td>\r\n\t<td>\r\n\t\tS/M (130–200 мм)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tОбщие\r\n\t</td>\r\n\t<td>\r\n\t\tДатчики\r\n\t</td>\r\n\t<td>\r\n\t\tОптический датчик сердечного ритма 3‑го поколения / Электрокардиограмма (ECG) / Датчик SpO₂ / Температурный датчик / Высотомер / Компас / Гироскоп / Акселерометр / Датчик внешней освещённости / Обнаружение падения / Экстренные вызовы / Siri\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tУведомления\r\n\t</td>\r\n\t<td>\r\n\t\tВходящие/пропущенные вызовы / SMS / Почта / Сообщения приложений / События календаря / Уровень заряда iPhone\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tПроцессор\r\n\t</td>\r\n\t<td>\r\n\t\tМодель процессора\r\n\t</td>\r\n\t<td>\r\n\t\tS10 (64‑bit dual‑core, Neural Engine)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tСвязь\r\n\t</td>\r\n\t<td>\r\n\t\tБеспроводная связь\r\n\t</td>\r\n\t<td>\r\n\t\tWi‑Fi / Bluetooth 5.3 / GPS / GNSS / NFC / Опционально LTE (в модели Cellular)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\tДисплей\r\n\t</td>\r\n\t<td>\r\n\t\tТип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\tOLED LTPO3 Always‑On Retina\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСенсорный дисплей\r\n\t</td>\r\n\t<td>\r\n\t\tДа\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЯркость\r\n\t</td>\r\n\t<td>\r\n\t\tДо 2000 нит\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазрешение\r\n\t</td>\r\n\t<td>\r\n\t\t374×446 пикселей\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСтекло\r\n\t</td>\r\n\t<td>\r\n\t\tIon‑X с устойчивостью к царапинам\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tПитание\r\n\t</td>\r\n\t<td>\r\n\t\tТип аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\tLi‑Ion встроенный\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВремя автономной работы\r\n\t</td>\r\n\t<td>\r\n\t\tДо 24 ч (обычное) / до ~38 ч (режим энергосбережения)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tБыстрая зарядка\r\n\t</td>\r\n\t<td>\r\n\t\tДа (примерно 15–30 мин до значительного уровня заряда)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"9\">\r\n\t\tКорпус\r\n\t</td>\r\n\t<td>\r\n\t\tМатериал ремешка\r\n\t</td>\r\n\t<td>\r\n\t\tФлюороэластомер (спортивный ремешок)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТип застёжки\r\n\t</td>\r\n\t<td>\r\n\t\tPin‑and‑tuck\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет корпуса\r\n\t</td>\r\n\t<td>\r\n\t\tRose Gold (розовое золото)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМатериал корпуса\r\n\t</td>\r\n\t<td>\r\n\t\tАлюминий\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМатериал задней панели\r\n\t</td>\r\n\t<td>\r\n\t\tКомпозит / сапфирное стекло\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tДлина\r\n\t</td>\r\n\t<td>\r\n\t\t42 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tШирина\r\n\t</td>\r\n\t<td>\r\n\t\t36 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТолщина\r\n\t</td>\r\n\t<td>\r\n\t\t9.7 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t~30.3 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tДополнительно\r\n\t</td>\r\n\t<td>\r\n\t\tЗащита\r\n\t</td>\r\n\t<td>\r\n\t\tВодонепроницаемость до 50 м / IP6X пылезащита\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tКомплектация\r\n\t</td>\r\n\t<td>\r\n\t\tВ комплекте\r\n\t</td>\r\n\t<td>\r\n\t\tApple Watch / Спортивный ремешок / Магнитный зарядный кабель USB‑C / Документация\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tЗаводские данные\r\n\t</td>\r\n\t<td>\r\n\t\tСтрана производителя\r\n\t</td>\r\n\t<td>\r\n\t\tКитай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСрок службы\r\n\t</td>\r\n\t<td>\r\n\t\t12 мес\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8714132][VALUE][price]": "38990",
+    "PROP[78][8714132][VALUE][city]": "2350",
+    "PROP[78][8714132][VALUE][old_price]": "45990",
+    "PROP[78][8714133][VALUE][price]": "38990",
+    "PROP[78][8714133][VALUE][city]": "1372",
+    "PROP[78][8714133][VALUE][old_price]": "45990",
+    "PROP[78][8714134][VALUE][price]": "38990",
+    "PROP[78][8714134][VALUE][city]": "3182",
+    "PROP[78][8714134][VALUE][old_price]": "45990",
+    "PROP[78][8714135][VALUE][price]": "38990",
+    "PROP[78][8714135][VALUE][city]": "2752",
+    "PROP[78][8714135][VALUE][old_price]": "45990",
+    "PROP[78][8714136][VALUE][price]": "38990",
+    "PROP[78][8714136][VALUE][city]": "3054",
+    "PROP[78][8714136][VALUE][old_price]": "45990",
+    "PROP[78][8714137][VALUE][price]": "38990",
+    "PROP[78][8714137][VALUE][city]": "2314",
+    "PROP[78][8714137][VALUE][old_price]": "45990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Apple Watch Series 11 42mm GPS Rose Gold (Розовое золото) Light Blush Sport Band купить в Альметьевске | Магазин RBS",
+      "Apple Watch Series 11 42mm GPS Rose Gold (Розовое золото) Light Blush Sport Band купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Apple Watch Series 11 (GPS) 42 мм в корпусе «Розовое золото» (Rose Gold) с ремешком «Светло-розовый» (Light Blush) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Apple Watch Series 11 (GPS) 42 мм в корпусе «Розовое золото» (Rose Gold) с ремешком «Светло-розовый» (Light Blush) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Apple Watch Series 11 (GPS) 42 мм «Розовое золото» (Rose Gold) с ремешком Light Blush S/M",
+      "Apple Watch Series 11 (GPS) 42 мм «Розовое золото» (Rose Gold) с ремешком Light Blush S/M"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple Watch Series 11 42mm GPS Rose Gold Light Blush Sport Band | RBS Альметьевск",
+      "Apple Watch Series 11 42mm GPS Rose Gold Light Blush Sport Band | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-watch-series-11-42mm-gps-rose-gold-light-blush-sport-band-#ELEMENT_ID#",
+      "apple-watch-series-11-42mm-gps-rose-gold-light-blush-sport-band-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple Watch Series 11 42mm GPS Rose Gold Light Blush Sport Band | RBS Альметьевск",
+      "Apple Watch Series 11 42mm GPS Rose Gold Light Blush Sport Band | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-watch-series-11-42mm-gps-rose-gold-light-blush-sport-band-#ELEMENT_ID#",
+      "apple-watch-series-11-42mm-gps-rose-gold-light-blush-sport-band-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "313",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "313",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "4571",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_21__4571_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\tОсновные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\tСерия\r\n\t</td>\r\n\t<td>\r\n\t\tWatch Series 11 2025\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет\r\n\t</td>\r\n\t<td>\r\n\t\tRose Gold\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦиферблат\r\n\t</td>\r\n\t<td>\r\n\t\t42 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазмер ремешка\r\n\t</td>\r\n\t<td>\r\n\t\tS/M (130–200 мм)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tОбщие\r\n\t</td>\r\n\t<td>\r\n\t\tДатчики\r\n\t</td>\r\n\t<td>\r\n\t\tОптический датчик сердечного ритма 3‑го поколения / Электрокардиограмма (ECG) / Датчик SpO₂ / Температурный датчик / Высотомер / Компас / Гироскоп / Акселерометр / Датчик внешней освещённости / Обнаружение падения / Экстренные вызовы / Siri\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tУведомления\r\n\t</td>\r\n\t<td>\r\n\t\tВходящие/пропущенные вызовы / SMS / Почта / Сообщения приложений / События календаря / Уровень заряда iPhone\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tПроцессор\r\n\t</td>\r\n\t<td>\r\n\t\tМодель процессора\r\n\t</td>\r\n\t<td>\r\n\t\tS10 (64‑bit dual‑core, Neural Engine)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tСвязь\r\n\t</td>\r\n\t<td>\r\n\t\tБеспроводная связь\r\n\t</td>\r\n\t<td>\r\n\t\tWi‑Fi / Bluetooth 5.3 / GPS / GNSS / NFC / Опционально LTE (в модели Cellular)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\tДисплей\r\n\t</td>\r\n\t<td>\r\n\t\tТип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\tOLED LTPO3 Always‑On Retina\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСенсорный дисплей\r\n\t</td>\r\n\t<td>\r\n\t\tДа\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЯркость\r\n\t</td>\r\n\t<td>\r\n\t\tДо 2000 нит\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазрешение\r\n\t</td>\r\n\t<td>\r\n\t\t374×446 пикселей\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСтекло\r\n\t</td>\r\n\t<td>\r\n\t\tIon‑X с устойчивостью к царапинам\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tПитание\r\n\t</td>\r\n\t<td>\r\n\t\tТип аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\tLi‑Ion встроенный\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВремя автономной работы\r\n\t</td>\r\n\t<td>\r\n\t\tДо 24 ч (обычное) / до ~38 ч (режим энергосбережения)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tБыстрая зарядка\r\n\t</td>\r\n\t<td>\r\n\t\tДа (примерно 15–30 мин до значительного уровня заряда)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"9\">\r\n\t\tКорпус\r\n\t</td>\r\n\t<td>\r\n\t\tМатериал ремешка\r\n\t</td>\r\n\t<td>\r\n\t\tФлюороэластомер (спортивный ремешок)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТип застёжки\r\n\t</td>\r\n\t<td>\r\n\t\tPin‑and‑tuck\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет корпуса\r\n\t</td>\r\n\t<td>\r\n\t\tRose Gold (розовое золото)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМатериал корпуса\r\n\t</td>\r\n\t<td>\r\n\t\tАлюминий\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМатериал задней панели\r\n\t</td>\r\n\t<td>\r\n\t\tКомпозит / сапфирное стекло\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tДлина\r\n\t</td>\r\n\t<td>\r\n\t\t42 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tШирина\r\n\t</td>\r\n\t<td>\r\n\t\t36 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТолщина\r\n\t</td>\r\n\t<td>\r\n\t\t9.7 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t~30.3 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tДополнительно\r\n\t</td>\r\n\t<td>\r\n\t\tЗащита\r\n\t</td>\r\n\t<td>\r\n\t\tВодонепроницаемость до 50 м / IP6X пылезащита\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tКомплектация\r\n\t</td>\r\n\t<td>\r\n\t\tВ комплекте\r\n\t</td>\r\n\t<td>\r\n\t\tApple Watch / Спортивный ремешок / Магнитный зарядный кабель USB‑C / Документация\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tЗаводские данные\r\n\t</td>\r\n\t<td>\r\n\t\tСтрана производителя\r\n\t</td>\r\n\t<td>\r\n\t\tКитай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСрок службы\r\n\t</td>\r\n\t<td>\r\n\t\t12 мес\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nСерия\nWatch Series 11 2025\nЦвет\nRose Gold\nЦиферблат\n42 мм\nРазмер ремешка\nS/M (130–200 мм)\nОбщие\nДатчики\nОптический датчик сердечного ритма 3‑го поколения / Электрокардиограмма (ECG) / Датчик SpO₂ / Температурный датчик / Высотомер / Компас / Гироскоп / Акселерометр / Датчик внешней освещённости / Обнаружение падения / Экстренные вызовы / Siri\nУведомления\nВходящие/пропущенные вызовы / SMS / Почта / Сообщения приложений / События календаря / Уровень заряда iPhone\nПроцессор\nМодель процессора\nS10 (64‑bit dual‑core, Neural Engine)\nСвязь\nБеспроводная связь\nWi‑Fi / Bluetooth 5.3 / GPS / GNSS / NFC / Опционально LTE (в модели Cellular)\nДисплей\nТип дисплея\nOLED LTPO3 Always‑On Retina\nСенсорный дисплей\nДа\nЯркость\nДо 2000 нит\nРазрешение\n374×446 пикселей\nСтекло\nIon‑X с устойчивостью к царапинам\nПитание\nТип аккумулятора\nLi‑Ion встроенный\nВремя автономной работы\nДо 24 ч (обычное) / до ~38 ч (режим энергосбережения)\nБыстрая зарядка\nДа (примерно 15–30 мин до значительного уровня заряда)\nКорпус\nМатериал ремешка\nФлюороэластомер (спортивный ремешок)\nТип застёжки\nPin‑and‑tuck\nЦвет корпуса\nRose Gold (розовое золото)\nМатериал корпуса\nАлюминий\nМатериал задней панели\nКомпозит / сапфирное стекло\nДлина\n42 мм\nШирина\n36 мм\nТолщина\n9.7 мм\nВес\n~30.3 г\nДополнительно\nЗащита\nВодонепроницаемость до 50 м / IP6X пылезащита\nКомплектация\nВ комплекте\nApple Watch / Спортивный ремешок / Магнитный зарядный кабель USB‑C / Документация\nЗаводские данные\nСтрана производителя\nКитай\nСрок службы\n12 мес"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10750",
+          "name": "658837686e0a4e92b98314678dab8093.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "74527",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][8709413]",
+          "real_url": "https://rbs-store.ru/upload/iblock/1d2/ycic5x9mflk95qt6r84m4ivy92r93x0m.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/1d2/200_200_1/ycic5x9mflk95qt6r84m4ivy92r93x0m.jpg"
+        },
+        {
+          "file_id": "10748",
+          "name": "222f583edc1440919fb8e6d448ae15fb.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "35947",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][8709414]",
+          "real_url": "https://rbs-store.ru/upload/iblock/8fd/0elzxn7tem4ied4ewzeaecj3mxylev86.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/8fd/200_200_1/0elzxn7tem4ied4ewzeaecj3mxylev86.jpg"
+        },
+        {
+          "file_id": "10749",
+          "name": "e1856479b98148079b03601d780bf704.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "72555",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][8709415]",
+          "real_url": "https://rbs-store.ru/upload/iblock/208/qjmi6b6awsqhw8xmp4eidkbpysxy0lse.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/208/200_200_1/qjmi6b6awsqhw8xmp4eidkbpysxy0lse.jpg"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10750",
+          "name": "658837686e0a4e92b98314678dab8093.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "74527",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][8709413]",
+          "real_url": "https://rbs-store.ru/upload/iblock/1d2/ycic5x9mflk95qt6r84m4ivy92r93x0m.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/1d2/200_200_1/ycic5x9mflk95qt6r84m4ivy92r93x0m.jpg",
+          "local_path": "photos/tr_PROPERTY_15/001_658837686e0a4e92b98314678dab8093.jpg"
+        },
+        {
+          "file_id": "10748",
+          "name": "222f583edc1440919fb8e6d448ae15fb.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "35947",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][8709414]",
+          "real_url": "https://rbs-store.ru/upload/iblock/8fd/0elzxn7tem4ied4ewzeaecj3mxylev86.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/8fd/200_200_1/0elzxn7tem4ied4ewzeaecj3mxylev86.jpg",
+          "local_path": "photos/tr_PROPERTY_15/002_222f583edc1440919fb8e6d448ae15fb.jpg"
+        },
+        {
+          "file_id": "10749",
+          "name": "e1856479b98148079b03601d780bf704.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "72555",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][8709415]",
+          "real_url": "https://rbs-store.ru/upload/iblock/208/qjmi6b6awsqhw8xmp4eidkbpysxy0lse.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/208/200_200_1/qjmi6b6awsqhw8xmp4eidkbpysxy0lse.jpg",
+          "local_path": "photos/tr_PROPERTY_15/003_e1856479b98148079b03601d780bf704.jpg"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/1d2/ycic5x9mflk95qt6r84m4ivy92r93x0m.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/1d2/ycic5x9mflk95qt6r84m4ivy92r93x0m.jpg",
+      "name": "658837686e0a4e92b98314678dab8093.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_658837686e0a4e92b98314678dab8093.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/8fd/0elzxn7tem4ied4ewzeaecj3mxylev86.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/8fd/0elzxn7tem4ied4ewzeaecj3mxylev86.jpg",
+      "name": "222f583edc1440919fb8e6d448ae15fb.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_222f583edc1440919fb8e6d448ae15fb.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/208/qjmi6b6awsqhw8xmp4eidkbpysxy0lse.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/208/qjmi6b6awsqhw8xmp4eidkbpysxy0lse.jpg",
+      "name": "e1856479b98148079b03601d780bf704.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_e1856479b98148079b03601d780bf704.jpg"
+    }
+  ],
+  "page_photo_candidates": []
+}

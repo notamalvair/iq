@@ -1,0 +1,523 @@
+{
+  "name": "Apple iPhone 15 128GB Black",
+  "description": "Компактный. Красивый. Функциональный\nПредставленный осенью 2023 года iPhone 15 стал лучше во всех отношениях, сохранив привычные черты дизайна и компактные размеры. Он обзавёлся мощным процессором A16 Bionic, современной 48-Мегапиксельной камерой и динамическим островом, что делает его отличным вариантом для всех, кто не желает переплачивать за возможности Pro-серии.\nЧто нового?\nВ сравнении с iPhone 14, более новая модель получила матовое заднее стекло и новые расцветки, а вместо выреза в экране теперь используется динамический остров. На смену Lightning пришёл разъём USB-C: теперь заряжать MacBook, iPad и другие гаджеты можно одним кабелем. Более мощный и современный процессор обеспечивает новые возможности для приложений, использующих машинное обучение и улучшает алгоритмы камеры. Последняя также отличается более высоким разрешением и увеличенным сенсором.\nСтоит только увидеть\niPhone 15 оснащен 6,1-дюймовым OLED-экраном Retina XDR Display. Этот дисплей поддерживает тактильную обратную связь, True Tone и защищен прочным стеклом Ceramic Shield. В отличие от iPhone 15 Pro здесь нет поддержки частоты обновления 120 Гц, но качеством изображения iPhone 15 радует не меньше: поддержка HDR, высокое разрешение и впечатляющая яркость заставят вас забыть о различиях, как только вы увидите этот экран в действии.\nСелфи-монстр\nДинамический остров iPhone 15 не только превращает скучный вырез в интерактивный элемент с тактильной отдачей, но и скрывает фронтальную камеру TrueDepth, также отвечающую за Face ID. Она примечательна автофокусом и способна записывать HDR-видео 4K в Dolby Vision с частотой до 60 к/с и до 30 к/с в режиме \"Киноэффект\". Фотографические стили и алгоритмы Deep Fusion и Smart HDR 5 обеспечат отличные селфи в любых условиях.\nНовый уровень мобильной фотографии\nСмартфон получил 48-Мегапиксельную основную камеру, которая порадует совершенно иным уровнем детализации. Вы также можете активировать режим 24 Мп, в котором смартфон будет делать два снимка и автоматически объединять их, сохраняя баланс между высокой светочувствительностью и потрясающей детализацией (в некоторых режимах автоматически включается 12 Мп). Как и при съёмке на фронтальную камеру, вы можете снимать 4K-видео в HDR и использовать \"Киноэффект\", а в режиме Action Mode айфон заменит экшн-камеру.\nПростор для креативности\nДля съёмки портретов больше не нужен отдельный режим - контрлируйте размытие заднего плана уже на готовых кадрах. Высокое разрешение основной камеры также позволяет приближать изображение в два раза без потери качества, что особенно полезно ввиду отсутствия отдельного телеобъектива. Дополнительный сверхширокоугольный модуль позволит делать отличные групповые снимки, снимать потрясающе динамичные видеоролики и делать эффектные пейзажи.\nУдивительная автономность\nКак и предыдущие модели, iPhone 15 поддерживает магнитные зарядные устройства MagSafe (до 15 ватт) и беспроводные зарядные устройства Qi (до 7,5 ватт). Смартфон оснащен емким аккумулятором, который обеспечивает до 80 часов прослушивания музыки и до 20 часов просмотра видео. Быстрая зарядка с использованием 20-ваттного адаптера (продается отдельно) позволяет зарядить устройство на 50% всего за 30 минут.",
+  "short_description": "Компактный. Красивый. Функциональный",
+  "regular_price": "68990",
+  "sale_price": "46990",
+  "sku": "apple-iphone-15-128gb-black-",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Смартфоны > Apple > iPhone"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_orig _1_.webp",
+  "gallery": [],
+  "attributes": [
+    {
+      "name": "Серия",
+      "options": [
+        "iPhone 15"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Память",
+      "options": [
+        "128 ГБ"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "«Черный»"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Процессор",
+      "options": [
+        "A16 Bionic"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Диагональ",
+      "options": [
+        "6,1"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Разрешение",
+      "options": [
+        "2556x1179"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Яркость",
+      "options": [
+        "2000 кд/м²"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Контрастность",
+      "options": [
+        "2000000:1"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Плотность пикселей на дюйм",
+      "options": [
+        "460 пикс/дюйм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Тип дисплея",
+      "options": [
+        "OLED"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Технологии дисплея",
+      "options": [
+        "True Tone"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Разрешение камеры",
+      "options": [
+        "48 Мп + 24 Мп"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Тип объектива",
+      "options": [
+        "Основной / Сверхширокоугольный"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Диафрагма",
+      "options": [
+        "Основная: ƒ/1.78, сверхшироко­угольная: ƒ/2.2, телефото (2x): ƒ/1.78, телефото (3x): ƒ/2.8"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Стабилизация изображения",
+      "options": [
+        "Оптическая стабилизация изображения сдвигом матрицы"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Зум (фото)",
+      "options": [
+        "Оптический 2x / Диапазон оптического зума 6x / Цифровой 15х"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Количество линз",
+      "options": [
+        "Шестилинзовый / Семилинзовый"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    },
+    {
+      "name": "Защита объектива",
+      "options": [
+        "Сапфировое стекло"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 18
+    },
+    {
+      "name": "Функции камеры",
+      "options": [
+        "Вспышка True Tone / Режим «Портрет» / Функция Smart HDR 4 / Панорамная съёмка"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 19
+    },
+    {
+      "name": "Разрешение видео",
+      "options": [
+        "ProRes видео до 4K с частотой 30 кадров/с / 4K с частотой 24, 25, 30 или 60 кадров/с"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 20
+    },
+    {
+      "name": "Разрешение замедленного видео",
+      "options": [
+        "HD-видео 1080р c частотой 120 кадров/с или 240 кадров/с"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 21
+    },
+    {
+      "name": "Зум (видео)",
+      "options": [
+        "Цифровой 9х / Оптический 2x (на уменьшение) / Диапазон оптического зума 6x"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 22
+    },
+    {
+      "name": "Функции видео",
+      "options": [
+        "Запись макровидео, в том числе замедленная съемка и таймлапс / Функция QuickTake"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 23
+    },
+    {
+      "name": "Разрешение фронтальной камеры",
+      "options": [
+        "12 Мп"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 24
+    },
+    {
+      "name": "Диафрагма фронтальной камеры",
+      "options": [
+        "ƒ/1.9"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 25
+    },
+    {
+      "name": "Разрешение видео фронтальной камеры",
+      "options": [
+        "ProRes видео до 4K с частотой 30 кадров/с / HDR-видео в стандарте Dolby Vision"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 26
+    },
+    {
+      "name": "Функции фронтальной камеры",
+      "options": [
+        "Вспышка Retina Flash / Функция Smart HDR 4 / Технология Photonic Engine"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 27
+    },
+    {
+      "name": "Сотовая и беспроводная сеть",
+      "options": [
+        "5G (sub-6 GHz) / Gigabit Class LTE / Wi-Fi 6 (802.11ax)/WLAN / Bluetooth 5.3"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 28
+    },
+    {
+      "name": "Навигация",
+      "options": [
+        "GPS / ГЛОНАСС / Galileo / QZSS / BeiDou"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 29
+    },
+    {
+      "name": "Разъём",
+      "options": [
+        "USB Type-C"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 30
+    },
+    {
+      "name": "SIM-карта",
+      "options": [
+        "dual-SIM"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 31
+    },
+    {
+      "name": "Тип аккумулятора",
+      "options": [
+        "Li-Ion"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 32
+    },
+    {
+      "name": "Зарядка",
+      "options": [
+        "От сети / От компьютера / Беспроводная"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 33
+    },
+    {
+      "name": "Воспроизведение видео",
+      "options": [
+        "До 26 часов"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 34
+    },
+    {
+      "name": "Просмотр видео в режиме стриминга",
+      "options": [
+        "До 20 часов"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 35
+    },
+    {
+      "name": "Воспроизведение аудио",
+      "options": [
+        "До 75 часов"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 36
+    },
+    {
+      "name": "Материал",
+      "options": [
+        "Алюминий"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 37
+    },
+    {
+      "name": "Высота",
+      "options": [
+        "147,5 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 38
+    },
+    {
+      "name": "Ширина",
+      "options": [
+        "71,5 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 39
+    },
+    {
+      "name": "Толщина",
+      "options": [
+        "7,85 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 40
+    },
+    {
+      "name": "Вес",
+      "options": [
+        "171 г"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 41
+    },
+    {
+      "name": "Поддержка MagSafe",
+      "options": [
+        "Да"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 42
+    },
+    {
+      "name": "Тип разблокировки",
+      "options": [
+        "Face ID"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 43
+    },
+    {
+      "name": "Кнопка Action",
+      "options": [
+        "Да"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 44
+    },
+    {
+      "name": "Датчики",
+      "options": [
+        "Трёхосевой гироскоп / Акселерометр / Барометр / Датчик приближения"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 45
+    },
+    {
+      "name": "Защита от воды",
+      "options": [
+        "До 30 минут при погружении до 6 метров"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 46
+    },
+    {
+      "name": "Доп. возможности",
+      "options": [
+        "Apple Pay / Siri / Экстренный вызов SOS через спутник"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 47
+    },
+    {
+      "name": "Страна производителя",
+      "options": [
+        "Китай"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 48
+    },
+    {
+      "name": "Гарантия, мес",
+      "options": [
+        "12"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 49
+    },
+    {
+      "name": "Срок службы, мес",
+      "options": [
+        "12"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 50
+    },
+    {
+      "name": "В комплекте",
+      "options": [
+        "Кабель USB-С (1 м)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 51
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 2404
+    },
+    {
+      "key": "product_key",
+      "value": "2404_Apple iPhone 15 128GB Black"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "2404_Apple iPhone 15 128GB Black\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "2404_Apple iPhone 15 128GB Black\\raw\\page.html"
+    },
+    {
+      "key": "property_29_id",
+      "value": 44
+    },
+    {
+      "key": "property_31_id",
+      "value": 1427
+    },
+    {
+      "key": "property_30_ids",
+      "value": [
+        2409
+      ]
+    },
+    {
+      "key": "property_32_ids",
+      "value": [
+        2408,
+        2405,
+        2406,
+        2407
+      ]
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": "171 г",
+  "length": null,
+  "width": "71,5 мм",
+  "height": "147,5 мм",
+  "mapping_source": "mapping.php"
+}

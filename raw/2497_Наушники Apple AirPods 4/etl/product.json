@@ -1,0 +1,376 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=2497&WF=Y&find_section_section=225&lang=ru&type=catalog",
+    "product_id": "2497",
+    "fetched_at": "2026-04-02T09:51:37.662584+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Наушники Apple AirPods 4 - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Наушники Apple AirPods 4 - Редактирование",
+    "product_dir": "bitrix_export_output\\2497_Наушники Apple AirPods 4"
+  },
+  "stats": {
+    "field_count": 139,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 3
+  },
+  "fields": {
+    "autosave_id": "225ad4970fbd4963e7a96b3d8104fc12e",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Наушники Apple AirPods 4",
+    "CODE": "naushniki-apple-airpods-4",
+    "SORT": "251",
+    "PROP[15][3818656]": "8091",
+    "PROP[15][3818657]": "8092",
+    "PROP[15][3818658]": "8098",
+    "PROP[19][n0]": "",
+    "PROP[16][2497:16]": "Наушники Apple AirPods 4",
+    "PROP[20][2497:20][VALUE]": "",
+    "PROP_20__2497_20__VALUE__TYPE_": "html",
+    "PROP_20__2497_20__VALUE__TEXT_": "<p>\r\n\t Захватывающий театральный звук<br>\r\n\t Персонализированный пространственный звук с динамическим отслеживанием положения головы создаёт трёхмерное звучание для музыки, телепередач, фильмов, игр и многого другого. Погрузитесь в мир объемного звука с AirPods 4.\r\n</p>\r\n Активное шумоподавление<br>\r\nAirPods 4 выпускаются в двух версиях. В одной из них они впервые предлагают возможность активного шумоподавления в открытом дизайне. Работая на чипе H2 и модернизированных микрофонах, он помогает уменьшить низкочастотный шум окружающей среды, такой как авиационные двигатели, системы отопления, вентиляции и системы кондиционирования воздуха, а также городской трафик. Весь этот шум заглушится прежде, чем он достигнет ваших ушей.<br>\r\n<p>\r\n\tПереработаны для максимального удобства<br>\r\n\t AirPods 4 обеспечивают отличную посадку, комфорт на весь день и повышенную устойчивость при каждом движении. Идеальны для активного образа жизни.\r\n</p>\r\n<p>\r\n\t Долгие часы работы благодаря компактному и вместительному футляру<br>\r\n\t Эргономичный зарядный футляр на 10% меньше по объёму по сравнению с предыдущим поколением, не уступая в продолжительности работы. AirPods 4 с функцией активного шумоподавления оснащены самым компактным в отрасли беспроводным зарядным кейсом, а также встроенным динамиком для функции Find My, который поможет найти футляр при потере.\r\n</p>\r\n<p>\r\n\t Мгновенное подключение<br>\r\n\t AirPods 4 мгновенно подключаются к любому устройству, привязанному к вашему Apple ID. Просто поместите наушники рядом с iPhone или iPad и нажмите «Подключить» для начала использования.\r\n</p>",
+    "PROP[21][2497:21][VALUE]": "",
+    "PROP_21__2497_21__VALUE__TYPE_": "html",
+    "PROP_21__2497_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Тип наушников\r\n\t</td>\r\n\t<td>\r\n\t\t Вставные\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t True Wireless\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Акустическое оформление\r\n\t</td>\r\n\t<td>\r\n\t\t Закрытые\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Активное шумоподавление\r\n\t</td>\r\n\t<td>\r\n\t\t Нет\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Беспроводное подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Версия Bluetooth\r\n\t</td>\r\n\t<td>\r\n\t\t 5.3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Возможность беспроводной зарядки\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Время работы (воспроизведение), ч\r\n\t</td>\r\n\t<td>\r\n\t\t 5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Влагозащита\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Материал\r\n\t</td>\r\n\t<td>\r\n\t\t Пластик\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Доп. функции\r\n\t</td>\r\n\t<td>\r\n\t\t Изоляция голоса/ Персонализированная громкость / Адаптивный эквалайзер / Водонепроницаемость / Настраиваемый высокопроизводительный драйвер Apple / Персонализированный пространственный звук с динамическим отслеживанием положения головы / Вентиляционная система для выравнивания давлении / Микрофон&nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Индикация\r\n\t</td>\r\n\t<td>\r\n\t\t Индикация включения\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t AirPods 4/ Чехол для зарядки (USB-C)/ Документация\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][2497:31]": "1445",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8727038][VALUE][price]": "12,990",
+    "PROP[78][8727038][VALUE][city]": "2316",
+    "PROP[78][8727038][VALUE][old_price]": "15,990",
+    "PROP[78][8727039][VALUE][price]": "15990",
+    "PROP[78][8727039][VALUE][city]": "2315",
+    "PROP[78][8727039][VALUE][old_price]": "20990",
+    "PROP[78][8727040][VALUE][price]": "13990",
+    "PROP[78][8727040][VALUE][city]": "2344",
+    "PROP[78][8727040][VALUE][old_price]": "20990",
+    "PROP[78][8727041][VALUE][price]": "11490",
+    "PROP[78][8727041][VALUE][city]": "2345",
+    "PROP[78][8727041][VALUE][old_price]": "23990",
+    "PROP[78][8727042][VALUE][price]": "13990",
+    "PROP[78][8727042][VALUE][city]": "2347",
+    "PROP[78][8727042][VALUE][old_price]": "20990",
+    "PROP[78][8727043][VALUE][price]": "10990",
+    "PROP[78][8727043][VALUE][city]": "2346",
+    "PROP[78][8727043][VALUE][old_price]": "12990",
+    "PROP[78][8727044][VALUE][price]": "13990",
+    "PROP[78][8727044][VALUE][city]": "2349",
+    "PROP[78][8727044][VALUE][old_price]": "20990",
+    "PROP[78][8727045][VALUE][price]": "15990",
+    "PROP[78][8727045][VALUE][city]": "3012",
+    "PROP[78][8727045][VALUE][old_price]": "20990",
+    "PROP[78][8727046][VALUE][price]": "15990",
+    "PROP[78][8727046][VALUE][city]": "3108",
+    "PROP[78][8727046][VALUE][old_price]": "20990",
+    "PROP[78][8727047][VALUE][price]": "13990",
+    "PROP[78][8727047][VALUE][city]": "3319",
+    "PROP[78][8727047][VALUE][old_price]": "20990",
+    "PROP[78][8727048][VALUE][price]": "13990",
+    "PROP[78][8727048][VALUE][city]": "1372",
+    "PROP[78][8727048][VALUE][old_price]": "17990",
+    "PROP[78][8727049][VALUE][price]": "13990",
+    "PROP[78][8727049][VALUE][city]": "3182",
+    "PROP[78][8727049][VALUE][old_price]": "17990",
+    "PROP[78][8727050][VALUE][price]": "13990",
+    "PROP[78][8727050][VALUE][city]": "2752",
+    "PROP[78][8727050][VALUE][old_price]": "17990",
+    "PROP[78][8727051][VALUE][price]": "13990",
+    "PROP[78][8727051][VALUE][city]": "3054",
+    "PROP[78][8727051][VALUE][old_price]": "17990",
+    "PROP[78][8727052][VALUE][price]": "13990",
+    "PROP[78][8727052][VALUE][city]": "2314",
+    "PROP[78][8727052][VALUE][old_price]": "17990",
+    "PROP[78][8727053][VALUE][price]": "13990",
+    "PROP[78][8727053][VALUE][city]": "2350",
+    "PROP[78][8727053][VALUE][old_price]": "17990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Apple AirPods 4 купить в Альметьевске | Магазин RBS",
+      "Apple AirPods 4 купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Apple AirPods 4 в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование. Беспроводные наушники с активным шумоподавлением.",
+      "Купить Apple AirPods 4 в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование. Беспроводные наушники с активным шумоподавлением."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Apple AirPods 4",
+      "Apple AirPods 4"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple AirPods 4 | RBS Альметьевск",
+      "Apple AirPods 4 | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-airpods-4-#ELEMENT_ID#",
+      "apple-airpods-4-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple AirPods 4 | RBS Альметьевск",
+      "Apple AirPods 4 | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-airpods-4-#ELEMENT_ID#",
+      "apple-airpods-4-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "225",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "225",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "2497",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__2497_20__VALUE__TEXT_": {
+      "raw_html": "<p>\r\n\t Захватывающий театральный звук<br>\r\n\t Персонализированный пространственный звук с динамическим отслеживанием положения головы создаёт трёхмерное звучание для музыки, телепередач, фильмов, игр и многого другого. Погрузитесь в мир объемного звука с AirPods 4.\r\n</p>\r\n Активное шумоподавление<br>\r\nAirPods 4 выпускаются в двух версиях. В одной из них они впервые предлагают возможность активного шумоподавления в открытом дизайне. Работая на чипе H2 и модернизированных микрофонах, он помогает уменьшить низкочастотный шум окружающей среды, такой как авиационные двигатели, системы отопления, вентиляции и системы кондиционирования воздуха, а также городской трафик. Весь этот шум заглушится прежде, чем он достигнет ваших ушей.<br>\r\n<p>\r\n\tПереработаны для максимального удобства<br>\r\n\t AirPods 4 обеспечивают отличную посадку, комфорт на весь день и повышенную устойчивость при каждом движении. Идеальны для активного образа жизни.\r\n</p>\r\n<p>\r\n\t Долгие часы работы благодаря компактному и вместительному футляру<br>\r\n\t Эргономичный зарядный футляр на 10% меньше по объёму по сравнению с предыдущим поколением, не уступая в продолжительности работы. AirPods 4 с функцией активного шумоподавления оснащены самым компактным в отрасли беспроводным зарядным кейсом, а также встроенным динамиком для функции Find My, который поможет найти футляр при потере.\r\n</p>\r\n<p>\r\n\t Мгновенное подключение<br>\r\n\t AirPods 4 мгновенно подключаются к любому устройству, привязанному к вашему Apple ID. Просто поместите наушники рядом с iPhone или iPad и нажмите «Подключить» для начала использования.\r\n</p>",
+      "clean_text": "Захватывающий театральный звук\nПерсонализированный пространственный звук с динамическим отслеживанием положения головы создаёт трёхмерное звучание для музыки, телепередач, фильмов, игр и многого другого. Погрузитесь в мир объемного звука с AirPods 4.\nАктивное шумоподавление\nAirPods 4 выпускаются в двух версиях. В одной из них они впервые предлагают возможность активного шумоподавления в открытом дизайне. Работая на чипе H2 и модернизированных микрофонах, он помогает уменьшить низкочастотный шум окружающей среды, такой как авиационные двигатели, системы отопления, вентиляции и системы кондиционирования воздуха, а также городской трафик. Весь этот шум заглушится прежде, чем он достигнет ваших ушей.\nПереработаны для максимального удобства\nAirPods 4 обеспечивают отличную посадку, комфорт на весь день и повышенную устойчивость при каждом движении. Идеальны для активного образа жизни.\nДолгие часы работы благодаря компактному и вместительному футляру\nЭргономичный зарядный футляр на 10% меньше по объёму по сравнению с предыдущим поколением, не уступая в продолжительности работы. AirPods 4 с функцией активного шумоподавления оснащены самым компактным в отрасли беспроводным зарядным кейсом, а также встроенным динамиком для функции Find My, который поможет найти футляр при потере.\nМгновенное подключение\nAirPods 4 мгновенно подключаются к любому устройству, привязанному к вашему Apple ID. Просто поместите наушники рядом с iPhone или iPad и нажмите «Подключить» для начала использования."
+    },
+    "PROP_21__2497_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Тип наушников\r\n\t</td>\r\n\t<td>\r\n\t\t Вставные\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t True Wireless\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Акустическое оформление\r\n\t</td>\r\n\t<td>\r\n\t\t Закрытые\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Активное шумоподавление\r\n\t</td>\r\n\t<td>\r\n\t\t Нет\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Беспроводное подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Версия Bluetooth\r\n\t</td>\r\n\t<td>\r\n\t\t 5.3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Возможность беспроводной зарядки\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Время работы (воспроизведение), ч\r\n\t</td>\r\n\t<td>\r\n\t\t 5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Влагозащита\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Материал\r\n\t</td>\r\n\t<td>\r\n\t\t Пластик\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Доп. функции\r\n\t</td>\r\n\t<td>\r\n\t\t Изоляция голоса/ Персонализированная громкость / Адаптивный эквалайзер / Водонепроницаемость / Настраиваемый высокопроизводительный драйвер Apple / Персонализированный пространственный звук с динамическим отслеживанием положения головы / Вентиляционная система для выравнивания давлении / Микрофон&nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Индикация\r\n\t</td>\r\n\t<td>\r\n\t\t Индикация включения\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t AirPods 4/ Чехол для зарядки (USB-C)/ Документация\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nТип наушников\nВставные\nTrue Wireless\nДа\nАкустическое оформление\nЗакрытые\nАктивное шумоподавление\nНет\nПодключение\nБеспроводное подключение\nBluetooth\nВерсия Bluetooth\n5.3\nПитание\nВозможность беспроводной зарядки\nДа\nВремя работы (воспроизведение), ч\n5\nКорпус\nВлагозащита\nДа\nМатериал\nПластик\nДополнительно\nДоп. функции\nИзоляция голоса/ Персонализированная громкость / Адаптивный эквалайзер / Водонепроницаемость / Настраиваемый высокопроизводительный драйвер Apple / Персонализированный пространственный звук с динамическим отслеживанием положения головы / Вентиляционная система для выравнивания давлении / Микрофон\nИндикация\nИндикация включения\nВ комплекте\nAirPods 4/ Чехол для зарядки (USB-C)/ Документация\nЗаводские данные\nСтрана производителя\nКитай\nГарантия, мес\n12"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "8091",
+          "name": "Снимок экрана 2025-04-06 в 22.58.22.png",
+          "description": "",
+          "type": "image/png",
+          "size": "313514",
+          "width": "968",
+          "height": "904",
+          "input_name": "PROP[15][3818656]",
+          "real_url": "https://rbs-store.ru/upload/iblock/85e/uth112yvnkskkwo4eoa3uqq9y6f9nlnh.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/85e/200_200_1/uth112yvnkskkwo4eoa3uqq9y6f9nlnh.png"
+        },
+        {
+          "file_id": "8092",
+          "name": "Снимок экрана 2025-04-06 в 22.58.37.png",
+          "description": "",
+          "type": "image/png",
+          "size": "227005",
+          "width": "968",
+          "height": "904",
+          "input_name": "PROP[15][3818657]",
+          "real_url": "https://rbs-store.ru/upload/iblock/a4e/w6mias6jr39d6dx3ggqohhy4gcwdgb7y.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/a4e/200_200_1/w6mias6jr39d6dx3ggqohhy4gcwdgb7y.png"
+        },
+        {
+          "file_id": "8098",
+          "name": "Снимок экрана 2025-04-06 в 22.58.59.png",
+          "description": "",
+          "type": "image/png",
+          "size": "476198",
+          "width": "954",
+          "height": "952",
+          "input_name": "PROP[15][3818658]",
+          "real_url": "https://rbs-store.ru/upload/iblock/571/h62s2b8pmmzrxyjuavj3lng4v6j3iptv.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/571/200_200_1/h62s2b8pmmzrxyjuavj3lng4v6j3iptv.png"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "8091",
+          "name": "Снимок экрана 2025-04-06 в 22.58.22.png",
+          "description": "",
+          "type": "image/png",
+          "size": "313514",
+          "width": "968",
+          "height": "904",
+          "input_name": "PROP[15][3818656]",
+          "real_url": "https://rbs-store.ru/upload/iblock/85e/uth112yvnkskkwo4eoa3uqq9y6f9nlnh.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/85e/200_200_1/uth112yvnkskkwo4eoa3uqq9y6f9nlnh.png",
+          "local_path": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-06 в 22.58.22.png"
+        },
+        {
+          "file_id": "8092",
+          "name": "Снимок экрана 2025-04-06 в 22.58.37.png",
+          "description": "",
+          "type": "image/png",
+          "size": "227005",
+          "width": "968",
+          "height": "904",
+          "input_name": "PROP[15][3818657]",
+          "real_url": "https://rbs-store.ru/upload/iblock/a4e/w6mias6jr39d6dx3ggqohhy4gcwdgb7y.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/a4e/200_200_1/w6mias6jr39d6dx3ggqohhy4gcwdgb7y.png",
+          "local_path": "photos/tr_PROPERTY_15/002_Снимок экрана 2025-04-06 в 22.58.37.png"
+        },
+        {
+          "file_id": "8098",
+          "name": "Снимок экрана 2025-04-06 в 22.58.59.png",
+          "description": "",
+          "type": "image/png",
+          "size": "476198",
+          "width": "954",
+          "height": "952",
+          "input_name": "PROP[15][3818658]",
+          "real_url": "https://rbs-store.ru/upload/iblock/571/h62s2b8pmmzrxyjuavj3lng4v6j3iptv.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/571/200_200_1/h62s2b8pmmzrxyjuavj3lng4v6j3iptv.png",
+          "local_path": "photos/tr_PROPERTY_15/003_Снимок экрана 2025-04-06 в 22.58.59.png"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/85e/uth112yvnkskkwo4eoa3uqq9y6f9nlnh.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/85e/uth112yvnkskkwo4eoa3uqq9y6f9nlnh.png",
+      "name": "Снимок экрана 2025-04-06 в 22.58.22.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-06 в 22.58.22.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/a4e/w6mias6jr39d6dx3ggqohhy4gcwdgb7y.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/a4e/w6mias6jr39d6dx3ggqohhy4gcwdgb7y.png",
+      "name": "Снимок экрана 2025-04-06 в 22.58.37.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_Снимок экрана 2025-04-06 в 22.58.37.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/571/h62s2b8pmmzrxyjuavj3lng4v6j3iptv.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/571/h62s2b8pmmzrxyjuavj3lng4v6j3iptv.png",
+      "name": "Снимок экрана 2025-04-06 в 22.58.59.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_Снимок экрана 2025-04-06 в 22.58.59.png"
+    }
+  ],
+  "page_photo_candidates": []
+}

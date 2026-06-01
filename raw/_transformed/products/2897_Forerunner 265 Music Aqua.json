@@ -1,0 +1,469 @@
+{
+  "product_id": 2897,
+  "name": "Forerunner 265 Music Aqua",
+  "code": "forerunner-265-music-aqua",
+  "active": true,
+  "sort": 672,
+  "product_key": "2897_Forerunner 265 Music Aqua",
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=2897&WF=Y&find_section_section=291&lang=ru&type=catalog",
+    "fetched_at": "2026-04-02T11:06:12.714282+00:00",
+    "raw_html_path": "raw/page.html",
+    "product_dir": "bitrix_export_output\\2897_Forerunner 265 Music Aqua"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Forerunner 265 Music Aqua - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Forerunner 265 Music Aqua - Редактирование"
+  },
+  "sections": {
+    "section_ids": [
+      291
+    ],
+    "primary_section_id": 0,
+    "find_section_section": 291
+  },
+  "content": {
+    "preview_text": "",
+    "preview_text_type": "text",
+    "detail_text": "",
+    "detail_text_type": "text",
+    "marketing_html": "<h3>Утренний отчет</h3>\r\n<p>\r\n\t После вашего пробуждения получайте параметры сна, перспективы тренировок, состояние вариабельности частоты пульса, прогноз погоды и прочее. Вы можете настраивать этот отчет, чтобы он включал только интересующую вас информацию.\r\n</p>\r\n<h3>Виджет соревнований</h3>\r\n<p>\r\n\t Подготовьтесь к следующим соревнованиям (забегу на 10 км или марафону), используя советы, персонализированные ежедневные рекомендованные тренировки и прогноз результата вашего забега, основанные на данных трассы, погодных условиях и ваших показателях.\r\n</p>\r\n<h3>Ежедневные рекомендованные тренировки</h3>\r\n<p>\r\n\t Получайте тренировки, созданные специально для вас. Эти тренировки корректируются после каждой пробежки в соответствии с вашими показателями и состоянием восстановления. Кроме того, данная функция учитывает соревнования, записанные в календаре Garmin Connect<sup>TM</sup>.\r\n</p>\r\n<h3>Готовность к тренировкам</h3>\r\n<p>\r\n\t После вашего пробуждения устройство выдаст баллы готовности к тренировкам, основанные на качестве сна, восстановлению, тренировочной нагрузке и прочим факторам. Таким образом, вы сможете выбрать соответствующую нагрузку для занятий.\r\n</p>\r\n<h3>Статус тренировки</h3>\r\n<p>\r\n\t Устройство использует такие индикаторы, как состояние вариабельности частоты пульса, ваши недавние пробежки и спортивные показатели, для общей оценки вашего тренировочного процесса. Вы сможете определить, проходят ли тренировки продуктивно, находитесь ли вы на пике формы или даете себе слишком высокую нагрузку.\r\n</p>\r\n<h3>Состояние вариабельности частоты пульса</h3>\r\n<p>\r\n\t Этот показатель поможет вам лучше понять общее состояние вашего здоровья, восстановления и эффективности тренировок во время сна. Данные основаны на технологии, разработанной нашей командой Firstbeat Analytics<sup>TM</sup>.\r\n</p>",
+    "marketing_text": "Утренний отчет\nПосле вашего пробуждения получайте параметры сна, перспективы тренировок, состояние вариабельности частоты пульса, прогноз погоды и прочее. Вы можете настраивать этот отчет, чтобы он включал только интересующую вас информацию.\nВиджет соревнований\nПодготовьтесь к следующим соревнованиям (забегу на 10 км или марафону), используя советы, персонализированные ежедневные рекомендованные тренировки и прогноз результата вашего забега, основанные на данных трассы, погодных условиях и ваших показателях.\nЕжедневные рекомендованные тренировки\nПолучайте тренировки, созданные специально для вас. Эти тренировки корректируются после каждой пробежки в соответствии с вашими показателями и состоянием восстановления. Кроме того, данная функция учитывает соревнования, записанные в календаре Garmin Connect\nTM\n.\nГотовность к тренировкам\nПосле вашего пробуждения устройство выдаст баллы готовности к тренировкам, основанные на качестве сна, восстановлению, тренировочной нагрузке и прочим факторам. Таким образом, вы сможете выбрать соответствующую нагрузку для занятий.\nСтатус тренировки\nУстройство использует такие индикаторы, как состояние вариабельности частоты пульса, ваши недавние пробежки и спортивные показатели, для общей оценки вашего тренировочного процесса. Вы сможете определить, проходят ли тренировки продуктивно, находитесь ли вы на пике формы или даете себе слишком высокую нагрузку.\nСостояние вариабельности частоты пульса\nЭтот показатель поможет вам лучше понять общее состояние вашего здоровья, восстановления и эффективности тренировок во время сна. Данные основаны на технологии, разработанной нашей командой Firstbeat Analytics\nTM\n.",
+    "specs_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t Forerunner 265\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Бирюзовый\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Размер дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t 1.3”\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ремешок\r\n\t</td>\r\n\t<td>\r\n\t\t Силикон\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Общие\r\n\t</td>\r\n\t<td>\r\n\t\t Датчики\r\n\t</td>\r\n\t<td>\r\n\t\t<dl style=\"width: 407.5px;\">\r\n\t\t\t<dd>\r\n\t\t\t<div>\r\n\t\t\t\t GPS, ГЛОНАСС, Galileo, Пульсометр на запястье, Garmin Elevate™, Барометрический альтиметр, Компас, Гироскоп, Акселерометр, Термометр, Пульсоксиметр – насыщение крови кислородом\r\n\t\t\t</div>\r\n </dd>\r\n\t\t</dl>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Модель процессора\r\n\t</td>\r\n\t<td>\r\n\t\t<div>\r\n\t\t\tForerunner 265\r\n\t\t</div>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Беспроводная сеть и сотовая связь\r\n\t</td>\r\n\t<td>\r\n\t\t Bluetooth&nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Телефонные звонки по Bluetooth\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t Amoled\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Сенсорный дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 416 x 416&nbsp;Пикс\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стекло\r\n\t</td>\r\n\t<td>\r\n\t\t<dl>\r\n\t\t\t<dd>\r\n\t\t\t<div>\r\n\t\t\t\t Стекло Corning® Gorilla®&nbsp;\r\n\t\t\t</div>\r\n </dd>\r\n\t\t</dl>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Аккумулятор\r\n\t</td>\r\n\t<td>\r\n\t\t Время работы без GPS\r\n\t</td>\r\n\t<td>\r\n\t\t 13&nbsp;дней\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал ремешка\r\n\t</td>\r\n\t<td>\r\n\t\t Силикон\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет корпуса\r\n\t</td>\r\n\t<td>\r\n\t\t бирюзовый\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Материал корпуса\r\n\t</td>\r\n\t<td>\r\n\t\t<dl style=\"width: 407.5px;\">\r\n\t\t\t<dd>\r\n\t\t\t<div>\r\n\t\t\t\t армированный волокнами полимер<br>\r\n\t\t\t</div>\r\n </dd>\r\n\t\t</dl>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t 46 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t Водонепроницаемость 5 АТМ - 50 м\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\tзарядное устройство и документация\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Срок службы\r\n\t</td>\r\n\t<td>\r\n\t\t 12 мес\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "specs_text": "Основные характеристики\nСерия\nForerunner 265\nЦвет\nБирюзовый\nРазмер дисплея\n1.3”\nРемешок\nСиликон\nОбщие\nДатчики\nGPS, ГЛОНАСС, Galileo, Пульсометр на запястье, Garmin Elevate™, Барометрический альтиметр, Компас, Гироскоп, Акселерометр, Термометр, Пульсоксиметр – насыщение крови кислородом\nПроцессор\nМодель процессора\nForerunner 265\nСвязь\nБеспроводная сеть и сотовая связь\nBluetooth\nТелефонные звонки по Bluetooth\nДа\nДисплей\nТип дисплея\nAmoled\nСенсорный дисплей\nДа\nРазрешение\n416 x 416 Пикс\nСтекло\nСтекло Corning® Gorilla®\nАккумулятор\nВремя работы без GPS\n13 дней\nКорпус\nМатериал ремешка\nСиликон\nЦвет корпуса\nбирюзовый\nМатериал корпуса\nармированный волокнами полимер\nВес\n46 г\nДополнительно\nЗащита\nВодонепроницаемость 5 АТМ - 50 м\nКомплектация\nВ комплекте\nзарядное устройство и документация\nЗаводские данные\nСтрана производителя\nКитай\nСрок службы\n12 мес",
+    "spec_rows": [
+      {
+        "section": "Основные характеристики",
+        "name": "Серия",
+        "value": "Forerunner 265"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "Цвет",
+        "value": "Бирюзовый"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "Размер дисплея",
+        "value": "1.3”"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "Ремешок",
+        "value": "Силикон"
+      },
+      {
+        "section": "Общие",
+        "name": "Датчики",
+        "value": "GPS, ГЛОНАСС, Galileo, Пульсометр на запястье, Garmin Elevate™, Барометрический альтиметр, Компас, Гироскоп, Акселерометр, Термометр, Пульсоксиметр – насыщение крови кислородом"
+      },
+      {
+        "section": "Процессор",
+        "name": "Модель процессора",
+        "value": "Forerunner 265"
+      },
+      {
+        "section": "Связь",
+        "name": "Беспроводная сеть и сотовая связь",
+        "value": "Bluetooth"
+      },
+      {
+        "section": "Связь",
+        "name": "Телефонные звонки по Bluetooth",
+        "value": "Да"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Тип дисплея",
+        "value": "Amoled"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Сенсорный дисплей",
+        "value": "Да"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Разрешение",
+        "value": "416 x 416 Пикс"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Стекло",
+        "value": "Стекло Corning® Gorilla®"
+      },
+      {
+        "section": "Аккумулятор",
+        "name": "Время работы без GPS",
+        "value": "13 дней"
+      },
+      {
+        "section": "Корпус",
+        "name": "Материал ремешка",
+        "value": "Силикон"
+      },
+      {
+        "section": "Корпус",
+        "name": "Цвет корпуса",
+        "value": "бирюзовый"
+      },
+      {
+        "section": "Корпус",
+        "name": "Материал корпуса",
+        "value": "армированный волокнами полимер"
+      },
+      {
+        "section": "Корпус",
+        "name": "Вес",
+        "value": "46 г"
+      },
+      {
+        "section": "Дополнительно",
+        "name": "Защита",
+        "value": "Водонепроницаемость 5 АТМ - 50 м"
+      },
+      {
+        "section": "Комплектация",
+        "name": "В комплекте",
+        "value": "зарядное устройство и документация"
+      },
+      {
+        "section": "Заводские данные",
+        "name": "Страна производителя",
+        "value": "Китай"
+      },
+      {
+        "section": "Заводские данные",
+        "name": "Срок службы",
+        "value": "12 мес"
+      }
+    ]
+  },
+  "seo": {
+    "meta_title": "Garmin Forerunner 265 Music Aqua купить в Альметьевске | Магазин RBS",
+    "meta_keywords": null,
+    "meta_description": "Купить Garmin Forerunner 265 Music в цвете Aqua в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+    "page_title": "Garmin Forerunner 265 Music Aqua (Бирюзовый)",
+    "tags": ""
+  },
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/88a/64srqndv4w2080r232yis4jr1jar52l8.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/88a/64srqndv4w2080r232yis4jr1jar52l8.png",
+      "name": "Снимок экрана 2025-05-12 в 00.02.46.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-05-12 в 00.02.46.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/876/wf6nrhkm79szfqi8qfpgu9k65nc8psxm.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/876/wf6nrhkm79szfqi8qfpgu9k65nc8psxm.png",
+      "name": "Снимок экрана 2025-05-12 в 00.03.00.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_Снимок экрана 2025-05-12 в 00.03.00.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/edc/yeauznamq0f6m0fyxx83g3cpwk5jon4a.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/edc/yeauznamq0f6m0fyxx83g3cpwk5jon4a.png",
+      "name": "Снимок экрана 2025-05-12 в 00.03.03.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_Снимок экрана 2025-05-12 в 00.03.03.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/656/3bafs7hg59b22bvkcoiacj8rebnsu4xz.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/656/3bafs7hg59b22bvkcoiacj8rebnsu4xz.png",
+      "name": "Снимок экрана 2025-05-12 в 00.03.09.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_Снимок экрана 2025-05-12 в 00.03.09.png"
+    }
+  ],
+  "photo_file_ids": [
+    10033,
+    10034,
+    10035,
+    10036
+  ],
+  "pricing": {
+    "offers": [
+      {
+        "row_key": "8699518",
+        "city_id": 1372,
+        "price": 46990,
+        "old_price": 46990,
+        "discount": 0
+      },
+      {
+        "row_key": "8699519",
+        "city_id": 2752,
+        "price": 46990,
+        "old_price": 46990,
+        "discount": 0
+      },
+      {
+        "row_key": "8699520",
+        "city_id": 2314,
+        "price": 46990,
+        "old_price": 46990,
+        "discount": 0
+      },
+      {
+        "row_key": "8699521",
+        "city_id": 2315,
+        "price": 38990,
+        "old_price": 45990,
+        "discount": 7000
+      },
+      {
+        "row_key": "8699522",
+        "city_id": 3054,
+        "price": 46990,
+        "old_price": 46990,
+        "discount": 0
+      },
+      {
+        "row_key": "8699523",
+        "city_id": 2345,
+        "price": 46990,
+        "old_price": 56990,
+        "discount": 10000
+      },
+      {
+        "row_key": "8699524",
+        "city_id": 3182,
+        "price": 46990,
+        "old_price": 46990,
+        "discount": 0
+      },
+      {
+        "row_key": "8699525",
+        "city_id": 2349,
+        "price": 38990,
+        "old_price": 45990,
+        "discount": 7000
+      },
+      {
+        "row_key": "8699526",
+        "city_id": 2344,
+        "price": 38990,
+        "old_price": 45990,
+        "discount": 7000
+      },
+      {
+        "row_key": "8699527",
+        "city_id": 3012,
+        "price": 38990,
+        "old_price": 45990,
+        "discount": 7000
+      },
+      {
+        "row_key": "8699528",
+        "city_id": 3108,
+        "price": 38990,
+        "old_price": 45990,
+        "discount": 7000
+      },
+      {
+        "row_key": "8699529",
+        "city_id": 2350,
+        "price": 46990,
+        "old_price": 46990,
+        "discount": 0
+      },
+      {
+        "row_key": "8699530",
+        "city_id": 3319,
+        "price": 38990,
+        "old_price": 45990,
+        "discount": 7000
+      },
+      {
+        "row_key": "8699531",
+        "city_id": 2347,
+        "price": 38990,
+        "old_price": 45990,
+        "discount": 7000
+      }
+    ],
+    "min_price": 38990,
+    "max_price": 46990,
+    "cities": [
+      1372,
+      2314,
+      2315,
+      2344,
+      2345,
+      2347,
+      2349,
+      2350,
+      2752,
+      3012,
+      3054,
+      3108,
+      3182,
+      3319
+    ]
+  },
+  "relations": {
+    "property_30_ids": [],
+    "property_32_ids": [],
+    "property_29_id": null,
+    "property_31_id": null
+  },
+  "flags": {
+    "property_18": [
+      true,
+      false,
+      true,
+      false
+    ]
+  },
+  "properties": {
+    "html": {
+      "20": {
+        "type": "html",
+        "text": "<h3>Утренний отчет</h3>\r\n<p>\r\n\t После вашего пробуждения получайте параметры сна, перспективы тренировок, состояние вариабельности частоты пульса, прогноз погоды и прочее. Вы можете настраивать этот отчет, чтобы он включал только интересующую вас информацию.\r\n</p>\r\n<h3>Виджет соревнований</h3>\r\n<p>\r\n\t Подготовьтесь к следующим соревнованиям (забегу на 10 км или марафону), используя советы, персонализированные ежедневные рекомендованные тренировки и прогноз результата вашего забега, основанные на данных трассы, погодных условиях и ваших показателях.\r\n</p>\r\n<h3>Ежедневные рекомендованные тренировки</h3>\r\n<p>\r\n\t Получайте тренировки, созданные специально для вас. Эти тренировки корректируются после каждой пробежки в соответствии с вашими показателями и состоянием восстановления. Кроме того, данная функция учитывает соревнования, записанные в календаре Garmin Connect<sup>TM</sup>.\r\n</p>\r\n<h3>Готовность к тренировкам</h3>\r\n<p>\r\n\t После вашего пробуждения устройство выдаст баллы готовности к тренировкам, основанные на качестве сна, восстановлению, тренировочной нагрузке и прочим факторам. Таким образом, вы сможете выбрать соответствующую нагрузку для занятий.\r\n</p>\r\n<h3>Статус тренировки</h3>\r\n<p>\r\n\t Устройство использует такие индикаторы, как состояние вариабельности частоты пульса, ваши недавние пробежки и спортивные показатели, для общей оценки вашего тренировочного процесса. Вы сможете определить, проходят ли тренировки продуктивно, находитесь ли вы на пике формы или даете себе слишком высокую нагрузку.\r\n</p>\r\n<h3>Состояние вариабельности частоты пульса</h3>\r\n<p>\r\n\t Этот показатель поможет вам лучше понять общее состояние вашего здоровья, восстановления и эффективности тренировок во время сна. Данные основаны на технологии, разработанной нашей командой Firstbeat Analytics<sup>TM</sup>.\r\n</p>",
+        "clean_text": "Утренний отчет\nПосле вашего пробуждения получайте параметры сна, перспективы тренировок, состояние вариабельности частоты пульса, прогноз погоды и прочее. Вы можете настраивать этот отчет, чтобы он включал только интересующую вас информацию.\nВиджет соревнований\nПодготовьтесь к следующим соревнованиям (забегу на 10 км или марафону), используя советы, персонализированные ежедневные рекомендованные тренировки и прогноз результата вашего забега, основанные на данных трассы, погодных условиях и ваших показателях.\nЕжедневные рекомендованные тренировки\nПолучайте тренировки, созданные специально для вас. Эти тренировки корректируются после каждой пробежки в соответствии с вашими показателями и состоянием восстановления. Кроме того, данная функция учитывает соревнования, записанные в календаре Garmin Connect\nTM\n.\nГотовность к тренировкам\nПосле вашего пробуждения устройство выдаст баллы готовности к тренировкам, основанные на качестве сна, восстановлению, тренировочной нагрузке и прочим факторам. Таким образом, вы сможете выбрать соответствующую нагрузку для занятий.\nСтатус тренировки\nУстройство использует такие индикаторы, как состояние вариабельности частоты пульса, ваши недавние пробежки и спортивные показатели, для общей оценки вашего тренировочного процесса. Вы сможете определить, проходят ли тренировки продуктивно, находитесь ли вы на пике формы или даете себе слишком высокую нагрузку.\nСостояние вариабельности частоты пульса\nЭтот показатель поможет вам лучше понять общее состояние вашего здоровья, восстановления и эффективности тренировок во время сна. Данные основаны на технологии, разработанной нашей командой Firstbeat Analytics\nTM\n."
+      },
+      "21": {
+        "type": "html",
+        "text": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t Forerunner 265\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Бирюзовый\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Размер дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t 1.3”\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ремешок\r\n\t</td>\r\n\t<td>\r\n\t\t Силикон\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Общие\r\n\t</td>\r\n\t<td>\r\n\t\t Датчики\r\n\t</td>\r\n\t<td>\r\n\t\t<dl style=\"width: 407.5px;\">\r\n\t\t\t<dd>\r\n\t\t\t<div>\r\n\t\t\t\t GPS, ГЛОНАСС, Galileo, Пульсометр на запястье, Garmin Elevate™, Барометрический альтиметр, Компас, Гироскоп, Акселерометр, Термометр, Пульсоксиметр – насыщение крови кислородом\r\n\t\t\t</div>\r\n </dd>\r\n\t\t</dl>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Модель процессора\r\n\t</td>\r\n\t<td>\r\n\t\t<div>\r\n\t\t\tForerunner 265\r\n\t\t</div>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Беспроводная сеть и сотовая связь\r\n\t</td>\r\n\t<td>\r\n\t\t Bluetooth&nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Телефонные звонки по Bluetooth\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t Amoled\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Сенсорный дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 416 x 416&nbsp;Пикс\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стекло\r\n\t</td>\r\n\t<td>\r\n\t\t<dl>\r\n\t\t\t<dd>\r\n\t\t\t<div>\r\n\t\t\t\t Стекло Corning® Gorilla®&nbsp;\r\n\t\t\t</div>\r\n </dd>\r\n\t\t</dl>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Аккумулятор\r\n\t</td>\r\n\t<td>\r\n\t\t Время работы без GPS\r\n\t</td>\r\n\t<td>\r\n\t\t 13&nbsp;дней\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал ремешка\r\n\t</td>\r\n\t<td>\r\n\t\t Силикон\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет корпуса\r\n\t</td>\r\n\t<td>\r\n\t\t бирюзовый\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Материал корпуса\r\n\t</td>\r\n\t<td>\r\n\t\t<dl style=\"width: 407.5px;\">\r\n\t\t\t<dd>\r\n\t\t\t<div>\r\n\t\t\t\t армированный волокнами полимер<br>\r\n\t\t\t</div>\r\n </dd>\r\n\t\t</dl>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t 46 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t Водонепроницаемость 5 АТМ - 50 м\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\tзарядное устройство и документация\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Срок службы\r\n\t</td>\r\n\t<td>\r\n\t\t 12 мес\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+        "clean_text": "Основные характеристики\nСерия\nForerunner 265\nЦвет\nБирюзовый\nРазмер дисплея\n1.3”\nРемешок\nСиликон\nОбщие\nДатчики\nGPS, ГЛОНАСС, Galileo, Пульсометр на запястье, Garmin Elevate™, Барометрический альтиметр, Компас, Гироскоп, Акселерометр, Термометр, Пульсоксиметр – насыщение крови кислородом\nПроцессор\nМодель процессора\nForerunner 265\nСвязь\nБеспроводная сеть и сотовая связь\nBluetooth\nТелефонные звонки по Bluetooth\nДа\nДисплей\nТип дисплея\nAmoled\nСенсорный дисплей\nДа\nРазрешение\n416 x 416 Пикс\nСтекло\nСтекло Corning® Gorilla®\nАккумулятор\nВремя работы без GPS\n13 дней\nКорпус\nМатериал ремешка\nСиликон\nЦвет корпуса\nбирюзовый\nМатериал корпуса\nармированный волокнами полимер\nВес\n46 г\nДополнительно\nЗащита\nВодонепроницаемость 5 АТМ - 50 м\nКомплектация\nВ комплекте\nзарядное устройство и документация\nЗаводские данные\nСтрана производителя\nКитай\nСрок службы\n12 мес"
+      }
+    },
+    "generic": {
+      "16": [
+        "Forerunner 265 Music Aqua"
+      ]
+    },
+    "raw_field_count": 134
+  },
+  "system_fields": {
+    "autosave_id": "24c3b74cc7949b450d513a4723fdfd60a",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Garmin Forerunner 265 Music Aqua купить в Альметьевске | Магазин RBS",
+      "Garmin Forerunner 265 Music Aqua купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Garmin Forerunner 265 Music в цвете Aqua в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Garmin Forerunner 265 Music в цвете Aqua в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Garmin Forerunner 265 Music Aqua (Бирюзовый)",
+      "Garmin Forerunner 265 Music Aqua (Бирюзовый)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Garmin Forerunner 265 Music Aqua | RBS Альметьевск",
+      "Garmin Forerunner 265 Music Aqua | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "garmin-forerunner-265-music-aqua-#ELEMENT_ID#",
+      "garmin-forerunner-265-music-aqua-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Garmin Forerunner 265 Music Aqua | RBS Альметьевск",
+      "Garmin Forerunner 265 Music Aqua | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "garmin-forerunner-265-music-aqua-#ELEMENT_ID#",
+      "garmin-forerunner-265-music-aqua-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "ck_TAGS": false,
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "TMP_ID": "0"
+  },
+  "summary": {
+    "photo_count": 4,
+    "price_count": 14,
+    "generic_property_count": 1,
+    "spec_row_count": 21
+  }
+}

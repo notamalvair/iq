@@ -1,0 +1,258 @@
+{
+  "product_id": 4177,
+  "product_key": "4177_PS Portal Black",
+  "name": "PS Portal Black",
+  "code": "ps-portal-black",
+  "active": true,
+  "sort": 500,
+  "description": "PlayStation Portal Remote Player Black - это портативное устройство для удалённого доступа к играм с вашей консоли PS5 через домашнюю сеть Wi-Fi. Оно позволяет запускать и играть в совместимые игры прямо на встроенном 8-дюймовом дисплее, освобождая телевизор для других пользователей или создавая дополнительную игровую зону в доме. Для работы требуется PS5-консоль и стабильное подключение к интернету.\nPlayStation\n+1\nПортативный плеер сохраняет элементы управления, знакомые по контроллеру DualSense®, включая адаптивные триггеры и тактильную обратную связь, обеспечивая удобство управления в играх. Устройство поддерживает потоковую передачу в разрешении Full HD (1080p) с частотой до 60 fps, что позволяет передавать изображение с консоли без значительных задержек.\nPlayStation\nЦвет Black (Midnight Black) подчёркивает современный внешний вид устройства и гармонирует с остальной игровой экосистемой PlayStation.",
+  "specifications_text": "Модель: PlayStation Portal Remote Player\nЦвет: Black (Midnight Black)\nТип устройства: Портативный Remote Play-плеер\nЭкран: 8″ LCD, 1080p (Full HD), 60 fps\nСоединение: Wi-Fi для подключения к PS5\nТактильная отдача: Адаптивные триггеры и тактильная обратная связь DualSense\nАудио: 3.5 мм аудио-разъём\nСовместимость: PS5 Remote Play и облачное стриминг-игры\nПитание: Встроенный аккумулятор\nВ комплекте: Устройство, USB-кабель, документация",
+  "specifications": [
+    {
+      "section": "",
+      "name": "Модель",
+      "value": "PlayStation Portal Remote Player"
+    },
+    {
+      "section": "",
+      "name": "Цвет",
+      "value": "Black (Midnight Black)"
+    },
+    {
+      "section": "",
+      "name": "Тип устройства",
+      "value": "Портативный Remote Play-плеер"
+    },
+    {
+      "section": "",
+      "name": "Экран",
+      "value": "8″ LCD, 1080p (Full HD), 60 fps"
+    },
+    {
+      "section": "",
+      "name": "Соединение",
+      "value": "Wi-Fi для подключения к PS5"
+    },
+    {
+      "section": "",
+      "name": "Тактильная отдача",
+      "value": "Адаптивные триггеры и тактильная обратная связь DualSense"
+    },
+    {
+      "section": "",
+      "name": "Аудио",
+      "value": "3.5 мм аудио-разъём"
+    },
+    {
+      "section": "",
+      "name": "Совместимость",
+      "value": "PS5 Remote Play и облачное стриминг-игры"
+    },
+    {
+      "section": "",
+      "name": "Питание",
+      "value": "Встроенный аккумулятор"
+    },
+    {
+      "section": "",
+      "name": "В комплекте",
+      "value": "Устройство, USB-кабель, документация"
+    }
+  ],
+  "category_path": [
+    "Игры",
+    "Игровые консоли",
+    "Sony PlayStation"
+  ],
+  "categories": [
+    "Игры > Игровые консоли > Sony PlayStation"
+  ],
+  "prices": [
+    {
+      "city_id": "2350",
+      "price": 28990,
+      "old_price": 28990
+    },
+    {
+      "city_id": "1372",
+      "price": 28990,
+      "old_price": 28990
+    },
+    {
+      "city_id": "3182",
+      "price": 28990,
+      "old_price": 28990
+    },
+    {
+      "city_id": "2752",
+      "price": 28990,
+      "old_price": 28990
+    },
+    {
+      "city_id": "3054",
+      "price": 28990,
+      "old_price": 28990
+    },
+    {
+      "city_id": "2314",
+      "price": 28990,
+      "old_price": 28990
+    },
+    {
+      "city_id": "2345",
+      "price": 28990,
+      "old_price": 38990
+    }
+  ],
+  "relations": {
+    "property_29_id": null,
+    "property_31_id": null,
+    "property_30_ids": [],
+    "property_32_ids": []
+  },
+  "photos": [
+    "photos/tr_PROPERTY_15/001_Sony-PlayStation-Portal-Remote-Player-Midnight-Black-2.jpg",
+    "photos/tr_PROPERTY_15/002_Sony-PlayStation-Portal-Remote-Player-Midnight-Black-4.jpg",
+    "photos/tr_PROPERTY_15/003_Sony-PlayStation-Portal-Remote-Player-Midnight-Black-3.jpg",
+    "photos/tr_PROPERTY_15/004_portativnaya_konsol_sony_playstation_portal_remote_player_midnight_black.jpg"
+  ],
+  "source": {
+    "product_json_path": "4177_PS Portal Black\\etl\\product.json",
+    "page_html_path": "4177_PS Portal Black\\raw\\page.html"
+  },
+  "woocommerce": {
+    "name": "PS Portal Black",
+    "description": "PlayStation Portal Remote Player Black - это портативное устройство для удалённого доступа к играм с вашей консоли PS5 через домашнюю сеть Wi-Fi. Оно позволяет запускать и играть в совместимые игры прямо на встроенном 8-дюймовом дисплее, освобождая телевизор для других пользователей или создавая дополнительную игровую зону в доме. Для работы требуется PS5-консоль и стабильное подключение к интернету.\nPlayStation\n+1\nПортативный плеер сохраняет элементы управления, знакомые по контроллеру DualSense®, включая адаптивные триггеры и тактильную обратную связь, обеспечивая удобство управления в играх. Устройство поддерживает потоковую передачу в разрешении Full HD (1080p) с частотой до 60 fps, что позволяет передавать изображение с консоли без значительных задержек.\nPlayStation\nЦвет Black (Midnight Black) подчёркивает современный внешний вид устройства и гармонирует с остальной игровой экосистемой PlayStation.",
+    "short_description": "PlayStation Portal Remote Player Black - это портативное устройство для удалённого доступа к играм с вашей консоли PS5 через домашнюю сеть Wi-Fi. Оно позволяет запускать и играть в совместимые игры прямо на встроенном 8-дюймовом дисплее, освобождая телевизор для других пользователей или создавая дополнительную игровую зону в доме. Для работы требуется PS5-консоль и стабильное подключение к интернету.",
+    "regular_price": "28990",
+    "sale_price": null,
+    "sku": "ps-portal-black",
+    "stock_quantity": null,
+    "categories": [
+      "Игры > Игровые консоли > Sony PlayStation"
+    ],
+    "image": "photos/tr_PROPERTY_15/001_Sony-PlayStation-Portal-Remote-Player-Midnight-Black-2.jpg",
+    "gallery": [
+      "photos/tr_PROPERTY_15/002_Sony-PlayStation-Portal-Remote-Player-Midnight-Black-4.jpg",
+      "photos/tr_PROPERTY_15/003_Sony-PlayStation-Portal-Remote-Player-Midnight-Black-3.jpg",
+      "photos/tr_PROPERTY_15/004_portativnaya_konsol_sony_playstation_portal_remote_player_midnight_black.jpg"
+    ],
+    "attributes": [
+      {
+        "name": "Модель",
+        "options": [
+          "PlayStation Portal Remote Player"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 1
+      },
+      {
+        "name": "Цвет",
+        "options": [
+          "Black (Midnight Black)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 2
+      },
+      {
+        "name": "Тип устройства",
+        "options": [
+          "Портативный Remote Play-плеер"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 3
+      },
+      {
+        "name": "Экран",
+        "options": [
+          "8″ LCD, 1080p (Full HD), 60 fps"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 4
+      },
+      {
+        "name": "Соединение",
+        "options": [
+          "Wi-Fi для подключения к PS5"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 5
+      },
+      {
+        "name": "Тактильная отдача",
+        "options": [
+          "Адаптивные триггеры и тактильная обратная связь DualSense"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 6
+      },
+      {
+        "name": "Аудио",
+        "options": [
+          "3.5 мм аудио-разъём"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 7
+      },
+      {
+        "name": "Совместимость",
+        "options": [
+          "PS5 Remote Play и облачное стриминг-игры"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 8
+      },
+      {
+        "name": "Питание",
+        "options": [
+          "Встроенный аккумулятор"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 9
+      },
+      {
+        "name": "В комплекте",
+        "options": [
+          "Устройство, USB-кабель, документация"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 10
+      }
+    ],
+    "meta": [
+      {
+        "key": "source_product_id",
+        "value": 4177
+      },
+      {
+        "key": "product_key",
+        "value": "4177_PS Portal Black"
+      },
+      {
+        "key": "source_product_json_path",
+        "value": "4177_PS Portal Black\\etl\\product.json"
+      },
+      {
+        "key": "source_page_html_path",
+        "value": "4177_PS Portal Black\\raw\\page.html"
+      }
+    ],
+    "tags": [],
+    "status": "publish",
+    "weight": null,
+    "length": null,
+    "width": null,
+    "height": null,
+    "mapping_source": "mapping.php"
+  }
+}

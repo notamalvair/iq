@@ -1,0 +1,450 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4205&WF=Y&find_section_section=335&lang=ru&type=catalog",
+    "product_id": "4205",
+    "fetched_at": "2026-04-02T11:20:25.405751+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Canon G7X Mark III - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Canon G7X Mark III - Редактирование",
+    "product_dir": "bitrix_export_output\\4205_Canon G7X Mark III"
+  },
+  "stats": {
+    "field_count": 115,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 6
+  },
+  "fields": {
+    "autosave_id": "2db962e9bf0c2080243d6a738f7766bca",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Canon G7X Mark III",
+    "CODE": "canon-g7x-mark-iii",
+    "SORT": "500",
+    "PROP[15][7669201]": "10596",
+    "PROP[15][7669202]": "10597",
+    "PROP[15][7669203]": "10598",
+    "PROP[15][7669204]": "10599",
+    "PROP[15][7669205]": "10600",
+    "PROP[15][7669206]": "10601",
+    "PROP[19][n0]": "",
+    "PROP[16][4205:16]": "Canon G7X Mark III",
+    "PROP[20][4205:20][VALUE]": "",
+    "PROP_20__4205_20__VALUE__TYPE_": "html",
+    "PROP_20__4205_20__VALUE__TEXT_": "Canon G7X Mark III — компактная цифровая камера для блогеров, путешественников и любителей качественной съёмки. Модель сочетает портативность с профессиональными функциями: 20,1 Мп сенсор, светосильный объектив f/1.8–2.8 и 4,2× оптический зум позволяют делать яркие фото и записывать видео в 4K. Удобный поворотный сенсорный экран идеально подходит для влогов и селфи. Камера оснащена стабилизацией изображения и возможностью прямой трансляции через YouTube, что делает её отличным выбором для современных контент-креаторов",
+    "PROP[21][4205:21][VALUE]": "",
+    "PROP_21__4205_21__VALUE__TYPE_": "html",
+    "PROP_21__4205_21__VALUE__TEXT_": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tCanon PowerShot G7 X Mark III\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tЧерный\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Матрица</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t20,1 Мп, 1″ CMOS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tDIGIC 8\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Объектив</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t8,8–36,8 мм (экв. 24–100 мм), f/1.8–2.8, 4,2× оптический зум\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Стабилизация</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tОптическая 5-осевая\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t3″ сенсорный поворотный, 1,04 млн точек\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Видео</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t4K до 30 fps, Full HD до 120 fps\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Фокусировка</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tАвтофокус с 31 точкой\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWi-Fi, Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСтереомикрофон, поддержка внешнего микрофона через адаптер\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аккумулятор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tNP-BX1, до 235 снимков на одной зарядке\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Зарядка</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tЧерез USB, поддержка быстрой зарядки\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Корпус</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tКомпактный, металлический, без защиты от влаги\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Габариты</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈105 × 60 × 41 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Вес</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈304 г (с аккумулятором и картой памяти)\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8700724][VALUE][price]": "99990",
+    "PROP[78][8700724][VALUE][city]": "2345",
+    "PROP[78][8700724][VALUE][old_price]": "109990",
+    "PROP[78][8700725][VALUE][price]": "99990",
+    "PROP[78][8700725][VALUE][city]": "2350",
+    "PROP[78][8700725][VALUE][old_price]": "120990",
+    "PROP[78][8700726][VALUE][price]": "99990",
+    "PROP[78][8700726][VALUE][city]": "1372",
+    "PROP[78][8700726][VALUE][old_price]": "120990",
+    "PROP[78][8700727][VALUE][price]": "99990",
+    "PROP[78][8700727][VALUE][city]": "3182",
+    "PROP[78][8700727][VALUE][old_price]": "120990",
+    "PROP[78][8700728][VALUE][price]": "99990",
+    "PROP[78][8700728][VALUE][city]": "2752",
+    "PROP[78][8700728][VALUE][old_price]": "120990",
+    "PROP[78][8700729][VALUE][price]": "99990",
+    "PROP[78][8700729][VALUE][city]": "3054",
+    "PROP[78][8700729][VALUE][old_price]": "120990",
+    "PROP[78][8700730][VALUE][price]": "99990",
+    "PROP[78][8700730][VALUE][city]": "2314",
+    "PROP[78][8700730][VALUE][old_price]": "120990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Canon PowerShot G7 X Mark III купить в Альметьевске | Магазин RBS",
+      "Canon PowerShot G7 X Mark III купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить компактную камеру Canon PowerShot G7 X Mark III в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить компактную камеру Canon PowerShot G7 X Mark III в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Canon PowerShot G7 X Mark III",
+      "Canon PowerShot G7 X Mark III"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Canon PowerShot G7 X Mark III | RBS Альметьевск",
+      "Canon PowerShot G7 X Mark III | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "canon-powershot-g7x-mark-iii-#ELEMENT_ID#",
+      "canon-powershot-g7x-mark-iii-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Canon PowerShot G7 X Mark III | RBS Альметьевск",
+      "Canon PowerShot G7 X Mark III | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "canon-powershot-g7x-mark-iii-#ELEMENT_ID#",
+      "canon-powershot-g7x-mark-iii-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "335",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "335",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "4205",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_21__4205_21__VALUE__TEXT_": {
+      "raw_html": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tCanon PowerShot G7 X Mark III\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tЧерный\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Матрица</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t20,1 Мп, 1″ CMOS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tDIGIC 8\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Объектив</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t8,8–36,8 мм (экв. 24–100 мм), f/1.8–2.8, 4,2× оптический зум\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Стабилизация</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tОптическая 5-осевая\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t3″ сенсорный поворотный, 1,04 млн точек\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Видео</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t4K до 30 fps, Full HD до 120 fps\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Фокусировка</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tАвтофокус с 31 точкой\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWi-Fi, Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСтереомикрофон, поддержка внешнего микрофона через адаптер\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аккумулятор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tNP-BX1, до 235 снимков на одной зарядке\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Зарядка</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tЧерез USB, поддержка быстрой зарядки\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Корпус</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tКомпактный, металлический, без защиты от влаги\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Габариты</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈105 × 60 × 41 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Вес</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈304 г (с аккумулятором и картой памяти)\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Модель\nCanon PowerShot G7 X Mark III\nЦвет\nЧерный\nМатрица\n20,1 Мп, 1″ CMOS\nПроцессор\nDIGIC 8\nОбъектив\n8,8–36,8 мм (экв. 24–100 мм), f/1.8–2.8, 4,2× оптический зум\nСтабилизация\nОптическая 5-осевая\nЭкран\n3″ сенсорный поворотный, 1,04 млн точек\nВидео\n4K до 30 fps, Full HD до 120 fps\nФокусировка\nАвтофокус с 31 точкой\nСвязь\nWi-Fi, Bluetooth\nАудио\nСтереомикрофон, поддержка внешнего микрофона через адаптер\nАккумулятор\nNP-BX1, до 235 снимков на одной зарядке\nЗарядка\nЧерез USB, поддержка быстрой зарядки\nКорпус\nКомпактный, металлический, без защиты от влаги\nГабариты\n≈105 × 60 × 41 мм\nВес\n≈304 г (с аккумулятором и картой памяти)"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10596",
+          "name": "d6c1b367420943388092e1f6f18b0a6f.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "106085",
+          "width": "700",
+          "height": "700",
+          "input_name": "PROP[15][7669201]",
+          "real_url": "https://rbs-store.ru/upload/iblock/bdd/llowpo164las7q6jty6v1inprx7ys26m.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/bdd/200_200_1/llowpo164las7q6jty6v1inprx7ys26m.jpg"
+        },
+        {
+          "file_id": "10597",
+          "name": "9d3d4a17a90a49f38ca95f0946715fb5.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "119338",
+          "width": "700",
+          "height": "700",
+          "input_name": "PROP[15][7669202]",
+          "real_url": "https://rbs-store.ru/upload/iblock/b57/gat21jdfjeiwv80fhpolro1qd2y7rfn8.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/b57/200_200_1/gat21jdfjeiwv80fhpolro1qd2y7rfn8.jpg"
+        },
+        {
+          "file_id": "10598",
+          "name": "1f153114d9fa4848a40d574e3257e4bf.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "121302",
+          "width": "700",
+          "height": "700",
+          "input_name": "PROP[15][7669203]",
+          "real_url": "https://rbs-store.ru/upload/iblock/cd3/ntm1mint0nl7tkko93l5x8qy92oyoo7l.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/cd3/200_200_1/ntm1mint0nl7tkko93l5x8qy92oyoo7l.jpg"
+        },
+        {
+          "file_id": "10599",
+          "name": "eb2020fa02d1489e9e7d5849d5ca44db.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "57733",
+          "width": "700",
+          "height": "700",
+          "input_name": "PROP[15][7669204]",
+          "real_url": "https://rbs-store.ru/upload/iblock/bf5/yyb6mehep1evp6d5l236ckdwi19bqu66.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/bf5/200_200_1/yyb6mehep1evp6d5l236ckdwi19bqu66.jpg"
+        },
+        {
+          "file_id": "10600",
+          "name": "719a6fde3f21421cb91ef22d5b27b3dd.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "65770",
+          "width": "700",
+          "height": "700",
+          "input_name": "PROP[15][7669205]",
+          "real_url": "https://rbs-store.ru/upload/iblock/5e8/1jdhudcss28d321mcik0uco0cww48t49.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/5e8/200_200_1/1jdhudcss28d321mcik0uco0cww48t49.jpg"
+        },
+        {
+          "file_id": "10601",
+          "name": "2979a03e2ab441eebaf9ce4cfef0cea7.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "58180",
+          "width": "700",
+          "height": "700",
+          "input_name": "PROP[15][7669206]",
+          "real_url": "https://rbs-store.ru/upload/iblock/70a/y00rmtjcpvibqny8rueqyy7lcrpqw9yp.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/70a/200_200_1/y00rmtjcpvibqny8rueqyy7lcrpqw9yp.jpg"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10596",
+          "name": "d6c1b367420943388092e1f6f18b0a6f.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "106085",
+          "width": "700",
+          "height": "700",
+          "input_name": "PROP[15][7669201]",
+          "real_url": "https://rbs-store.ru/upload/iblock/bdd/llowpo164las7q6jty6v1inprx7ys26m.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/bdd/200_200_1/llowpo164las7q6jty6v1inprx7ys26m.jpg",
+          "local_path": "photos/tr_PROPERTY_15/001_d6c1b367420943388092e1f6f18b0a6f.jpg"
+        },
+        {
+          "file_id": "10597",
+          "name": "9d3d4a17a90a49f38ca95f0946715fb5.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "119338",
+          "width": "700",
+          "height": "700",
+          "input_name": "PROP[15][7669202]",
+          "real_url": "https://rbs-store.ru/upload/iblock/b57/gat21jdfjeiwv80fhpolro1qd2y7rfn8.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/b57/200_200_1/gat21jdfjeiwv80fhpolro1qd2y7rfn8.jpg",
+          "local_path": "photos/tr_PROPERTY_15/002_9d3d4a17a90a49f38ca95f0946715fb5.jpg"
+        },
+        {
+          "file_id": "10598",
+          "name": "1f153114d9fa4848a40d574e3257e4bf.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "121302",
+          "width": "700",
+          "height": "700",
+          "input_name": "PROP[15][7669203]",
+          "real_url": "https://rbs-store.ru/upload/iblock/cd3/ntm1mint0nl7tkko93l5x8qy92oyoo7l.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/cd3/200_200_1/ntm1mint0nl7tkko93l5x8qy92oyoo7l.jpg",
+          "local_path": "photos/tr_PROPERTY_15/003_1f153114d9fa4848a40d574e3257e4bf.jpg"
+        },
+        {
+          "file_id": "10599",
+          "name": "eb2020fa02d1489e9e7d5849d5ca44db.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "57733",
+          "width": "700",
+          "height": "700",
+          "input_name": "PROP[15][7669204]",
+          "real_url": "https://rbs-store.ru/upload/iblock/bf5/yyb6mehep1evp6d5l236ckdwi19bqu66.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/bf5/200_200_1/yyb6mehep1evp6d5l236ckdwi19bqu66.jpg",
+          "local_path": "photos/tr_PROPERTY_15/004_eb2020fa02d1489e9e7d5849d5ca44db.jpg"
+        },
+        {
+          "file_id": "10600",
+          "name": "719a6fde3f21421cb91ef22d5b27b3dd.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "65770",
+          "width": "700",
+          "height": "700",
+          "input_name": "PROP[15][7669205]",
+          "real_url": "https://rbs-store.ru/upload/iblock/5e8/1jdhudcss28d321mcik0uco0cww48t49.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/5e8/200_200_1/1jdhudcss28d321mcik0uco0cww48t49.jpg",
+          "local_path": "photos/tr_PROPERTY_15/005_719a6fde3f21421cb91ef22d5b27b3dd.jpg"
+        },
+        {
+          "file_id": "10601",
+          "name": "2979a03e2ab441eebaf9ce4cfef0cea7.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "58180",
+          "width": "700",
+          "height": "700",
+          "input_name": "PROP[15][7669206]",
+          "real_url": "https://rbs-store.ru/upload/iblock/70a/y00rmtjcpvibqny8rueqyy7lcrpqw9yp.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/70a/200_200_1/y00rmtjcpvibqny8rueqyy7lcrpqw9yp.jpg",
+          "local_path": "photos/tr_PROPERTY_15/006_2979a03e2ab441eebaf9ce4cfef0cea7.jpg"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/bdd/llowpo164las7q6jty6v1inprx7ys26m.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/bdd/llowpo164las7q6jty6v1inprx7ys26m.jpg",
+      "name": "d6c1b367420943388092e1f6f18b0a6f.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_d6c1b367420943388092e1f6f18b0a6f.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/b57/gat21jdfjeiwv80fhpolro1qd2y7rfn8.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/b57/gat21jdfjeiwv80fhpolro1qd2y7rfn8.jpg",
+      "name": "9d3d4a17a90a49f38ca95f0946715fb5.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_9d3d4a17a90a49f38ca95f0946715fb5.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/cd3/ntm1mint0nl7tkko93l5x8qy92oyoo7l.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/cd3/ntm1mint0nl7tkko93l5x8qy92oyoo7l.jpg",
+      "name": "1f153114d9fa4848a40d574e3257e4bf.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_1f153114d9fa4848a40d574e3257e4bf.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/bf5/yyb6mehep1evp6d5l236ckdwi19bqu66.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/bf5/yyb6mehep1evp6d5l236ckdwi19bqu66.jpg",
+      "name": "eb2020fa02d1489e9e7d5849d5ca44db.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_eb2020fa02d1489e9e7d5849d5ca44db.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/5e8/1jdhudcss28d321mcik0uco0cww48t49.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/5e8/1jdhudcss28d321mcik0uco0cww48t49.jpg",
+      "name": "719a6fde3f21421cb91ef22d5b27b3dd.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/005_719a6fde3f21421cb91ef22d5b27b3dd.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/70a/y00rmtjcpvibqny8rueqyy7lcrpqw9yp.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/70a/y00rmtjcpvibqny8rueqyy7lcrpqw9yp.jpg",
+      "name": "2979a03e2ab441eebaf9ce4cfef0cea7.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/006_2979a03e2ab441eebaf9ce4cfef0cea7.jpg"
+    }
+  ],
+  "page_photo_candidates": []
+}

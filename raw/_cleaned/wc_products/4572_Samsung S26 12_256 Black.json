@@ -1,0 +1,196 @@
+{
+  "name": "Samsung S26 12/256 Black",
+  "description": "Samsung Galaxy S26 12 GB RAM / 256 GB Black - современный флагманский смартфон с ярким Dynamic AMOLED 2X дисплеем 6.3″ и частотой обновления 120 Hz, плавной работой интерфейса, мощной производительностью и сбалансированной камерой. Смартфон поддерживает 5G, Bluetooth 5.4, NFC и предоставляет расширенные возможности фото- и видеосъёмки с записью в формате 8K. Отличается компактным корпусом, стильным дизайном и автономной работой на уровне всего дня.",
+  "short_description": "Samsung Galaxy S26 12 GB RAM / 256 GB Black - современный флагманский смартфон с ярким Dynamic AMOLED 2X дисплеем 6.3″ и частотой обновления 120 Hz, плавной работой интерфейса, мощной производительностью и сбалансированной камерой. Смартфон поддерживает 5G, Bluetooth 5.4, NFC и предоставляет расширенные возможности фото- и видеосъёмки с записью в формате 8K. Отличается компактным корпусом, стильным дизайном и автономной работой на уровне всего дня.",
+  "regular_price": "79990",
+  "sale_price": "71990",
+  "sku": "s26-12-256-black",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Смартфоны > Samsung > Galaxy"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_32431_big.jpg",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_32432_big.jpg"
+  ],
+  "attributes": [
+    {
+      "name": "Модель",
+      "options": [
+        "Samsung Galaxy S26 2026"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "Black (чёрный)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Память",
+      "options": [
+        "12 GB RAM / 256 GB ROM"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Тип дисплея",
+      "options": [
+        "Dynamic AMOLED 2X"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Размер и параметры",
+      "options": [
+        "6.3″, FHD+ 2340×1080, 120 Hz"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Процессор",
+      "options": [
+        "Exynos 2600 / Snapdragon 8 Elite Gen 5 (в зависимости от региона)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Операционная система",
+      "options": [
+        "Android 16 / One UI 8.5"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Связь",
+      "options": [
+        "5G / Wi-Fi / Bluetooth 5.4 / NFC / GPS"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Основная камера",
+      "options": [
+        "50 MP (широк.) + 10 MP (телефото) + 12 MP (ультраширок.)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Фронтальная камера",
+      "options": [
+        "12 MP"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Особенности камеры",
+      "options": [
+        "OIS, 3× оптический зум, запись видео до 8K"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Функции",
+      "options": [
+        "Ночной режим, HDR, панорама"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Емкость",
+      "options": [
+        "≈4300 mAh"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Зарядка",
+      "options": [
+        "Быстрая зарядка, беспроводная зарядка"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Размеры",
+      "options": [
+        "149.6 x 71.7 x 7.2 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Вес",
+      "options": [
+        "≈167 г"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Защита",
+      "options": [
+        "IP68 (влагозащита), Gorilla Glass Victus 2"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 4572
+    },
+    {
+      "key": "product_key",
+      "value": "4572_Samsung S26 12_256 Black"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "4572_Samsung S26 12_256 Black\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "4572_Samsung S26 12_256 Black\\raw\\page.html"
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": "≈167 г",
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

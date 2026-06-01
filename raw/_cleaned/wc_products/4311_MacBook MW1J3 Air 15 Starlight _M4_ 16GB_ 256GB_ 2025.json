@@ -1,0 +1,200 @@
+{
+  "name": "MacBook MW1J3 Air 15 Starlight (M4, 16GB, 256GB) 2025",
+  "description": "MacBook Air 15″ 2025 в утончённом цвете Starlight сочетает в себе впечатляющую производительность и комфорт большого экрана. Благодаря мощному процессору Apple M4 этот ноутбук легко справляется с офисными задачами, творческими проектами и мультимедийным контентом, обеспечивая плавную работу системы и мгновенный отклик.\nОбъём 16 ГБ оперативной памяти обеспечивает эффективную многозадачность, а 256 ГБ SSD предлагает быстрый доступ к файлам и приложениям. Большой 15-дюймовый Retina-дисплей с насыщенными цветами и высокой детализацией делает работу и развлечение ещё более приятными и продуктивными.\nТонкий корпус из алюминия, низкий вес и длительное время автономной работы делают MacBook Air отличным выбором для работы, учёбы и творческих задач в дороге. Стильный цвет Starlight придаёт устройству лёгкую и современную эстетику.",
+  "short_description": "MacBook Air 15″ 2025 в утончённом цвете Starlight сочетает в себе впечатляющую производительность и комфорт большого экрана. Благодаря мощному процессору Apple M4 этот ноутбук легко справляется с офисными задачами, творческими проектами и мультимедийным контентом, обеспечивая плавную работу системы и мгновенный отклик.",
+  "regular_price": "121990",
+  "sale_price": null,
+  "sku": "macbook-mw1j3-air-15-starlight-m4-16gb-256gb-2025",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Ноутбуки > Apple > MacBook"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_31973_big.jpeg",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_31974_big.jpeg",
+    "photos/tr_PROPERTY_15/003_31978_big.jpeg",
+    "photos/tr_PROPERTY_15/004_31977_big.jpeg",
+    "photos/tr_PROPERTY_15/005_31976_big.jpeg",
+    "photos/tr_PROPERTY_15/006_31975_big.jpeg"
+  ],
+  "attributes": [
+    {
+      "name": "Модель",
+      "options": [
+        "MacBook Air 15″ (2025)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "Starlight"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Процессор",
+      "options": [
+        "Apple M4"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Оперативная память",
+      "options": [
+        "16 ГБ"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Встроенная память",
+      "options": [
+        "256 ГБ SSD"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Экран",
+      "options": [
+        "15.3″ Retina, IPS, высокое разрешение"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Графика",
+      "options": [
+        "Встроенная графика Apple"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Клавиатура",
+      "options": [
+        "Magic Keyboard с подсветкой"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Трекпад",
+      "options": [
+        "Force Touch"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Аудио",
+      "options": [
+        "Стереодинамики с пространственным звуком"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Камера",
+      "options": [
+        "HD-камера для видеосвязи"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Связь",
+      "options": [
+        "Wi-Fi, Bluetooth"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Порты",
+      "options": [
+        "USB-C/Thunderbolt, аудио-разъём 3.5 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Питание",
+      "options": [
+        "Встроенный аккумулятор, зарядка USB-C"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Операционная система",
+      "options": [
+        "macOS"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Материал корпуса",
+      "options": [
+        "Алюминий"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Комплектация",
+      "options": [
+        "MacBook Air, адаптер питания, USB-C кабель, документация"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 4311
+    },
+    {
+      "key": "product_key",
+      "value": "4311_MacBook MW1J3 Air 15 Starlight _M4_ 16GB_ 256GB_ 2025"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "4311_MacBook MW1J3 Air 15 Starlight _M4_ 16GB_ 256GB_ 2025\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "4311_MacBook MW1J3 Air 15 Starlight _M4_ 16GB_ 256GB_ 2025\\raw\\page.html"
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": null,
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

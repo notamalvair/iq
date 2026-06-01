@@ -1,0 +1,152 @@
+{
+  "name": "Sony WH-1000XM6",
+  "description": "Sony WH-1000XM6 - новое поколение тишины и чистого звука\nSony WH-1000XM6 - это флагманские беспроводные наушники с улучшенной системой активного шумоподавления и ещё более точным звучанием. Новое поколение процессора обработки аудио и расширенная система микрофонов позволяют эффективно изолироваться от внешнего шума и автоматически подстраиваться под окружающую среду.\nЗвук стал более детализированным и естественным: чистые высокие частоты, выразительная середина и глубокий, контролируемый бас. Поддержка продвинутых аудиокодеков обеспечивает высокое качество беспроводной передачи музыки без задержек и потерь.\nОбновлённая эргономика, мягкие амбушюры и сниженный вес делают Sony WH-1000XM6 комфортными даже при длительном ношении. Это универсальное решение для работы, путешествий и повседневного использования, когда важны комфорт, тишина и премиальный звук.",
+  "short_description": "Sony WH-1000XM6 - новое поколение тишины и чистого звука",
+  "regular_price": "36990",
+  "sale_price": null,
+  "sku": "sony-wh-1000xm6",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Наушники > Sony"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_7ce8a285445a3200995a4ea7fe3511765fcea9d62ca23c7b2bb8cf6887177eeb.jpg.webp",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_83d153659b08bbfe7fd446b3cceedc9cb482ed492fb46721d5f2107b6598e799.jpg.webp",
+    "photos/tr_PROPERTY_15/003_be328438fdd49c6a6c03cd2849e2c56a0b61746cad3aa94038985351669ee8c3.jpg.webp"
+  ],
+  "attributes": [
+    {
+      "name": "Модель",
+      "options": [
+        "Sony WH-1000XM6"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "Чёрный / Белый / Синий"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Тип устройства",
+      "options": [
+        "Беспроводные полноразмерные наушники"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Динамики",
+      "options": [
+        "Динамические излучатели нового поколения"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Шумоподавление",
+      "options": [
+        "Активное шумоподавление (ANC) с интеллектуальной адаптацией"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Подключение",
+      "options": [
+        "Bluetooth"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Аудиокодеки",
+      "options": [
+        "SBC, AAC, LDAC"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Управление",
+      "options": [
+        "Сенсорное управление, автоматическая пауза при снятии"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Микрофон",
+      "options": [
+        "Многомикрофонная система с шумоподавлением для звонков"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Время работы",
+      "options": [
+        "До 30 часов с активным шумоподавлением"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Питание",
+      "options": [
+        "Встроенный аккумулятор, зарядка USB-C"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Комплектация",
+      "options": [
+        "Наушники Sony WH-1000XM6, защитный чехол, USB-C кабель, аудиокабель 3.5 мм, документация"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 4270
+    },
+    {
+      "key": "product_key",
+      "value": "4270_Sony WH-1000XM6"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "4270_Sony WH-1000XM6\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "4270_Sony WH-1000XM6\\raw\\page.html"
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": null,
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

@@ -1,0 +1,151 @@
+{
+  "product_id": 3114,
+  "product_key": "3114_Labubu Exciting Macaron",
+  "name": "Labubu Exciting Macaron",
+  "code": "labubu-exciting-macaron",
+  "active": true,
+  "sort": 500,
+  "description": "Labubu Exiting Macaron - коллекционная фигурка из серии The Monsters. Эта модель выполнена в мягких пастельных оттенках и отличается высоким качеством проработки деталей.\nМатериал: высококачественный PVC\nВысота: около 10 см\nУпаковка: фирменная коробка\nИдеально подойдёт для пополнения коллекции или в качестве оригинального подарка ценителям дизайнерских фигурок.",
+  "specifications_text": "",
+  "specifications": [],
+  "category_path": [
+    "Хобби",
+    "Коллекционные фигурки"
+  ],
+  "categories": [
+    "Хобби > Коллекционные фигурки"
+  ],
+  "prices": [
+    {
+      "city_id": null,
+      "price": 6490,
+      "old_price": null
+    },
+    {
+      "city_id": null,
+      "price": 6490,
+      "old_price": 9990
+    },
+    {
+      "city_id": "1372",
+      "price": 9990,
+      "old_price": 9990
+    },
+    {
+      "city_id": "3182",
+      "price": 9990,
+      "old_price": 9990
+    },
+    {
+      "city_id": "2752",
+      "price": 9990,
+      "old_price": 9990
+    },
+    {
+      "city_id": "3054",
+      "price": 9990,
+      "old_price": 9990
+    },
+    {
+      "city_id": "2314",
+      "price": 9990,
+      "old_price": 9990
+    },
+    {
+      "city_id": "2349",
+      "price": 6490,
+      "old_price": 10990
+    },
+    {
+      "city_id": "2344",
+      "price": 6490,
+      "old_price": 10990
+    },
+    {
+      "city_id": "3012",
+      "price": 6490,
+      "old_price": 10990
+    },
+    {
+      "city_id": "3108",
+      "price": 6490,
+      "old_price": 10990
+    },
+    {
+      "city_id": "2350",
+      "price": 9990,
+      "old_price": 9990
+    },
+    {
+      "city_id": "2345",
+      "price": 9990,
+      "old_price": 19990
+    },
+    {
+      "city_id": "3319",
+      "price": 6490,
+      "old_price": 10990
+    },
+    {
+      "city_id": "2347",
+      "price": 6490,
+      "old_price": 10990
+    }
+  ],
+  "relations": {
+    "property_29_id": null,
+    "property_31_id": null,
+    "property_30_ids": [],
+    "property_32_ids": []
+  },
+  "photos": [
+    "photos/tr_PROPERTY_15/001_orig.jpeg",
+    "photos/tr_PROPERTY_15/002_orig _1_.jpeg"
+  ],
+  "source": {
+    "product_json_path": "3114_Labubu Exciting Macaron\\etl\\product.json",
+    "page_html_path": "3114_Labubu Exciting Macaron\\raw\\page.html"
+  },
+  "woocommerce": {
+    "name": "Labubu Exciting Macaron",
+    "description": "Labubu Exiting Macaron - коллекционная фигурка из серии The Monsters. Эта модель выполнена в мягких пастельных оттенках и отличается высоким качеством проработки деталей.\nМатериал: высококачественный PVC\nВысота: около 10 см\nУпаковка: фирменная коробка\nИдеально подойдёт для пополнения коллекции или в качестве оригинального подарка ценителям дизайнерских фигурок.",
+    "short_description": "Labubu Exiting Macaron - коллекционная фигурка из серии The Monsters. Эта модель выполнена в мягких пастельных оттенках и отличается высоким качеством проработки деталей.",
+    "regular_price": "6490",
+    "sale_price": null,
+    "sku": "labubu-exciting-macaron",
+    "stock_quantity": null,
+    "categories": [
+      "Хобби > Коллекционные фигурки"
+    ],
+    "image": "photos/tr_PROPERTY_15/001_orig.jpeg",
+    "gallery": [
+      "photos/tr_PROPERTY_15/002_orig _1_.jpeg"
+    ],
+    "attributes": [],
+    "meta": [
+      {
+        "key": "source_product_id",
+        "value": 3114
+      },
+      {
+        "key": "product_key",
+        "value": "3114_Labubu Exciting Macaron"
+      },
+      {
+        "key": "source_product_json_path",
+        "value": "3114_Labubu Exciting Macaron\\etl\\product.json"
+      },
+      {
+        "key": "source_page_html_path",
+        "value": "3114_Labubu Exciting Macaron\\raw\\page.html"
+      }
+    ],
+    "tags": [],
+    "status": "publish",
+    "weight": null,
+    "length": null,
+    "width": null,
+    "height": null,
+    "mapping_source": "mapping.php"
+  }
+}

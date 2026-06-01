@@ -1,0 +1,315 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=2438&WF=Y&find_section_section=224&lang=ru&type=catalog",
+    "product_id": "2438",
+    "fetched_at": "2026-04-02T09:48:26.562182+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Apple iPhone 16 Plus 256GB Pink - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Apple iPhone 16 Plus 256GB Pink - Редактирование",
+    "product_dir": "bitrix_export_output\\2438_Apple iPhone 16 Plus 256GB Pink"
+  },
+  "stats": {
+    "field_count": 146,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 1
+  },
+  "fields": {
+    "autosave_id": "2de662b81cf6f15402542fb63f3e1752d",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Apple iPhone 16 Plus 256GB Pink",
+    "CODE": "apple-iphone-16-plus-256gb-pink",
+    "SORT": "174",
+    "PROP[15][3817630]": "7944",
+    "PROP[19][n0]": "",
+    "PROP[16][2438:16]": "Apple iPhone 16 Plus 256GB Pink",
+    "PROP[20][2438:20][VALUE]": "",
+    "PROP_20__2438_20__VALUE__TYPE_": "html",
+    "PROP_20__2438_20__VALUE__TEXT_": "iPhone 16: Новые возможности и технологии Apple Intelligence<br>\r\n <br>\r\n Apple Intelligence<br>\r\n iPhone 16 был создан для работы с системой Apple Intelligence — персональной интеллектуальной системой, которая помогает пользователям легко писать, выражать свои мысли и выполнять задачи. Революционная система защиты конфиденциальности обеспечивает безопасность данных, гарантируя, что никто, включая Apple, не сможет получить к ним доступ.<br>\r\n <br>\r\n Новая кнопка камеры<br>\r\n В iPhone 16 появилась новая сенсорная кнопка для управления камерой, которая позволяет быстрее получать доступ к инструментам камеры. С помощью свайпа можно легко настраивать такие параметры, как экспозиция и глубина резкости, переключаться между объективами или использовать цифровой зум для идеального кадра.<br>\r\n <br>\r\n Новая система камер<br>\r\n iPhone 16 оснащен новой универсальной системой камер, которая обеспечивает отличные результаты как для макросъемки, так и для панорамных фото. 48-мегапиксельная камера Fusion с технологией \"два в одном\" позволяет делать высококачественные фотографии. Ультраширокоугольная камера идеально подходит для съемки крупным планом, а также для создания масштабных снимков. Также доступна функция пространственной съемки для создания 3D-контента, который можно просматривать с помощью Apple Vision Pro.<br>\r\n <br>\r\n Процессор A18<br>\r\n Процессор A18, разработанный специально для Apple Intelligence, значительно превосходит предыдущие поколения, включая A16 Bionic в iPhone 15. Он поддерживает функции нового уровня, такие как Photographic Styles и Camera Control, обеспечивая высокую производительность и энергоэффективность для увеличения времени автономной работы устройства.<br>\r\n <br>\r\nЗаключение&nbsp;iPhone 16 сочетает в себе новейшие технологии Apple Intelligence, улучшенные возможности камеры и производительность процессора A18, что делает его отличным выбором для пользователей, стремящихся к инновационным решениям.",
+    "PROP[21][2438:21][VALUE]": "",
+    "PROP_21__2438_21__VALUE__TYPE_": "html",
+    "PROP_21__2438_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t iPhone 16 Plus\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 256 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t «Pink»\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t A18 Bionic\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"7\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t 6,7\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 2796x1290\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Яркость\r\n\t</td>\r\n\t<td>\r\n\t\t 1200 кд/м²\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Контрастность\r\n\t</td>\r\n\t<td>\r\n\t\t 2000000:1\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Плотность пикселей на дюйм\r\n\t</td>\r\n\t<td>\r\n\t\t 460 пикс/дюйм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t OLED\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Технологии дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t True Tone\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"8\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение камеры\r\n\t</td>\r\n\t<td>\r\n\t\t 48 Мп + 24 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип объектива\r\n\t</td>\r\n\t<td>\r\n\t\t Fusion / Ultra Wide\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Диафрагма\r\n\t</td>\r\n\t<td>\r\n\t\t Fusion: 48 МП ƒ/1.6, сверхширокоугольная: 12МП ƒ/2.2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стабилизация изображения\r\n\t</td>\r\n\t<td>\r\n\t\t Оптическая стабилизация изображения сдвигом матрицы\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зум (фото)\r\n\t</td>\r\n\t<td>\r\n\t\t Оптический 2x / Цифровой 5х\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Покрытие линз\r\n\t</td>\r\n\t<td>\r\n\t\t Антибликовое покрытие линз (Fusion)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита объектива\r\n\t</td>\r\n\t<td>\r\n\t\t Сапфировое стекло\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции камеры\r\n\t</td>\r\n\t<td>\r\n\t\t Вспышка True Tone / Режим «Портрет» / Функция Smart HDR 5 / Панорамная съёмка / Макросъемка / Пространственные фотографии\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Запись видео\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение видео\r\n\t</td>\r\n\t<td>\r\n\t\t 4K Dolby Vision с частотой 24, 25, 30 или 60 кадров/с\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение замедленного видео\r\n\t</td>\r\n\t<td>\r\n\t\t HD-видео 1080р c частотой 120 кадров/с или 240 кадров/с\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зум (видео)\r\n\t</td>\r\n\t<td>\r\n\t\t Цифровой 3х / Оптический 2x (на уменьшение)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции видео\r\n\t</td>\r\n\t<td>\r\n\t\t Режим «Таймлапс» со стабилизацией изображения / Видео «Таймлапс» в Ночном режиме / Пространственная аудио- и стереозапись / Снижение уровня шума от ветра / Аудио микс\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Фронтальная камера\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t 12 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Диафрагма фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t ƒ/1.9\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение видео фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t HDR‑видео в стандарте 4 К Dolby Vision с частотой до 60 кадров/с\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t Вспышка Retina Flash / Стабилизация кинематографического видео (4K, 1080p и 720p) / Технология Photonic Engine\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Связь и подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Сотовая и беспроводная сеть\r\n\t</td>\r\n\t<td>\r\n\t\t 5G (sub‑6 GHz) / Gigabit Class LTE / Wi‑Fi 6 (802.11ax)/WLAN\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Навигация\r\n\t</td>\r\n\t<td>\r\n\t\t GPS / ГЛОНАСС / Galileo / QZSS / BeiDou / NavIC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разъём\r\n\t</td>\r\n\t<td>\r\n\t\t USB Type-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t SIM-карта\r\n\t</td>\r\n\t<td>\r\n\t\t dual-SIM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Тип аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\t Li-Ion\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t От сети / От компьютера / Беспроводная\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Время работы\r\n\t</td>\r\n\t<td>\r\n\t\t Воспроизведение видео\r\n\t</td>\r\n\t<td>\r\n\t\t До 27 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Просмотр видео в режиме стриминга\r\n\t</td>\r\n\t<td>\r\n\t\t До 24 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Воспроизведение аудио\r\n\t</td>\r\n\t<td>\r\n\t\t До 100 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал\r\n\t</td>\r\n\t<td>\r\n\t\t Алюминий\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Высота\r\n\t</td>\r\n\t<td>\r\n\t\t 160,9 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ширина\r\n\t</td>\r\n\t<td>\r\n\t\t 77,8 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Толщина\r\n\t</td>\r\n\t<td>\r\n\t\t 7,8 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t 199 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"6\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Поддержка MagSafe\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип разблокировки\r\n\t</td>\r\n\t<td>\r\n\t\t Face ID\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Кнопка Action\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Датчики\r\n\t</td>\r\n\t<td>\r\n\t\t Трёхосевой гироскоп / Акселерометр / Барометр / Датчик приближения\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита от воды\r\n\t</td>\r\n\t<td>\r\n\t\t До 30 минут при погружении до 6 метров\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Доп. возможности\r\n\t</td>\r\n\t<td>\r\n\t\t Apple Pay / Siri / Экстренный вызов SOS через спутник\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Срок службы, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t Кабель USB-С (1 м)\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][2438:29]": "45",
+    "PROP[31][2438:31]": "1784",
+    "PROP[32][3817769]": "2434",
+    "PROP[32][3817770]": "2436",
+    "PROP[32][3817771]": "2437",
+    "PROP[32][3817772]": "2435",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][3817767]": "2433",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8723990][VALUE][price]": "77990",
+    "PROP[78][8723990][VALUE][city]": "1372",
+    "PROP[78][8723990][VALUE][old_price]": "101990",
+    "PROP[78][8723991][VALUE][price]": "89,990",
+    "PROP[78][8723991][VALUE][city]": "2316",
+    "PROP[78][8723991][VALUE][old_price]": "95,990",
+    "PROP[78][8723992][VALUE][price]": "84990",
+    "PROP[78][8723992][VALUE][city]": "2315",
+    "PROP[78][8723992][VALUE][old_price]": "91990",
+    "PROP[78][8723993][VALUE][price]": "77990",
+    "PROP[78][8723993][VALUE][city]": "2314",
+    "PROP[78][8723993][VALUE][old_price]": "101990",
+    "PROP[78][8723994][VALUE][price]": "81990",
+    "PROP[78][8723994][VALUE][city]": "2344",
+    "PROP[78][8723994][VALUE][old_price]": "92990",
+    "PROP[78][8723995][VALUE][price]": "76990",
+    "PROP[78][8723995][VALUE][city]": "2345",
+    "PROP[78][8723995][VALUE][old_price]": "86990",
+    "PROP[78][8723996][VALUE][price]": "81990",
+    "PROP[78][8723996][VALUE][city]": "2347",
+    "PROP[78][8723996][VALUE][old_price]": "92990",
+    "PROP[78][8723997][VALUE][price]": "89990",
+    "PROP[78][8723997][VALUE][city]": "2346",
+    "PROP[78][8723997][VALUE][old_price]": "97490",
+    "PROP[78][8723998][VALUE][price]": "77990",
+    "PROP[78][8723998][VALUE][city]": "2752",
+    "PROP[78][8723998][VALUE][old_price]": "101990",
+    "PROP[78][8723999][VALUE][price]": "94990",
+    "PROP[78][8723999][VALUE][city]": "2349",
+    "PROP[78][8723999][VALUE][old_price]": "92990",
+    "PROP[78][8724000][VALUE][price]": "77990",
+    "PROP[78][8724000][VALUE][city]": "3054",
+    "PROP[78][8724000][VALUE][old_price]": "101990",
+    "PROP[78][8724001][VALUE][price]": "77990",
+    "PROP[78][8724001][VALUE][city]": "3182",
+    "PROP[78][8724001][VALUE][old_price]": "101990",
+    "PROP[78][8724002][VALUE][price]": "97990",
+    "PROP[78][8724002][VALUE][city]": "3012",
+    "PROP[78][8724002][VALUE][old_price]": "104990",
+    "PROP[78][8724003][VALUE][price]": "97990",
+    "PROP[78][8724003][VALUE][city]": "3108",
+    "PROP[78][8724003][VALUE][old_price]": "104990",
+    "PROP[78][8724004][VALUE][price]": "77990",
+    "PROP[78][8724004][VALUE][city]": "2350",
+    "PROP[78][8724004][VALUE][old_price]": "101990",
+    "PROP[78][8724005][VALUE][price]": "86990",
+    "PROP[78][8724005][VALUE][city]": "3319",
+    "PROP[78][8724005][VALUE][old_price]": "92990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Apple iPhone 16 Plus 256GB Pink купить в Альметьевске | Магазин RBS",
+      "Apple iPhone 16 Plus 256GB Pink купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Apple iPhone 16 Plus 256 ГБ в розовом цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Apple iPhone 16 Plus 256 ГБ в розовом цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Apple iPhone 16 Plus 256 ГБ Pink (Розовый)",
+      "Apple iPhone 16 Plus 256 ГБ Pink (Розовый)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple iPhone 16 Plus Pink 256GB | RBS Альметьевск",
+      "Apple iPhone 16 Plus Pink 256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-iphone-16-plus-pink-256gb-#ELEMENT_ID#",
+      "apple-iphone-16-plus-pink-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple iPhone 16 Plus Pink 256GB | RBS Альметьевск",
+      "Apple iPhone 16 Plus Pink 256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-iphone-16-plus-pink-256gb-#ELEMENT_ID#",
+      "apple-iphone-16-plus-pink-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "224",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "224",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "2438",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PROP[68][2438:68][VALUE]": "92990",
+    "PROP[68][2438:68][DESCRIPTION]": "",
+    "PROP[17][2438:17][VALUE]": "84990",
+    "PROP[17][2438:17][DESCRIPTION]": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__2438_20__VALUE__TEXT_": {
+      "raw_html": "iPhone 16: Новые возможности и технологии Apple Intelligence<br>\r\n <br>\r\n Apple Intelligence<br>\r\n iPhone 16 был создан для работы с системой Apple Intelligence — персональной интеллектуальной системой, которая помогает пользователям легко писать, выражать свои мысли и выполнять задачи. Революционная система защиты конфиденциальности обеспечивает безопасность данных, гарантируя, что никто, включая Apple, не сможет получить к ним доступ.<br>\r\n <br>\r\n Новая кнопка камеры<br>\r\n В iPhone 16 появилась новая сенсорная кнопка для управления камерой, которая позволяет быстрее получать доступ к инструментам камеры. С помощью свайпа можно легко настраивать такие параметры, как экспозиция и глубина резкости, переключаться между объективами или использовать цифровой зум для идеального кадра.<br>\r\n <br>\r\n Новая система камер<br>\r\n iPhone 16 оснащен новой универсальной системой камер, которая обеспечивает отличные результаты как для макросъемки, так и для панорамных фото. 48-мегапиксельная камера Fusion с технологией \"два в одном\" позволяет делать высококачественные фотографии. Ультраширокоугольная камера идеально подходит для съемки крупным планом, а также для создания масштабных снимков. Также доступна функция пространственной съемки для создания 3D-контента, который можно просматривать с помощью Apple Vision Pro.<br>\r\n <br>\r\n Процессор A18<br>\r\n Процессор A18, разработанный специально для Apple Intelligence, значительно превосходит предыдущие поколения, включая A16 Bionic в iPhone 15. Он поддерживает функции нового уровня, такие как Photographic Styles и Camera Control, обеспечивая высокую производительность и энергоэффективность для увеличения времени автономной работы устройства.<br>\r\n <br>\r\nЗаключение&nbsp;iPhone 16 сочетает в себе новейшие технологии Apple Intelligence, улучшенные возможности камеры и производительность процессора A18, что делает его отличным выбором для пользователей, стремящихся к инновационным решениям.",
+      "clean_text": "iPhone 16: Новые возможности и технологии Apple Intelligence\nApple Intelligence\niPhone 16 был создан для работы с системой Apple Intelligence — персональной интеллектуальной системой, которая помогает пользователям легко писать, выражать свои мысли и выполнять задачи. Революционная система защиты конфиденциальности обеспечивает безопасность данных, гарантируя, что никто, включая Apple, не сможет получить к ним доступ.\nНовая кнопка камеры\nВ iPhone 16 появилась новая сенсорная кнопка для управления камерой, которая позволяет быстрее получать доступ к инструментам камеры. С помощью свайпа можно легко настраивать такие параметры, как экспозиция и глубина резкости, переключаться между объективами или использовать цифровой зум для идеального кадра.\nНовая система камер\niPhone 16 оснащен новой универсальной системой камер, которая обеспечивает отличные результаты как для макросъемки, так и для панорамных фото. 48-мегапиксельная камера Fusion с технологией \"два в одном\" позволяет делать высококачественные фотографии. Ультраширокоугольная камера идеально подходит для съемки крупным планом, а также для создания масштабных снимков. Также доступна функция пространственной съемки для создания 3D-контента, который можно просматривать с помощью Apple Vision Pro.\nПроцессор A18\nПроцессор A18, разработанный специально для Apple Intelligence, значительно превосходит предыдущие поколения, включая A16 Bionic в iPhone 15. Он поддерживает функции нового уровня, такие как Photographic Styles и Camera Control, обеспечивая высокую производительность и энергоэффективность для увеличения времени автономной работы устройства.\nЗаключение iPhone 16 сочетает в себе новейшие технологии Apple Intelligence, улучшенные возможности камеры и производительность процессора A18, что делает его отличным выбором для пользователей, стремящихся к инновационным решениям."
+    },
+    "PROP_21__2438_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t iPhone 16 Plus\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 256 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t «Pink»\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t A18 Bionic\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"7\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t 6,7\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 2796x1290\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Яркость\r\n\t</td>\r\n\t<td>\r\n\t\t 1200 кд/м²\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Контрастность\r\n\t</td>\r\n\t<td>\r\n\t\t 2000000:1\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Плотность пикселей на дюйм\r\n\t</td>\r\n\t<td>\r\n\t\t 460 пикс/дюйм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t OLED\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Технологии дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t True Tone\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"8\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение камеры\r\n\t</td>\r\n\t<td>\r\n\t\t 48 Мп + 24 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип объектива\r\n\t</td>\r\n\t<td>\r\n\t\t Fusion / Ultra Wide\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Диафрагма\r\n\t</td>\r\n\t<td>\r\n\t\t Fusion: 48 МП ƒ/1.6, сверхширокоугольная: 12МП ƒ/2.2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стабилизация изображения\r\n\t</td>\r\n\t<td>\r\n\t\t Оптическая стабилизация изображения сдвигом матрицы\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зум (фото)\r\n\t</td>\r\n\t<td>\r\n\t\t Оптический 2x / Цифровой 5х\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Покрытие линз\r\n\t</td>\r\n\t<td>\r\n\t\t Антибликовое покрытие линз (Fusion)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита объектива\r\n\t</td>\r\n\t<td>\r\n\t\t Сапфировое стекло\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции камеры\r\n\t</td>\r\n\t<td>\r\n\t\t Вспышка True Tone / Режим «Портрет» / Функция Smart HDR 5 / Панорамная съёмка / Макросъемка / Пространственные фотографии\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Запись видео\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение видео\r\n\t</td>\r\n\t<td>\r\n\t\t 4K Dolby Vision с частотой 24, 25, 30 или 60 кадров/с\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение замедленного видео\r\n\t</td>\r\n\t<td>\r\n\t\t HD-видео 1080р c частотой 120 кадров/с или 240 кадров/с\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зум (видео)\r\n\t</td>\r\n\t<td>\r\n\t\t Цифровой 3х / Оптический 2x (на уменьшение)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции видео\r\n\t</td>\r\n\t<td>\r\n\t\t Режим «Таймлапс» со стабилизацией изображения / Видео «Таймлапс» в Ночном режиме / Пространственная аудио- и стереозапись / Снижение уровня шума от ветра / Аудио микс\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Фронтальная камера\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t 12 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Диафрагма фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t ƒ/1.9\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение видео фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t HDR‑видео в стандарте 4 К Dolby Vision с частотой до 60 кадров/с\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t Вспышка Retina Flash / Стабилизация кинематографического видео (4K, 1080p и 720p) / Технология Photonic Engine\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Связь и подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Сотовая и беспроводная сеть\r\n\t</td>\r\n\t<td>\r\n\t\t 5G (sub‑6 GHz) / Gigabit Class LTE / Wi‑Fi 6 (802.11ax)/WLAN\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Навигация\r\n\t</td>\r\n\t<td>\r\n\t\t GPS / ГЛОНАСС / Galileo / QZSS / BeiDou / NavIC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разъём\r\n\t</td>\r\n\t<td>\r\n\t\t USB Type-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t SIM-карта\r\n\t</td>\r\n\t<td>\r\n\t\t dual-SIM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Тип аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\t Li-Ion\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t От сети / От компьютера / Беспроводная\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Время работы\r\n\t</td>\r\n\t<td>\r\n\t\t Воспроизведение видео\r\n\t</td>\r\n\t<td>\r\n\t\t До 27 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Просмотр видео в режиме стриминга\r\n\t</td>\r\n\t<td>\r\n\t\t До 24 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Воспроизведение аудио\r\n\t</td>\r\n\t<td>\r\n\t\t До 100 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал\r\n\t</td>\r\n\t<td>\r\n\t\t Алюминий\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Высота\r\n\t</td>\r\n\t<td>\r\n\t\t 160,9 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ширина\r\n\t</td>\r\n\t<td>\r\n\t\t 77,8 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Толщина\r\n\t</td>\r\n\t<td>\r\n\t\t 7,8 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t 199 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"6\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Поддержка MagSafe\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип разблокировки\r\n\t</td>\r\n\t<td>\r\n\t\t Face ID\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Кнопка Action\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Датчики\r\n\t</td>\r\n\t<td>\r\n\t\t Трёхосевой гироскоп / Акселерометр / Барометр / Датчик приближения\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита от воды\r\n\t</td>\r\n\t<td>\r\n\t\t До 30 минут при погружении до 6 метров\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Доп. возможности\r\n\t</td>\r\n\t<td>\r\n\t\t Apple Pay / Siri / Экстренный вызов SOS через спутник\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Срок службы, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t Кабель USB-С (1 м)\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nСерия\niPhone 16 Plus\nПамять\n256 ГБ\nЦвет\n«Pink»\nПроцессор\nПроцессор\nA18 Bionic\nДисплей\nДиагональ\n6,7\nРазрешение\n2796x1290\nЯркость\n1200 кд/м²\nКонтрастность\n2000000:1\nПлотность пикселей на дюйм\n460 пикс/дюйм\nТип дисплея\nOLED\nТехнологии дисплея\nTrue Tone\nКамера\nРазрешение камеры\n48 Мп + 24 Мп\nТип объектива\nFusion / Ultra Wide\nДиафрагма\nFusion: 48 МП ƒ/1.6, сверхширокоугольная: 12МП ƒ/2.2\nСтабилизация изображения\nОптическая стабилизация изображения сдвигом матрицы\nЗум (фото)\nОптический 2x / Цифровой 5х\nПокрытие линз\nАнтибликовое покрытие линз (Fusion)\nЗащита объектива\nСапфировое стекло\nФункции камеры\nВспышка True Tone / Режим «Портрет» / Функция Smart HDR 5 / Панорамная съёмка / Макросъемка / Пространственные фотографии\nЗапись видео\nРазрешение видео\n4K Dolby Vision с частотой 24, 25, 30 или 60 кадров/с\nРазрешение замедленного видео\nHD-видео 1080р c частотой 120 кадров/с или 240 кадров/с\nЗум (видео)\nЦифровой 3х / Оптический 2x (на уменьшение)\nФункции видео\nРежим «Таймлапс» со стабилизацией изображения / Видео «Таймлапс» в Ночном режиме / Пространственная аудио- и стереозапись / Снижение уровня шума от ветра / Аудио микс\nФронтальная камера\nРазрешение фронтальной камеры\n12 Мп\nДиафрагма фронтальной камеры\nƒ/1.9\nРазрешение видео фронтальной камеры\nHDR‑видео в стандарте 4 К Dolby Vision с частотой до 60 кадров/с\nФункции фронтальной камеры\nВспышка Retina Flash / Стабилизация кинематографического видео (4K, 1080p и 720p) / Технология Photonic Engine\nСвязь и подключение\nСотовая и беспроводная сеть\n5G (sub‑6 GHz) / Gigabit Class LTE / Wi‑Fi 6 (802.11ax)/WLAN\nНавигация\nGPS / ГЛОНАСС / Galileo / QZSS / BeiDou / NavIC\nРазъём\nUSB Type-C\nSIM-карта\ndual-SIM\nПитание\nТип аккумулятора\nLi-Ion\nЗарядка\nОт сети / От компьютера / Беспроводная\nВремя работы\nВоспроизведение видео\nДо 27 часов\nПросмотр видео в режиме стриминга\nДо 24 часов\nВоспроизведение аудио\nДо 100 часов\nКорпус\nМатериал\nАлюминий\nВысота\n160,9 мм\nШирина\n77,8 мм\nТолщина\n7,8 мм\nВес\n199 г\nДополнительно\nПоддержка MagSafe\nДа\nТип разблокировки\nFace ID\nКнопка Action\nДа\nДатчики\nТрёхосевой гироскоп / Акселерометр / Барометр / Датчик приближения\nЗащита от воды\nДо 30 минут при погружении до 6 метров\nДоп. возможности\nApple Pay / Siri / Экстренный вызов SOS через спутник\nЗаводские данные\nСтрана производителя\nКитай\nГарантия, мес\n12\nСрок службы, мес\n12\nКомплектация\nВ комплекте\nКабель USB-С (1 м)"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "7944",
+          "name": "61NdsxDMjjL.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "234519",
+          "width": "1396",
+          "height": "1733",
+          "input_name": "PROP[15][3817630]",
+          "real_url": "https://rbs-store.ru/upload/iblock/41a/hlf8r76cj7u4jvs6mhp4f0obukl81o3k.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/41a/200_200_1/hlf8r76cj7u4jvs6mhp4f0obukl81o3k.jpg"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "7944",
+          "name": "61NdsxDMjjL.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "234519",
+          "width": "1396",
+          "height": "1733",
+          "input_name": "PROP[15][3817630]",
+          "real_url": "https://rbs-store.ru/upload/iblock/41a/hlf8r76cj7u4jvs6mhp4f0obukl81o3k.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/41a/200_200_1/hlf8r76cj7u4jvs6mhp4f0obukl81o3k.jpg",
+          "local_path": "photos/tr_PROPERTY_15/001_61NdsxDMjjL.jpg"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/41a/hlf8r76cj7u4jvs6mhp4f0obukl81o3k.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/41a/hlf8r76cj7u4jvs6mhp4f0obukl81o3k.jpg",
+      "name": "61NdsxDMjjL.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_61NdsxDMjjL.jpg"
+    }
+  ],
+  "page_photo_candidates": []
+}

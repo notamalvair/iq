@@ -1,0 +1,148 @@
+{
+  "product_id": 3226,
+  "product_key": "3226_Наушники Samsung Galaxy Buds 3 Pro Silver _серебро_ с шумоподавлением",
+  "name": "Наушники Samsung Galaxy Buds 3 Pro Silver (серебро) с шумоподавлением",
+  "code": "naushniki-samsung-galaxy-buds-3-pro-silver-serebro-s-shumopodavleniem",
+  "active": true,
+  "sort": 500,
+  "description": "Беспроводные наушники Samsung Galaxy Buds 3 Pro Silver (серебро) представляют собой сочетание стильного дизайна, продвинутого шумоподавления и богатого звучания.\nЭлегантный дизайн наушников выделяется элегантным кейсом с полупрозрачной крышкой и удобной формой. Светодиодные индикаторы на кейсе отображают уровень заряда, добавляя модели особый шарм.\nНаушники оснащены продвинутой системой активного шумоподавления, которая работает совместно с AI-алгоритмами для максимальной эффективности. Это позволяет наслаждаться чистым звуком даже в шумных условиях.\nДвухканальный усилитель обеспечивает глубокое и объемное звучание, обеспечивая богатое и насыщенное звучание.\nФункция Multipoint позволяет одновременно подключать наушники к нескольким устройствам Galaxy, что обеспечивает удобство использования.\nНаушники совместимы с смартфонами, поддерживающими Galaxy AI, и предлагают функции, такие как расшифровка речи, перевод телефонных звонков в реальном времени и коммуникация в шумных местах.\nБеспроводные наушники поставляются в комплекте с одним наушником, разъемом USB Type-C и версией Global. Цвет товара - серебристый, конструкция - внутриканальные, тип крепления - без крепления, тип - беспроводные наушники, система активного шумоподавления (ANC) - Да, тип акустического оформления - закрытые.",
+  "specifications_text": "",
+  "specifications": [],
+  "category_path": [
+    "Электроника",
+    "Смартфоны",
+    "Samsung",
+    "Galaxy"
+  ],
+  "categories": [
+    "Электроника > Смартфоны > Samsung > Galaxy"
+  ],
+  "prices": [
+    {
+      "city_id": null,
+      "price": 12990,
+      "old_price": 18990
+    },
+    {
+      "city_id": "1372",
+      "price": 15990,
+      "old_price": 15990
+    },
+    {
+      "city_id": "3182",
+      "price": 15990,
+      "old_price": 15990
+    },
+    {
+      "city_id": "2752",
+      "price": 15990,
+      "old_price": 15990
+    },
+    {
+      "city_id": "3054",
+      "price": 15990,
+      "old_price": 15990
+    },
+    {
+      "city_id": "2314",
+      "price": 15990,
+      "old_price": 15990
+    },
+    {
+      "city_id": "2350",
+      "price": 15990,
+      "old_price": 15990
+    },
+    {
+      "city_id": "2344",
+      "price": 12990,
+      "old_price": 18990
+    },
+    {
+      "city_id": "3319",
+      "price": 12990,
+      "old_price": 18990
+    },
+    {
+      "city_id": "2347",
+      "price": 12990,
+      "old_price": 18990
+    },
+    {
+      "city_id": "2349",
+      "price": 12990,
+      "old_price": 18990
+    },
+    {
+      "city_id": "2345",
+      "price": 15990,
+      "old_price": 25990
+    }
+  ],
+  "relations": {
+    "property_29_id": null,
+    "property_31_id": 1446,
+    "property_30_ids": [],
+    "property_32_ids": []
+  },
+  "photos": [
+    "photos/tr_PROPERTY_15/001_optimize _81_.webp",
+    "photos/tr_PROPERTY_15/002_optimize _85_.webp",
+    "photos/tr_PROPERTY_15/003_optimize _84_.webp",
+    "photos/tr_PROPERTY_15/004_optimize _83_.webp",
+    "photos/tr_PROPERTY_15/005_optimize _82_.webp"
+  ],
+  "source": {
+    "product_json_path": "3226_Наушники Samsung Galaxy Buds 3 Pro Silver _серебро_ с шумоподавлением\\etl\\product.json",
+    "page_html_path": "3226_Наушники Samsung Galaxy Buds 3 Pro Silver _серебро_ с шумоподавлением\\raw\\page.html"
+  },
+  "woocommerce": {
+    "name": "Наушники Samsung Galaxy Buds 3 Pro Silver (серебро) с шумоподавлением",
+    "description": "Беспроводные наушники Samsung Galaxy Buds 3 Pro Silver (серебро) представляют собой сочетание стильного дизайна, продвинутого шумоподавления и богатого звучания.\nЭлегантный дизайн наушников выделяется элегантным кейсом с полупрозрачной крышкой и удобной формой. Светодиодные индикаторы на кейсе отображают уровень заряда, добавляя модели особый шарм.\nНаушники оснащены продвинутой системой активного шумоподавления, которая работает совместно с AI-алгоритмами для максимальной эффективности. Это позволяет наслаждаться чистым звуком даже в шумных условиях.\nДвухканальный усилитель обеспечивает глубокое и объемное звучание, обеспечивая богатое и насыщенное звучание.\nФункция Multipoint позволяет одновременно подключать наушники к нескольким устройствам Galaxy, что обеспечивает удобство использования.\nНаушники совместимы с смартфонами, поддерживающими Galaxy AI, и предлагают функции, такие как расшифровка речи, перевод телефонных звонков в реальном времени и коммуникация в шумных местах.\nБеспроводные наушники поставляются в комплекте с одним наушником, разъемом USB Type-C и версией Global. Цвет товара - серебристый, конструкция - внутриканальные, тип крепления - без крепления, тип - беспроводные наушники, система активного шумоподавления (ANC) - Да, тип акустического оформления - закрытые.",
+    "short_description": "Беспроводные наушники Samsung Galaxy Buds 3 Pro Silver (серебро) представляют собой сочетание стильного дизайна, продвинутого шумоподавления и богатого звучания.",
+    "regular_price": "18990",
+    "sale_price": "12990",
+    "sku": "naushniki-samsung-galaxy-buds-3-pro-silver-serebro-s-shumopodavleniem",
+    "stock_quantity": null,
+    "categories": [
+      "Электроника > Смартфоны > Samsung > Galaxy"
+    ],
+    "image": "photos/tr_PROPERTY_15/001_optimize _81_.webp",
+    "gallery": [
+      "photos/tr_PROPERTY_15/002_optimize _85_.webp",
+      "photos/tr_PROPERTY_15/003_optimize _84_.webp",
+      "photos/tr_PROPERTY_15/004_optimize _83_.webp",
+      "photos/tr_PROPERTY_15/005_optimize _82_.webp"
+    ],
+    "attributes": [],
+    "meta": [
+      {
+        "key": "source_product_id",
+        "value": 3226
+      },
+      {
+        "key": "product_key",
+        "value": "3226_Наушники Samsung Galaxy Buds 3 Pro Silver _серебро_ с шумоподавлением"
+      },
+      {
+        "key": "source_product_json_path",
+        "value": "3226_Наушники Samsung Galaxy Buds 3 Pro Silver _серебро_ с шумоподавлением\\etl\\product.json"
+      },
+      {
+        "key": "source_page_html_path",
+        "value": "3226_Наушники Samsung Galaxy Buds 3 Pro Silver _серебро_ с шумоподавлением\\raw\\page.html"
+      },
+      {
+        "key": "property_31_id",
+        "value": 1446
+      }
+    ],
+    "tags": [],
+    "status": "publish",
+    "weight": null,
+    "length": null,
+    "width": null,
+    "height": null,
+    "mapping_source": "mapping.php"
+  }
+}

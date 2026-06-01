@@ -1,0 +1,433 @@
+{
+  "name": "Яндекс Станция Стрит",
+  "description": "Яндекс Станция Стрит - первая портативная станция с Алисой, которую можно использовать за пределами дома. Все привычные функции Алисы доступны при подключении к смартфону в режиме модема, а голосовое управление музыкой будет доступно и без интернета. Станцию Стрит с Алисой можно брать с собой куда угодно - на пикник, в путешествие или на тренировку. Если колонку подключить к мобильной точке доступа Wi-Fi, она не только включит любимые треки, но и найдёт информацию в интернете, поставит таймер и поможет с другими бытовыми задачами, а ещё поддержит диалог на разные темы.",
+  "short_description": "Яндекс Станция Стрит - первая портативная станция с Алисой, которую можно использовать за пределами дома. Все привычные функции Алисы доступны при подключении к смартфону в режиме модема, а голосовое управление музыкой будет доступно и без интернета. Станцию Стрит с Алисой можно брать с собой куда угодно - на пикник, в путешествие или на тренировку. Если колонку подключить к мобильной точке доступа Wi-Fi, она не только включит любимые треки, но и найдёт информацию в интернете, поставит таймер и поможет с другими бытовыми задачами, а ещё поддержит диалог на разные темы.",
+  "regular_price": "14990",
+  "sale_price": "11990",
+  "sku": "yandeks-stantsiya-strit",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Смартфоны"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_faeb5fb0083ea83f60d1d5827607de3219eddbbbcf9bd7d4b2b752f84df1bde3.jpg.webp",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_85311dbdce6aca5a272d37f90f3ebb4973924af5f25a81efe8ca01016056d21b.jpg.webp",
+    "photos/tr_PROPERTY_15/003_31aed34db13eb00a2a52a81ee4270d3e00e6b323368ffe28514f639254965442.jpg.webp"
+  ],
+  "attributes": [
+    {
+      "name": "Модель",
+      "options": [
+        "Яндекс Станция Стрит"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Дата выхода",
+      "options": [
+        "20 мая 2025 года"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Цвета",
+      "options": [
+        "Черный, зеленый, оранжевый, фиолетовый, серый"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Вес",
+      "options": [
+        "700 г"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Индикация",
+      "options": [
+        "Светодиодная индикация уровня заряда"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Отображение информации",
+      "options": [
+        "Уровень заряда, уведомления, режимы работы"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Цветовая сигнализация",
+      "options": [
+        "Пульсирующий зеленый - звонок/уведомление, мигающий зеленый - будильник/таймер"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Акустическая система",
+      "options": [
+        "2 динамика: низкочастотный (44×80 мм, 20 Вт) и высокочастотный (24 мм, 10 Вт)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Суммарная мощность",
+      "options": [
+        "30 Вт"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Частотный диапазон",
+      "options": [
+        "80-20 000 Гц"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Пассивные излучатели",
+      "options": [
+        "2 шт. для усиления басов"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Режимы звучания",
+      "options": [
+        "Автоматическое переключение между \"Помещение\" и \"Улица\", ручная настройка"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Стереопара",
+      "options": [
+        "Объединение двух колонок в стереосистему"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Количество",
+      "options": [
+        "3 микрофона"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Функции",
+      "options": [
+        "Распознавание голоса, анализ акустики пространства"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Управление",
+      "options": [
+        "Кнопка отключения микрофонов",
+        "Голосовое управление устройствами умного дома"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Wi-Fi",
+      "options": [
+        "802.11a/b/g/n/ac (2,4 и 5 ГГц)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    },
+    {
+      "name": "Bluetooth",
+      "options": [
+        "5.0 BLE"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 18
+    },
+    {
+      "name": "Дополнительно",
+      "options": [
+        "Поддержка USB Power Delivery для быстрой зарядки"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 19
+    },
+    {
+      "name": "Multi-Wi-Fi",
+      "options": [
+        "Запоминание нескольких сетей, автоматическое переключение"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 20
+    },
+    {
+      "name": "Аккумулятор",
+      "options": [
+        "Li-ion, 3300 мАч, 7,2 В"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 21
+    },
+    {
+      "name": "Время работы",
+      "options": [
+        "До 12 часов непрерывного воспроизведения музыки"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 22
+    },
+    {
+      "name": "Быстрая зарядка",
+      "options": [
+        "30 минут зарядки = 4 часа работы, полная зарядка за 2,5 часа"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 23
+    },
+    {
+      "name": "Рекомендуемый адаптер",
+      "options": [
+        "12 В / 36 Вт (приобретается отдельно)",
+        "12 В / 36 Вт с поддержкой USB Power Delivery"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 24
+    },
+    {
+      "name": "Степень защиты",
+      "options": [
+        "IP67 (полная защита от пыли, погружение в воду до 1 м на 30 мин)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 25
+    },
+    {
+      "name": "Устойчивость к влаге",
+      "options": [
+        "Работа под дождем, оповещение о попадании влаги в разъем"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 26
+    },
+    {
+      "name": "Устойчивость к температурам",
+      "options": [
+        "Предупреждение о перегреве или переохлаждении"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 27
+    },
+    {
+      "name": "Материал корпуса",
+      "options": [
+        "Пластик, специальная ткань устойчивая к выгоранию"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 28
+    },
+    {
+      "name": "Ремешок",
+      "options": [
+        "Съемный ремешок с карабином в комплекте"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 29
+    },
+    {
+      "name": "Голосовое управление",
+      "options": [
+        "Распознавание команд даже в шумной обстановке"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 30
+    },
+    {
+      "name": "Работа без интернета",
+      "options": [
+        "Базовые команды управления музыкой по Bluetooth"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 31
+    },
+    {
+      "name": "Мультизадачность",
+      "options": [
+        "Выполнение двух команд одновременно"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 32
+    },
+    {
+      "name": "Языки",
+      "options": [
+        "Русский, казахский; английский с опцией \"Алиса Про\""
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 33
+    },
+    {
+      "name": "Интеграция",
+      "options": [
+        "Приложение \"Дом с Алисой\""
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 34
+    },
+    {
+      "name": "Сценарии",
+      "options": [
+        "Создание и выполнение сценариев умного дома"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 35
+    },
+    {
+      "name": "Портативность",
+      "options": [
+        "Встроенный аккумулятор, возможность использования на улице"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 36
+    },
+    {
+      "name": "Геолокация",
+      "options": [
+        "Работа в любой стране мира"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 37
+    },
+    {
+      "name": "Автоопределение окружения",
+      "options": [
+        "Автоматическая адаптация звука под условия помещения/улицы"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 38
+    },
+    {
+      "name": "Эквалайзер",
+      "options": [
+        "Дополнительные настройки звука в приложении"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 39
+    },
+    {
+      "name": "Основная",
+      "options": [
+        "Колонка, кабель USB Type-C, ремешок с карабином, документация"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 40
+    },
+    {
+      "name": "Отсутствует в комплекте",
+      "options": [
+        "Блок питания (приобретается отдельно)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 41
+    },
+    {
+      "name": "Гарантийный срок",
+      "options": [
+        "1 год"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 42
+    },
+    {
+      "name": "Срок службы",
+      "options": [
+        "2 года"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 43
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 3353
+    },
+    {
+      "key": "product_key",
+      "value": "3353_Яндекс Станция Стрит"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "3353_Яндекс Станция Стрит\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "3353_Яндекс Станция Стрит\\raw\\page.html"
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": "700 г",
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

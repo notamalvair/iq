@@ -1,0 +1,419 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4163&WF=Y&find_section_section=325&lang=ru&type=catalog",
+    "product_id": "4163",
+    "fetched_at": "2026-04-02T11:17:36.165149+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Nothing Phone 2 12/512GB White - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Nothing Phone 2 12/512GB White - Редактирование",
+    "product_dir": "bitrix_export_output\\4163_Nothing Phone 2 12_512GB White"
+  },
+  "stats": {
+    "field_count": 114,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 5
+  },
+  "fields": {
+    "autosave_id": "2081d3c357ec2dd77b3d97cd22347f439",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Nothing Phone 2 12/512GB White",
+    "CODE": "nothing-phone-2-12-512gb-white",
+    "SORT": "500",
+    "PROP[15][7657696]": "10523",
+    "PROP[15][7657697]": "10524",
+    "PROP[15][7657698]": "10525",
+    "PROP[15][7657699]": "10526",
+    "PROP[15][7657700]": "10527",
+    "PROP[19][n0]": "",
+    "PROP[16][4163:16]": "Nothing Phone 2 12/512GB White",
+    "PROP[20][4163:20][VALUE]": "",
+    "PROP_20__4163_20__VALUE__TYPE_": "html",
+    "PROP_20__4163_20__VALUE__TEXT_": "Nothing Phone 2 16/512 White — смартфон с современными техническими характеристиками и сдержанным дизайном. Устройство оснащено OLED-дисплеем с высокой детализацией и плавной частотой обновления, что обеспечивает комфортное взаимодействие с интерфейсом и просмотр мультимедийного контента.<br>\r\n <br>\r\n Модель работает на базе процессора Snapdragon 8+ Gen 1 и укомплектована 16 ГБ оперативной памяти, что позволяет стабильно выполнять повседневные задачи, а также запускать ресурсоёмкие приложения. Встроенный накопитель объёмом 512 ГБ предоставляет достаточно пространства для хранения данных без необходимости использования внешних носителей.<br>\r\n <br>\r\n Основной фотомодуль с двумя сенсорами по 50 Мп предназначен для съёмки фото и видео при различных условиях освещения. Фронтальная камера подходит для видеосвязи и съёмки автопортретов. Смартфон поддерживает актуальные стандарты беспроводной связи, включая 5G, и оснащён аккумулятором, рассчитанным на продолжительное использование в течение дня.<br>\r\n <br>\r\nNothing Phone 2 функционирует под управлением Android с фирменной оболочкой Nothing OS и подойдёт пользователям, которым важны производительность, объём памяти и нейтральное цветовое исполнение корпуса.",
+    "PROP[21][4163:21][VALUE]": "",
+    "PROP_21__4163_21__VALUE__TYPE_": "html",
+    "PROP_21__4163_21__VALUE__TEXT_": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tNothing Phone 2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWhite\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Оперативная память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t16 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Встроенная память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t512 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Операционная система</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid с оболочкой Nothing OS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t6.7″ OLED, 2412 × 1080, частота обновления до 120 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tQualcomm Snapdragon 8+ Gen 1\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Графический процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAdreno 730\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Основная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t50 Мп + 50 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Фронтальная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t32 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Видео</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tЗапись видео до 4K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t5G, LTE, Wi-Fi, Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Навигация</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tGPS, ГЛОНАСС\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Беспроводные интерфейсы</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tNFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСтереодинамики\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аккумулятор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t4700 мА·ч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Зарядка</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tБыстрая и беспроводная зарядка\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Защита корпуса</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tIP54\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Габариты</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t162.1 × 76.4 × 8.6 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Вес</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈201 г\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8700570][VALUE][price]": "59990",
+    "PROP[78][8700570][VALUE][city]": "2350",
+    "PROP[78][8700570][VALUE][old_price]": "69990",
+    "PROP[78][8700571][VALUE][price]": "59990",
+    "PROP[78][8700571][VALUE][city]": "1372",
+    "PROP[78][8700571][VALUE][old_price]": "69990",
+    "PROP[78][8700572][VALUE][price]": "59990",
+    "PROP[78][8700572][VALUE][city]": "3182",
+    "PROP[78][8700572][VALUE][old_price]": "69990",
+    "PROP[78][8700573][VALUE][price]": "59990",
+    "PROP[78][8700573][VALUE][city]": "2752",
+    "PROP[78][8700573][VALUE][old_price]": "69990",
+    "PROP[78][8700574][VALUE][price]": "59990",
+    "PROP[78][8700574][VALUE][city]": "3054",
+    "PROP[78][8700574][VALUE][old_price]": "69990",
+    "PROP[78][8700575][VALUE][price]": "59990",
+    "PROP[78][8700575][VALUE][city]": "2314",
+    "PROP[78][8700575][VALUE][old_price]": "69990",
+    "PROP[78][8700576][VALUE][price]": "59990",
+    "PROP[78][8700576][VALUE][city]": "2345",
+    "PROP[78][8700576][VALUE][old_price]": "69990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Nothing Phone 2 12/512GB White купить в Альметьевске | Магазин RBS",
+      "Nothing Phone 2 12/512GB White купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Nothing Phone 2 12/512 ГБ в белом цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Nothing Phone 2 12/512 ГБ в белом цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Nothing Phone 2 12/512 ГБ White (Белый)",
+      "Nothing Phone 2 12/512 ГБ White (Белый)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Nothing Phone 2 White 12/512GB | RBS Альметьевск",
+      "Nothing Phone 2 White 12/512GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "nothing-phone-2-white-12-512gb-#ELEMENT_ID#",
+      "nothing-phone-2-white-12-512gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Nothing Phone 2 White 12/512GB | RBS Альметьевск",
+      "Nothing Phone 2 White 12/512GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "nothing-phone-2-white-12-512gb-#ELEMENT_ID#",
+      "nothing-phone-2-white-12-512gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "325",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "325",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "4163",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__4163_20__VALUE__TEXT_": {
+      "raw_html": "Nothing Phone 2 16/512 White — смартфон с современными техническими характеристиками и сдержанным дизайном. Устройство оснащено OLED-дисплеем с высокой детализацией и плавной частотой обновления, что обеспечивает комфортное взаимодействие с интерфейсом и просмотр мультимедийного контента.<br>\r\n <br>\r\n Модель работает на базе процессора Snapdragon 8+ Gen 1 и укомплектована 16 ГБ оперативной памяти, что позволяет стабильно выполнять повседневные задачи, а также запускать ресурсоёмкие приложения. Встроенный накопитель объёмом 512 ГБ предоставляет достаточно пространства для хранения данных без необходимости использования внешних носителей.<br>\r\n <br>\r\n Основной фотомодуль с двумя сенсорами по 50 Мп предназначен для съёмки фото и видео при различных условиях освещения. Фронтальная камера подходит для видеосвязи и съёмки автопортретов. Смартфон поддерживает актуальные стандарты беспроводной связи, включая 5G, и оснащён аккумулятором, рассчитанным на продолжительное использование в течение дня.<br>\r\n <br>\r\nNothing Phone 2 функционирует под управлением Android с фирменной оболочкой Nothing OS и подойдёт пользователям, которым важны производительность, объём памяти и нейтральное цветовое исполнение корпуса.",
+      "clean_text": "Nothing Phone 2 16/512 White — смартфон с современными техническими характеристиками и сдержанным дизайном. Устройство оснащено OLED-дисплеем с высокой детализацией и плавной частотой обновления, что обеспечивает комфортное взаимодействие с интерфейсом и просмотр мультимедийного контента.\nМодель работает на базе процессора Snapdragon 8+ Gen 1 и укомплектована 16 ГБ оперативной памяти, что позволяет стабильно выполнять повседневные задачи, а также запускать ресурсоёмкие приложения. Встроенный накопитель объёмом 512 ГБ предоставляет достаточно пространства для хранения данных без необходимости использования внешних носителей.\nОсновной фотомодуль с двумя сенсорами по 50 Мп предназначен для съёмки фото и видео при различных условиях освещения. Фронтальная камера подходит для видеосвязи и съёмки автопортретов. Смартфон поддерживает актуальные стандарты беспроводной связи, включая 5G, и оснащён аккумулятором, рассчитанным на продолжительное использование в течение дня.\nNothing Phone 2 функционирует под управлением Android с фирменной оболочкой Nothing OS и подойдёт пользователям, которым важны производительность, объём памяти и нейтральное цветовое исполнение корпуса."
+    },
+    "PROP_21__4163_21__VALUE__TEXT_": {
+      "raw_html": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tNothing Phone 2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWhite\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Оперативная память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t16 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Встроенная память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t512 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Операционная система</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid с оболочкой Nothing OS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t6.7″ OLED, 2412 × 1080, частота обновления до 120 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tQualcomm Snapdragon 8+ Gen 1\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Графический процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAdreno 730\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Основная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t50 Мп + 50 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Фронтальная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t32 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Видео</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tЗапись видео до 4K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t5G, LTE, Wi-Fi, Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Навигация</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tGPS, ГЛОНАСС\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Беспроводные интерфейсы</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tNFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСтереодинамики\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аккумулятор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t4700 мА·ч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Зарядка</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tБыстрая и беспроводная зарядка\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Защита корпуса</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tIP54\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Габариты</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t162.1 × 76.4 × 8.6 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Вес</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈201 г\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Модель\nNothing Phone 2\nЦвет\nWhite\nОперативная память\n16 ГБ\nВстроенная память\n512 ГБ\nОперационная система\nAndroid с оболочкой Nothing OS\nЭкран\n6.7″ OLED, 2412 × 1080, частота обновления до 120 Гц\nПроцессор\nQualcomm Snapdragon 8+ Gen 1\nГрафический процессор\nAdreno 730\nОсновная камера\n50 Мп + 50 Мп\nФронтальная камера\n32 Мп\nВидео\nЗапись видео до 4K\nСвязь\n5G, LTE, Wi-Fi, Bluetooth\nНавигация\nGPS, ГЛОНАСС\nБеспроводные интерфейсы\nNFC\nАудио\nСтереодинамики\nАккумулятор\n4700 мА·ч\nЗарядка\nБыстрая и беспроводная зарядка\nЗащита корпуса\nIP54\nГабариты\n162.1 × 76.4 × 8.6 мм\nВес\n≈201 г"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10523",
+          "name": "10825.970.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "62002",
+          "width": "626",
+          "height": "800",
+          "input_name": "PROP[15][7657696]",
+          "real_url": "https://rbs-store.ru/upload/iblock/fc9/97bm81849nhfaxvx1mfrvo4v2ch9zyga.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/fc9/200_200_1/97bm81849nhfaxvx1mfrvo4v2ch9zyga.webp"
+        },
+        {
+          "file_id": "10524",
+          "name": "20054.970.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "34616",
+          "width": "912",
+          "height": "970",
+          "input_name": "PROP[15][7657697]",
+          "real_url": "https://rbs-store.ru/upload/iblock/7f0/uk0m8uzvxp4712qpkdsyjbcxu1xiujed.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/7f0/200_200_1/uk0m8uzvxp4712qpkdsyjbcxu1xiujed.webp"
+        },
+        {
+          "file_id": "10525",
+          "name": "20056.970.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "9062",
+          "width": "970",
+          "height": "970",
+          "input_name": "PROP[15][7657698]",
+          "real_url": "https://rbs-store.ru/upload/iblock/26d/ndg69gok0ieci40qnr3zicmlwmtn6xaj.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/26d/200_200_1/ndg69gok0ieci40qnr3zicmlwmtn6xaj.webp"
+        },
+        {
+          "file_id": "10526",
+          "name": "20055.970.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "7464",
+          "width": "803",
+          "height": "970",
+          "input_name": "PROP[15][7657699]",
+          "real_url": "https://rbs-store.ru/upload/iblock/964/l4jpizitlclyj0kdba5szv2o7u4mliuz.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/964/200_200_1/l4jpizitlclyj0kdba5szv2o7u4mliuz.webp"
+        },
+        {
+          "file_id": "10527",
+          "name": "20057.970.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "3358",
+          "width": "970",
+          "height": "970",
+          "input_name": "PROP[15][7657700]",
+          "real_url": "https://rbs-store.ru/upload/iblock/708/1a2bm8dgckedq31km2f8pf0q4ss4jnz2.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/708/200_200_1/1a2bm8dgckedq31km2f8pf0q4ss4jnz2.webp"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10523",
+          "name": "10825.970.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "62002",
+          "width": "626",
+          "height": "800",
+          "input_name": "PROP[15][7657696]",
+          "real_url": "https://rbs-store.ru/upload/iblock/fc9/97bm81849nhfaxvx1mfrvo4v2ch9zyga.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/fc9/200_200_1/97bm81849nhfaxvx1mfrvo4v2ch9zyga.webp",
+          "local_path": "photos/tr_PROPERTY_15/001_10825.970.webp"
+        },
+        {
+          "file_id": "10524",
+          "name": "20054.970.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "34616",
+          "width": "912",
+          "height": "970",
+          "input_name": "PROP[15][7657697]",
+          "real_url": "https://rbs-store.ru/upload/iblock/7f0/uk0m8uzvxp4712qpkdsyjbcxu1xiujed.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/7f0/200_200_1/uk0m8uzvxp4712qpkdsyjbcxu1xiujed.webp",
+          "local_path": "photos/tr_PROPERTY_15/002_20054.970.webp"
+        },
+        {
+          "file_id": "10525",
+          "name": "20056.970.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "9062",
+          "width": "970",
+          "height": "970",
+          "input_name": "PROP[15][7657698]",
+          "real_url": "https://rbs-store.ru/upload/iblock/26d/ndg69gok0ieci40qnr3zicmlwmtn6xaj.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/26d/200_200_1/ndg69gok0ieci40qnr3zicmlwmtn6xaj.webp",
+          "local_path": "photos/tr_PROPERTY_15/003_20056.970.webp"
+        },
+        {
+          "file_id": "10526",
+          "name": "20055.970.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "7464",
+          "width": "803",
+          "height": "970",
+          "input_name": "PROP[15][7657699]",
+          "real_url": "https://rbs-store.ru/upload/iblock/964/l4jpizitlclyj0kdba5szv2o7u4mliuz.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/964/200_200_1/l4jpizitlclyj0kdba5szv2o7u4mliuz.webp",
+          "local_path": "photos/tr_PROPERTY_15/004_20055.970.webp"
+        },
+        {
+          "file_id": "10527",
+          "name": "20057.970.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "3358",
+          "width": "970",
+          "height": "970",
+          "input_name": "PROP[15][7657700]",
+          "real_url": "https://rbs-store.ru/upload/iblock/708/1a2bm8dgckedq31km2f8pf0q4ss4jnz2.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/708/200_200_1/1a2bm8dgckedq31km2f8pf0q4ss4jnz2.webp",
+          "local_path": "photos/tr_PROPERTY_15/005_20057.970.webp"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/fc9/97bm81849nhfaxvx1mfrvo4v2ch9zyga.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/fc9/97bm81849nhfaxvx1mfrvo4v2ch9zyga.webp",
+      "name": "10825.970.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_10825.970.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/7f0/uk0m8uzvxp4712qpkdsyjbcxu1xiujed.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/7f0/uk0m8uzvxp4712qpkdsyjbcxu1xiujed.webp",
+      "name": "20054.970.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_20054.970.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/26d/ndg69gok0ieci40qnr3zicmlwmtn6xaj.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/26d/ndg69gok0ieci40qnr3zicmlwmtn6xaj.webp",
+      "name": "20056.970.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_20056.970.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/964/l4jpizitlclyj0kdba5szv2o7u4mliuz.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/964/l4jpizitlclyj0kdba5szv2o7u4mliuz.webp",
+      "name": "20055.970.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_20055.970.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/708/1a2bm8dgckedq31km2f8pf0q4ss4jnz2.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/708/1a2bm8dgckedq31km2f8pf0q4ss4jnz2.webp",
+      "name": "20057.970.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/005_20057.970.webp"
+    }
+  ],
+  "page_photo_candidates": []
+}

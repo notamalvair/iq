@@ -1,0 +1,279 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4268&WF=Y&find_section_section=349&lang=ru&type=catalog",
+    "product_id": "4268",
+    "fetched_at": "2026-04-02T11:20:29.152107+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Sony WH-ULT900N White - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Sony WH-ULT900N White - Редактирование",
+    "product_dir": "bitrix_export_output\\4268_Sony WH-ULT900N White"
+  },
+  "stats": {
+    "field_count": 110,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 1
+  },
+  "fields": {
+    "autosave_id": "2ca0e3f5fa9a74b17627fd80f91a3c35f",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Sony WH-ULT900N White",
+    "CODE": "sony-wh-ult900n-white",
+    "SORT": "500",
+    "PROP[15][7770462]": "10616",
+    "PROP[19][n0]": "",
+    "PROP[16][4268:16]": "Sony WH-ULT900N White",
+    "PROP[20][4268:20][VALUE]": "",
+    "PROP_20__4268_20__VALUE__TYPE_": "html",
+    "PROP_20__4268_20__VALUE__TEXT_": "Sony WH-ULT900N — мощный звук с акцентом на бас<br>\r\n <br>\r\n Sony WH-ULT900N — это беспроводные полноразмерные наушники для тех, кто любит глубокий, насыщенный бас и комфорт при длительном прослушивании. Фирменная технология ULT усиливает низкие частоты одним нажатием кнопки, делая звук более плотным и энергичным — идеально для электронной музыки, хип-хопа и современных треков.<br>\r\n <br>\r\n Активное шумоподавление эффективно отсекает городской шум, транспорт и разговоры, позволяя полностью сосредоточиться на музыке или работе. Мягкие амбушюры и регулируемое оголовье обеспечивают удобную посадку даже при многочасовом использовании.<br>\r\n <br>\r\nНаушники поддерживают Bluetooth-подключение с качественными аудиокодеками, имеют встроенный микрофон для звонков и долгое время автономной работы. Sony WH-ULT900N — отличный выбор для повседневного использования, путешествий и работы без отвлекающих факторов.",
+    "PROP[21][4268:21][VALUE]": "",
+    "PROP_21__4268_21__VALUE__TYPE_": "html",
+    "PROP_21__4268_21__VALUE__TEXT_": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tSony WH-ULT900N\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWhite\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Тип устройства</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tБеспроводные полноразмерные наушники\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Динамики</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t40 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Шумоподавление</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tАктивное шумоподавление (ANC)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Подключение</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tBluetooth 5.2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудиокодеки</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tSBC, AAC, LDAC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Управление</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tКнопки управления, функция усиления баса ULT\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Микрофон</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенный, с шумоподавлением для звонков\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Время работы</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tДо 30 часов с активным шумоподавлением\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Питание</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенный аккумулятор, зарядка USB-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Комплектация</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tНаушники Sony WH-ULT900N, USB-C кабель, аудиокабель 3.5 мм, документация\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8700760][VALUE][price]": "13990",
+    "PROP[78][8700760][VALUE][city]": "",
+    "PROP[78][8700760][VALUE][old_price]": "",
+    "PROP[78][8700761][VALUE][price]": "13990",
+    "PROP[78][8700761][VALUE][city]": "2350",
+    "PROP[78][8700761][VALUE][old_price]": "15990",
+    "PROP[78][8700762][VALUE][price]": "13990",
+    "PROP[78][8700762][VALUE][city]": "1372",
+    "PROP[78][8700762][VALUE][old_price]": "15990",
+    "PROP[78][8700763][VALUE][price]": "13990",
+    "PROP[78][8700763][VALUE][city]": "2752",
+    "PROP[78][8700763][VALUE][old_price]": "15990",
+    "PROP[78][8700764][VALUE][price]": "13990",
+    "PROP[78][8700764][VALUE][city]": "3054",
+    "PROP[78][8700764][VALUE][old_price]": "15990",
+    "PROP[78][8700765][VALUE][price]": "13990",
+    "PROP[78][8700765][VALUE][city]": "3182",
+    "PROP[78][8700765][VALUE][old_price]": "15990",
+    "PROP[78][8700766][VALUE][price]": "13990",
+    "PROP[78][8700766][VALUE][city]": "2314",
+    "PROP[78][8700766][VALUE][old_price]": "15990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Sony WH-ULT900N White купить в Альметьевске | Магазин RBS",
+      "Sony WH-ULT900N White купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить беспроводные наушники Sony WH-ULT900N в белом цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить беспроводные наушники Sony WH-ULT900N в белом цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Sony WH-ULT900N White (Белый)",
+      "Sony WH-ULT900N White (Белый)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Sony WH-ULT900N White | RBS Альметьевск",
+      "Sony WH-ULT900N White | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "sony-wh-ult900n-white-#ELEMENT_ID#",
+      "sony-wh-ult900n-white-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Sony WH-ULT900N White | RBS Альметьевск",
+      "Sony WH-ULT900N White | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "sony-wh-ult900n-white-#ELEMENT_ID#",
+      "sony-wh-ult900n-white-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "349",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "349",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "4268",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__4268_20__VALUE__TEXT_": {
+      "raw_html": "Sony WH-ULT900N — мощный звук с акцентом на бас<br>\r\n <br>\r\n Sony WH-ULT900N — это беспроводные полноразмерные наушники для тех, кто любит глубокий, насыщенный бас и комфорт при длительном прослушивании. Фирменная технология ULT усиливает низкие частоты одним нажатием кнопки, делая звук более плотным и энергичным — идеально для электронной музыки, хип-хопа и современных треков.<br>\r\n <br>\r\n Активное шумоподавление эффективно отсекает городской шум, транспорт и разговоры, позволяя полностью сосредоточиться на музыке или работе. Мягкие амбушюры и регулируемое оголовье обеспечивают удобную посадку даже при многочасовом использовании.<br>\r\n <br>\r\nНаушники поддерживают Bluetooth-подключение с качественными аудиокодеками, имеют встроенный микрофон для звонков и долгое время автономной работы. Sony WH-ULT900N — отличный выбор для повседневного использования, путешествий и работы без отвлекающих факторов.",
+      "clean_text": "Sony WH-ULT900N — мощный звук с акцентом на бас\nSony WH-ULT900N — это беспроводные полноразмерные наушники для тех, кто любит глубокий, насыщенный бас и комфорт при длительном прослушивании. Фирменная технология ULT усиливает низкие частоты одним нажатием кнопки, делая звук более плотным и энергичным — идеально для электронной музыки, хип-хопа и современных треков.\nАктивное шумоподавление эффективно отсекает городской шум, транспорт и разговоры, позволяя полностью сосредоточиться на музыке или работе. Мягкие амбушюры и регулируемое оголовье обеспечивают удобную посадку даже при многочасовом использовании.\nНаушники поддерживают Bluetooth-подключение с качественными аудиокодеками, имеют встроенный микрофон для звонков и долгое время автономной работы. Sony WH-ULT900N — отличный выбор для повседневного использования, путешествий и работы без отвлекающих факторов."
+    },
+    "PROP_21__4268_21__VALUE__TEXT_": {
+      "raw_html": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tSony WH-ULT900N\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWhite\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Тип устройства</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tБеспроводные полноразмерные наушники\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Динамики</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t40 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Шумоподавление</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tАктивное шумоподавление (ANC)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Подключение</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tBluetooth 5.2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудиокодеки</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tSBC, AAC, LDAC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Управление</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tКнопки управления, функция усиления баса ULT\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Микрофон</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенный, с шумоподавлением для звонков\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Время работы</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tДо 30 часов с активным шумоподавлением\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Питание</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенный аккумулятор, зарядка USB-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Комплектация</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tНаушники Sony WH-ULT900N, USB-C кабель, аудиокабель 3.5 мм, документация\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Модель\nSony WH-ULT900N\nЦвет\nWhite\nТип устройства\nБеспроводные полноразмерные наушники\nДинамики\n40 мм\nШумоподавление\nАктивное шумоподавление (ANC)\nПодключение\nBluetooth 5.2\nАудиокодеки\nSBC, AAC, LDAC\nУправление\nКнопки управления, функция усиления баса ULT\nМикрофон\nВстроенный, с шумоподавлением для звонков\nВремя работы\nДо 30 часов с активным шумоподавлением\nПитание\nВстроенный аккумулятор, зарядка USB-C\nКомплектация\nНаушники Sony WH-ULT900N, USB-C кабель, аудиокабель 3.5 мм, документация"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10616",
+          "name": "2758612-1.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "46379",
+          "width": "1050",
+          "height": "1050",
+          "input_name": "PROP[15][7770462]",
+          "real_url": "https://rbs-store.ru/upload/iblock/b8d/543ll2kxk25xfdx2npq52a2dg4jfnh0n.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/b8d/200_200_1/543ll2kxk25xfdx2npq52a2dg4jfnh0n.jpg"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10616",
+          "name": "2758612-1.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "46379",
+          "width": "1050",
+          "height": "1050",
+          "input_name": "PROP[15][7770462]",
+          "real_url": "https://rbs-store.ru/upload/iblock/b8d/543ll2kxk25xfdx2npq52a2dg4jfnh0n.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/b8d/200_200_1/543ll2kxk25xfdx2npq52a2dg4jfnh0n.jpg",
+          "local_path": "photos/tr_PROPERTY_15/001_2758612-1.jpg"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/b8d/543ll2kxk25xfdx2npq52a2dg4jfnh0n.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/b8d/543ll2kxk25xfdx2npq52a2dg4jfnh0n.jpg",
+      "name": "2758612-1.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_2758612-1.jpg"
+    }
+  ],
+  "page_photo_candidates": []
+}

@@ -1,0 +1,164 @@
+{
+  "name": "Очиститель воздуха Dyson Purifier PH05 White/Gold (Белый/Золотой)",
+  "description": "Очиститель воздуха Dyson PH05 White/Gold - это многофункциональное устройство, которое сочетает в себе очистку, увлажнение и охлаждение воздуха для создания комфортного микроклимата в помещении. Современный дизайн в бело-золотом исполнении гармонично вписывается в интерьер и подчёркивает премиальный характер модели.\nУстройство эффективно улавливает мельчайшие частицы пыли, аллергены и другие загрязнения, помогая поддерживать чистоту воздуха в доме или офисе. Функция увлажнения способствует оптимальному уровню влажности, что особенно важно в отопительный сезон и в помещениях с сухим воздухом.\nОчиститель автоматически анализирует состояние воздуха и подбирает оптимальный режим работы, обеспечивая стабильную и тихую работу без лишних настроек. Управление возможно как с корпуса устройства, так и дистанционно, что делает использование максимально удобным.\nDyson PH05 White/Gold подойдёт для ежедневного применения и станет надёжным решением для тех, кто ценит здоровье, комфорт и современный подход к качеству воздуха.",
+  "short_description": "Очиститель воздуха Dyson PH05 White/Gold - это многофункциональное устройство, которое сочетает в себе очистку, увлажнение и охлаждение воздуха для создания комфортного микроклимата в помещении. Современный дизайн в бело-золотом исполнении гармонично вписывается в интерьер и подчёркивает премиальный характер модели.",
+  "regular_price": "52990",
+  "sale_price": null,
+  "sku": "ochistitel-vozdukha-dyson-purifier-ph05-white-gold-belyy-zolotoy",
+  "stock_quantity": null,
+  "categories": [
+    "Бытовая техника > Климатическая техника > Очистители воздуха"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_482ovc2dnik3f708eod77xudrkeubzj3.jpg",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_n9bu7l33dnale08r9eta7tyqyajylnhe.jpg",
+    "photos/tr_PROPERTY_15/003_w1x927rrw5tsoo30k0fycg9v6cuu9nuj.jpg",
+    "photos/tr_PROPERTY_15/004_3qj4z314bmw560qhx9d87yap0jcidt4v.jpg",
+    "photos/tr_PROPERTY_15/005_pn79pydjrrwhpnbsm3jt6kt6i64l2e96.jpg",
+    "photos/tr_PROPERTY_15/006_lk58o6sa1vyxn3gpzyxex94valgb9c5r.jpg"
+  ],
+  "attributes": [
+    {
+      "name": "Модель",
+      "options": [
+        "Dyson PH05 Humidify+Cool"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Цветовое исполнение",
+      "options": [
+        "White/Gold"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Тип устройства",
+      "options": [
+        "Очиститель и увлажнитель воздуха с функцией вентилятора"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Рекомендуемая площадь помещения",
+      "options": [
+        "До 81 м²"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Система фильтрации",
+      "options": [
+        "HEPA-фильтр, угольный фильтр для улавливания газов и запахов"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Функции",
+      "options": [
+        "Очистка воздуха, увлажнение, охлаждение, автоматический режим, ночной режим"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Управление",
+      "options": [
+        "Мобильное приложение Dyson Link, пульт дистанционного управления"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Технология распределения воздуха",
+      "options": [
+        "Air Multiplier™ для равномерного воздушного потока"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Контроль качества воздуха",
+      "options": [
+        "Встроенные датчики для анализа загрязнений и влажности"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Безопасность и защита",
+      "options": [
+        "Удаление пыли, аллергенов и микрочастиц, поддержание оптимальной влажности"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Габариты (Ш × Г × В)",
+      "options": [
+        "220 × 155 × 923 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Вес",
+      "options": [
+        "8,2 кг"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Комплектация",
+      "options": [
+        "Очиститель Dyson PH05, пульт ДУ, документация"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 3464
+    },
+    {
+      "key": "product_key",
+      "value": "3464_Очиститель воздуха Dyson Purifier PH05 White_Gold _Белый_Золотой"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "3464_Очиститель воздуха Dyson Purifier PH05 White_Gold _Белый_Золотой\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "3464_Очиститель воздуха Dyson Purifier PH05 White_Gold _Белый_Золотой\\raw\\page.html"
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": "8,2 кг",
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

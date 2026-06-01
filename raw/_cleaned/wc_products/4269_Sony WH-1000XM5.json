@@ -1,0 +1,153 @@
+{
+  "name": "Sony WH-1000XM5",
+  "description": "Sony WH-1000XM5 - флагманское шумоподавление и премиальный звук\nSony WH-1000XM5 - это беспроводные полноразмерные наушники премиум-класса, созданные для максимального комфорта и полного погружения в звук. Обновлённая система активного шумоподавления с несколькими микрофонами точно адаптируется к окружающей обстановке и эффективно блокирует внешний шум - от офиса до самолёта.\nЗвук отличается высокой детализацией, чистыми высокими частотами и сбалансированным басом. Поддержка фирменных аудиокодеков Sony обеспечивает качественную передачу музыки по Bluetooth без потерь. Улучшенные микрофоны делают голос чётким даже в шумной среде, что особенно удобно для звонков и онлайн-встреч.\nЛёгкая конструкция, мягкие амбушюры и увеличенное время автономной работы делают Sony WH-1000XM5 идеальным выбором для повседневного использования, путешествий и работы.",
+  "short_description": "Sony WH-1000XM5 - флагманское шумоподавление и премиальный звук",
+  "regular_price": "19990",
+  "sale_price": null,
+  "sku": "sony-wh-1000xm5",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Наушники > Sony"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_12124.970.webp",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_12119.970.webp",
+    "photos/tr_PROPERTY_15/003_12112.970.webp",
+    "photos/tr_PROPERTY_15/004_12123.970.webp"
+  ],
+  "attributes": [
+    {
+      "name": "Модель",
+      "options": [
+        "Sony WH-1000XM5"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "Чёрный / Белый / Синий"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Тип устройства",
+      "options": [
+        "Беспроводные полноразмерные наушники"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Динамики",
+      "options": [
+        "30 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Шумоподавление",
+      "options": [
+        "Активное шумоподавление (ANC) с адаптацией к окружению"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Подключение",
+      "options": [
+        "Bluetooth 5.2"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Аудиокодеки",
+      "options": [
+        "SBC, AAC, LDAC"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Управление",
+      "options": [
+        "Сенсорная панель, автоматическая пауза при снятии"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Микрофон",
+      "options": [
+        "Встроенные микрофоны с системой шумоподавления для звонков"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Время работы",
+      "options": [
+        "До 30 часов с активным шумоподавлением"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Питание",
+      "options": [
+        "Встроенный аккумулятор, зарядка USB-C"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Комплектация",
+      "options": [
+        "Наушники Sony WH-1000XM5, чехол, USB-C кабель, аудиокабель 3.5 мм, документация"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 4269
+    },
+    {
+      "key": "product_key",
+      "value": "4269_Sony WH-1000XM5"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "4269_Sony WH-1000XM5\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "4269_Sony WH-1000XM5\\raw\\page.html"
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": null,
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

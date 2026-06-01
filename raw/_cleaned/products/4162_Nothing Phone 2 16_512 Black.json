@@ -1,0 +1,344 @@
+{
+  "product_id": 4162,
+  "product_key": "4162_Nothing Phone 2 16_512 Black",
+  "name": "Nothing Phone 2 16/512 Black",
+  "code": "nothing-phone-2-16-512-black",
+  "active": true,
+  "sort": 500,
+  "description": "Nothing Phone 2 16/512 Black - смартфон с современным аппаратным оснащением и минималистичным дизайном. Устройство оснащено крупным OLED-дисплеем с высокой чёткостью изображения и плавной частотой обновления, что обеспечивает комфортную работу с интерфейсом и мультимедийным контентом.\nМодель построена на производительном процессоре Snapdragon 8+ Gen 1, который в сочетании с 16 ГБ оперативной памяти обеспечивает стабильную работу системы и быстрый отклик при выполнении повседневных и ресурсоёмких задач. Объём встроенного накопителя 512 ГБ позволяет хранить приложения, фотографии и видеоматериалы без необходимости использования внешних носителей.\nОсновная камера с двумя сенсорами по 50 Мп предназначена для съёмки фото и видео в различных условиях освещения. Фронтальная камера подходит для видеосвязи и автопортретов. Смартфон поддерживает современные стандарты беспроводной связи, включая 5G, и оснащён аккумулятором, рассчитанным на полный день активного использования.\nNothing Phone 2 работает под управлением Android с фирменной оболочкой Nothing OS и ориентирован на пользователей, которым важны производительность, объём памяти и лаконичный внешний вид устройства.",
+  "specifications_text": "Модель: Nothing Phone 2\nЦвет: Black\nПамять: 16 GB RAM + 512 GB встроенной памяти\nОперационная система: Android 13 с Nothing OS\nЭкран: 6.7\" OLED, 2412 × 1080, 120 Гц, яркий адаптивный дисплей\nПроцессор: Qualcomm Snapdragon 8+ Gen 1\nГрафика: Adreno 730\nОсновная камера: 50 Мп (основная) + 50 Мп (широкоугольная), 4K видео\nФронтальная камера: 32 Мп для селфи и видеосвязи\nСвязь: 5G, LTE, Wi-Fi, Bluetooth\nАудио: Стереодинамики\nБатарея: 4700 мА·ч, быстрая и беспроводная зарядка\nЗащита: IP54 (брызгозащита)\nДатчики и функции: Оптический сканер отпечатка, GPS, NFC\nРазмеры: 162.1 × 76.4 × 8.6 мм\nВес: ≈201 г",
+  "specifications": [
+    {
+      "section": "",
+      "name": "Модель",
+      "value": "Nothing Phone 2"
+    },
+    {
+      "section": "",
+      "name": "Цвет",
+      "value": "Black"
+    },
+    {
+      "section": "",
+      "name": "Память",
+      "value": "16 GB RAM + 512 GB встроенной памяти"
+    },
+    {
+      "section": "",
+      "name": "Операционная система",
+      "value": "Android 13 с Nothing OS"
+    },
+    {
+      "section": "",
+      "name": "Экран",
+      "value": "6.7\" OLED, 2412 × 1080, 120 Гц, яркий адаптивный дисплей"
+    },
+    {
+      "section": "",
+      "name": "Процессор",
+      "value": "Qualcomm Snapdragon 8+ Gen 1"
+    },
+    {
+      "section": "",
+      "name": "Графика",
+      "value": "Adreno 730"
+    },
+    {
+      "section": "",
+      "name": "Основная камера",
+      "value": "50 Мп (основная) + 50 Мп (широкоугольная), 4K видео"
+    },
+    {
+      "section": "",
+      "name": "Фронтальная камера",
+      "value": "32 Мп для селфи и видеосвязи"
+    },
+    {
+      "section": "",
+      "name": "Связь",
+      "value": "5G, LTE, Wi-Fi, Bluetooth"
+    },
+    {
+      "section": "",
+      "name": "Аудио",
+      "value": "Стереодинамики"
+    },
+    {
+      "section": "",
+      "name": "Батарея",
+      "value": "4700 мА·ч, быстрая и беспроводная зарядка"
+    },
+    {
+      "section": "",
+      "name": "Защита",
+      "value": "IP54 (брызгозащита)"
+    },
+    {
+      "section": "",
+      "name": "Датчики и функции",
+      "value": "Оптический сканер отпечатка, GPS, NFC"
+    },
+    {
+      "section": "",
+      "name": "Размеры",
+      "value": "162.1 × 76.4 × 8.6 мм"
+    },
+    {
+      "section": "",
+      "name": "Вес",
+      "value": "≈201 г"
+    }
+  ],
+  "category_path": [
+    "Электроника",
+    "Смартфоны",
+    "Nothing"
+  ],
+  "categories": [
+    "Электроника > Смартфоны > Nothing"
+  ],
+  "prices": [
+    {
+      "city_id": "2350",
+      "price": 59990,
+      "old_price": 69990
+    },
+    {
+      "city_id": "1372",
+      "price": 59990,
+      "old_price": 69990
+    },
+    {
+      "city_id": "3182",
+      "price": 59990,
+      "old_price": 69990
+    },
+    {
+      "city_id": "2752",
+      "price": 59990,
+      "old_price": 69990
+    },
+    {
+      "city_id": "3054",
+      "price": 59990,
+      "old_price": 69990
+    },
+    {
+      "city_id": "2314",
+      "price": 59990,
+      "old_price": 69990
+    },
+    {
+      "city_id": "2345",
+      "price": 59990,
+      "old_price": 69990
+    }
+  ],
+  "relations": {
+    "property_29_id": null,
+    "property_31_id": null,
+    "property_30_ids": [],
+    "property_32_ids": []
+  },
+  "photos": [
+    "photos/tr_PROPERTY_15/001_10779.970.webp",
+    "photos/tr_PROPERTY_15/002_20045.970.webp",
+    "photos/tr_PROPERTY_15/003_20047.970.webp",
+    "photos/tr_PROPERTY_15/004_20046.970.webp",
+    "photos/tr_PROPERTY_15/005_20044.970.webp"
+  ],
+  "source": {
+    "product_json_path": "4162_Nothing Phone 2 16_512 Black\\etl\\product.json",
+    "page_html_path": "4162_Nothing Phone 2 16_512 Black\\raw\\page.html"
+  },
+  "woocommerce": {
+    "name": "Nothing Phone 2 16/512 Black",
+    "description": "Nothing Phone 2 16/512 Black - смартфон с современным аппаратным оснащением и минималистичным дизайном. Устройство оснащено крупным OLED-дисплеем с высокой чёткостью изображения и плавной частотой обновления, что обеспечивает комфортную работу с интерфейсом и мультимедийным контентом.\nМодель построена на производительном процессоре Snapdragon 8+ Gen 1, который в сочетании с 16 ГБ оперативной памяти обеспечивает стабильную работу системы и быстрый отклик при выполнении повседневных и ресурсоёмких задач. Объём встроенного накопителя 512 ГБ позволяет хранить приложения, фотографии и видеоматериалы без необходимости использования внешних носителей.\nОсновная камера с двумя сенсорами по 50 Мп предназначена для съёмки фото и видео в различных условиях освещения. Фронтальная камера подходит для видеосвязи и автопортретов. Смартфон поддерживает современные стандарты беспроводной связи, включая 5G, и оснащён аккумулятором, рассчитанным на полный день активного использования.\nNothing Phone 2 работает под управлением Android с фирменной оболочкой Nothing OS и ориентирован на пользователей, которым важны производительность, объём памяти и лаконичный внешний вид устройства.",
+    "short_description": "Nothing Phone 2 16/512 Black - смартфон с современным аппаратным оснащением и минималистичным дизайном. Устройство оснащено крупным OLED-дисплеем с высокой чёткостью изображения и плавной частотой обновления, что обеспечивает комфортную работу с интерфейсом и мультимедийным контентом.",
+    "regular_price": "69990",
+    "sale_price": "59990",
+    "sku": "nothing-phone-2-16-512-black",
+    "stock_quantity": null,
+    "categories": [
+      "Электроника > Смартфоны > Nothing"
+    ],
+    "image": "photos/tr_PROPERTY_15/001_10779.970.webp",
+    "gallery": [
+      "photos/tr_PROPERTY_15/002_20045.970.webp",
+      "photos/tr_PROPERTY_15/003_20047.970.webp",
+      "photos/tr_PROPERTY_15/004_20046.970.webp",
+      "photos/tr_PROPERTY_15/005_20044.970.webp"
+    ],
+    "attributes": [
+      {
+        "name": "Модель",
+        "options": [
+          "Nothing Phone 2"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 1
+      },
+      {
+        "name": "Цвет",
+        "options": [
+          "Black"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 2
+      },
+      {
+        "name": "Память",
+        "options": [
+          "16 GB RAM + 512 GB встроенной памяти"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 3
+      },
+      {
+        "name": "Операционная система",
+        "options": [
+          "Android 13 с Nothing OS"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 4
+      },
+      {
+        "name": "Экран",
+        "options": [
+          "6.7\" OLED, 2412 × 1080, 120 Гц, яркий адаптивный дисплей"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 5
+      },
+      {
+        "name": "Процессор",
+        "options": [
+          "Qualcomm Snapdragon 8+ Gen 1"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 6
+      },
+      {
+        "name": "Графика",
+        "options": [
+          "Adreno 730"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 7
+      },
+      {
+        "name": "Основная камера",
+        "options": [
+          "50 Мп (основная) + 50 Мп (широкоугольная), 4K видео"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 8
+      },
+      {
+        "name": "Фронтальная камера",
+        "options": [
+          "32 Мп для селфи и видеосвязи"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 9
+      },
+      {
+        "name": "Связь",
+        "options": [
+          "5G, LTE, Wi-Fi, Bluetooth"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 10
+      },
+      {
+        "name": "Аудио",
+        "options": [
+          "Стереодинамики"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 11
+      },
+      {
+        "name": "Батарея",
+        "options": [
+          "4700 мА·ч, быстрая и беспроводная зарядка"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 12
+      },
+      {
+        "name": "Защита",
+        "options": [
+          "IP54 (брызгозащита)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 13
+      },
+      {
+        "name": "Датчики и функции",
+        "options": [
+          "Оптический сканер отпечатка, GPS, NFC"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 14
+      },
+      {
+        "name": "Размеры",
+        "options": [
+          "162.1 × 76.4 × 8.6 мм"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 15
+      },
+      {
+        "name": "Вес",
+        "options": [
+          "≈201 г"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 16
+      }
+    ],
+    "meta": [
+      {
+        "key": "source_product_id",
+        "value": 4162
+      },
+      {
+        "key": "product_key",
+        "value": "4162_Nothing Phone 2 16_512 Black"
+      },
+      {
+        "key": "source_product_json_path",
+        "value": "4162_Nothing Phone 2 16_512 Black\\etl\\product.json"
+      },
+      {
+        "key": "source_page_html_path",
+        "value": "4162_Nothing Phone 2 16_512 Black\\raw\\page.html"
+      }
+    ],
+    "tags": [],
+    "status": "publish",
+    "weight": "≈201 г",
+    "length": null,
+    "width": null,
+    "height": null,
+    "mapping_source": "mapping.php"
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "name": "Xiaomi Pad 7 Pro 8/256 Gray Wi-Fi",
+  "description": "Xiaomi Pad 7 Pro - это планшет с большим 11,2-дюймовым экраном и современной аппаратной платформой, подходящий для игр, мультимедиа и многозадачности. Устройство оснащено ярким IPS-дисплеем с высоким разрешением 3200×2136 и частотой обновления до 144 Гц, что делает движение на экране более плавным и чётким.\nПланшет работает на базе восьмиядерного процессора Qualcomm Snapdragon 8s Gen 3 в сочетании с графикой Adreno 735, что обеспечивает достаточную производительность для повседневных задач и ресурсоёмких приложений. Объём оперативной памяти - 8 ГБ, а встроенного хранилища - 256 ГБ, что позволяет хранить большие файлы и запускать несколько приложений одновременно.\nКамеры здесь представлены 50-мегапиксельной основной и 32-мегапиксельной фронтальной, пригодными для фото, видеозвонков и записи видео вплоть до 4K. Планшет поддерживает современный стандарт беспроводной связи Wi-Fi 7 и Bluetooth 5.4, а за звук отвечают четыре стереодинамика. Ёмкость аккумулятора составляет 8850 мА·ч с поддержкой быстрой зарядки 67 Вт (адаптер может продаваться отдельно).",
+  "short_description": "Xiaomi Pad 7 Pro - это планшет с большим 11,2-дюймовым экраном и современной аппаратной платформой, подходящий для игр, мультимедиа и многозадачности. Устройство оснащено ярким IPS-дисплеем с высоким разрешением 3200×2136 и частотой обновления до 144 Гц, что делает движение на экране более плавным и чётким.",
+  "regular_price": "42990",
+  "sale_price": null,
+  "sku": "xiaomi-pad-7-pro-8-256-gray-wi-fi",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Планшеты > Xiaomi"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_40524.970.webp",
+  "gallery": [],
+  "attributes": [
+    {
+      "name": "Модель",
+      "options": [
+        "Xiaomi Pad 7 Pro"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "Gray"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Память",
+      "options": [
+        "8 ГБ RAM / 256 ГБ встроенной памяти"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Операционная система",
+      "options": [
+        "Android 15 с Xiaomi HyperOS 2"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Экран",
+      "options": [
+        "11.2″ IPS, 3200×2136, 144 Гц"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Процессор",
+      "options": [
+        "Qualcomm Snapdragon 8s Gen 3"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Графика",
+      "options": [
+        "Adreno 735"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Основная камера",
+      "options": [
+        "50 Мп"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Фронтальная камера",
+      "options": [
+        "32 Мп"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Видео",
+      "options": [
+        "Запись до 4K"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Связь",
+      "options": [
+        "Wi-Fi 7, Bluetooth 5.4"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Аудио",
+      "options": [
+        "4 стереодинамика"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Аккумулятор",
+      "options": [
+        "8850 мА·ч"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Зарядка",
+      "options": [
+        "67 W быстрая зарядка"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Защита корпуса",
+      "options": [
+        "Нет"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Габариты",
+      "options": [
+        "251.22 × 173.42 × 6.18 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Вес",
+      "options": [
+        "≈500 г"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 4187
+    },
+    {
+      "key": "product_key",
+      "value": "4187_Xiaomi Pad 7 Pro 8_256 Gray Wi-Fi"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "4187_Xiaomi Pad 7 Pro 8_256 Gray Wi-Fi\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "4187_Xiaomi Pad 7 Pro 8_256 Gray Wi-Fi\\raw\\page.html"
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": "≈500 г",
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

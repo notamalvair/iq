@@ -1,0 +1,279 @@
+{
+  "product_id": 4268,
+  "product_key": "4268_Sony WH-ULT900N White",
+  "name": "Sony WH-ULT900N White",
+  "code": "sony-wh-ult900n-white",
+  "active": true,
+  "sort": 500,
+  "description": "Sony WH-ULT900N - мощный звук с акцентом на бас\nSony WH-ULT900N - это беспроводные полноразмерные наушники для тех, кто любит глубокий, насыщенный бас и комфорт при длительном прослушивании. Фирменная технология ULT усиливает низкие частоты одним нажатием кнопки, делая звук более плотным и энергичным - идеально для электронной музыки, хип-хопа и современных треков.\nАктивное шумоподавление эффективно отсекает городской шум, транспорт и разговоры, позволяя полностью сосредоточиться на музыке или работе. Мягкие амбушюры и регулируемое оголовье обеспечивают удобную посадку даже при многочасовом использовании.\nНаушники поддерживают Bluetooth-подключение с качественными аудиокодеками, имеют встроенный микрофон для звонков и долгое время автономной работы. Sony WH-ULT900N - отличный выбор для повседневного использования, путешествий и работы без отвлекающих факторов.",
+  "specifications_text": "Модель: Sony WH-ULT900N\nЦвет: White\nТип устройства: Беспроводные полноразмерные наушники\nДинамики: 40 мм\nШумоподавление: Активное шумоподавление (ANC)\nПодключение: Bluetooth 5.2\nАудиокодеки: SBC, AAC, LDAC\nУправление: Кнопки управления, функция усиления баса ULT\nМикрофон: Встроенный, с шумоподавлением для звонков\nВремя работы: До 30 часов с активным шумоподавлением\nПитание: Встроенный аккумулятор, зарядка USB-C\nКомплектация: Наушники Sony WH-ULT900N, USB-C кабель, аудиокабель 3.5 мм, документация",
+  "specifications": [
+    {
+      "section": "",
+      "name": "Модель",
+      "value": "Sony WH-ULT900N"
+    },
+    {
+      "section": "",
+      "name": "Цвет",
+      "value": "White"
+    },
+    {
+      "section": "",
+      "name": "Тип устройства",
+      "value": "Беспроводные полноразмерные наушники"
+    },
+    {
+      "section": "",
+      "name": "Динамики",
+      "value": "40 мм"
+    },
+    {
+      "section": "",
+      "name": "Шумоподавление",
+      "value": "Активное шумоподавление (ANC)"
+    },
+    {
+      "section": "",
+      "name": "Подключение",
+      "value": "Bluetooth 5.2"
+    },
+    {
+      "section": "",
+      "name": "Аудиокодеки",
+      "value": "SBC, AAC, LDAC"
+    },
+    {
+      "section": "",
+      "name": "Управление",
+      "value": "Кнопки управления, функция усиления баса ULT"
+    },
+    {
+      "section": "",
+      "name": "Микрофон",
+      "value": "Встроенный, с шумоподавлением для звонков"
+    },
+    {
+      "section": "",
+      "name": "Время работы",
+      "value": "До 30 часов с активным шумоподавлением"
+    },
+    {
+      "section": "",
+      "name": "Питание",
+      "value": "Встроенный аккумулятор, зарядка USB-C"
+    },
+    {
+      "section": "",
+      "name": "Комплектация",
+      "value": "Наушники Sony WH-ULT900N, USB-C кабель, аудиокабель 3.5 мм, документация"
+    }
+  ],
+  "category_path": [
+    "Электроника",
+    "Наушники",
+    "Sony"
+  ],
+  "categories": [
+    "Электроника > Наушники > Sony"
+  ],
+  "prices": [
+    {
+      "city_id": null,
+      "price": 13990,
+      "old_price": null
+    },
+    {
+      "city_id": "2350",
+      "price": 13990,
+      "old_price": 15990
+    },
+    {
+      "city_id": "1372",
+      "price": 13990,
+      "old_price": 15990
+    },
+    {
+      "city_id": "2752",
+      "price": 13990,
+      "old_price": 15990
+    },
+    {
+      "city_id": "3054",
+      "price": 13990,
+      "old_price": 15990
+    },
+    {
+      "city_id": "3182",
+      "price": 13990,
+      "old_price": 15990
+    },
+    {
+      "city_id": "2314",
+      "price": 13990,
+      "old_price": 15990
+    }
+  ],
+  "relations": {
+    "property_29_id": null,
+    "property_31_id": null,
+    "property_30_ids": [],
+    "property_32_ids": []
+  },
+  "photos": [
+    "photos/tr_PROPERTY_15/001_2758612-1.jpg"
+  ],
+  "source": {
+    "product_json_path": "4268_Sony WH-ULT900N White\\etl\\product.json",
+    "page_html_path": "4268_Sony WH-ULT900N White\\raw\\page.html"
+  },
+  "woocommerce": {
+    "name": "Sony WH-ULT900N White",
+    "description": "Sony WH-ULT900N - мощный звук с акцентом на бас\nSony WH-ULT900N - это беспроводные полноразмерные наушники для тех, кто любит глубокий, насыщенный бас и комфорт при длительном прослушивании. Фирменная технология ULT усиливает низкие частоты одним нажатием кнопки, делая звук более плотным и энергичным - идеально для электронной музыки, хип-хопа и современных треков.\nАктивное шумоподавление эффективно отсекает городской шум, транспорт и разговоры, позволяя полностью сосредоточиться на музыке или работе. Мягкие амбушюры и регулируемое оголовье обеспечивают удобную посадку даже при многочасовом использовании.\nНаушники поддерживают Bluetooth-подключение с качественными аудиокодеками, имеют встроенный микрофон для звонков и долгое время автономной работы. Sony WH-ULT900N - отличный выбор для повседневного использования, путешествий и работы без отвлекающих факторов.",
+    "short_description": "Sony WH-ULT900N - мощный звук с акцентом на бас",
+    "regular_price": "13990",
+    "sale_price": null,
+    "sku": "sony-wh-ult900n-white",
+    "stock_quantity": null,
+    "categories": [
+      "Электроника > Наушники > Sony"
+    ],
+    "image": "photos/tr_PROPERTY_15/001_2758612-1.jpg",
+    "gallery": [],
+    "attributes": [
+      {
+        "name": "Модель",
+        "options": [
+          "Sony WH-ULT900N"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 1
+      },
+      {
+        "name": "Цвет",
+        "options": [
+          "White"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 2
+      },
+      {
+        "name": "Тип устройства",
+        "options": [
+          "Беспроводные полноразмерные наушники"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 3
+      },
+      {
+        "name": "Динамики",
+        "options": [
+          "40 мм"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 4
+      },
+      {
+        "name": "Шумоподавление",
+        "options": [
+          "Активное шумоподавление (ANC)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 5
+      },
+      {
+        "name": "Подключение",
+        "options": [
+          "Bluetooth 5.2"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 6
+      },
+      {
+        "name": "Аудиокодеки",
+        "options": [
+          "SBC, AAC, LDAC"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 7
+      },
+      {
+        "name": "Управление",
+        "options": [
+          "Кнопки управления, функция усиления баса ULT"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 8
+      },
+      {
+        "name": "Микрофон",
+        "options": [
+          "Встроенный, с шумоподавлением для звонков"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 9
+      },
+      {
+        "name": "Время работы",
+        "options": [
+          "До 30 часов с активным шумоподавлением"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 10
+      },
+      {
+        "name": "Питание",
+        "options": [
+          "Встроенный аккумулятор, зарядка USB-C"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 11
+      },
+      {
+        "name": "Комплектация",
+        "options": [
+          "Наушники Sony WH-ULT900N, USB-C кабель, аудиокабель 3.5 мм, документация"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 12
+      }
+    ],
+    "meta": [
+      {
+        "key": "source_product_id",
+        "value": 4268
+      },
+      {
+        "key": "product_key",
+        "value": "4268_Sony WH-ULT900N White"
+      },
+      {
+        "key": "source_product_json_path",
+        "value": "4268_Sony WH-ULT900N White\\etl\\product.json"
+      },
+      {
+        "key": "source_page_html_path",
+        "value": "4268_Sony WH-ULT900N White\\raw\\page.html"
+      }
+    ],
+    "tags": [],
+    "status": "publish",
+    "weight": null,
+    "length": null,
+    "width": null,
+    "height": null,
+    "mapping_source": "mapping.php"
+  }
+}

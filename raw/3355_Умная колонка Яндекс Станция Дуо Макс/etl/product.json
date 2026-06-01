@@ -1,0 +1,361 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=3355&WF=Y&find_section_section=330&lang=ru&type=catalog",
+    "product_id": "3355",
+    "fetched_at": "2026-04-02T11:13:54.254850+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Умная колонка Яндекс Станция Дуо Макс  - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Умная колонка Яндекс Станция Дуо Макс  - Редактирование",
+    "product_dir": "bitrix_export_output\\3355_Умная колонка Яндекс Станция Дуо Макс"
+  },
+  "stats": {
+    "field_count": 124,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 3
+  },
+  "fields": {
+    "autosave_id": "27132520ff8f628b9dcd33b7a95a28857",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Умная колонка Яндекс Станция Дуо Макс ",
+    "CODE": "umnaya-kolonka-yandeks-stantsiya-duo-maks-",
+    "SORT": "500",
+    "PROP[15][6238270]": "10324",
+    "PROP[15][6238271]": "10325",
+    "PROP[15][6238272]": "10326",
+    "PROP[19][n0]": "",
+    "PROP[16][3355:16]": "Умная колонка Яндекс Станция Дуо Макс черный",
+    "PROP[20][3355:20][VALUE]": "",
+    "PROP_20__3355_20__VALUE__TYPE_": "html",
+    "PROP_20__3355_20__VALUE__TEXT_": "Умная колонка Яндекс.Станция Дуо Макс YNDX-00055BIE выполнена в бежевом корпусе из пластика и ткани. Она оснащена контурной LED-подсветкой. Одна из особенностей модели – поворотный сенсорный экран FullHD для просмотра мультимедиа, ответов Алисы и управления устройствами умного дома. Камера 13 Мп с углом обзора 120° позволяет общаться по видеосвязи. Благодаря 8 разнонаправленным микрофонам голос распознается четко даже в шумной обстановке.<br>\r\nАкустическая система с 4 широкополосными динамиками и сабвуфером мощностью 60 Вт воспроизводит сбалансированный звук. Яндекс.Станция Дуо Макс YNDX-00055BIE поддерживает беспроводные технологии Wi-Fi, Zigbee и Bluetooth. Голосовой помощник Алиса работает с нейросетью YandexGPT. Она способна удерживать контекст из разговора и задавать вопросы, если необходимо уточнение. С помощью Алисы можно включать музыку, слушать сказки, заказывать продукты, вызывать такси, ставить будильник. Мультимедийный контент из сервисов Яндекс, Букмейт, Кинопоиск доступен при активной подписке Плюс",
+    "PROP[21][3355:21][VALUE]": "",
+    "PROP_21__3355_21__VALUE__TYPE_": "html",
+    "PROP_21__3355_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Модель\r\n\t</td>\r\n\t<td>\r\n\t\t Яндекс Станция Дуо Макс с Zigbee\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Мощность\r\n\t</td>\r\n\t<td>\r\n\t\t ~ 60 Вт (1 низкочастотный динамик 100 мм + 2 широкополосных 50 мм + 2 пассивных излучателя)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвета\r\n\t</td>\r\n\t<td>\r\n\t\t Чёрный, бежевый, зелёный, бордо\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t ~ 3,3 кг\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Дисплей и управление\r\n\t</td>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t Сенсорный экран Full HD 10,5″ поворотный, разрешение 1920×1200 пикселей\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Отображаемая информация / работа экрана\r\n\t</td>\r\n\t<td>\r\n\t\t Видео, веб-страницы, виджеты, звонки через Telegram; интерфейс Алисы\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Управление громкостью\r\n\t</td>\r\n\t<td>\r\n\t\t Физические кнопки-качельки на верхней панели\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Пульт ДУ\r\n\t</td>\r\n\t<td>\r\n\t\t Нет\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Сенсорное управление\r\n\t</td>\r\n\t<td>\r\n\t\t Сенсорный экран, сенсорные кнопки на корпусе (отключение микрофонов, шторка камеры)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"6\">\r\n\t\t Звук\r\n\t</td>\r\n\t<td>\r\n\t\t Акустическая система\r\n\t</td>\r\n\t<td>\r\n\t\t 2 широкополосных динамика + сабвуфер + пассивные излучатели (формат 2.1)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Технологии звука\r\n\t</td>\r\n\t<td>\r\n\t\t Адаптация звука под помещение (Room Correction)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частотный диапазон\r\n\t</td>\r\n\t<td>\r\n\t\t ~ 60–20 000 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Радионяня\r\n\t</td>\r\n\t<td>\r\n\t\t Нет\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Внешние подключения\r\n\t</td>\r\n\t<td>\r\n\t\t Bluetooth, Wi-Fi; USB-C для питания\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Поворотный экран, видеозвонки, шторка камеры\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Микрофоны\r\n\t</td>\r\n\t<td>\r\n\t\t Количество\r\n\t</td>\r\n\t<td>\r\n\t\t 8 микрофонов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Радиус действия\r\n\t</td>\r\n\t<td>\r\n\t\t До ~ 10 метров\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Управление\r\n\t</td>\r\n\t<td>\r\n\t\t Физическая кнопка отключения микрофонов; механическая шторка для камеры\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Беспроводные интерфейсы\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi (2,4/5 ГГц, b/g/n/ac/ax), Bluetooth 5.2 BLE\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Протокол умного дома\r\n\t</td>\r\n\t<td>\r\n\t\t Zigbee 3.0 (встроенный хаб)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разъемы\r\n\t</td>\r\n\t<td>\r\n\t\t USB Type-C для питания\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Особенности Zigbee / умного дома\r\n\t</td>\r\n\t<td>\r\n\t\t Управление голосом, сценарии, локальная работа без интернета\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Телевизор\r\n\t</td>\r\n\t<td>\r\n\t\t Нет, видео выводится только на встроенный экран\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Тип питания\r\n\t</td>\r\n\t<td>\r\n\t\t Сетевой адаптер\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разъем питания\r\n\t</td>\r\n\t<td>\r\n\t\t USB Type-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Мощность адаптера\r\n\t</td>\r\n\t<td>\r\n\t\t ~ 20 В, 3,25 А\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"6\">\r\n\t\t Платформа и возможности\r\n\t</td>\r\n\t<td>\r\n\t\t Операционная система\r\n\t</td>\r\n\t<td>\r\n\t\t YaOS X\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Видео\r\n\t</td>\r\n\t<td>\r\n\t\t Просмотр видео на встроенном экране, веб-контент, видеозвонки\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Контент\r\n\t</td>\r\n\t<td>\r\n\t\t Яндекс Музыка, Кинопоиск, веб-сервисы, YouTube\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Голосовой помощник\r\n\t</td>\r\n\t<td>\r\n\t\t Алиса с поддержкой YandexGPT\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Мультизадачность\r\n\t</td>\r\n\t<td>\r\n\t\t —\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Звонки\r\n\t</td>\r\n\t<td>\r\n\t\t Видеозвонки через Telegram, звонки между станциями и из приложения\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Умный дом\r\n\t</td>\r\n\t<td>\r\n\t\t Управление\r\n\t</td>\r\n\t<td>\r\n\t\t Голосовое и сенсорное управление через Zigbee\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Совместимость\r\n\t</td>\r\n\t<td>\r\n\t\t Устройства, поддерживающие Zigbee\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Автоматизация\r\n\t</td>\r\n\t<td>\r\n\t\t Сценарии и расписания в приложении \"Дом с Алисой\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Локальная работа\r\n\t</td>\r\n\t<td>\r\n\t\t Работа умного дома без интернета\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t Основная\r\n\t</td>\r\n\t<td>\r\n\t\t Колонка, блок питания, документация\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Шторка камеры встроена, кабель питания USB-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия\r\n\t</td>\r\n\t<td>\r\n\t\t 1 год\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t IP-рейтинг не заявлен\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Страна производства\r\n\t</td>\r\n\t<td>\r\n\t\t Россия\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8700348][VALUE][price]": "46990",
+    "PROP[78][8700348][VALUE][city]": "2350",
+    "PROP[78][8700348][VALUE][old_price]": "46990",
+    "PROP[78][8700349][VALUE][price]": "46990",
+    "PROP[78][8700349][VALUE][city]": "1372",
+    "PROP[78][8700349][VALUE][old_price]": "46990",
+    "PROP[78][8700350][VALUE][price]": "46990",
+    "PROP[78][8700350][VALUE][city]": "3182",
+    "PROP[78][8700350][VALUE][old_price]": "46990",
+    "PROP[78][8700351][VALUE][price]": "46990",
+    "PROP[78][8700351][VALUE][city]": "2752",
+    "PROP[78][8700351][VALUE][old_price]": "46990",
+    "PROP[78][8700352][VALUE][price]": "46990",
+    "PROP[78][8700352][VALUE][city]": "3054",
+    "PROP[78][8700352][VALUE][old_price]": "46990",
+    "PROP[78][8700353][VALUE][price]": "46990",
+    "PROP[78][8700353][VALUE][city]": "2345",
+    "PROP[78][8700353][VALUE][old_price]": "56990",
+    "PROP[78][8700354][VALUE][price]": "39990",
+    "PROP[78][8700354][VALUE][city]": "3319",
+    "PROP[78][8700354][VALUE][old_price]": "45990",
+    "PROP[78][8700355][VALUE][price]": "46990",
+    "PROP[78][8700355][VALUE][city]": "2314",
+    "PROP[78][8700355][VALUE][old_price]": "46990",
+    "PROP[78][8700356][VALUE][price]": "39990",
+    "PROP[78][8700356][VALUE][city]": "2344",
+    "PROP[78][8700356][VALUE][old_price]": "45990",
+    "PROP[78][8700357][VALUE][price]": "39990",
+    "PROP[78][8700357][VALUE][city]": "2347",
+    "PROP[78][8700357][VALUE][old_price]": "45990",
+    "PROP[78][8700358][VALUE][price]": "39990",
+    "PROP[78][8700358][VALUE][city]": "2349",
+    "PROP[78][8700358][VALUE][old_price]": "45990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Умная колонка Яндекс Станция Дуо Макс купить в Альметьевске | Магазин RBS",
+      "Умная колонка Яндекс Станция Дуо Макс купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить умную колонку Яндекс Станция Дуо Макс в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить умную колонку Яндекс Станция Дуо Макс в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Яндекс Станция Дуо Макс",
+      "Яндекс Станция Дуо Макс"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Яндекс Станция Дуо Макс | RBS Альметьевск",
+      "Яндекс Станция Дуо Макс | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "yandex-station-duo-max-#ELEMENT_ID#",
+      "yandex-station-duo-max-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Яндекс Станция Дуо Макс | RBS Альметьевск",
+      "Яндекс Станция Дуо Макс | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "yandex-station-duo-max-#ELEMENT_ID#",
+      "yandex-station-duo-max-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "330",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "330",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "3355",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__3355_20__VALUE__TEXT_": {
+      "raw_html": "Умная колонка Яндекс.Станция Дуо Макс YNDX-00055BIE выполнена в бежевом корпусе из пластика и ткани. Она оснащена контурной LED-подсветкой. Одна из особенностей модели – поворотный сенсорный экран FullHD для просмотра мультимедиа, ответов Алисы и управления устройствами умного дома. Камера 13 Мп с углом обзора 120° позволяет общаться по видеосвязи. Благодаря 8 разнонаправленным микрофонам голос распознается четко даже в шумной обстановке.<br>\r\nАкустическая система с 4 широкополосными динамиками и сабвуфером мощностью 60 Вт воспроизводит сбалансированный звук. Яндекс.Станция Дуо Макс YNDX-00055BIE поддерживает беспроводные технологии Wi-Fi, Zigbee и Bluetooth. Голосовой помощник Алиса работает с нейросетью YandexGPT. Она способна удерживать контекст из разговора и задавать вопросы, если необходимо уточнение. С помощью Алисы можно включать музыку, слушать сказки, заказывать продукты, вызывать такси, ставить будильник. Мультимедийный контент из сервисов Яндекс, Букмейт, Кинопоиск доступен при активной подписке Плюс",
+      "clean_text": "Умная колонка Яндекс.Станция Дуо Макс YNDX-00055BIE выполнена в бежевом корпусе из пластика и ткани. Она оснащена контурной LED-подсветкой. Одна из особенностей модели – поворотный сенсорный экран FullHD для просмотра мультимедиа, ответов Алисы и управления устройствами умного дома. Камера 13 Мп с углом обзора 120° позволяет общаться по видеосвязи. Благодаря 8 разнонаправленным микрофонам голос распознается четко даже в шумной обстановке.\nАкустическая система с 4 широкополосными динамиками и сабвуфером мощностью 60 Вт воспроизводит сбалансированный звук. Яндекс.Станция Дуо Макс YNDX-00055BIE поддерживает беспроводные технологии Wi-Fi, Zigbee и Bluetooth. Голосовой помощник Алиса работает с нейросетью YandexGPT. Она способна удерживать контекст из разговора и задавать вопросы, если необходимо уточнение. С помощью Алисы можно включать музыку, слушать сказки, заказывать продукты, вызывать такси, ставить будильник. Мультимедийный контент из сервисов Яндекс, Букмейт, Кинопоиск доступен при активной подписке Плюс"
+    },
+    "PROP_21__3355_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Модель\r\n\t</td>\r\n\t<td>\r\n\t\t Яндекс Станция Дуо Макс с Zigbee\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Мощность\r\n\t</td>\r\n\t<td>\r\n\t\t ~ 60 Вт (1 низкочастотный динамик 100 мм + 2 широкополосных 50 мм + 2 пассивных излучателя)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвета\r\n\t</td>\r\n\t<td>\r\n\t\t Чёрный, бежевый, зелёный, бордо\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t ~ 3,3 кг\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Дисплей и управление\r\n\t</td>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t Сенсорный экран Full HD 10,5″ поворотный, разрешение 1920×1200 пикселей\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Отображаемая информация / работа экрана\r\n\t</td>\r\n\t<td>\r\n\t\t Видео, веб-страницы, виджеты, звонки через Telegram; интерфейс Алисы\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Управление громкостью\r\n\t</td>\r\n\t<td>\r\n\t\t Физические кнопки-качельки на верхней панели\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Пульт ДУ\r\n\t</td>\r\n\t<td>\r\n\t\t Нет\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Сенсорное управление\r\n\t</td>\r\n\t<td>\r\n\t\t Сенсорный экран, сенсорные кнопки на корпусе (отключение микрофонов, шторка камеры)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"6\">\r\n\t\t Звук\r\n\t</td>\r\n\t<td>\r\n\t\t Акустическая система\r\n\t</td>\r\n\t<td>\r\n\t\t 2 широкополосных динамика + сабвуфер + пассивные излучатели (формат 2.1)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Технологии звука\r\n\t</td>\r\n\t<td>\r\n\t\t Адаптация звука под помещение (Room Correction)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частотный диапазон\r\n\t</td>\r\n\t<td>\r\n\t\t ~ 60–20 000 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Радионяня\r\n\t</td>\r\n\t<td>\r\n\t\t Нет\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Внешние подключения\r\n\t</td>\r\n\t<td>\r\n\t\t Bluetooth, Wi-Fi; USB-C для питания\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Поворотный экран, видеозвонки, шторка камеры\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Микрофоны\r\n\t</td>\r\n\t<td>\r\n\t\t Количество\r\n\t</td>\r\n\t<td>\r\n\t\t 8 микрофонов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Радиус действия\r\n\t</td>\r\n\t<td>\r\n\t\t До ~ 10 метров\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Управление\r\n\t</td>\r\n\t<td>\r\n\t\t Физическая кнопка отключения микрофонов; механическая шторка для камеры\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Беспроводные интерфейсы\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi (2,4/5 ГГц, b/g/n/ac/ax), Bluetooth 5.2 BLE\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Протокол умного дома\r\n\t</td>\r\n\t<td>\r\n\t\t Zigbee 3.0 (встроенный хаб)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разъемы\r\n\t</td>\r\n\t<td>\r\n\t\t USB Type-C для питания\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Особенности Zigbee / умного дома\r\n\t</td>\r\n\t<td>\r\n\t\t Управление голосом, сценарии, локальная работа без интернета\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Телевизор\r\n\t</td>\r\n\t<td>\r\n\t\t Нет, видео выводится только на встроенный экран\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Тип питания\r\n\t</td>\r\n\t<td>\r\n\t\t Сетевой адаптер\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разъем питания\r\n\t</td>\r\n\t<td>\r\n\t\t USB Type-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Мощность адаптера\r\n\t</td>\r\n\t<td>\r\n\t\t ~ 20 В, 3,25 А\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"6\">\r\n\t\t Платформа и возможности\r\n\t</td>\r\n\t<td>\r\n\t\t Операционная система\r\n\t</td>\r\n\t<td>\r\n\t\t YaOS X\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Видео\r\n\t</td>\r\n\t<td>\r\n\t\t Просмотр видео на встроенном экране, веб-контент, видеозвонки\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Контент\r\n\t</td>\r\n\t<td>\r\n\t\t Яндекс Музыка, Кинопоиск, веб-сервисы, YouTube\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Голосовой помощник\r\n\t</td>\r\n\t<td>\r\n\t\t Алиса с поддержкой YandexGPT\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Мультизадачность\r\n\t</td>\r\n\t<td>\r\n\t\t —\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Звонки\r\n\t</td>\r\n\t<td>\r\n\t\t Видеозвонки через Telegram, звонки между станциями и из приложения\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Умный дом\r\n\t</td>\r\n\t<td>\r\n\t\t Управление\r\n\t</td>\r\n\t<td>\r\n\t\t Голосовое и сенсорное управление через Zigbee\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Совместимость\r\n\t</td>\r\n\t<td>\r\n\t\t Устройства, поддерживающие Zigbee\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Автоматизация\r\n\t</td>\r\n\t<td>\r\n\t\t Сценарии и расписания в приложении \"Дом с Алисой\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Локальная работа\r\n\t</td>\r\n\t<td>\r\n\t\t Работа умного дома без интернета\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t Основная\r\n\t</td>\r\n\t<td>\r\n\t\t Колонка, блок питания, документация\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Шторка камеры встроена, кабель питания USB-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия\r\n\t</td>\r\n\t<td>\r\n\t\t 1 год\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t IP-рейтинг не заявлен\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Страна производства\r\n\t</td>\r\n\t<td>\r\n\t\t Россия\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nМодель\nЯндекс Станция Дуо Макс с Zigbee\nМощность\n~ 60 Вт (1 низкочастотный динамик 100 мм + 2 широкополосных 50 мм + 2 пассивных излучателя)\nЦвета\nЧёрный, бежевый, зелёный, бордо\nВес\n~ 3,3 кг\nДисплей и управление\nТип дисплея\nСенсорный экран Full HD 10,5″ поворотный, разрешение 1920×1200 пикселей\nОтображаемая информация / работа экрана\nВидео, веб-страницы, виджеты, звонки через Telegram; интерфейс Алисы\nУправление громкостью\nФизические кнопки-качельки на верхней панели\nПульт ДУ\nНет\nСенсорное управление\nСенсорный экран, сенсорные кнопки на корпусе (отключение микрофонов, шторка камеры)\nЗвук\nАкустическая система\n2 широкополосных динамика + сабвуфер + пассивные излучатели (формат 2.1)\nТехнологии звука\nАдаптация звука под помещение (Room Correction)\nЧастотный диапазон\n~ 60–20 000 Гц\nРадионяня\nНет\nВнешние подключения\nBluetooth, Wi-Fi; USB-C для питания\nОсобенности\nПоворотный экран, видеозвонки, шторка камеры\nМикрофоны\nКоличество\n8 микрофонов\nРадиус действия\nДо ~ 10 метров\nУправление\nФизическая кнопка отключения микрофонов; механическая шторка для камеры\nПодключение\nБеспроводные интерфейсы\nWi-Fi (2,4/5 ГГц, b/g/n/ac/ax), Bluetooth 5.2 BLE\nПротокол умного дома\nZigbee 3.0 (встроенный хаб)\nРазъемы\nUSB Type-C для питания\nОсобенности Zigbee / умного дома\nУправление голосом, сценарии, локальная работа без интернета\nТелевизор\nНет, видео выводится только на встроенный экран\nПитание\nТип питания\nСетевой адаптер\nРазъем питания\nUSB Type-C\nМощность адаптера\n~ 20 В, 3,25 А\nПлатформа и возможности\nОперационная система\nYaOS X\nВидео\nПросмотр видео на встроенном экране, веб-контент, видеозвонки\nКонтент\nЯндекс Музыка, Кинопоиск, веб-сервисы, YouTube\nГолосовой помощник\nАлиса с поддержкой YandexGPT\nМультизадачность\n—\nЗвонки\nВидеозвонки через Telegram, звонки между станциями и из приложения\nУмный дом\nУправление\nГолосовое и сенсорное управление через Zigbee\nСовместимость\nУстройства, поддерживающие Zigbee\nАвтоматизация\nСценарии и расписания в приложении \"Дом с Алисой\"\nЛокальная работа\nРабота умного дома без интернета\nКомплектация\nОсновная\nКолонка, блок питания, документация\nДополнительно\nШторка камеры встроена, кабель питания USB-C\nГарантия\n1 год\nОсобенности\nЗащита\nIP-рейтинг не заявлен\nСтрана производства\nРоссия"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10324",
+          "name": "276126b5680376b885ab52f2de745c6f32a9eba6c4004fc667e8d97590b644b3.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "282954",
+          "width": "2000",
+          "height": "2000",
+          "input_name": "PROP[15][6238270]",
+          "real_url": "https://rbs-store.ru/upload/iblock/8d0/cwbtt7dq9hasvf0i0f8y36qmixpuf5in.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/8d0/200_200_1/cwbtt7dq9hasvf0i0f8y36qmixpuf5in.webp"
+        },
+        {
+          "file_id": "10325",
+          "name": "fca92d18ff99c6d52b7b4d37a4f5c63316d5d5e60e67ad1a2c3459df0b99ffee.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "271748",
+          "width": "2000",
+          "height": "2000",
+          "input_name": "PROP[15][6238271]",
+          "real_url": "https://rbs-store.ru/upload/iblock/a87/wogaj9bwgf93tue6yntydjv6rv6oxudd.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/a87/200_200_1/wogaj9bwgf93tue6yntydjv6rv6oxudd.webp"
+        },
+        {
+          "file_id": "10326",
+          "name": "20c4b4762237903c083aa1d2721a435710c31c6a2e0aa4b4e6fb20c49914eac7.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "272666",
+          "width": "2000",
+          "height": "2000",
+          "input_name": "PROP[15][6238272]",
+          "real_url": "https://rbs-store.ru/upload/iblock/3ef/2nsqig9jhwsg7lacih4j04h7fo15ryrh.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/3ef/200_200_1/2nsqig9jhwsg7lacih4j04h7fo15ryrh.webp"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10324",
+          "name": "276126b5680376b885ab52f2de745c6f32a9eba6c4004fc667e8d97590b644b3.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "282954",
+          "width": "2000",
+          "height": "2000",
+          "input_name": "PROP[15][6238270]",
+          "real_url": "https://rbs-store.ru/upload/iblock/8d0/cwbtt7dq9hasvf0i0f8y36qmixpuf5in.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/8d0/200_200_1/cwbtt7dq9hasvf0i0f8y36qmixpuf5in.webp",
+          "local_path": "photos/tr_PROPERTY_15/001_276126b5680376b885ab52f2de745c6f32a9eba6c4004fc667e8d97590b644b3.jpg.webp"
+        },
+        {
+          "file_id": "10325",
+          "name": "fca92d18ff99c6d52b7b4d37a4f5c63316d5d5e60e67ad1a2c3459df0b99ffee.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "271748",
+          "width": "2000",
+          "height": "2000",
+          "input_name": "PROP[15][6238271]",
+          "real_url": "https://rbs-store.ru/upload/iblock/a87/wogaj9bwgf93tue6yntydjv6rv6oxudd.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/a87/200_200_1/wogaj9bwgf93tue6yntydjv6rv6oxudd.webp",
+          "local_path": "photos/tr_PROPERTY_15/002_fca92d18ff99c6d52b7b4d37a4f5c63316d5d5e60e67ad1a2c3459df0b99ffee.jpg.webp"
+        },
+        {
+          "file_id": "10326",
+          "name": "20c4b4762237903c083aa1d2721a435710c31c6a2e0aa4b4e6fb20c49914eac7.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "272666",
+          "width": "2000",
+          "height": "2000",
+          "input_name": "PROP[15][6238272]",
+          "real_url": "https://rbs-store.ru/upload/iblock/3ef/2nsqig9jhwsg7lacih4j04h7fo15ryrh.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/3ef/200_200_1/2nsqig9jhwsg7lacih4j04h7fo15ryrh.webp",
+          "local_path": "photos/tr_PROPERTY_15/003_20c4b4762237903c083aa1d2721a435710c31c6a2e0aa4b4e6fb20c49914eac7.jpg.webp"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/8d0/cwbtt7dq9hasvf0i0f8y36qmixpuf5in.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/8d0/cwbtt7dq9hasvf0i0f8y36qmixpuf5in.webp",
+      "name": "276126b5680376b885ab52f2de745c6f32a9eba6c4004fc667e8d97590b644b3.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_276126b5680376b885ab52f2de745c6f32a9eba6c4004fc667e8d97590b644b3.jpg.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/a87/wogaj9bwgf93tue6yntydjv6rv6oxudd.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/a87/wogaj9bwgf93tue6yntydjv6rv6oxudd.webp",
+      "name": "fca92d18ff99c6d52b7b4d37a4f5c63316d5d5e60e67ad1a2c3459df0b99ffee.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_fca92d18ff99c6d52b7b4d37a4f5c63316d5d5e60e67ad1a2c3459df0b99ffee.jpg.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/3ef/2nsqig9jhwsg7lacih4j04h7fo15ryrh.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/3ef/2nsqig9jhwsg7lacih4j04h7fo15ryrh.webp",
+      "name": "20c4b4762237903c083aa1d2721a435710c31c6a2e0aa4b4e6fb20c49914eac7.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_20c4b4762237903c083aa1d2721a435710c31c6a2e0aa4b4e6fb20c49914eac7.jpg.webp"
+    }
+  ],
+  "page_photo_candidates": []
+}

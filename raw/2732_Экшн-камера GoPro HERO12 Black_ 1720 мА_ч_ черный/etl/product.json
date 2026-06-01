@@ -1,0 +1,373 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=2732&WF=Y&find_section_section=271&lang=ru&type=catalog",
+    "product_id": "2732",
+    "fetched_at": "2026-04-02T10:29:24.763060+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Экшн-камера GoPro HERO12 Black, 1720 мА·ч, черный - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Экшн-камера GoPro HERO12 Black, 1720 мА·ч, черный - Редактирование",
+    "product_dir": "bitrix_export_output\\2732_Экшн-камера GoPro HERO12 Black_ 1720 мА_ч_ черный"
+  },
+  "stats": {
+    "field_count": 136,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 3
+  },
+  "fields": {
+    "autosave_id": "2086fc254999510de00384c5eef19f145",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Экшн-камера GoPro HERO12 Black, 1720 мА·ч, черный",
+    "CODE": "ekshn-kamera-gopro-hero12-black-1720-ma-ch-chernyy",
+    "SORT": "487",
+    "PROP[15][3842427]": "9321",
+    "PROP[15][3842428]": "9322",
+    "PROP[15][3842429]": "9323",
+    "PROP[19][n0]": "",
+    "PROP[16][2732:16]": "Экшн-камера GoPro HERO12 Black, 1720 мА·ч, черный",
+    "PROP[20][2732:20][VALUE]": "",
+    "PROP_20__2732_20__VALUE__TYPE_": "html",
+    "PROP_20__2732_20__VALUE__TEXT_": "<h3>Представляем камеру HERO12 Black</h3>\r\n Лучшее в своем классе качество изображения, улучшенная стабилизация видео HyperSmooth и значительно увеличенное время работы от аккумулятора — все это отличает самую универсальную камеру в мире. Она поддерживает видео 5.3K и расширенный динамический диапазон (HDR), чтобы вы не упустили ни одной детали. Эта прочная и легкая камера способна выдержать любые испытания на суше или в воде, а благодаря усовершенствованной стабилизации отснятые материалы будут плавными даже при движении по бездорожью.<br>\r\n<h3>Особенности:</h3>\r\n Разрешение 5.3K60 + 4K120<br>\r\n Стабилизация видео HyperSmooth 6.0<br>\r\n Фото + видео HDR<br>\r\n Универсальное соотношение сторон 8:7<br>\r\n Водонепроницаемость (10 м)<br>\r\n Время работы от аккумулятора до двух раз дольше<br>\r\n<h3>Информация о продукте</h3>\r\n<ul style=\"width: 691px;\">\r\n\t<li>В комплект входят камера HERO12 Black, аккумулятор Enduro, изогнутое клеящееся крепление, крепежная пряжка + крепежный винт и кабель USB-C.</li>\r\n\t<li>Видео- + фотосъемка с HDR (расширенный динамический диапазон) для создания еще более реалистичного контента.</li>\r\n\t<li>Время непрерывной записи в формате 5.3K60 вдвое дольше, в формате 5.3K30 — 1,5 ч, а в формате 1080p30 — более 2,5 ч.</li>\r\n\t<li>Разрешение видео 5.3K60, 4K120 и 2.7K240.</li>\r\n\t<li>Совместимость с модулем объектива Max 2.0 для записи в формате 4K60 с самым широким в отрасли углом обзора 177°.</li>\r\n\t<li>Стабилизация видео HyperSmooth 6.0 и блокировка горизонта при повороте на 360°.</li>\r\n\t<li>Подключение AirPods + других наушников в качестве беспроводного микрофона по Bluetooth.</li>\r\n\t<li>Большая матрица обеспечивает сверхширокий угол обзора 156° в формате 8:7.</li>\r\n\t<li>Фото 27 Мп и стоп-кадры 24,7 Мп из видео.</li>\r\n\t<li>Прочность + водонепроницаемость на глубине до 10 м.</li>\r\n</ul>\r\n <br>\r\n <br>",
+    "PROP[21][2732:21][VALUE]": "",
+    "PROP_21__2732_21__VALUE__TYPE_": "html",
+    "PROP_21__2732_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Бренд\r\n\t</td>\r\n\t<td>\r\n\t\t GoPro\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип\r\n\t</td>\r\n\t<td>\r\n\t\t экшн-камера\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Качество съемки\r\n\t</td>\r\n\t<td>\r\n\t\t 5.3К\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение видеосъемки\r\n\t</td>\r\n\t<td>\r\n\t\t 5х4\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Беспроводное подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Bluetooth, WiFi\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Версия Bluetooth\r\n\t</td>\r\n\t<td>\r\n\t\t 5.3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Режим работы от аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\t 2,5 часа\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Емкость аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\t 1720 mAh\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Съемка\r\n\t</td>\r\n\t<td>\r\n\t\t Режимы съемки<br>\r\n\t</td>\r\n\t<td>\r\n\t\t Time-lapse, замедленная, ночная, фоторежим<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Число кадров в секунду при разрешении 4K<br>\r\n\t</td>\r\n\t<td>\r\n\t\t 120\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ ЖК-экрана\r\n\t</td>\r\n\t<td>\r\n\t\t 2.27\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение ЖК-экрана\r\n\t</td>\r\n\t<td>\r\n\t\t 23 пиксель\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Опции и комплект\r\n\t</td>\r\n\t<td>\r\n\t\t запись на карту памяти, сенсорный дисплей, стабилизатор изображения<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Срок годности\r\n\t</td>\r\n\t<td>\r\n\t\t 3 года\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия\r\n\t</td>\r\n\t<td>\r\n\t\t 12 мес\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      false,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][2732:31]": "1427",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8698264][VALUE][price]": "36990",
+    "PROP[78][8698264][VALUE][city]": "1372",
+    "PROP[78][8698264][VALUE][old_price]": "33990",
+    "PROP[78][8698265][VALUE][price]": "36990",
+    "PROP[78][8698265][VALUE][city]": "2314",
+    "PROP[78][8698265][VALUE][old_price]": "33990",
+    "PROP[78][8698266][VALUE][price]": "29990",
+    "PROP[78][8698266][VALUE][city]": "2315",
+    "PROP[78][8698266][VALUE][old_price]": "34990",
+    "PROP[78][8698267][VALUE][price]": "25990",
+    "PROP[78][8698267][VALUE][city]": "2346",
+    "PROP[78][8698267][VALUE][old_price]": "31990",
+    "PROP[78][8698268][VALUE][price]": "36990",
+    "PROP[78][8698268][VALUE][city]": "2752",
+    "PROP[78][8698268][VALUE][old_price]": "33990",
+    "PROP[78][8698269][VALUE][price]": "29990",
+    "PROP[78][8698269][VALUE][city]": "2349",
+    "PROP[78][8698269][VALUE][old_price]": "34990",
+    "PROP[78][8698270][VALUE][price]": "29990",
+    "PROP[78][8698270][VALUE][city]": "2347",
+    "PROP[78][8698270][VALUE][old_price]": "34990",
+    "PROP[78][8698271][VALUE][price]": "29990",
+    "PROP[78][8698271][VALUE][city]": "2344",
+    "PROP[78][8698271][VALUE][old_price]": "34990",
+    "PROP[78][8698272][VALUE][price]": "36990",
+    "PROP[78][8698272][VALUE][city]": "3054",
+    "PROP[78][8698272][VALUE][old_price]": "33990",
+    "PROP[78][8698273][VALUE][price]": "36990",
+    "PROP[78][8698273][VALUE][city]": "3182",
+    "PROP[78][8698273][VALUE][old_price]": "33990",
+    "PROP[78][8698274][VALUE][price]": "29990",
+    "PROP[78][8698274][VALUE][city]": "3012",
+    "PROP[78][8698274][VALUE][old_price]": "34990",
+    "PROP[78][8698275][VALUE][price]": "29990",
+    "PROP[78][8698275][VALUE][city]": "3108",
+    "PROP[78][8698275][VALUE][old_price]": "34990",
+    "PROP[78][8698276][VALUE][price]": "36990",
+    "PROP[78][8698276][VALUE][city]": "2350",
+    "PROP[78][8698276][VALUE][old_price]": "33990",
+    "PROP[78][8698277][VALUE][price]": "29990",
+    "PROP[78][8698277][VALUE][city]": "3319",
+    "PROP[78][8698277][VALUE][old_price]": "34990",
+    "PROP[78][8698278][VALUE][price]": "33990",
+    "PROP[78][8698278][VALUE][city]": "2345",
+    "PROP[78][8698278][VALUE][old_price]": "43990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Экшн-камера GoPro HERO12 Black купить в Альметьевске | Магазин RBS",
+      "Экшн-камера GoPro HERO12 Black купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить экшн-камеру GoPro HERO12 Black в черном цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить экшн-камеру GoPro HERO12 Black в черном цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "GoPro HERO12 Black (Черный)",
+      "GoPro HERO12 Black (Черный)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "GoPro HERO12 Black | RBS Альметьевск",
+      "GoPro HERO12 Black | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "gopro-hero12-black-#ELEMENT_ID#",
+      "gopro-hero12-black-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "GoPro HERO12 Black | RBS Альметьевск",
+      "GoPro HERO12 Black | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "gopro-hero12-black-#ELEMENT_ID#",
+      "gopro-hero12-black-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "271",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "271",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "2732",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__2732_20__VALUE__TEXT_": {
+      "raw_html": "<h3>Представляем камеру HERO12 Black</h3>\r\n Лучшее в своем классе качество изображения, улучшенная стабилизация видео HyperSmooth и значительно увеличенное время работы от аккумулятора — все это отличает самую универсальную камеру в мире. Она поддерживает видео 5.3K и расширенный динамический диапазон (HDR), чтобы вы не упустили ни одной детали. Эта прочная и легкая камера способна выдержать любые испытания на суше или в воде, а благодаря усовершенствованной стабилизации отснятые материалы будут плавными даже при движении по бездорожью.<br>\r\n<h3>Особенности:</h3>\r\n Разрешение 5.3K60 + 4K120<br>\r\n Стабилизация видео HyperSmooth 6.0<br>\r\n Фото + видео HDR<br>\r\n Универсальное соотношение сторон 8:7<br>\r\n Водонепроницаемость (10 м)<br>\r\n Время работы от аккумулятора до двух раз дольше<br>\r\n<h3>Информация о продукте</h3>\r\n<ul style=\"width: 691px;\">\r\n\t<li>В комплект входят камера HERO12 Black, аккумулятор Enduro, изогнутое клеящееся крепление, крепежная пряжка + крепежный винт и кабель USB-C.</li>\r\n\t<li>Видео- + фотосъемка с HDR (расширенный динамический диапазон) для создания еще более реалистичного контента.</li>\r\n\t<li>Время непрерывной записи в формате 5.3K60 вдвое дольше, в формате 5.3K30 — 1,5 ч, а в формате 1080p30 — более 2,5 ч.</li>\r\n\t<li>Разрешение видео 5.3K60, 4K120 и 2.7K240.</li>\r\n\t<li>Совместимость с модулем объектива Max 2.0 для записи в формате 4K60 с самым широким в отрасли углом обзора 177°.</li>\r\n\t<li>Стабилизация видео HyperSmooth 6.0 и блокировка горизонта при повороте на 360°.</li>\r\n\t<li>Подключение AirPods + других наушников в качестве беспроводного микрофона по Bluetooth.</li>\r\n\t<li>Большая матрица обеспечивает сверхширокий угол обзора 156° в формате 8:7.</li>\r\n\t<li>Фото 27 Мп и стоп-кадры 24,7 Мп из видео.</li>\r\n\t<li>Прочность + водонепроницаемость на глубине до 10 м.</li>\r\n</ul>\r\n <br>\r\n <br>",
+      "clean_text": "Представляем камеру HERO12 Black\nЛучшее в своем классе качество изображения, улучшенная стабилизация видео HyperSmooth и значительно увеличенное время работы от аккумулятора — все это отличает самую универсальную камеру в мире. Она поддерживает видео 5.3K и расширенный динамический диапазон (HDR), чтобы вы не упустили ни одной детали. Эта прочная и легкая камера способна выдержать любые испытания на суше или в воде, а благодаря усовершенствованной стабилизации отснятые материалы будут плавными даже при движении по бездорожью.\nОсобенности:\nРазрешение 5.3K60 + 4K120\nСтабилизация видео HyperSmooth 6.0\nФото + видео HDR\nУниверсальное соотношение сторон 8:7\nВодонепроницаемость (10 м)\nВремя работы от аккумулятора до двух раз дольше\nИнформация о продукте\nВ комплект входят камера HERO12 Black, аккумулятор Enduro, изогнутое клеящееся крепление, крепежная пряжка + крепежный винт и кабель USB-C.\nВидео- + фотосъемка с HDR (расширенный динамический диапазон) для создания еще более реалистичного контента.\nВремя непрерывной записи в формате 5.3K60 вдвое дольше, в формате 5.3K30 — 1,5 ч, а в формате 1080p30 — более 2,5 ч.\nРазрешение видео 5.3K60, 4K120 и 2.7K240.\nСовместимость с модулем объектива Max 2.0 для записи в формате 4K60 с самым широким в отрасли углом обзора 177°.\nСтабилизация видео HyperSmooth 6.0 и блокировка горизонта при повороте на 360°.\nПодключение AirPods + других наушников в качестве беспроводного микрофона по Bluetooth.\nБольшая матрица обеспечивает сверхширокий угол обзора 156° в формате 8:7.\nФото 27 Мп и стоп-кадры 24,7 Мп из видео.\nПрочность + водонепроницаемость на глубине до 10 м."
+    },
+    "PROP_21__2732_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Бренд\r\n\t</td>\r\n\t<td>\r\n\t\t GoPro\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип\r\n\t</td>\r\n\t<td>\r\n\t\t экшн-камера\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Качество съемки\r\n\t</td>\r\n\t<td>\r\n\t\t 5.3К\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение видеосъемки\r\n\t</td>\r\n\t<td>\r\n\t\t 5х4\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Беспроводное подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Bluetooth, WiFi\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Версия Bluetooth\r\n\t</td>\r\n\t<td>\r\n\t\t 5.3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Режим работы от аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\t 2,5 часа\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Емкость аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\t 1720 mAh\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Съемка\r\n\t</td>\r\n\t<td>\r\n\t\t Режимы съемки<br>\r\n\t</td>\r\n\t<td>\r\n\t\t Time-lapse, замедленная, ночная, фоторежим<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Число кадров в секунду при разрешении 4K<br>\r\n\t</td>\r\n\t<td>\r\n\t\t 120\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ ЖК-экрана\r\n\t</td>\r\n\t<td>\r\n\t\t 2.27\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение ЖК-экрана\r\n\t</td>\r\n\t<td>\r\n\t\t 23 пиксель\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Опции и комплект\r\n\t</td>\r\n\t<td>\r\n\t\t запись на карту памяти, сенсорный дисплей, стабилизатор изображения<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Срок годности\r\n\t</td>\r\n\t<td>\r\n\t\t 3 года\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия\r\n\t</td>\r\n\t<td>\r\n\t\t 12 мес\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nБренд\nGoPro\nТип\nэкшн-камера\nКачество съемки\n5.3К\nРазрешение видеосъемки\n5х4\nПодключение\nБеспроводное подключение\nBluetooth, WiFi\nВерсия Bluetooth\n5.3\nПитание\nРежим работы от аккумулятора\n2,5 часа\nЕмкость аккумулятора\n1720 mAh\nСъемка\nРежимы съемки\nTime-lapse, замедленная, ночная, фоторежим\nЧисло кадров в секунду при разрешении 4K\n120\nДополнительно\nДиагональ ЖК-экрана\n2.27\"\nРазрешение ЖК-экрана\n23 пиксель\nОпции и комплект\nзапись на карту памяти, сенсорный дисплей, стабилизатор изображения\nЗаводские данные\nСрок годности\n3 года\nГарантия\n12 мес"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "9321",
+          "name": "Снимок экрана 2025-04-17 в 21.48.10.png",
+          "description": "",
+          "type": "image/png",
+          "size": "475835",
+          "width": "892",
+          "height": "964",
+          "input_name": "PROP[15][3842427]",
+          "real_url": "https://rbs-store.ru/upload/iblock/228/at4fehivht8lrbgph5ppsm0xm52r5hq8.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/228/200_200_1/at4fehivht8lrbgph5ppsm0xm52r5hq8.png"
+        },
+        {
+          "file_id": "9322",
+          "name": "Снимок экрана 2025-04-17 в 21.48.57.png",
+          "description": "",
+          "type": "image/png",
+          "size": "85291",
+          "width": "562",
+          "height": "488",
+          "input_name": "PROP[15][3842428]",
+          "real_url": "https://rbs-store.ru/upload/iblock/23d/765mrmrjunvazmowk1c71w1zzd6fbsu3.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/23d/200_200_1/765mrmrjunvazmowk1c71w1zzd6fbsu3.png"
+        },
+        {
+          "file_id": "9323",
+          "name": "Снимок экрана 2025-04-17 в 21.49.19.png",
+          "description": "",
+          "type": "image/png",
+          "size": "463389",
+          "width": "804",
+          "height": "652",
+          "input_name": "PROP[15][3842429]",
+          "real_url": "https://rbs-store.ru/upload/iblock/722/q14qaunouremjdp7f7z6eddukmlslhk6.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/722/200_200_1/q14qaunouremjdp7f7z6eddukmlslhk6.png"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "9321",
+          "name": "Снимок экрана 2025-04-17 в 21.48.10.png",
+          "description": "",
+          "type": "image/png",
+          "size": "475835",
+          "width": "892",
+          "height": "964",
+          "input_name": "PROP[15][3842427]",
+          "real_url": "https://rbs-store.ru/upload/iblock/228/at4fehivht8lrbgph5ppsm0xm52r5hq8.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/228/200_200_1/at4fehivht8lrbgph5ppsm0xm52r5hq8.png",
+          "local_path": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-17 в 21.48.10.png"
+        },
+        {
+          "file_id": "9322",
+          "name": "Снимок экрана 2025-04-17 в 21.48.57.png",
+          "description": "",
+          "type": "image/png",
+          "size": "85291",
+          "width": "562",
+          "height": "488",
+          "input_name": "PROP[15][3842428]",
+          "real_url": "https://rbs-store.ru/upload/iblock/23d/765mrmrjunvazmowk1c71w1zzd6fbsu3.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/23d/200_200_1/765mrmrjunvazmowk1c71w1zzd6fbsu3.png",
+          "local_path": "photos/tr_PROPERTY_15/002_Снимок экрана 2025-04-17 в 21.48.57.png"
+        },
+        {
+          "file_id": "9323",
+          "name": "Снимок экрана 2025-04-17 в 21.49.19.png",
+          "description": "",
+          "type": "image/png",
+          "size": "463389",
+          "width": "804",
+          "height": "652",
+          "input_name": "PROP[15][3842429]",
+          "real_url": "https://rbs-store.ru/upload/iblock/722/q14qaunouremjdp7f7z6eddukmlslhk6.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/722/200_200_1/q14qaunouremjdp7f7z6eddukmlslhk6.png",
+          "local_path": "photos/tr_PROPERTY_15/003_Снимок экрана 2025-04-17 в 21.49.19.png"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/228/at4fehivht8lrbgph5ppsm0xm52r5hq8.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/228/at4fehivht8lrbgph5ppsm0xm52r5hq8.png",
+      "name": "Снимок экрана 2025-04-17 в 21.48.10.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-17 в 21.48.10.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/23d/765mrmrjunvazmowk1c71w1zzd6fbsu3.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/23d/765mrmrjunvazmowk1c71w1zzd6fbsu3.png",
+      "name": "Снимок экрана 2025-04-17 в 21.48.57.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_Снимок экрана 2025-04-17 в 21.48.57.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/722/q14qaunouremjdp7f7z6eddukmlslhk6.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/722/q14qaunouremjdp7f7z6eddukmlslhk6.png",
+      "name": "Снимок экрана 2025-04-17 в 21.49.19.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_Снимок экрана 2025-04-17 в 21.49.19.png"
+    }
+  ],
+  "page_photo_candidates": []
+}

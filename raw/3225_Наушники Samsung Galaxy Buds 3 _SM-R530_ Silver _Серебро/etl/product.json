@@ -1,0 +1,394 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=3225&WF=Y&find_section_section=314&lang=ru&type=catalog",
+    "product_id": "3225",
+    "fetched_at": "2026-04-02T11:07:47.254150+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Наушники Samsung Galaxy Buds 3 (SM-R530) Silver (Серебро) - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Наушники Samsung Galaxy Buds 3 (SM-R530) Silver (Серебро) - Редактирование",
+    "product_dir": "bitrix_export_output\\3225_Наушники Samsung Galaxy Buds 3 _SM-R530_ Silver _Серебро"
+  },
+  "stats": {
+    "field_count": 132,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 4
+  },
+  "fields": {
+    "autosave_id": "23f3217388e88546e94ccc380025c0986",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Наушники Samsung Galaxy Buds 3 (SM-R530) Silver (Серебро)",
+    "CODE": "naushniki-samsung-galaxy-buds-3-sm-r530-silver-serebro",
+    "SORT": "500",
+    "PROP[15][5499405]": "10153",
+    "PROP[15][5499406]": "10154",
+    "PROP[15][5499407]": "10155",
+    "PROP[15][5499408]": "10156",
+    "PROP[19][n0]": "",
+    "PROP[16][3225:16]": "Наушники Samsung Galaxy Buds 3 (SM-R530) Silver (Серебро)",
+    "PROP[20][3225:20][VALUE]": "",
+    "PROP_20__3225_20__VALUE__TYPE_": "text",
+    "PROP_20__3225_20__VALUE__TEXT_": "Samsung Galaxy Buds3 — одни из первых наушников Samsung, получивших не только влагозащиту, но также защиту от пыли по стандарту IP57. Этот гаджет можно использовать в самых разных погодных и климатических условиях. Лёгкость Buds3 и комфортная открытая посадка делают эти наушники отличным выбором для ежедневного использования. Наслаждайтесь завораживающим качеством звука, не ощущая даже малейших неудобств.\r\n Умный эквалайзер и шумоподавление с AI-алгоритмами.Искусственный интеллект Galaxy AI в реальном времени анализирует звук, записанный на внешние микрофоны, чтобы эффективно отсеивать все шумы и обеспечивать эталонное звучание в любых условиях.\r\n Идеальная передача голоса.\r\n Комбинация AI и машинного обучения обеспечивает великолепную передачу голоса. Galaxy Buds3 умеют анализировать речевые паттерны, идеально адаптируя звук и степень ANC (активного шумоподавления) для комфортного разговора.\r\n Общение без языковых барьеров.Galaxy Buds3 способны в реальном времени переводить речь собеседника на русский язык, что позволит общаться с людьми из любой точки планеты.\r\n Иммерсивный звук 360° Аудио.\r\nИспытайте несравнимый эффект погружения при просмотре фильмов благодаря функции 360° Аудио, создающей трёхмерную акустическую картину.",
+    "PROP[21][3225:21][VALUE]": "",
+    "PROP_21__3225_21__VALUE__TYPE_": "text",
+    "PROP_21__3225_21__VALUE__TEXT_": "Встроенный модуль Bluetooth 5.4\r\nУправление \r\nСенсорное, со смартфона\r\nВес 56.1 г\r\nВес для доставки (кг) 0.3\r\nРазмеры (ШxВxГ) 58.9x48.7x24.4 мм\r\nМикрофон Есть\r\nЦвет \r\nСеребристый\r\nМатериал корпуса Пластик\r\nКомплектация Наушники, зарядный футляр, кабель USB Type-C, краткое руководство пользователя\r\nСтрана-изготовителя Вьетнам\r\nПроизводитель \r\nSamsung\r\nБренд Samsung\r\nТип \r\nБеспроводные наушники\r\nМодель \r\nGalaxy Buds 3\r\nЕмкость аккумулятора наушников 48 мAч\r\nВремя работы на одном заряде До 6 ч\r\nТип аккумулятора Li-Pol\r\nПоддержка беспроводной зарядки Есть\r\nПоддержка быстрой зарядки Есть\r\nИнтерфейсный разъем \r\nUSB Type-C\r\nДатчики Акселерометр, Гироскоп, Датчик костной проводимости, Датчик надевания, Датчик Холла\r\nПыле-влагозащита есть, IP57\r\nПодключение Беспроводное\r\nКонструкция Вкладыши\r\nТип акустического оформления Открытые\r\nТехнология Динамические\r\nСистема активного шумоподавления (ANC) Есть\r\nДиаметр мембраны 11 мм\r\nВремя работы с включенным режимом активного шумоподавления До 5 ч\r\nВремя работы от аккумулятора в кейсе До 26 ч\r\nЕмкость аккумулятора кейса 472 мAч\r\nРадиус действия 10 м\r\nЗвуковая схема 2.0\r\nКод производителя SM-R530NZWACIS\r\nОсобенности \r\nБезупречное управление жестами",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][5499412]": "2616",
+    "PROP[22][5499413]": "3189",
+    "PROP[22][5499414]": "2602",
+    "PROP[22][5499415]": "2584",
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8699643][VALUE][price]": "7990",
+    "PROP[78][8699643][VALUE][city]": "",
+    "PROP[78][8699643][VALUE][old_price]": "9990",
+    "PROP[78][8699644][VALUE][price]": "9990",
+    "PROP[78][8699644][VALUE][city]": "1372",
+    "PROP[78][8699644][VALUE][old_price]": "11990",
+    "PROP[78][8699645][VALUE][price]": "9990",
+    "PROP[78][8699645][VALUE][city]": "3182",
+    "PROP[78][8699645][VALUE][old_price]": "11990",
+    "PROP[78][8699646][VALUE][price]": "9990",
+    "PROP[78][8699646][VALUE][city]": "2752",
+    "PROP[78][8699646][VALUE][old_price]": "11990",
+    "PROP[78][8699647][VALUE][price]": "9990",
+    "PROP[78][8699647][VALUE][city]": "3054",
+    "PROP[78][8699647][VALUE][old_price]": "11990",
+    "PROP[78][8699648][VALUE][price]": "9990",
+    "PROP[78][8699648][VALUE][city]": "2314",
+    "PROP[78][8699648][VALUE][old_price]": "11990",
+    "PROP[78][8699649][VALUE][price]": "9990",
+    "PROP[78][8699649][VALUE][city]": "2350",
+    "PROP[78][8699649][VALUE][old_price]": "11990",
+    "PROP[78][8699650][VALUE][price]": "7990",
+    "PROP[78][8699650][VALUE][city]": "2344",
+    "PROP[78][8699650][VALUE][old_price]": "9990",
+    "PROP[78][8699651][VALUE][price]": "7990",
+    "PROP[78][8699651][VALUE][city]": "3319",
+    "PROP[78][8699651][VALUE][old_price]": "9990",
+    "PROP[78][8699652][VALUE][price]": "7990",
+    "PROP[78][8699652][VALUE][city]": "2347",
+    "PROP[78][8699652][VALUE][old_price]": "9990",
+    "PROP[78][8699653][VALUE][price]": "7990",
+    "PROP[78][8699653][VALUE][city]": "2349",
+    "PROP[78][8699653][VALUE][old_price]": "9990",
+    "PROP[78][8699654][VALUE][price]": "11990",
+    "PROP[78][8699654][VALUE][city]": "2345",
+    "PROP[78][8699654][VALUE][old_price]": "21990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Samsung Galaxy Buds 3 Silver (Серебристый) купить в Альметьевске | Магазин RBS",
+      "Samsung Galaxy Buds 3 Silver (Серебристый) купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Samsung Galaxy Buds 3 в серебристом цвете (Silver) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование. Беспроводные наушники.",
+      "Купить Samsung Galaxy Buds 3 в серебристом цвете (Silver) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование. Беспроводные наушники."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Samsung Galaxy Buds 3 Silver (Серебристый)",
+      "Samsung Galaxy Buds 3 Silver (Серебристый)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Samsung Galaxy Buds 3 Silver | RBS Альметьевск",
+      "Samsung Galaxy Buds 3 Silver | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "samsung-galaxy-buds-3-silver-#ELEMENT_ID#",
+      "samsung-galaxy-buds-3-silver-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Samsung Galaxy Buds 3 Silver | RBS Альметьевск",
+      "Samsung Galaxy Buds 3 Silver | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "samsung-galaxy-buds-3-silver-#ELEMENT_ID#",
+      "samsung-galaxy-buds-3-silver-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "314",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "314",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "3225",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {},
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10153",
+          "name": "cf53735f8c172fee4388c1ae6001c406.jpeg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "93089",
+          "width": "880",
+          "height": "500",
+          "input_name": "PROP[15][5499405]",
+          "real_url": "https://rbs-store.ru/upload/iblock/ac2/l4ywado1kor2eqzdvzwt44nl3neejjbj.jpeg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/ac2/200_200_1/l4ywado1kor2eqzdvzwt44nl3neejjbj.jpeg"
+        },
+        {
+          "file_id": "10154",
+          "name": "d66f09159b0199bb487fd416e1f5e802.jpeg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "88892",
+          "width": "880",
+          "height": "500",
+          "input_name": "PROP[15][5499406]",
+          "real_url": "https://rbs-store.ru/upload/iblock/a1f/4enx3rvrh2tr3oh8f298lc4za8cp1coy.jpeg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/a1f/200_200_1/4enx3rvrh2tr3oh8f298lc4za8cp1coy.jpeg"
+        },
+        {
+          "file_id": "10155",
+          "name": "cbcdef2e53ede3dc71704c0c85451ad9.jpeg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "94460",
+          "width": "880",
+          "height": "500",
+          "input_name": "PROP[15][5499407]",
+          "real_url": "https://rbs-store.ru/upload/iblock/7ed/89si0byj05h6v3c4rsc10mbb6vikm0sf.jpeg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/7ed/200_200_1/89si0byj05h6v3c4rsc10mbb6vikm0sf.jpeg"
+        },
+        {
+          "file_id": "10156",
+          "name": "194acc5ffe237a6ae80700b99ee33f3c.jpeg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "92134",
+          "width": "880",
+          "height": "500",
+          "input_name": "PROP[15][5499408]",
+          "real_url": "https://rbs-store.ru/upload/iblock/3c9/4w1yv1pie3m0qb0f8t8cntohxdvyrgfn.jpeg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/3c9/200_200_1/4w1yv1pie3m0qb0f8t8cntohxdvyrgfn.jpeg"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10153",
+          "name": "cf53735f8c172fee4388c1ae6001c406.jpeg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "93089",
+          "width": "880",
+          "height": "500",
+          "input_name": "PROP[15][5499405]",
+          "real_url": "https://rbs-store.ru/upload/iblock/ac2/l4ywado1kor2eqzdvzwt44nl3neejjbj.jpeg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/ac2/200_200_1/l4ywado1kor2eqzdvzwt44nl3neejjbj.jpeg",
+          "local_path": "photos/tr_PROPERTY_15/001_cf53735f8c172fee4388c1ae6001c406.jpeg"
+        },
+        {
+          "file_id": "10154",
+          "name": "d66f09159b0199bb487fd416e1f5e802.jpeg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "88892",
+          "width": "880",
+          "height": "500",
+          "input_name": "PROP[15][5499406]",
+          "real_url": "https://rbs-store.ru/upload/iblock/a1f/4enx3rvrh2tr3oh8f298lc4za8cp1coy.jpeg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/a1f/200_200_1/4enx3rvrh2tr3oh8f298lc4za8cp1coy.jpeg",
+          "local_path": "photos/tr_PROPERTY_15/002_d66f09159b0199bb487fd416e1f5e802.jpeg"
+        },
+        {
+          "file_id": "10155",
+          "name": "cbcdef2e53ede3dc71704c0c85451ad9.jpeg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "94460",
+          "width": "880",
+          "height": "500",
+          "input_name": "PROP[15][5499407]",
+          "real_url": "https://rbs-store.ru/upload/iblock/7ed/89si0byj05h6v3c4rsc10mbb6vikm0sf.jpeg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/7ed/200_200_1/89si0byj05h6v3c4rsc10mbb6vikm0sf.jpeg",
+          "local_path": "photos/tr_PROPERTY_15/003_cbcdef2e53ede3dc71704c0c85451ad9.jpeg"
+        },
+        {
+          "file_id": "10156",
+          "name": "194acc5ffe237a6ae80700b99ee33f3c.jpeg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "92134",
+          "width": "880",
+          "height": "500",
+          "input_name": "PROP[15][5499408]",
+          "real_url": "https://rbs-store.ru/upload/iblock/3c9/4w1yv1pie3m0qb0f8t8cntohxdvyrgfn.jpeg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/3c9/200_200_1/4w1yv1pie3m0qb0f8t8cntohxdvyrgfn.jpeg",
+          "local_path": "photos/tr_PROPERTY_15/004_194acc5ffe237a6ae80700b99ee33f3c.jpeg"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/ac2/l4ywado1kor2eqzdvzwt44nl3neejjbj.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/ac2/l4ywado1kor2eqzdvzwt44nl3neejjbj.jpeg",
+      "name": "cf53735f8c172fee4388c1ae6001c406.jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_cf53735f8c172fee4388c1ae6001c406.jpeg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/a1f/4enx3rvrh2tr3oh8f298lc4za8cp1coy.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/a1f/4enx3rvrh2tr3oh8f298lc4za8cp1coy.jpeg",
+      "name": "d66f09159b0199bb487fd416e1f5e802.jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_d66f09159b0199bb487fd416e1f5e802.jpeg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/7ed/89si0byj05h6v3c4rsc10mbb6vikm0sf.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/7ed/89si0byj05h6v3c4rsc10mbb6vikm0sf.jpeg",
+      "name": "cbcdef2e53ede3dc71704c0c85451ad9.jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_cbcdef2e53ede3dc71704c0c85451ad9.jpeg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/3c9/4w1yv1pie3m0qb0f8t8cntohxdvyrgfn.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/3c9/4w1yv1pie3m0qb0f8t8cntohxdvyrgfn.jpeg",
+      "name": "194acc5ffe237a6ae80700b99ee33f3c.jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_194acc5ffe237a6ae80700b99ee33f3c.jpeg"
+    }
+  ],
+  "page_photo_candidates": []
+}

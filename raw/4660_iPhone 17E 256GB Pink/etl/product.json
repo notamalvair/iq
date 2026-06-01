@@ -1,0 +1,346 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4660&WF=Y&find_section_section=360&lang=ru&type=catalog",
+    "product_id": "4660",
+    "fetched_at": "2026-04-02T11:28:41.461447+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: iPhone 17E 256GB Pink - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: iPhone 17E 256GB Pink - Редактирование",
+    "product_dir": "bitrix_export_output\\4660_iPhone 17E 256GB Pink"
+  },
+  "stats": {
+    "field_count": 109,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 3
+  },
+  "fields": {
+    "autosave_id": "2843190a4872125a4293b15e8449423a2",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "iPhone 17E 256GB Pink",
+    "CODE": "iphone-17e-256gb-pink",
+    "SORT": "500",
+    "PROP[15][8725125]": "10817",
+    "PROP[15][8725126]": "10818",
+    "PROP[15][8725127]": "10819",
+    "PROP[19][n0]": "",
+    "PROP[16][4660:16]": "iPhone 17E 256GB Pink",
+    "PROP[20][4660:20][VALUE]": "",
+    "PROP_20__4660_20__VALUE__TYPE_": "html",
+    "PROP_20__4660_20__VALUE__TEXT_": "iPhone 17E в розовом цвете — это не просто смартфон, а яркий акцент в образе. Лёгкий, стильный и заметный, он сразу привлекает внимание и подчёркивает индивидуальность владельца.<br>\r\n <br>\r\n Нежный розовый оттенок выглядит современно и дорого, отлично сочетается с любыми аксессуарами и выделяется среди классических цветов. Это выбор тех, кто хочет не просто телефон, а устройство с характером.<br>\r\n <br>\r\n Помимо внешнего вида, внутри — мощная и стабильная система. Смартфон быстро открывает приложения, не тормозит и легко справляется с повседневными задачами. Камера позволяет делать чёткие, насыщенные фотографии и снимать видео в высоком качестве.<br>\r\n <br>\r\n Объём памяти 256 ГБ даёт полную свободу — можно хранить фото, видео и приложения без ограничений. А благодаря eSIM подключение происходит быстро и без лишних действий.<br>\r\n <br>\r\niPhone 17E Pink — когда техника становится частью стиля.",
+    "PROP[21][4660:21][VALUE]": "",
+    "PROP_21__4660_21__VALUE__TYPE_": "html",
+    "PROP_21__4660_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Модель\r\n\t</td>\r\n\t<td>\r\n\t\t iPhone 17E\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Pink\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 256 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t SIM\r\n\t</td>\r\n\t<td>\r\n\t\t eSIM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t ~6.1\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t OLED\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t ~2532 × 1170\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота обновления\r\n\t</td>\r\n\t<td>\r\n\t\t до 60 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Чипсет\r\n\t</td>\r\n\t<td>\r\n\t\t Apple A-серии (новое поколение)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ядер\r\n\t</td>\r\n\t<td>\r\n\t\t 6\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Производительность\r\n\t</td>\r\n\t<td>\r\n\t\t Плавная и быстрая работа системы\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Основная\r\n\t</td>\r\n\t<td>\r\n\t\t 48 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Фронтальная\r\n\t</td>\r\n\t<td>\r\n\t\t 12 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Видео\r\n\t</td>\r\n\t<td>\r\n\t\t 4K / Full HD\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Сеть\r\n\t</td>\r\n\t<td>\r\n\t\t 5G / 4G LTE\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Интерфейсы\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi, Bluetooth, NFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Аккумулятор\r\n\t</td>\r\n\t<td>\r\n\t\t Время работы\r\n\t</td>\r\n\t<td>\r\n\t\t До 20 часов видео\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t Быстрая + беспроводная\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал\r\n\t</td>\r\n\t<td>\r\n\t\t Алюминий + стекло\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t IP67/IP68\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Face ID, eSIM, стереодинамики, iOS\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8733714][VALUE][price]": "62990",
+    "PROP[78][8733714][VALUE][city]": "2350",
+    "PROP[78][8733714][VALUE][old_price]": "79990",
+    "PROP[78][8733715][VALUE][price]": "62990",
+    "PROP[78][8733715][VALUE][city]": "1372",
+    "PROP[78][8733715][VALUE][old_price]": "79990",
+    "PROP[78][8733716][VALUE][price]": "62990",
+    "PROP[78][8733716][VALUE][city]": "3182",
+    "PROP[78][8733716][VALUE][old_price]": "79990",
+    "PROP[78][8733717][VALUE][price]": "62990",
+    "PROP[78][8733717][VALUE][city]": "2752",
+    "PROP[78][8733717][VALUE][old_price]": "79990",
+    "PROP[78][8733718][VALUE][price]": "62990",
+    "PROP[78][8733718][VALUE][city]": "3054",
+    "PROP[78][8733718][VALUE][old_price]": "79990",
+    "PROP[78][8733719][VALUE][price]": "62990",
+    "PROP[78][8733719][VALUE][city]": "2314",
+    "PROP[78][8733719][VALUE][old_price]": "79990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Apple iPhone 17e 256GB Pink купить в Альметьевске | Магазин RBS",
+      "Apple iPhone 17e 256GB Pink купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Apple iPhone 17e 256 ГБ в розовом цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Apple iPhone 17e 256 ГБ в розовом цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Apple iPhone 17e 256 ГБ Pink (Розовый)",
+      "Apple iPhone 17e 256 ГБ Pink (Розовый)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple iPhone 17e Pink 256GB | RBS Альметьевск",
+      "Apple iPhone 17e Pink 256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-iphone-17e-pink-256gb-#ELEMENT_ID#",
+      "apple-iphone-17e-pink-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple iPhone 17e Pink 256GB | RBS Альметьевск",
+      "Apple iPhone 17e Pink 256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-iphone-17e-pink-256gb-#ELEMENT_ID#",
+      "apple-iphone-17e-pink-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "360",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "360",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "4660",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__4660_20__VALUE__TEXT_": {
+      "raw_html": "iPhone 17E в розовом цвете — это не просто смартфон, а яркий акцент в образе. Лёгкий, стильный и заметный, он сразу привлекает внимание и подчёркивает индивидуальность владельца.<br>\r\n <br>\r\n Нежный розовый оттенок выглядит современно и дорого, отлично сочетается с любыми аксессуарами и выделяется среди классических цветов. Это выбор тех, кто хочет не просто телефон, а устройство с характером.<br>\r\n <br>\r\n Помимо внешнего вида, внутри — мощная и стабильная система. Смартфон быстро открывает приложения, не тормозит и легко справляется с повседневными задачами. Камера позволяет делать чёткие, насыщенные фотографии и снимать видео в высоком качестве.<br>\r\n <br>\r\n Объём памяти 256 ГБ даёт полную свободу — можно хранить фото, видео и приложения без ограничений. А благодаря eSIM подключение происходит быстро и без лишних действий.<br>\r\n <br>\r\niPhone 17E Pink — когда техника становится частью стиля.",
+      "clean_text": "iPhone 17E в розовом цвете — это не просто смартфон, а яркий акцент в образе. Лёгкий, стильный и заметный, он сразу привлекает внимание и подчёркивает индивидуальность владельца.\nНежный розовый оттенок выглядит современно и дорого, отлично сочетается с любыми аксессуарами и выделяется среди классических цветов. Это выбор тех, кто хочет не просто телефон, а устройство с характером.\nПомимо внешнего вида, внутри — мощная и стабильная система. Смартфон быстро открывает приложения, не тормозит и легко справляется с повседневными задачами. Камера позволяет делать чёткие, насыщенные фотографии и снимать видео в высоком качестве.\nОбъём памяти 256 ГБ даёт полную свободу — можно хранить фото, видео и приложения без ограничений. А благодаря eSIM подключение происходит быстро и без лишних действий.\niPhone 17E Pink — когда техника становится частью стиля."
+    },
+    "PROP_21__4660_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Модель\r\n\t</td>\r\n\t<td>\r\n\t\t iPhone 17E\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Pink\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 256 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t SIM\r\n\t</td>\r\n\t<td>\r\n\t\t eSIM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t ~6.1\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t OLED\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t ~2532 × 1170\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота обновления\r\n\t</td>\r\n\t<td>\r\n\t\t до 60 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Чипсет\r\n\t</td>\r\n\t<td>\r\n\t\t Apple A-серии (новое поколение)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ядер\r\n\t</td>\r\n\t<td>\r\n\t\t 6\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Производительность\r\n\t</td>\r\n\t<td>\r\n\t\t Плавная и быстрая работа системы\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Основная\r\n\t</td>\r\n\t<td>\r\n\t\t 48 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Фронтальная\r\n\t</td>\r\n\t<td>\r\n\t\t 12 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Видео\r\n\t</td>\r\n\t<td>\r\n\t\t 4K / Full HD\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Сеть\r\n\t</td>\r\n\t<td>\r\n\t\t 5G / 4G LTE\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Интерфейсы\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi, Bluetooth, NFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Аккумулятор\r\n\t</td>\r\n\t<td>\r\n\t\t Время работы\r\n\t</td>\r\n\t<td>\r\n\t\t До 20 часов видео\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t Быстрая + беспроводная\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал\r\n\t</td>\r\n\t<td>\r\n\t\t Алюминий + стекло\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t IP67/IP68\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Face ID, eSIM, стереодинамики, iOS\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nМодель\niPhone 17E\nЦвет\nPink\nПамять\n256 ГБ\nSIM\neSIM\nДисплей\nДиагональ\n~6.1\"\nТип дисплея\nOLED\nРазрешение\n~2532 × 1170\nЧастота обновления\nдо 60 Гц\nПроцессор\nЧипсет\nApple A-серии (новое поколение)\nЯдер\n6\nПроизводительность\nПлавная и быстрая работа системы\nКамера\nОсновная\n48 МП\nФронтальная\n12 МП\nВидео\n4K / Full HD\nСвязь\nСеть\n5G / 4G LTE\nИнтерфейсы\nWi-Fi, Bluetooth, NFC\nАккумулятор\nВремя работы\nДо 20 часов видео\nЗарядка\nБыстрая + беспроводная\nКорпус\nМатериал\nАлюминий + стекло\nЗащита\nIP67/IP68\nДополнительно\nОсобенности\nFace ID, eSIM, стереодинамики, iOS"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10817",
+          "name": "w2lwanhk51gey5428tuq7tmrktjo0szp.jpeg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "77744",
+          "width": "800",
+          "height": "800",
+          "input_name": "PROP[15][8725125]",
+          "real_url": "https://rbs-store.ru/upload/iblock/6d3/md99e9kml0fdj6rvi1qwon9cbaunu5xm.jpeg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/6d3/200_200_1/md99e9kml0fdj6rvi1qwon9cbaunu5xm.jpeg"
+        },
+        {
+          "file_id": "10818",
+          "name": "yhaogecupyruhstzsaed1zl23lu3veva.jpeg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "248913",
+          "width": "657",
+          "height": "800",
+          "input_name": "PROP[15][8725126]",
+          "real_url": "https://rbs-store.ru/upload/iblock/886/g3x15vk7uyjmr7mv7x6e7k65e6k38acl.jpeg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/886/200_200_1/g3x15vk7uyjmr7mv7x6e7k65e6k38acl.jpeg"
+        },
+        {
+          "file_id": "10819",
+          "name": "rnlhncu1tm9xwp0fi51d97559rxe2mlt.jpeg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "231936",
+          "width": "800",
+          "height": "800",
+          "input_name": "PROP[15][8725127]",
+          "real_url": "https://rbs-store.ru/upload/iblock/134/0p0kbq3wiy2v5kbwdihaubv6yu32kif8.jpeg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/134/200_200_1/0p0kbq3wiy2v5kbwdihaubv6yu32kif8.jpeg"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10817",
+          "name": "w2lwanhk51gey5428tuq7tmrktjo0szp.jpeg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "77744",
+          "width": "800",
+          "height": "800",
+          "input_name": "PROP[15][8725125]",
+          "real_url": "https://rbs-store.ru/upload/iblock/6d3/md99e9kml0fdj6rvi1qwon9cbaunu5xm.jpeg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/6d3/200_200_1/md99e9kml0fdj6rvi1qwon9cbaunu5xm.jpeg",
+          "local_path": "photos/tr_PROPERTY_15/001_w2lwanhk51gey5428tuq7tmrktjo0szp.jpeg"
+        },
+        {
+          "file_id": "10818",
+          "name": "yhaogecupyruhstzsaed1zl23lu3veva.jpeg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "248913",
+          "width": "657",
+          "height": "800",
+          "input_name": "PROP[15][8725126]",
+          "real_url": "https://rbs-store.ru/upload/iblock/886/g3x15vk7uyjmr7mv7x6e7k65e6k38acl.jpeg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/886/200_200_1/g3x15vk7uyjmr7mv7x6e7k65e6k38acl.jpeg",
+          "local_path": "photos/tr_PROPERTY_15/002_yhaogecupyruhstzsaed1zl23lu3veva.jpeg"
+        },
+        {
+          "file_id": "10819",
+          "name": "rnlhncu1tm9xwp0fi51d97559rxe2mlt.jpeg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "231936",
+          "width": "800",
+          "height": "800",
+          "input_name": "PROP[15][8725127]",
+          "real_url": "https://rbs-store.ru/upload/iblock/134/0p0kbq3wiy2v5kbwdihaubv6yu32kif8.jpeg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/134/200_200_1/0p0kbq3wiy2v5kbwdihaubv6yu32kif8.jpeg",
+          "local_path": "photos/tr_PROPERTY_15/003_rnlhncu1tm9xwp0fi51d97559rxe2mlt.jpeg"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/6d3/md99e9kml0fdj6rvi1qwon9cbaunu5xm.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/6d3/md99e9kml0fdj6rvi1qwon9cbaunu5xm.jpeg",
+      "name": "w2lwanhk51gey5428tuq7tmrktjo0szp.jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_w2lwanhk51gey5428tuq7tmrktjo0szp.jpeg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/886/g3x15vk7uyjmr7mv7x6e7k65e6k38acl.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/886/g3x15vk7uyjmr7mv7x6e7k65e6k38acl.jpeg",
+      "name": "yhaogecupyruhstzsaed1zl23lu3veva.jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_yhaogecupyruhstzsaed1zl23lu3veva.jpeg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/134/0p0kbq3wiy2v5kbwdihaubv6yu32kif8.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/134/0p0kbq3wiy2v5kbwdihaubv6yu32kif8.jpeg",
+      "name": "rnlhncu1tm9xwp0fi51d97559rxe2mlt.jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_rnlhncu1tm9xwp0fi51d97559rxe2mlt.jpeg"
+    }
+  ],
+  "page_photo_candidates": []
+}

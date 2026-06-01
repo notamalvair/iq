@@ -1,0 +1,307 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4572&WF=Y&find_section_section=354&lang=ru&type=catalog",
+    "product_id": "4572",
+    "fetched_at": "2026-04-02T11:25:16.952582+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент:  Samsung S26 12/256 Black - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент:  Samsung S26 12/256 Black - Редактирование",
+    "product_dir": "bitrix_export_output\\4572_Samsung S26 12_256 Black"
+  },
+  "stats": {
+    "field_count": 108,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 2
+  },
+  "fields": {
+    "autosave_id": "2dad03354a57627f8406e8d1705670efc",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": " Samsung S26 12/256 Black",
+    "CODE": "s26-12-256-black",
+    "SORT": "500",
+    "PROP[15][8709422]": "10751",
+    "PROP[15][8709423]": "10752",
+    "PROP[19][n0]": "",
+    "PROP[16][4572:16]": " Samsung S26 12/256 Black",
+    "PROP[20][4572:20][VALUE]": "",
+    "PROP_20__4572_20__VALUE__TYPE_": "html",
+    "PROP_20__4572_20__VALUE__TEXT_": "Samsung Galaxy S26 12 GB RAM / 256 GB Black — современный флагманский смартфон с ярким Dynamic AMOLED 2X дисплеем 6.3″ и частотой обновления 120 Hz, плавной работой интерфейса, мощной производительностью и сбалансированной камерой. Смартфон поддерживает 5G, Bluetooth 5.4, NFC и предоставляет расширенные возможности фото‑ и видеосъёмки с записью в формате 8K. Отличается компактным корпусом, стильным дизайном и автономной работой на уровне всего дня.",
+    "PROP[21][4572:21][VALUE]": "",
+    "PROP_21__4572_21__VALUE__TYPE_": "html",
+    "PROP_21__4572_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tОсновные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\tМодель\r\n\t</td>\r\n\t<td>\r\n\t\tSamsung Galaxy S26 2026\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет\r\n\t</td>\r\n\t<td>\r\n\t\tBlack (чёрный)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПамять\r\n\t</td>\r\n\t<td>\r\n\t\t12 GB RAM / 256 GB ROM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tЭкран\r\n\t</td>\r\n\t<td>\r\n\t\tТип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\tDynamic AMOLED 2X\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазмер и параметры\r\n\t</td>\r\n\t<td>\r\n\t\t6.3″, FHD+ 2340×1080, 120 Hz\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tПроизводительность\r\n\t</td>\r\n\t<td>\r\n\t\tПроцессор\r\n\t</td>\r\n\t<td>\r\n\t\tExynos 2600 / Snapdragon 8 Elite Gen 5 (в зависимости от региона)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tОперационная система\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid 16 / One UI 8.5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСвязь\r\n\t</td>\r\n\t<td>\r\n\t\t5G / Wi‑Fi / Bluetooth 5.4 / NFC / GPS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\tКамера\r\n\t</td>\r\n\t<td>\r\n\t\tОсновная камера\r\n\t</td>\r\n\t<td>\r\n\t\t50 MP (широк.) + 10 MP (телефото) + 12 MP (ультраширок.)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tФронтальная камера\r\n\t</td>\r\n\t<td>\r\n\t\t12 MP\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tОсобенности камеры\r\n\t</td>\r\n\t<td>\r\n\t\tOIS, 3× оптический зум, запись видео до 8K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tФункции\r\n\t</td>\r\n\t<td>\r\n\t\tНочной режим, HDR, панорама\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tБатарея\r\n\t</td>\r\n\t<td>\r\n\t\tЕмкость\r\n\t</td>\r\n\t<td>\r\n\t\t≈4300 mAh\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЗарядка\r\n\t</td>\r\n\t<td>\r\n\t\tБыстрая зарядка, беспроводная зарядка\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tКорпус\r\n\t</td>\r\n\t<td>\r\n\t\tРазмеры\r\n\t</td>\r\n\t<td>\r\n\t\t149.6 x 71.7 x 7.2 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t≈167 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tДополнительно\r\n\t</td>\r\n\t<td>\r\n\t\tЗащита\r\n\t</td>\r\n\t<td>\r\n\t\tIP68 (влагозащита), Gorilla Glass Victus 2\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8733510][VALUE][price]": "71990",
+    "PROP[78][8733510][VALUE][city]": "2350",
+    "PROP[78][8733510][VALUE][old_price]": "79990",
+    "PROP[78][8733511][VALUE][price]": "71990",
+    "PROP[78][8733511][VALUE][city]": "1372",
+    "PROP[78][8733511][VALUE][old_price]": "79990",
+    "PROP[78][8733512][VALUE][price]": "71990",
+    "PROP[78][8733512][VALUE][city]": "3182",
+    "PROP[78][8733512][VALUE][old_price]": "79990",
+    "PROP[78][8733513][VALUE][price]": "71990",
+    "PROP[78][8733513][VALUE][city]": "2752",
+    "PROP[78][8733513][VALUE][old_price]": "79990",
+    "PROP[78][8733514][VALUE][price]": "71990",
+    "PROP[78][8733514][VALUE][city]": "3054",
+    "PROP[78][8733514][VALUE][old_price]": "79990",
+    "PROP[78][8733515][VALUE][price]": "71990",
+    "PROP[78][8733515][VALUE][city]": "2314",
+    "PROP[78][8733515][VALUE][old_price]": "79990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Samsung Galaxy S26 5G 12/256GB Black купить в Альметьевске | Магазин RBS",
+      "Samsung Galaxy S26 5G 12/256GB Black купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Samsung Galaxy S26 5G 12/256 ГБ в черном цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Samsung Galaxy S26 5G 12/256 ГБ в черном цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Samsung Galaxy S26 5G 12/256 ГБ Black (Черный)",
+      "Samsung Galaxy S26 5G 12/256 ГБ Black (Черный)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Samsung Galaxy S26 5G Black 12/256GB | RBS Альметьевск",
+      "Samsung Galaxy S26 5G Black 12/256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "samsung-galaxy-s26-5g-black-12-256gb-#ELEMENT_ID#",
+      "samsung-galaxy-s26-5g-black-12-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Samsung Galaxy S26 5G Black 12/256GB | RBS Альметьевск",
+      "Samsung Galaxy S26 5G Black 12/256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "samsung-galaxy-s26-5g-black-12-256gb-#ELEMENT_ID#",
+      "samsung-galaxy-s26-5g-black-12-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "354",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "354",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "4572",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_21__4572_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tОсновные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\tМодель\r\n\t</td>\r\n\t<td>\r\n\t\tSamsung Galaxy S26 2026\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет\r\n\t</td>\r\n\t<td>\r\n\t\tBlack (чёрный)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПамять\r\n\t</td>\r\n\t<td>\r\n\t\t12 GB RAM / 256 GB ROM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tЭкран\r\n\t</td>\r\n\t<td>\r\n\t\tТип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\tDynamic AMOLED 2X\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазмер и параметры\r\n\t</td>\r\n\t<td>\r\n\t\t6.3″, FHD+ 2340×1080, 120 Hz\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tПроизводительность\r\n\t</td>\r\n\t<td>\r\n\t\tПроцессор\r\n\t</td>\r\n\t<td>\r\n\t\tExynos 2600 / Snapdragon 8 Elite Gen 5 (в зависимости от региона)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tОперационная система\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid 16 / One UI 8.5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСвязь\r\n\t</td>\r\n\t<td>\r\n\t\t5G / Wi‑Fi / Bluetooth 5.4 / NFC / GPS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\tКамера\r\n\t</td>\r\n\t<td>\r\n\t\tОсновная камера\r\n\t</td>\r\n\t<td>\r\n\t\t50 MP (широк.) + 10 MP (телефото) + 12 MP (ультраширок.)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tФронтальная камера\r\n\t</td>\r\n\t<td>\r\n\t\t12 MP\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tОсобенности камеры\r\n\t</td>\r\n\t<td>\r\n\t\tOIS, 3× оптический зум, запись видео до 8K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tФункции\r\n\t</td>\r\n\t<td>\r\n\t\tНочной режим, HDR, панорама\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tБатарея\r\n\t</td>\r\n\t<td>\r\n\t\tЕмкость\r\n\t</td>\r\n\t<td>\r\n\t\t≈4300 mAh\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЗарядка\r\n\t</td>\r\n\t<td>\r\n\t\tБыстрая зарядка, беспроводная зарядка\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tКорпус\r\n\t</td>\r\n\t<td>\r\n\t\tРазмеры\r\n\t</td>\r\n\t<td>\r\n\t\t149.6 x 71.7 x 7.2 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t≈167 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tДополнительно\r\n\t</td>\r\n\t<td>\r\n\t\tЗащита\r\n\t</td>\r\n\t<td>\r\n\t\tIP68 (влагозащита), Gorilla Glass Victus 2\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nМодель\nSamsung Galaxy S26 2026\nЦвет\nBlack (чёрный)\nПамять\n12 GB RAM / 256 GB ROM\nЭкран\nТип дисплея\nDynamic AMOLED 2X\nРазмер и параметры\n6.3″, FHD+ 2340×1080, 120 Hz\nПроизводительность\nПроцессор\nExynos 2600 / Snapdragon 8 Elite Gen 5 (в зависимости от региона)\nОперационная система\nAndroid 16 / One UI 8.5\nСвязь\n5G / Wi‑Fi / Bluetooth 5.4 / NFC / GPS\nКамера\nОсновная камера\n50 MP (широк.) + 10 MP (телефото) + 12 MP (ультраширок.)\nФронтальная камера\n12 MP\nОсобенности камеры\nOIS, 3× оптический зум, запись видео до 8K\nФункции\nНочной режим, HDR, панорама\nБатарея\nЕмкость\n≈4300 mAh\nЗарядка\nБыстрая зарядка, беспроводная зарядка\nКорпус\nРазмеры\n149.6 x 71.7 x 7.2 мм\nВес\n≈167 г\nДополнительно\nЗащита\nIP68 (влагозащита), Gorilla Glass Victus 2"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10751",
+          "name": "32431_big.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "25648",
+          "width": "600",
+          "height": "600",
+          "input_name": "PROP[15][8709422]",
+          "real_url": "https://rbs-store.ru/upload/iblock/4e5/neyfv62jszdzwmzvelkxrfrs9i9g7a6g.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/4e5/200_200_1/neyfv62jszdzwmzvelkxrfrs9i9g7a6g.jpg"
+        },
+        {
+          "file_id": "10752",
+          "name": "32432_big.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "19478",
+          "width": "600",
+          "height": "600",
+          "input_name": "PROP[15][8709423]",
+          "real_url": "https://rbs-store.ru/upload/iblock/d5a/rheov72dw8gdtiy4sig2yi0jnxcm4aup.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/d5a/200_200_1/rheov72dw8gdtiy4sig2yi0jnxcm4aup.jpg"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10751",
+          "name": "32431_big.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "25648",
+          "width": "600",
+          "height": "600",
+          "input_name": "PROP[15][8709422]",
+          "real_url": "https://rbs-store.ru/upload/iblock/4e5/neyfv62jszdzwmzvelkxrfrs9i9g7a6g.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/4e5/200_200_1/neyfv62jszdzwmzvelkxrfrs9i9g7a6g.jpg",
+          "local_path": "photos/tr_PROPERTY_15/001_32431_big.jpg"
+        },
+        {
+          "file_id": "10752",
+          "name": "32432_big.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "19478",
+          "width": "600",
+          "height": "600",
+          "input_name": "PROP[15][8709423]",
+          "real_url": "https://rbs-store.ru/upload/iblock/d5a/rheov72dw8gdtiy4sig2yi0jnxcm4aup.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/d5a/200_200_1/rheov72dw8gdtiy4sig2yi0jnxcm4aup.jpg",
+          "local_path": "photos/tr_PROPERTY_15/002_32432_big.jpg"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/4e5/neyfv62jszdzwmzvelkxrfrs9i9g7a6g.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/4e5/neyfv62jszdzwmzvelkxrfrs9i9g7a6g.jpg",
+      "name": "32431_big.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_32431_big.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/d5a/rheov72dw8gdtiy4sig2yi0jnxcm4aup.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/d5a/rheov72dw8gdtiy4sig2yi0jnxcm4aup.jpg",
+      "name": "32432_big.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_32432_big.jpg"
+    }
+  ],
+  "page_photo_candidates": []
+}

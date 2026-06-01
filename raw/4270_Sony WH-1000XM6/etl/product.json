@@ -1,0 +1,346 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4270&WF=Y&find_section_section=349&lang=ru&type=catalog",
+    "product_id": "4270",
+    "fetched_at": "2026-04-02T11:20:47.237893+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Sony WH-1000XM6 - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Sony WH-1000XM6 - Редактирование",
+    "product_dir": "bitrix_export_output\\4270_Sony WH-1000XM6"
+  },
+  "stats": {
+    "field_count": 109,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 3
+  },
+  "fields": {
+    "autosave_id": "2a369102eb1303834eb6f49561bf47cfc",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Sony WH-1000XM6",
+    "CODE": "sony-wh-1000xm6",
+    "SORT": "500",
+    "PROP[15][7770481]": "10621",
+    "PROP[15][7770482]": "10622",
+    "PROP[15][7770483]": "10623",
+    "PROP[19][n0]": "",
+    "PROP[16][4270:16]": "Sony WH-1000XM6",
+    "PROP[20][4270:20][VALUE]": "",
+    "PROP_20__4270_20__VALUE__TYPE_": "html",
+    "PROP_20__4270_20__VALUE__TEXT_": "Sony WH-1000XM6 — новое поколение тишины и чистого звука<br>\r\n <br>\r\n Sony WH-1000XM6 — это флагманские беспроводные наушники с улучшенной системой активного шумоподавления и ещё более точным звучанием. Новое поколение процессора обработки аудио и расширенная система микрофонов позволяют эффективно изолироваться от внешнего шума и автоматически подстраиваться под окружающую среду.<br>\r\n <br>\r\n Звук стал более детализированным и естественным: чистые высокие частоты, выразительная середина и глубокий, контролируемый бас. Поддержка продвинутых аудиокодеков обеспечивает высокое качество беспроводной передачи музыки без задержек и потерь.<br>\r\n <br>\r\nОбновлённая эргономика, мягкие амбушюры и сниженный вес делают Sony WH-1000XM6 комфортными даже при длительном ношении. Это универсальное решение для работы, путешествий и повседневного использования, когда важны комфорт, тишина и премиальный звук.",
+    "PROP[21][4270:21][VALUE]": "",
+    "PROP_21__4270_21__VALUE__TYPE_": "html",
+    "PROP_21__4270_21__VALUE__TEXT_": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tSony WH-1000XM6\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tЧёрный / Белый / Синий\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Тип устройства</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tБеспроводные полноразмерные наушники\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Динамики</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tДинамические излучатели нового поколения\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Шумоподавление</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tАктивное шумоподавление (ANC) с интеллектуальной адаптацией\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Подключение</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tBluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудиокодеки</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tSBC, AAC, LDAC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Управление</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСенсорное управление, автоматическая пауза при снятии\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Микрофон</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tМногомикрофонная система с шумоподавлением для звонков\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Время работы</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tДо 30 часов с активным шумоподавлением\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Питание</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенный аккумулятор, зарядка USB-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Комплектация</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tНаушники Sony WH-1000XM6, защитный чехол, USB-C кабель, аудиокабель 3.5 мм, документация\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8700774][VALUE][price]": "36990",
+    "PROP[78][8700774][VALUE][city]": "2350",
+    "PROP[78][8700774][VALUE][old_price]": "36990",
+    "PROP[78][8700775][VALUE][price]": "36990",
+    "PROP[78][8700775][VALUE][city]": "1372",
+    "PROP[78][8700775][VALUE][old_price]": "36990",
+    "PROP[78][8700776][VALUE][price]": "36990",
+    "PROP[78][8700776][VALUE][city]": "2752",
+    "PROP[78][8700776][VALUE][old_price]": "36990",
+    "PROP[78][8700777][VALUE][price]": "36990",
+    "PROP[78][8700777][VALUE][city]": "3054",
+    "PROP[78][8700777][VALUE][old_price]": "36990",
+    "PROP[78][8700778][VALUE][price]": "36990",
+    "PROP[78][8700778][VALUE][city]": "3182",
+    "PROP[78][8700778][VALUE][old_price]": "36990",
+    "PROP[78][8700779][VALUE][price]": "36990",
+    "PROP[78][8700779][VALUE][city]": "2314",
+    "PROP[78][8700779][VALUE][old_price]": "36990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Sony WH-1000XM6 купить в Альметьевске | Магазин RBS",
+      "Sony WH-1000XM6 купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить беспроводные наушники Sony WH-1000XM6 с активным шумоподавлением в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить беспроводные наушники Sony WH-1000XM6 с активным шумоподавлением в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Sony WH-1000XM6",
+      "Sony WH-1000XM6"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Sony WH-1000XM6 | RBS Альметьевск",
+      "Sony WH-1000XM6 | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "sony-wh-1000xm6-#ELEMENT_ID#",
+      "sony-wh-1000xm6-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Sony WH-1000XM6 | RBS Альметьевск",
+      "Sony WH-1000XM6 | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "sony-wh-1000xm6-#ELEMENT_ID#",
+      "sony-wh-1000xm6-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "349",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "349",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "4270",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__4270_20__VALUE__TEXT_": {
+      "raw_html": "Sony WH-1000XM6 — новое поколение тишины и чистого звука<br>\r\n <br>\r\n Sony WH-1000XM6 — это флагманские беспроводные наушники с улучшенной системой активного шумоподавления и ещё более точным звучанием. Новое поколение процессора обработки аудио и расширенная система микрофонов позволяют эффективно изолироваться от внешнего шума и автоматически подстраиваться под окружающую среду.<br>\r\n <br>\r\n Звук стал более детализированным и естественным: чистые высокие частоты, выразительная середина и глубокий, контролируемый бас. Поддержка продвинутых аудиокодеков обеспечивает высокое качество беспроводной передачи музыки без задержек и потерь.<br>\r\n <br>\r\nОбновлённая эргономика, мягкие амбушюры и сниженный вес делают Sony WH-1000XM6 комфортными даже при длительном ношении. Это универсальное решение для работы, путешествий и повседневного использования, когда важны комфорт, тишина и премиальный звук.",
+      "clean_text": "Sony WH-1000XM6 — новое поколение тишины и чистого звука\nSony WH-1000XM6 — это флагманские беспроводные наушники с улучшенной системой активного шумоподавления и ещё более точным звучанием. Новое поколение процессора обработки аудио и расширенная система микрофонов позволяют эффективно изолироваться от внешнего шума и автоматически подстраиваться под окружающую среду.\nЗвук стал более детализированным и естественным: чистые высокие частоты, выразительная середина и глубокий, контролируемый бас. Поддержка продвинутых аудиокодеков обеспечивает высокое качество беспроводной передачи музыки без задержек и потерь.\nОбновлённая эргономика, мягкие амбушюры и сниженный вес делают Sony WH-1000XM6 комфортными даже при длительном ношении. Это универсальное решение для работы, путешествий и повседневного использования, когда важны комфорт, тишина и премиальный звук."
+    },
+    "PROP_21__4270_21__VALUE__TEXT_": {
+      "raw_html": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tSony WH-1000XM6\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tЧёрный / Белый / Синий\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Тип устройства</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tБеспроводные полноразмерные наушники\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Динамики</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tДинамические излучатели нового поколения\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Шумоподавление</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tАктивное шумоподавление (ANC) с интеллектуальной адаптацией\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Подключение</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tBluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудиокодеки</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tSBC, AAC, LDAC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Управление</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСенсорное управление, автоматическая пауза при снятии\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Микрофон</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tМногомикрофонная система с шумоподавлением для звонков\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Время работы</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tДо 30 часов с активным шумоподавлением\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Питание</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенный аккумулятор, зарядка USB-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Комплектация</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tНаушники Sony WH-1000XM6, защитный чехол, USB-C кабель, аудиокабель 3.5 мм, документация\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Модель\nSony WH-1000XM6\nЦвет\nЧёрный / Белый / Синий\nТип устройства\nБеспроводные полноразмерные наушники\nДинамики\nДинамические излучатели нового поколения\nШумоподавление\nАктивное шумоподавление (ANC) с интеллектуальной адаптацией\nПодключение\nBluetooth\nАудиокодеки\nSBC, AAC, LDAC\nУправление\nСенсорное управление, автоматическая пауза при снятии\nМикрофон\nМногомикрофонная система с шумоподавлением для звонков\nВремя работы\nДо 30 часов с активным шумоподавлением\nПитание\nВстроенный аккумулятор, зарядка USB-C\nКомплектация\nНаушники Sony WH-1000XM6, защитный чехол, USB-C кабель, аудиокабель 3.5 мм, документация"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10621",
+          "name": "7ce8a285445a3200995a4ea7fe3511765fcea9d62ca23c7b2bb8cf6887177eeb.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "25976",
+          "width": "896",
+          "height": "1180",
+          "input_name": "PROP[15][7770481]",
+          "real_url": "https://rbs-store.ru/upload/iblock/60c/2b8yv0706xiyxbczi6hpke33io1g28m7.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/60c/200_200_1/2b8yv0706xiyxbczi6hpke33io1g28m7.webp"
+        },
+        {
+          "file_id": "10622",
+          "name": "83d153659b08bbfe7fd446b3cceedc9cb482ed492fb46721d5f2107b6598e799.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "27754",
+          "width": "805",
+          "height": "1200",
+          "input_name": "PROP[15][7770482]",
+          "real_url": "https://rbs-store.ru/upload/iblock/40f/kf75h2blebhybyjru11i6k2i1tg9f1t5.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/40f/200_200_1/kf75h2blebhybyjru11i6k2i1tg9f1t5.webp"
+        },
+        {
+          "file_id": "10623",
+          "name": "be328438fdd49c6a6c03cd2849e2c56a0b61746cad3aa94038985351669ee8c3.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "27186",
+          "width": "799",
+          "height": "1181",
+          "input_name": "PROP[15][7770483]",
+          "real_url": "https://rbs-store.ru/upload/iblock/5e9/2jrs34h8z9309d1tbgfszddj5fws3a0a.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/5e9/200_200_1/2jrs34h8z9309d1tbgfszddj5fws3a0a.webp"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10621",
+          "name": "7ce8a285445a3200995a4ea7fe3511765fcea9d62ca23c7b2bb8cf6887177eeb.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "25976",
+          "width": "896",
+          "height": "1180",
+          "input_name": "PROP[15][7770481]",
+          "real_url": "https://rbs-store.ru/upload/iblock/60c/2b8yv0706xiyxbczi6hpke33io1g28m7.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/60c/200_200_1/2b8yv0706xiyxbczi6hpke33io1g28m7.webp",
+          "local_path": "photos/tr_PROPERTY_15/001_7ce8a285445a3200995a4ea7fe3511765fcea9d62ca23c7b2bb8cf6887177eeb.jpg.webp"
+        },
+        {
+          "file_id": "10622",
+          "name": "83d153659b08bbfe7fd446b3cceedc9cb482ed492fb46721d5f2107b6598e799.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "27754",
+          "width": "805",
+          "height": "1200",
+          "input_name": "PROP[15][7770482]",
+          "real_url": "https://rbs-store.ru/upload/iblock/40f/kf75h2blebhybyjru11i6k2i1tg9f1t5.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/40f/200_200_1/kf75h2blebhybyjru11i6k2i1tg9f1t5.webp",
+          "local_path": "photos/tr_PROPERTY_15/002_83d153659b08bbfe7fd446b3cceedc9cb482ed492fb46721d5f2107b6598e799.jpg.webp"
+        },
+        {
+          "file_id": "10623",
+          "name": "be328438fdd49c6a6c03cd2849e2c56a0b61746cad3aa94038985351669ee8c3.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "27186",
+          "width": "799",
+          "height": "1181",
+          "input_name": "PROP[15][7770483]",
+          "real_url": "https://rbs-store.ru/upload/iblock/5e9/2jrs34h8z9309d1tbgfszddj5fws3a0a.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/5e9/200_200_1/2jrs34h8z9309d1tbgfszddj5fws3a0a.webp",
+          "local_path": "photos/tr_PROPERTY_15/003_be328438fdd49c6a6c03cd2849e2c56a0b61746cad3aa94038985351669ee8c3.jpg.webp"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/60c/2b8yv0706xiyxbczi6hpke33io1g28m7.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/60c/2b8yv0706xiyxbczi6hpke33io1g28m7.webp",
+      "name": "7ce8a285445a3200995a4ea7fe3511765fcea9d62ca23c7b2bb8cf6887177eeb.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_7ce8a285445a3200995a4ea7fe3511765fcea9d62ca23c7b2bb8cf6887177eeb.jpg.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/40f/kf75h2blebhybyjru11i6k2i1tg9f1t5.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/40f/kf75h2blebhybyjru11i6k2i1tg9f1t5.webp",
+      "name": "83d153659b08bbfe7fd446b3cceedc9cb482ed492fb46721d5f2107b6598e799.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_83d153659b08bbfe7fd446b3cceedc9cb482ed492fb46721d5f2107b6598e799.jpg.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/5e9/2jrs34h8z9309d1tbgfszddj5fws3a0a.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/5e9/2jrs34h8z9309d1tbgfszddj5fws3a0a.webp",
+      "name": "be328438fdd49c6a6c03cd2849e2c56a0b61746cad3aa94038985351669ee8c3.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_be328438fdd49c6a6c03cd2849e2c56a0b61746cad3aa94038985351669ee8c3.jpg.webp"
+    }
+  ],
+  "page_photo_candidates": []
+}

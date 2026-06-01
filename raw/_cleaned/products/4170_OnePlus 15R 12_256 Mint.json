@@ -1,0 +1,352 @@
+{
+  "product_id": 4170,
+  "product_key": "4170_OnePlus 15R 12_256 Mint",
+  "name": "OnePlus 15R 12/256 Mint",
+  "code": "oneplus-15r-12-256-mint",
+  "active": true,
+  "sort": 500,
+  "description": "OnePlus 15R 12/256 Mint - сбалансированный смартфон с крупным дисплеем, современной аппаратной платформой и продолжительным временем автономной работы. Устройство оснащено большим AMOLED-экраном с высокой частотой обновления, что обеспечивает плавное отображение интерфейса и мультимедийного контента.\nСмартфон построен на базе производительного чипа Snapdragon 8 Gen 5 и комплектуется 12 ГБ оперативной памяти в сочетании с 256 ГБ встроенного накопителя. Такая конфигурация обеспечивает стабильную работу системы и достаточное пространство для приложений, фото и видео.\nОсновная камера с основным и дополнительным сенсорами обеспечивает универсальные возможности для съёмки в различных условиях освещения. Фронтальная камера предназначена для видеосвязи и селфи. Аккумулятор повышенной ёмкости поддерживает длительное время работы без подзарядки.\nЦветовое исполнение Mint придаёт устройству современный и сдержанный внешний вид.",
+  "specifications_text": "Модель: OnePlus 15R\nЦвет: Mint\nПамять: 12 ГБ RAM / 256 ГБ встроенной памяти\nОперационная система: Android 16 с OxygenOS 16\nЭкран: 6.83″ AMOLED, 2800×1272, 165 Гц\nПроцессор: Qualcomm Snapdragon 8 Gen 5\nГрафика: Adreno 840\nОсновная камера: 50 Мп (основной) + 8 Мп (широкоугольная)\nФронтальная камера: 32 Мп\nВидео: Запись до 4K\nСвязь: 5G, Wi-Fi 7, Bluetooth 6, NFC\nАудио: Стереодинамики\nАккумулятор: 7400 мА·ч\nЗарядка: 80 W SuperVOOC быстрая зарядка\nЗащита корпуса: IP66 / IP68 / IP69 / IP69K\nГабариты: 163.41 × 77.04 × 8.3 мм\nВес: ≈214-215 г",
+  "specifications": [
+    {
+      "section": "",
+      "name": "Модель",
+      "value": "OnePlus 15R"
+    },
+    {
+      "section": "",
+      "name": "Цвет",
+      "value": "Mint"
+    },
+    {
+      "section": "",
+      "name": "Память",
+      "value": "12 ГБ RAM / 256 ГБ встроенной памяти"
+    },
+    {
+      "section": "",
+      "name": "Операционная система",
+      "value": "Android 16 с OxygenOS 16"
+    },
+    {
+      "section": "",
+      "name": "Экран",
+      "value": "6.83″ AMOLED, 2800×1272, 165 Гц"
+    },
+    {
+      "section": "",
+      "name": "Процессор",
+      "value": "Qualcomm Snapdragon 8 Gen 5"
+    },
+    {
+      "section": "",
+      "name": "Графика",
+      "value": "Adreno 840"
+    },
+    {
+      "section": "",
+      "name": "Основная камера",
+      "value": "50 Мп (основной) + 8 Мп (широкоугольная)"
+    },
+    {
+      "section": "",
+      "name": "Фронтальная камера",
+      "value": "32 Мп"
+    },
+    {
+      "section": "",
+      "name": "Видео",
+      "value": "Запись до 4K"
+    },
+    {
+      "section": "",
+      "name": "Связь",
+      "value": "5G, Wi-Fi 7, Bluetooth 6, NFC"
+    },
+    {
+      "section": "",
+      "name": "Аудио",
+      "value": "Стереодинамики"
+    },
+    {
+      "section": "",
+      "name": "Аккумулятор",
+      "value": "7400 мА·ч"
+    },
+    {
+      "section": "",
+      "name": "Зарядка",
+      "value": "80 W SuperVOOC быстрая зарядка"
+    },
+    {
+      "section": "",
+      "name": "Защита корпуса",
+      "value": "IP66 / IP68 / IP69 / IP69K"
+    },
+    {
+      "section": "",
+      "name": "Габариты",
+      "value": "163.41 × 77.04 × 8.3 мм"
+    },
+    {
+      "section": "",
+      "name": "Вес",
+      "value": "≈214-215 г"
+    }
+  ],
+  "category_path": [
+    "Электроника",
+    "Смартфоны",
+    "OnePlus"
+  ],
+  "categories": [
+    "Электроника > Смартфоны > OnePlus"
+  ],
+  "prices": [
+    {
+      "city_id": "2350",
+      "price": 54990,
+      "old_price": 64990
+    },
+    {
+      "city_id": "1372",
+      "price": 54990,
+      "old_price": 64990
+    },
+    {
+      "city_id": "3182",
+      "price": 54990,
+      "old_price": 64990
+    },
+    {
+      "city_id": "2752",
+      "price": 54990,
+      "old_price": 64990
+    },
+    {
+      "city_id": "3054",
+      "price": 54990,
+      "old_price": 64990
+    },
+    {
+      "city_id": "2314",
+      "price": 54990,
+      "old_price": 64990
+    },
+    {
+      "city_id": "2345",
+      "price": 54990,
+      "old_price": 64990
+    }
+  ],
+  "relations": {
+    "property_29_id": null,
+    "property_31_id": null,
+    "property_30_ids": [],
+    "property_32_ids": []
+  },
+  "photos": [
+    "photos/tr_PROPERTY_15/001_2771663-1.jpg",
+    "photos/tr_PROPERTY_15/002_2771652-6.jpg"
+  ],
+  "source": {
+    "product_json_path": "4170_OnePlus 15R 12_256 Mint\\etl\\product.json",
+    "page_html_path": "4170_OnePlus 15R 12_256 Mint\\raw\\page.html"
+  },
+  "woocommerce": {
+    "name": "OnePlus 15R 12/256 Mint",
+    "description": "OnePlus 15R 12/256 Mint - сбалансированный смартфон с крупным дисплеем, современной аппаратной платформой и продолжительным временем автономной работы. Устройство оснащено большим AMOLED-экраном с высокой частотой обновления, что обеспечивает плавное отображение интерфейса и мультимедийного контента.\nСмартфон построен на базе производительного чипа Snapdragon 8 Gen 5 и комплектуется 12 ГБ оперативной памяти в сочетании с 256 ГБ встроенного накопителя. Такая конфигурация обеспечивает стабильную работу системы и достаточное пространство для приложений, фото и видео.\nОсновная камера с основным и дополнительным сенсорами обеспечивает универсальные возможности для съёмки в различных условиях освещения. Фронтальная камера предназначена для видеосвязи и селфи. Аккумулятор повышенной ёмкости поддерживает длительное время работы без подзарядки.\nЦветовое исполнение Mint придаёт устройству современный и сдержанный внешний вид.",
+    "short_description": "OnePlus 15R 12/256 Mint - сбалансированный смартфон с крупным дисплеем, современной аппаратной платформой и продолжительным временем автономной работы. Устройство оснащено большим AMOLED-экраном с высокой частотой обновления, что обеспечивает плавное отображение интерфейса и мультимедийного контента.",
+    "regular_price": "64990",
+    "sale_price": "54990",
+    "sku": "oneplus-15r-12-256-mint",
+    "stock_quantity": null,
+    "categories": [
+      "Электроника > Смартфоны > OnePlus"
+    ],
+    "image": "photos/tr_PROPERTY_15/001_2771663-1.jpg",
+    "gallery": [
+      "photos/tr_PROPERTY_15/002_2771652-6.jpg"
+    ],
+    "attributes": [
+      {
+        "name": "Модель",
+        "options": [
+          "OnePlus 15R"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 1
+      },
+      {
+        "name": "Цвет",
+        "options": [
+          "Mint"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 2
+      },
+      {
+        "name": "Память",
+        "options": [
+          "12 ГБ RAM / 256 ГБ встроенной памяти"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 3
+      },
+      {
+        "name": "Операционная система",
+        "options": [
+          "Android 16 с OxygenOS 16"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 4
+      },
+      {
+        "name": "Экран",
+        "options": [
+          "6.83″ AMOLED, 2800×1272, 165 Гц"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 5
+      },
+      {
+        "name": "Процессор",
+        "options": [
+          "Qualcomm Snapdragon 8 Gen 5"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 6
+      },
+      {
+        "name": "Графика",
+        "options": [
+          "Adreno 840"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 7
+      },
+      {
+        "name": "Основная камера",
+        "options": [
+          "50 Мп (основной) + 8 Мп (широкоугольная)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 8
+      },
+      {
+        "name": "Фронтальная камера",
+        "options": [
+          "32 Мп"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 9
+      },
+      {
+        "name": "Видео",
+        "options": [
+          "Запись до 4K"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 10
+      },
+      {
+        "name": "Связь",
+        "options": [
+          "5G, Wi-Fi 7, Bluetooth 6, NFC"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 11
+      },
+      {
+        "name": "Аудио",
+        "options": [
+          "Стереодинамики"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 12
+      },
+      {
+        "name": "Аккумулятор",
+        "options": [
+          "7400 мА·ч"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 13
+      },
+      {
+        "name": "Зарядка",
+        "options": [
+          "80 W SuperVOOC быстрая зарядка"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 14
+      },
+      {
+        "name": "Защита корпуса",
+        "options": [
+          "IP66 / IP68 / IP69 / IP69K"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 15
+      },
+      {
+        "name": "Габариты",
+        "options": [
+          "163.41 × 77.04 × 8.3 мм"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 16
+      },
+      {
+        "name": "Вес",
+        "options": [
+          "≈214-215 г"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 17
+      }
+    ],
+    "meta": [
+      {
+        "key": "source_product_id",
+        "value": 4170
+      },
+      {
+        "key": "product_key",
+        "value": "4170_OnePlus 15R 12_256 Mint"
+      },
+      {
+        "key": "source_product_json_path",
+        "value": "4170_OnePlus 15R 12_256 Mint\\etl\\product.json"
+      },
+      {
+        "key": "source_page_html_path",
+        "value": "4170_OnePlus 15R 12_256 Mint\\raw\\page.html"
+      }
+    ],
+    "tags": [],
+    "status": "publish",
+    "weight": "≈214-215 г",
+    "length": null,
+    "width": null,
+    "height": null,
+    "mapping_source": "mapping.php"
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "name": "iPhone 17E 256GB Black",
+  "description": "iPhone 17E - это идеальный баланс мощности, стиля и цены. Модель создана для тех, кто хочет получить максимум от смартфона без переплаты за лишние функции.\nСовременный дизайн, лёгкий корпус и яркий дисплей делают его удобным на каждый день - от работы до развлечений. Благодаря оптимизированному процессору и системе iOS, смартфон работает быстро, плавно и стабильно даже при высокой нагрузке.\nКамера уверенно справляется с любыми задачами - от чётких дневных снимков до видео в высоком качестве. А встроенная память на 256 ГБ позволяет хранить всё: фото, видео, приложения - без постоянной нехватки места.\nПоддержка eSIM делает использование ещё удобнее: никаких физических SIM-карт, быстрая активация и возможность легко переключаться между тарифами.\niPhone 17E - это выбор тех, кто ценит практичность, скорость и надёжность в одном устройстве",
+  "short_description": "iPhone 17E - это идеальный баланс мощности, стиля и цены. Модель создана для тех, кто хочет получить максимум от смартфона без переплаты за лишние функции.",
+  "regular_price": "79990",
+  "sale_price": "62990",
+  "sku": "iphone-17e-256gb-black-",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Смартфоны > Apple > iPhone"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_srs6n1sxmqbgudhkyqbdrbi22dsuj11q.jpeg",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_85orqcn02mo86gbahnfgzpi3k0cia9c7.jpeg",
+    "photos/tr_PROPERTY_15/003_l75db0zs7gqeafvnwy8pva2v54fk0a2k.jpeg"
+  ],
+  "attributes": [
+    {
+      "name": "Модель",
+      "options": [
+        "iPhone 17E"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "Black / White / Blue (в зависимости от поставки)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Память",
+      "options": [
+        "256 ГБ"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "SIM",
+      "options": [
+        "eSIM"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Диагональ",
+      "options": [
+        "~6.1\""
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Тип дисплея",
+      "options": [
+        "OLED"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Разрешение",
+      "options": [
+        "~2532 × 1170"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Частота обновления",
+      "options": [
+        "до 60 Гц"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Чипсет",
+      "options": [
+        "Apple A-серии (новое поколение)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Ядер",
+      "options": [
+        "6"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Производительность",
+      "options": [
+        "Высокая, оптимизированная под iOS"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Основная",
+      "options": [
+        "48 МП"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Фронтальная",
+      "options": [
+        "12 МП"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Видео",
+      "options": [
+        "4K / Full HD"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Сеть",
+      "options": [
+        "5G / 4G LTE"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Интерфейсы",
+      "options": [
+        "Wi-Fi, Bluetooth, NFC"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Время работы",
+      "options": [
+        "До 20 часов воспроизведения видео"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    },
+    {
+      "name": "Зарядка",
+      "options": [
+        "Быстрая и беспроводная"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 18
+    },
+    {
+      "name": "Материал",
+      "options": [
+        "Алюминий + стекло"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 19
+    },
+    {
+      "name": "Защита",
+      "options": [
+        "Защита от влаги и пыли (IP67/IP68)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 20
+    },
+    {
+      "name": "Особенности",
+      "options": [
+        "Face ID, eSIM, iOS, стереодинамики"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 21
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 4658
+    },
+    {
+      "key": "product_key",
+      "value": "4658_iPhone 17E 256GB Black"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "4658_iPhone 17E 256GB Black\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "4658_iPhone 17E 256GB Black\\raw\\page.html"
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": null,
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

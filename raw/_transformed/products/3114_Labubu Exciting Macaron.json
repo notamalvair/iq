@@ -1,0 +1,349 @@
+{
+  "product_id": 3114,
+  "name": "Labubu Exciting Macaron",
+  "code": "labubu-exciting-macaron",
+  "active": true,
+  "sort": 500,
+  "product_key": "3114_Labubu Exciting Macaron",
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=3114&WF=Y&find_section_section=292&lang=ru&type=catalog",
+    "fetched_at": "2026-04-02T11:06:18.762457+00:00",
+    "raw_html_path": "raw/page.html",
+    "product_dir": "bitrix_export_output\\3114_Labubu Exciting Macaron"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Labubu Exciting Macaron - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Labubu Exciting Macaron - Редактирование"
+  },
+  "sections": {
+    "section_ids": [
+      292
+    ],
+    "primary_section_id": 0,
+    "find_section_section": 292
+  },
+  "content": {
+    "preview_text": "",
+    "preview_text_type": "text",
+    "detail_text": "",
+    "detail_text_type": "text",
+    "marketing_html": "Labubu Exiting Macaron&nbsp;— коллекционная фигурка из серии The Monsters. Эта модель выполнена в мягких пастельных оттенках и отличается высоким качеством проработки деталей.<br>\r\n <br>\r\n Материал: высококачественный PVC<br>\r\n Высота: около 10 см<br>\r\n Упаковка: фирменная коробка<br>\r\n <br>\r\nИдеально подойдёт для пополнения коллекции или в качестве оригинального подарка ценителям дизайнерских фигурок.",
+    "marketing_text": "Labubu Exiting Macaron — коллекционная фигурка из серии The Monsters. Эта модель выполнена в мягких пастельных оттенках и отличается высоким качеством проработки деталей.\nМатериал: высококачественный PVC\nВысота: около 10 см\nУпаковка: фирменная коробка\nИдеально подойдёт для пополнения коллекции или в качестве оригинального подарка ценителям дизайнерских фигурок.",
+    "specs_html": "Материал: высококачественный PVC<br>\r\n Высота: около 10 см<br>\r\nУпаковка: фирменная коробка",
+    "specs_text": "Материал: высококачественный PVC\nВысота: около 10 см\nУпаковка: фирменная коробка",
+    "spec_rows": []
+  },
+  "seo": {
+    "meta_title": "Labubu Exciting Macaron купить в Альметьевске | Магазин RBS",
+    "meta_keywords": null,
+    "meta_description": "Купить фигурку Labubu Exciting Macaron в магазине RBS в Альметьевске. Официальная гарантия. Оригинальный продукт.",
+    "page_title": "Labubu Exciting Macaron",
+    "tags": ""
+  },
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/8d7/394jswfi8jev1m62q297m2z59hwjl2yo.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/8d7/394jswfi8jev1m62q297m2z59hwjl2yo.jpeg",
+      "name": "orig.jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_orig.jpeg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/85c/i3jm53ly4bbs16hldyfvathqbua23kcb.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/85c/i3jm53ly4bbs16hldyfvathqbua23kcb.jpeg",
+      "name": "orig (1).jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_orig _1_.jpeg"
+    }
+  ],
+  "photo_file_ids": [
+    10090,
+    10091
+  ],
+  "pricing": {
+    "offers": [
+      {
+        "row_key": "8699546",
+        "city_id": null,
+        "price": 6490,
+        "old_price": null,
+        "discount": null
+      },
+      {
+        "row_key": "8699547",
+        "city_id": null,
+        "price": 6490,
+        "old_price": 9990,
+        "discount": 3500
+      },
+      {
+        "row_key": "8699548",
+        "city_id": 1372,
+        "price": 9990,
+        "old_price": 9990,
+        "discount": 0
+      },
+      {
+        "row_key": "8699549",
+        "city_id": 3182,
+        "price": 9990,
+        "old_price": 9990,
+        "discount": 0
+      },
+      {
+        "row_key": "8699550",
+        "city_id": 2752,
+        "price": 9990,
+        "old_price": 9990,
+        "discount": 0
+      },
+      {
+        "row_key": "8699551",
+        "city_id": 3054,
+        "price": 9990,
+        "old_price": 9990,
+        "discount": 0
+      },
+      {
+        "row_key": "8699552",
+        "city_id": 2314,
+        "price": 9990,
+        "old_price": 9990,
+        "discount": 0
+      },
+      {
+        "row_key": "8699553",
+        "city_id": 2349,
+        "price": 6490,
+        "old_price": 10990,
+        "discount": 4500
+      },
+      {
+        "row_key": "8699554",
+        "city_id": 2344,
+        "price": 6490,
+        "old_price": 10990,
+        "discount": 4500
+      },
+      {
+        "row_key": "8699555",
+        "city_id": 3012,
+        "price": 6490,
+        "old_price": 10990,
+        "discount": 4500
+      },
+      {
+        "row_key": "8699556",
+        "city_id": 3108,
+        "price": 6490,
+        "old_price": 10990,
+        "discount": 4500
+      },
+      {
+        "row_key": "8699557",
+        "city_id": 2350,
+        "price": 9990,
+        "old_price": 9990,
+        "discount": 0
+      },
+      {
+        "row_key": "8699558",
+        "city_id": 2345,
+        "price": 9990,
+        "old_price": 19990,
+        "discount": 10000
+      },
+      {
+        "row_key": "8699559",
+        "city_id": 3319,
+        "price": 6490,
+        "old_price": 10990,
+        "discount": 4500
+      },
+      {
+        "row_key": "8699560",
+        "city_id": 2347,
+        "price": 6490,
+        "old_price": 10990,
+        "discount": 4500
+      }
+    ],
+    "min_price": 6490,
+    "max_price": 9990,
+    "cities": [
+      1372,
+      2314,
+      2344,
+      2345,
+      2347,
+      2349,
+      2350,
+      2752,
+      3012,
+      3054,
+      3108,
+      3182,
+      3319
+    ]
+  },
+  "relations": {
+    "property_30_ids": [],
+    "property_32_ids": [],
+    "property_29_id": null,
+    "property_31_id": null
+  },
+  "flags": {
+    "property_18": [
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "properties": {
+    "html": {
+      "20": {
+        "type": "html",
+        "text": "Labubu Exiting Macaron&nbsp;— коллекционная фигурка из серии The Monsters. Эта модель выполнена в мягких пастельных оттенках и отличается высоким качеством проработки деталей.<br>\r\n <br>\r\n Материал: высококачественный PVC<br>\r\n Высота: около 10 см<br>\r\n Упаковка: фирменная коробка<br>\r\n <br>\r\nИдеально подойдёт для пополнения коллекции или в качестве оригинального подарка ценителям дизайнерских фигурок.",
+        "clean_text": "Labubu Exiting Macaron — коллекционная фигурка из серии The Monsters. Эта модель выполнена в мягких пастельных оттенках и отличается высоким качеством проработки деталей.\nМатериал: высококачественный PVC\nВысота: около 10 см\nУпаковка: фирменная коробка\nИдеально подойдёт для пополнения коллекции или в качестве оригинального подарка ценителям дизайнерских фигурок."
+      },
+      "21": {
+        "type": "html",
+        "text": "Материал: высококачественный PVC<br>\r\n Высота: около 10 см<br>\r\nУпаковка: фирменная коробка",
+        "clean_text": "Материал: высококачественный PVC\nВысота: около 10 см\nУпаковка: фирменная коробка"
+      }
+    },
+    "generic": {
+      "16": [
+        "Labubu Exciting Macaron"
+      ]
+    },
+    "raw_field_count": 135
+  },
+  "system_fields": {
+    "autosave_id": "22b418114c18b72a60998ca32193eda73",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Labubu Exciting Macaron купить в Альметьевске | Магазин RBS",
+      "Labubu Exciting Macaron купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить фигурку Labubu Exciting Macaron в магазине RBS в Альметьевске. Официальная гарантия. Оригинальный продукт.",
+      "Купить фигурку Labubu Exciting Macaron в магазине RBS в Альметьевске. Официальная гарантия. Оригинальный продукт."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Labubu Exciting Macaron",
+      "Labubu Exciting Macaron"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Labubu Exciting Macaron | RBS Альметьевск",
+      "Labubu Exciting Macaron | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "labubu-exciting-macaron-#ELEMENT_ID#",
+      "labubu-exciting-macaron-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Labubu Exciting Macaron | RBS Альметьевск",
+      "Labubu Exciting Macaron | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "labubu-exciting-macaron-#ELEMENT_ID#",
+      "labubu-exciting-macaron-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "ck_TAGS": false,
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "TMP_ID": "0"
+  },
+  "summary": {
+    "photo_count": 2,
+    "price_count": 15,
+    "generic_property_count": 1,
+    "spec_row_count": 0
+  }
+}

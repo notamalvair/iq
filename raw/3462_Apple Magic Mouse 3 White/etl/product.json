@@ -1,0 +1,288 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=3462&WF=Y&find_section_section=309&lang=ru&type=catalog",
+    "product_id": "3462",
+    "fetched_at": "2026-04-02T11:15:03.438935+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Apple Magic Mouse 3 White - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Apple Magic Mouse 3 White - Редактирование",
+    "product_dir": "bitrix_export_output\\3462_Apple Magic Mouse 3 White"
+  },
+  "stats": {
+    "field_count": 119,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 1
+  },
+  "fields": {
+    "autosave_id": "2e427f46a78693cdf7e7cbc9fa16139e2",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Apple Magic Mouse 3 White",
+    "CODE": "apple-magic-mouse-3-white",
+    "SORT": "500",
+    "PROP[15][7402130]": "10392",
+    "PROP[19][n0]": "",
+    "PROP[16][3462:16]": "Apple Magic Mouse 3 White",
+    "PROP[20][3462:20][VALUE]": "",
+    "PROP_20__3462_20__VALUE__TYPE_": "html",
+    "PROP_20__3462_20__VALUE__TEXT_": "Apple Magic Mouse 3 (белый) — элегантность и функциональность<br>\r\n <br>\r\n Apple Magic Mouse 3 — это беспроводная и перезаряжаемая мышь с улучшенным дизайном и функциональностью. Она оснащена Multi-Touch поверхностью, позволяющей выполнять жесты, такие как прокрутка и перелистывание страниц, а также поддерживает подключение через USB-C, что упрощает зарядку и подключение.<br>\r\n <br>\r\n ⸻<br>\r\n <br>\r\n Основные особенности:<br>\r\n • Беспроводное подключение: Использует Bluetooth для подключения к Mac и iPad.<br>\r\n • Перезаряжаемая батарея: Встроенная литий-полимерная батарея обеспечивает длительное использование без необходимости замены батареек.<br>\r\n • Multi-Touch поверхность: Позволяет выполнять различные жесты для управления курсором и взаимодействия с интерфейсом.<br>\r\n • USB-C порт: Для зарядки и подключения, что обеспечивает универсальность и совместимость с современными устройствами.<br>\r\n • Совместимость: Работает с Mac с macOS 15.1 или новее и iPad с iPadOS 18.1 или новее.",
+    "PROP[21][3462:21][VALUE]": "",
+    "PROP_21__3462_21__VALUE__TYPE_": "html",
+    "PROP_21__3462_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\tХарактеристика\r\n\t</td>\r\n\t<td>\r\n\t\tОписание\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМодель\r\n\t</td>\r\n\t<td>\r\n\t\tApple Magic Mouse 3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет\r\n\t</td>\r\n\t<td>\r\n\t\tБелый (White)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПодключение\r\n\t</td>\r\n\t<td>\r\n\t\tBluetooth и USB-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПорт\r\n\t</td>\r\n\t<td>\r\n\t\tUSB-C для зарядки\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЗарядка\r\n\t</td>\r\n\t<td>\r\n\t\tЧерез USB-C кабель, встроенная литий-полимерная батарея\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tБатарея\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенная, обеспечивает длительное использование без замены\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазмеры (Ш×Г×В)\r\n\t</td>\r\n\t<td>\r\n\t\t5,71 × 11,35 × 2,16 см\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t99 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЖесты\r\n\t</td>\r\n\t<td>\r\n\t\tПоддержка Multi-Touch: прокрутка, перелистывание, масштабирование\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСовместимость\r\n\t</td>\r\n\t<td>\r\n\t\tMac с macOS 15.1 или новее, iPad с iPadOS 18.1 или новее\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tКомплектация\r\n\t</td>\r\n\t<td>\r\n\t\tMagic Mouse 3, USB-C Charge Cable\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][3462:31]": "1442",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8700439][VALUE][price]": "9990",
+    "PROP[78][8700439][VALUE][city]": "",
+    "PROP[78][8700439][VALUE][old_price]": "",
+    "PROP[78][8700440][VALUE][price]": "10990",
+    "PROP[78][8700440][VALUE][city]": "2350",
+    "PROP[78][8700440][VALUE][old_price]": "10990",
+    "PROP[78][8700441][VALUE][price]": "10990",
+    "PROP[78][8700441][VALUE][city]": "1372",
+    "PROP[78][8700441][VALUE][old_price]": "10990",
+    "PROP[78][8700442][VALUE][price]": "10990",
+    "PROP[78][8700442][VALUE][city]": "3182",
+    "PROP[78][8700442][VALUE][old_price]": "10990",
+    "PROP[78][8700443][VALUE][price]": "10990",
+    "PROP[78][8700443][VALUE][city]": "2752",
+    "PROP[78][8700443][VALUE][old_price]": "10990",
+    "PROP[78][8700444][VALUE][price]": "10990",
+    "PROP[78][8700444][VALUE][city]": "3054",
+    "PROP[78][8700444][VALUE][old_price]": "10990",
+    "PROP[78][8700445][VALUE][price]": "9990",
+    "PROP[78][8700445][VALUE][city]": "2344",
+    "PROP[78][8700445][VALUE][old_price]": "15990",
+    "PROP[78][8700446][VALUE][price]": "10990",
+    "PROP[78][8700446][VALUE][city]": "2314",
+    "PROP[78][8700446][VALUE][old_price]": "10990",
+    "PROP[78][8700447][VALUE][price]": "9990",
+    "PROP[78][8700447][VALUE][city]": "2347",
+    "PROP[78][8700447][VALUE][old_price]": "15990",
+    "PROP[78][8700448][VALUE][price]": "10990",
+    "PROP[78][8700448][VALUE][city]": "2345",
+    "PROP[78][8700448][VALUE][old_price]": "20990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Apple Magic Mouse 3 White купить в Альметьевске | Магазин RBS",
+      "Apple Magic Mouse 3 White купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Apple Magic Mouse 3 в белом цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Apple Magic Mouse 3 в белом цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Apple Magic Mouse 3 White (Белый)",
+      "Apple Magic Mouse 3 White (Белый)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple Magic Mouse 3 White | RBS Альметьевск",
+      "Apple Magic Mouse 3 White | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-magic-mouse-3-white-#ELEMENT_ID#",
+      "apple-magic-mouse-3-white-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple Magic Mouse 3 White | RBS Альметьевск",
+      "Apple Magic Mouse 3 White | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-magic-mouse-3-white-#ELEMENT_ID#",
+      "apple-magic-mouse-3-white-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "309",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "309",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "3462",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__3462_20__VALUE__TEXT_": {
+      "raw_html": "Apple Magic Mouse 3 (белый) — элегантность и функциональность<br>\r\n <br>\r\n Apple Magic Mouse 3 — это беспроводная и перезаряжаемая мышь с улучшенным дизайном и функциональностью. Она оснащена Multi-Touch поверхностью, позволяющей выполнять жесты, такие как прокрутка и перелистывание страниц, а также поддерживает подключение через USB-C, что упрощает зарядку и подключение.<br>\r\n <br>\r\n ⸻<br>\r\n <br>\r\n Основные особенности:<br>\r\n • Беспроводное подключение: Использует Bluetooth для подключения к Mac и iPad.<br>\r\n • Перезаряжаемая батарея: Встроенная литий-полимерная батарея обеспечивает длительное использование без необходимости замены батареек.<br>\r\n • Multi-Touch поверхность: Позволяет выполнять различные жесты для управления курсором и взаимодействия с интерфейсом.<br>\r\n • USB-C порт: Для зарядки и подключения, что обеспечивает универсальность и совместимость с современными устройствами.<br>\r\n • Совместимость: Работает с Mac с macOS 15.1 или новее и iPad с iPadOS 18.1 или новее.",
+      "clean_text": "Apple Magic Mouse 3 (белый) — элегантность и функциональность\nApple Magic Mouse 3 — это беспроводная и перезаряжаемая мышь с улучшенным дизайном и функциональностью. Она оснащена Multi-Touch поверхностью, позволяющей выполнять жесты, такие как прокрутка и перелистывание страниц, а также поддерживает подключение через USB-C, что упрощает зарядку и подключение.\n⸻\nОсновные особенности:\n• Беспроводное подключение: Использует Bluetooth для подключения к Mac и iPad.\n• Перезаряжаемая батарея: Встроенная литий-полимерная батарея обеспечивает длительное использование без необходимости замены батареек.\n• Multi-Touch поверхность: Позволяет выполнять различные жесты для управления курсором и взаимодействия с интерфейсом.\n• USB-C порт: Для зарядки и подключения, что обеспечивает универсальность и совместимость с современными устройствами.\n• Совместимость: Работает с Mac с macOS 15.1 или новее и iPad с iPadOS 18.1 или новее."
+    },
+    "PROP_21__3462_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\tХарактеристика\r\n\t</td>\r\n\t<td>\r\n\t\tОписание\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМодель\r\n\t</td>\r\n\t<td>\r\n\t\tApple Magic Mouse 3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет\r\n\t</td>\r\n\t<td>\r\n\t\tБелый (White)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПодключение\r\n\t</td>\r\n\t<td>\r\n\t\tBluetooth и USB-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПорт\r\n\t</td>\r\n\t<td>\r\n\t\tUSB-C для зарядки\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЗарядка\r\n\t</td>\r\n\t<td>\r\n\t\tЧерез USB-C кабель, встроенная литий-полимерная батарея\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tБатарея\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенная, обеспечивает длительное использование без замены\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазмеры (Ш×Г×В)\r\n\t</td>\r\n\t<td>\r\n\t\t5,71 × 11,35 × 2,16 см\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t99 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЖесты\r\n\t</td>\r\n\t<td>\r\n\t\tПоддержка Multi-Touch: прокрутка, перелистывание, масштабирование\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСовместимость\r\n\t</td>\r\n\t<td>\r\n\t\tMac с macOS 15.1 или новее, iPad с iPadOS 18.1 или новее\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tКомплектация\r\n\t</td>\r\n\t<td>\r\n\t\tMagic Mouse 3, USB-C Charge Cable\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Характеристика\nОписание\nМодель\nApple Magic Mouse 3\nЦвет\nБелый (White)\nПодключение\nBluetooth и USB-C\nПорт\nUSB-C для зарядки\nЗарядка\nЧерез USB-C кабель, встроенная литий-полимерная батарея\nБатарея\nВстроенная, обеспечивает длительное использование без замены\nРазмеры (Ш×Г×В)\n5,71 × 11,35 × 2,16 см\nВес\n99 г\nЖесты\nПоддержка Multi-Touch: прокрутка, перелистывание, масштабирование\nСовместимость\nMac с macOS 15.1 или новее, iPad с iPadOS 18.1 или новее\nКомплектация\nMagic Mouse 3, USB-C Charge Cable"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10392",
+          "name": "19886000.png.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "7378",
+          "width": "1561",
+          "height": "1080",
+          "input_name": "PROP[15][7402130]",
+          "real_url": "https://rbs-store.ru/upload/iblock/9a8/pbeiypy0ta0qoryqz2zs9b2qntnf9c0l.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/9a8/200_200_1/pbeiypy0ta0qoryqz2zs9b2qntnf9c0l.webp"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10392",
+          "name": "19886000.png.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "7378",
+          "width": "1561",
+          "height": "1080",
+          "input_name": "PROP[15][7402130]",
+          "real_url": "https://rbs-store.ru/upload/iblock/9a8/pbeiypy0ta0qoryqz2zs9b2qntnf9c0l.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/9a8/200_200_1/pbeiypy0ta0qoryqz2zs9b2qntnf9c0l.webp",
+          "local_path": "photos/tr_PROPERTY_15/001_19886000.png.webp"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/9a8/pbeiypy0ta0qoryqz2zs9b2qntnf9c0l.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/9a8/pbeiypy0ta0qoryqz2zs9b2qntnf9c0l.webp",
+      "name": "19886000.png.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_19886000.png.webp"
+    }
+  ],
+  "page_photo_candidates": []
+}

@@ -1,0 +1,360 @@
+{
+  "product_id": 4168,
+  "product_key": "4168_OnePlus 15 12_256 Violet",
+  "name": "OnePlus 15 12/256 Violet",
+  "code": "oneplus-15-12-256-violet",
+  "active": true,
+  "sort": 500,
+  "description": "OnePlus 15 12/256 Violet - флагманский смартфон с современными техническими решениями и сбалансированным набором характеристик. Модель оснащена крупным OLED-экраном с высокой частотой обновления, что обеспечивает плавное отображение интерфейса и мультимедийного контента.\nPhoneArena\nСмартфон построен на базе процессора Snapdragon 8 Elite Gen 5 с графическим ускорителем Adreno 840 и комплектуется 12 ГБ оперативной памяти и 256 ГБ встроенного хранилища. Такая конфигурация обеспечивает стабильную работу системы и высокую скорость отклика при повседневных задачах и запуске приложений.\nPhoneArena\nТройная камера позволяет делать фото высокого разрешения в различных условиях освещения, а фронтальная камера подходит для видеосвязи и селфи. Мощный аккумулятор обеспечивает продолжительное время работы без подзарядки и поддерживает как проводную, так и беспроводную зарядку.\nPhoneArena\nЦветовое исполнение Violet отличается эстетичным оформлением корпуса, что придаёт устройству современный вид",
+  "specifications_text": "Модель: OnePlus 15\nЦвет: Violet\nПамять: 12 ГБ RAM / 256 ГБ встроенной\nОперационная система: Android 16 с оболочкой OxygenOS 16\nЭкран: 6.78″ LTPO AMOLED, 2772×1272, 165 Гц, HDR10+\nПроцессор: Qualcomm Snapdragon 8 Elite Gen 5\nГрафика: Adreno 840\nОсновная камера: 50 Мп (основной) + 50 Мп (широкоугольная) + 50 Мп (телефото)\nФронтальная камера: 32 Мп\nВидео: Запись до 8K / 4K UHD\nСвязь: 5G, Wi-Fi 7, Bluetooth 6, NFC\nАудио: Стереодинамики\nАккумулятор: 7300 мА·ч\nЗарядка: 120 W проводная, 50 W беспроводная\nЗащита корпуса: IP66/68/69/69K\nГабариты: 161.4 × 76.7 × 8.1 мм\nВес: ≈211 г",
+  "specifications": [
+    {
+      "section": "",
+      "name": "Модель",
+      "value": "OnePlus 15"
+    },
+    {
+      "section": "",
+      "name": "Цвет",
+      "value": "Violet"
+    },
+    {
+      "section": "",
+      "name": "Память",
+      "value": "12 ГБ RAM / 256 ГБ встроенной"
+    },
+    {
+      "section": "",
+      "name": "Операционная система",
+      "value": "Android 16 с оболочкой OxygenOS 16"
+    },
+    {
+      "section": "",
+      "name": "Экран",
+      "value": "6.78″ LTPO AMOLED, 2772×1272, 165 Гц, HDR10+"
+    },
+    {
+      "section": "",
+      "name": "Процессор",
+      "value": "Qualcomm Snapdragon 8 Elite Gen 5"
+    },
+    {
+      "section": "",
+      "name": "Графика",
+      "value": "Adreno 840"
+    },
+    {
+      "section": "",
+      "name": "Основная камера",
+      "value": "50 Мп (основной) + 50 Мп (широкоугольная) + 50 Мп (телефото)"
+    },
+    {
+      "section": "",
+      "name": "Фронтальная камера",
+      "value": "32 Мп"
+    },
+    {
+      "section": "",
+      "name": "Видео",
+      "value": "Запись до 8K / 4K UHD"
+    },
+    {
+      "section": "",
+      "name": "Связь",
+      "value": "5G, Wi-Fi 7, Bluetooth 6, NFC"
+    },
+    {
+      "section": "",
+      "name": "Аудио",
+      "value": "Стереодинамики"
+    },
+    {
+      "section": "",
+      "name": "Аккумулятор",
+      "value": "7300 мА·ч"
+    },
+    {
+      "section": "",
+      "name": "Зарядка",
+      "value": "120 W проводная, 50 W беспроводная"
+    },
+    {
+      "section": "",
+      "name": "Защита корпуса",
+      "value": "IP66/68/69/69K"
+    },
+    {
+      "section": "",
+      "name": "Габариты",
+      "value": "161.4 × 76.7 × 8.1 мм"
+    },
+    {
+      "section": "",
+      "name": "Вес",
+      "value": "≈211 г"
+    }
+  ],
+  "category_path": [
+    "Электроника",
+    "Смартфоны",
+    "OnePlus"
+  ],
+  "categories": [
+    "Электроника > Смартфоны > OnePlus"
+  ],
+  "prices": [
+    {
+      "city_id": "2350",
+      "price": 74990,
+      "old_price": 79990
+    },
+    {
+      "city_id": "1372",
+      "price": 74990,
+      "old_price": 79990
+    },
+    {
+      "city_id": "3182",
+      "price": 74990,
+      "old_price": 79990
+    },
+    {
+      "city_id": "2752",
+      "price": 74990,
+      "old_price": 79990
+    },
+    {
+      "city_id": "3054",
+      "price": 74990,
+      "old_price": 79990
+    },
+    {
+      "city_id": "2314",
+      "price": 74990,
+      "old_price": 79990
+    },
+    {
+      "city_id": "2345",
+      "price": 74990,
+      "old_price": 84990
+    }
+  ],
+  "relations": {
+    "property_29_id": null,
+    "property_31_id": null,
+    "property_30_ids": [],
+    "property_32_ids": []
+  },
+  "photos": [
+    "photos/tr_PROPERTY_15/001_127111.jpg",
+    "photos/tr_PROPERTY_15/002_a_127111_363363.jpg",
+    "photos/tr_PROPERTY_15/003_a_127111_363362.jpg",
+    "photos/tr_PROPERTY_15/004_a_127111_363361.jpg",
+    "photos/tr_PROPERTY_15/005_a_127111_363357.jpg",
+    "photos/tr_PROPERTY_15/006_a_127111_363356.jpg"
+  ],
+  "source": {
+    "product_json_path": "4168_OnePlus 15 12_256 Violet\\etl\\product.json",
+    "page_html_path": "4168_OnePlus 15 12_256 Violet\\raw\\page.html"
+  },
+  "woocommerce": {
+    "name": "OnePlus 15 12/256 Violet",
+    "description": "OnePlus 15 12/256 Violet - флагманский смартфон с современными техническими решениями и сбалансированным набором характеристик. Модель оснащена крупным OLED-экраном с высокой частотой обновления, что обеспечивает плавное отображение интерфейса и мультимедийного контента.\nPhoneArena\nСмартфон построен на базе процессора Snapdragon 8 Elite Gen 5 с графическим ускорителем Adreno 840 и комплектуется 12 ГБ оперативной памяти и 256 ГБ встроенного хранилища. Такая конфигурация обеспечивает стабильную работу системы и высокую скорость отклика при повседневных задачах и запуске приложений.\nPhoneArena\nТройная камера позволяет делать фото высокого разрешения в различных условиях освещения, а фронтальная камера подходит для видеосвязи и селфи. Мощный аккумулятор обеспечивает продолжительное время работы без подзарядки и поддерживает как проводную, так и беспроводную зарядку.\nPhoneArena\nЦветовое исполнение Violet отличается эстетичным оформлением корпуса, что придаёт устройству современный вид",
+    "short_description": "OnePlus 15 12/256 Violet - флагманский смартфон с современными техническими решениями и сбалансированным набором характеристик. Модель оснащена крупным OLED-экраном с высокой частотой обновления, что обеспечивает плавное отображение интерфейса и мультимедийного контента.",
+    "regular_price": "79990",
+    "sale_price": "74990",
+    "sku": "oneplus-15-12-256-violet",
+    "stock_quantity": null,
+    "categories": [
+      "Электроника > Смартфоны > OnePlus"
+    ],
+    "image": "photos/tr_PROPERTY_15/001_127111.jpg",
+    "gallery": [
+      "photos/tr_PROPERTY_15/002_a_127111_363363.jpg",
+      "photos/tr_PROPERTY_15/003_a_127111_363362.jpg",
+      "photos/tr_PROPERTY_15/004_a_127111_363361.jpg",
+      "photos/tr_PROPERTY_15/005_a_127111_363357.jpg",
+      "photos/tr_PROPERTY_15/006_a_127111_363356.jpg"
+    ],
+    "attributes": [
+      {
+        "name": "Модель",
+        "options": [
+          "OnePlus 15"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 1
+      },
+      {
+        "name": "Цвет",
+        "options": [
+          "Violet"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 2
+      },
+      {
+        "name": "Память",
+        "options": [
+          "12 ГБ RAM / 256 ГБ встроенной"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 3
+      },
+      {
+        "name": "Операционная система",
+        "options": [
+          "Android 16 с оболочкой OxygenOS 16"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 4
+      },
+      {
+        "name": "Экран",
+        "options": [
+          "6.78″ LTPO AMOLED, 2772×1272, 165 Гц, HDR10+"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 5
+      },
+      {
+        "name": "Процессор",
+        "options": [
+          "Qualcomm Snapdragon 8 Elite Gen 5"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 6
+      },
+      {
+        "name": "Графика",
+        "options": [
+          "Adreno 840"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 7
+      },
+      {
+        "name": "Основная камера",
+        "options": [
+          "50 Мп (основной) + 50 Мп (широкоугольная) + 50 Мп (телефото)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 8
+      },
+      {
+        "name": "Фронтальная камера",
+        "options": [
+          "32 Мп"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 9
+      },
+      {
+        "name": "Видео",
+        "options": [
+          "Запись до 8K / 4K UHD"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 10
+      },
+      {
+        "name": "Связь",
+        "options": [
+          "5G, Wi-Fi 7, Bluetooth 6, NFC"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 11
+      },
+      {
+        "name": "Аудио",
+        "options": [
+          "Стереодинамики"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 12
+      },
+      {
+        "name": "Аккумулятор",
+        "options": [
+          "7300 мА·ч"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 13
+      },
+      {
+        "name": "Зарядка",
+        "options": [
+          "120 W проводная, 50 W беспроводная"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 14
+      },
+      {
+        "name": "Защита корпуса",
+        "options": [
+          "IP66/68/69/69K"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 15
+      },
+      {
+        "name": "Габариты",
+        "options": [
+          "161.4 × 76.7 × 8.1 мм"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 16
+      },
+      {
+        "name": "Вес",
+        "options": [
+          "≈211 г"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 17
+      }
+    ],
+    "meta": [
+      {
+        "key": "source_product_id",
+        "value": 4168
+      },
+      {
+        "key": "product_key",
+        "value": "4168_OnePlus 15 12_256 Violet"
+      },
+      {
+        "key": "source_product_json_path",
+        "value": "4168_OnePlus 15 12_256 Violet\\etl\\product.json"
+      },
+      {
+        "key": "source_page_html_path",
+        "value": "4168_OnePlus 15 12_256 Violet\\raw\\page.html"
+      }
+    ],
+    "tags": [],
+    "status": "publish",
+    "weight": "≈211 г",
+    "length": null,
+    "width": null,
+    "height": null,
+    "mapping_source": "mapping.php"
+  }
+}

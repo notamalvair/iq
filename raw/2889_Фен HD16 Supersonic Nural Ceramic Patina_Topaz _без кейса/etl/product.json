@@ -1,0 +1,440 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=2889&WF=Y&find_section_section=304&lang=ru&type=catalog",
+    "product_id": "2889",
+    "fetched_at": "2026-04-02T11:05:12.457356+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Фен HD16 Supersonic Nural Ceramic Patina/Topaz (без кейса) - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Фен HD16 Supersonic Nural Ceramic Patina/Topaz (без кейса) - Редактирование",
+    "product_dir": "bitrix_export_output\\2889_Фен HD16 Supersonic Nural Ceramic Patina_Topaz _без кейса"
+  },
+  "stats": {
+    "field_count": 135,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 5
+  },
+  "fields": {
+    "autosave_id": "2a70c12f37a1a733a92772b9d55acb53c",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Фен HD16 Supersonic Nural Ceramic Patina/Topaz (без кейса)",
+    "CODE": "fen-hd16-supersonic-nural-ceramic-patina-topaz-bez-keysa",
+    "SORT": "663",
+    "PROP[15][3886301]": "10009",
+    "PROP[15][3886302]": "10005",
+    "PROP[15][3886303]": "10006",
+    "PROP[15][3886304]": "10007",
+    "PROP[15][3886311]": "10008",
+    "PROP[19][n0]": "",
+    "PROP[16][2889:16]": "Фен HD16 Supersonic Nural Ceramic Patina/Topaz (без кейса)",
+    "PROP[20][2889:20][VALUE]": "",
+    "PROP_20__2889_20__VALUE__TYPE_": "html",
+    "PROP_20__2889_20__VALUE__TEXT_": "<h3>Интеллектуальный подход к сушке волос<br>\r\n </h3>\r\n<p>\r\n\t Благодаря интеллектуальным датчикам, фен автоматически регулирует температуру и силу потока воздуха, чтобы обеспечить бережный уход за вашими волосами и кожей головы. Температура снижается до 55 градусов, что является оптимальным значением для быстрой сушки без вреда для волос.\r\n</p>\r\n<h3>Защита кожи головы</h3>\r\n<p>\r\n\t Фен оснащён режимом защиты кожи головы, который снижает нагрев и силу воздушного потока, предотвращая повреждение кожи и волос. Это особенно важно для людей с чувствительной кожей или тонкими волосами.\r\n</p>\r\n<h3>Удобство использования</h3>\r\n<p>\r\n\t Внутри фена установлен акселерометр, который определяет положение устройства в пространстве. Если вы положите фен на пол, он временно отключится, обеспечивая дополнительную безопасность. Все насадки магнитные и подходят для всех типов волос, а настройки устройства автоматически меняются в зависимости от выбранной насадки.\r\n</p>\r\n<h3>Стильный дизайн и RGB-подсветка</h3>\r\n<p>\r\n\t Supersonic Nural имеет стильный дизайн и оснащён RGB-подсветкой, которая меняется в зависимости от температуры воздушного потока. Это делает процесс сушки волос ещё более приятным и эстетичным.\r\n</p>",
+    "PROP[21][2889:21][VALUE]": "",
+    "PROP_21__2889_21__VALUE__TYPE_": "html",
+    "PROP_21__2889_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Заводские данные&nbsp;\r\n\t</td>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Бирюзовый\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Высота, мм\r\n\t</td>\r\n\t<td>\r\n\t\t 245\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Длина, мм\r\n\t</td>\r\n\t<td>\r\n\t\t 97\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ширина, мм\r\n\t</td>\r\n\t<td>\r\n\t\t 78\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес, г\r\n\t</td>\r\n\t<td>\r\n\t\t 659\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Управление&nbsp;\r\n\t</td>\r\n\t<td>\r\n\t\t Режимы работы\r\n\t</td>\r\n\t<td>\r\n\t\t Режим защиты кожи головы (температура автоматически снижается до 55°C, оптимальной температуры для комфорта кожи головы и скорости сушки, поскольку фен приближается к волосам и коже головы)<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Особенности&nbsp;\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t Умные насадки Dyson Supersonic Nural: Насадка для бережного высушивания /&nbsp;Насадка-концентратор /&nbsp;Насадка-диффузор /&nbsp;Насадка для разглаживания /&nbsp;Насадка-гребень с широкими зубьями<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя&nbsp;&nbsp;\r\n\t</td>\r\n\t<td>\r\n\t\t Малайзия\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      false,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8724510][VALUE][price]": "35990",
+    "PROP[78][8724510][VALUE][city]": "1372",
+    "PROP[78][8724510][VALUE][old_price]": "44990",
+    "PROP[78][8724511][VALUE][price]": "35990",
+    "PROP[78][8724511][VALUE][city]": "2752",
+    "PROP[78][8724511][VALUE][old_price]": "44990",
+    "PROP[78][8724512][VALUE][price]": "35990",
+    "PROP[78][8724512][VALUE][city]": "2314",
+    "PROP[78][8724512][VALUE][old_price]": "44990",
+    "PROP[78][8724513][VALUE][price]": "31990",
+    "PROP[78][8724513][VALUE][city]": "2315",
+    "PROP[78][8724513][VALUE][old_price]": "38990",
+    "PROP[78][8724514][VALUE][price]": "35990",
+    "PROP[78][8724514][VALUE][city]": "3054",
+    "PROP[78][8724514][VALUE][old_price]": "44990",
+    "PROP[78][8724515][VALUE][price]": "35990",
+    "PROP[78][8724515][VALUE][city]": "3182",
+    "PROP[78][8724515][VALUE][old_price]": "44990",
+    "PROP[78][8724516][VALUE][price]": "35990",
+    "PROP[78][8724516][VALUE][city]": "2349",
+    "PROP[78][8724516][VALUE][old_price]": "42990",
+    "PROP[78][8724517][VALUE][price]": "35990",
+    "PROP[78][8724517][VALUE][city]": "2344",
+    "PROP[78][8724517][VALUE][old_price]": "42990",
+    "PROP[78][8724518][VALUE][price]": "35990",
+    "PROP[78][8724518][VALUE][city]": "3012",
+    "PROP[78][8724518][VALUE][old_price]": "42990",
+    "PROP[78][8724519][VALUE][price]": "35990",
+    "PROP[78][8724519][VALUE][city]": "3108",
+    "PROP[78][8724519][VALUE][old_price]": "42990",
+    "PROP[78][8724520][VALUE][price]": "35990",
+    "PROP[78][8724520][VALUE][city]": "2350",
+    "PROP[78][8724520][VALUE][old_price]": "44990",
+    "PROP[78][8724521][VALUE][price]": "35990",
+    "PROP[78][8724521][VALUE][city]": "2345",
+    "PROP[78][8724521][VALUE][old_price]": "45990",
+    "PROP[78][8724522][VALUE][price]": "35990",
+    "PROP[78][8724522][VALUE][city]": "3319",
+    "PROP[78][8724522][VALUE][old_price]": "42990",
+    "PROP[78][8724523][VALUE][price]": "35990",
+    "PROP[78][8724523][VALUE][city]": "2347",
+    "PROP[78][8724523][VALUE][old_price]": "42990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Фен Dyson Supersonic Nural HD16 Ceramic Patina Topaz купить в Альметьевске | Магазин RBS",
+      "Фен Dyson Supersonic Nural HD16 Ceramic Patina Topaz купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить фен Dyson Supersonic Nural HD16 в цвете Ceramic Patina/Topaz в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить фен Dyson Supersonic Nural HD16 в цвете Ceramic Patina/Topaz в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Dyson Supersonic Nural HD16 Ceramic Patina / Topaz (Керамическая патина / Топаз)",
+      "Dyson Supersonic Nural HD16 Ceramic Patina / Topaz (Керамическая патина / Топаз)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Dyson Supersonic Nural HD16 Ceramic Patina Topaz | RBS Альметьевск",
+      "Dyson Supersonic Nural HD16 Ceramic Patina Topaz | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "dyson-supersonic-nural-hd16-ceramic-patina-topaz-#ELEMENT_ID#",
+      "dyson-supersonic-nural-hd16-ceramic-patina-topaz-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Dyson Supersonic Nural HD16 Ceramic Patina Topaz | RBS Альметьевск",
+      "Dyson Supersonic Nural HD16 Ceramic Patina Topaz | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "dyson-supersonic-nural-hd16-ceramic-patina-topaz-#ELEMENT_ID#",
+      "dyson-supersonic-nural-hd16-ceramic-patina-topaz-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "304",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "304",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "2889",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__2889_20__VALUE__TEXT_": {
+      "raw_html": "<h3>Интеллектуальный подход к сушке волос<br>\r\n </h3>\r\n<p>\r\n\t Благодаря интеллектуальным датчикам, фен автоматически регулирует температуру и силу потока воздуха, чтобы обеспечить бережный уход за вашими волосами и кожей головы. Температура снижается до 55 градусов, что является оптимальным значением для быстрой сушки без вреда для волос.\r\n</p>\r\n<h3>Защита кожи головы</h3>\r\n<p>\r\n\t Фен оснащён режимом защиты кожи головы, который снижает нагрев и силу воздушного потока, предотвращая повреждение кожи и волос. Это особенно важно для людей с чувствительной кожей или тонкими волосами.\r\n</p>\r\n<h3>Удобство использования</h3>\r\n<p>\r\n\t Внутри фена установлен акселерометр, который определяет положение устройства в пространстве. Если вы положите фен на пол, он временно отключится, обеспечивая дополнительную безопасность. Все насадки магнитные и подходят для всех типов волос, а настройки устройства автоматически меняются в зависимости от выбранной насадки.\r\n</p>\r\n<h3>Стильный дизайн и RGB-подсветка</h3>\r\n<p>\r\n\t Supersonic Nural имеет стильный дизайн и оснащён RGB-подсветкой, которая меняется в зависимости от температуры воздушного потока. Это делает процесс сушки волос ещё более приятным и эстетичным.\r\n</p>",
+      "clean_text": "Интеллектуальный подход к сушке волос\nБлагодаря интеллектуальным датчикам, фен автоматически регулирует температуру и силу потока воздуха, чтобы обеспечить бережный уход за вашими волосами и кожей головы. Температура снижается до 55 градусов, что является оптимальным значением для быстрой сушки без вреда для волос.\nЗащита кожи головы\nФен оснащён режимом защиты кожи головы, который снижает нагрев и силу воздушного потока, предотвращая повреждение кожи и волос. Это особенно важно для людей с чувствительной кожей или тонкими волосами.\nУдобство использования\nВнутри фена установлен акселерометр, который определяет положение устройства в пространстве. Если вы положите фен на пол, он временно отключится, обеспечивая дополнительную безопасность. Все насадки магнитные и подходят для всех типов волос, а настройки устройства автоматически меняются в зависимости от выбранной насадки.\nСтильный дизайн и RGB-подсветка\nSupersonic Nural имеет стильный дизайн и оснащён RGB-подсветкой, которая меняется в зависимости от температуры воздушного потока. Это делает процесс сушки волос ещё более приятным и эстетичным."
+    },
+    "PROP_21__2889_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Заводские данные&nbsp;\r\n\t</td>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Бирюзовый\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Высота, мм\r\n\t</td>\r\n\t<td>\r\n\t\t 245\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Длина, мм\r\n\t</td>\r\n\t<td>\r\n\t\t 97\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ширина, мм\r\n\t</td>\r\n\t<td>\r\n\t\t 78\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес, г\r\n\t</td>\r\n\t<td>\r\n\t\t 659\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Управление&nbsp;\r\n\t</td>\r\n\t<td>\r\n\t\t Режимы работы\r\n\t</td>\r\n\t<td>\r\n\t\t Режим защиты кожи головы (температура автоматически снижается до 55°C, оптимальной температуры для комфорта кожи головы и скорости сушки, поскольку фен приближается к волосам и коже головы)<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Особенности&nbsp;\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t Умные насадки Dyson Supersonic Nural: Насадка для бережного высушивания /&nbsp;Насадка-концентратор /&nbsp;Насадка-диффузор /&nbsp;Насадка для разглаживания /&nbsp;Насадка-гребень с широкими зубьями<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя&nbsp;&nbsp;\r\n\t</td>\r\n\t<td>\r\n\t\t Малайзия\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Заводские данные\nЦвет\nБирюзовый\nВысота, мм\n245\nДлина, мм\n97\nШирина, мм\n78\nВес, г\n659\nУправление\nРежимы работы\nРежим защиты кожи головы (температура автоматически снижается до 55°C, оптимальной температуры для комфорта кожи головы и скорости сушки, поскольку фен приближается к волосам и коже головы)\nОсобенности\nВ комплекте\nУмные насадки Dyson Supersonic Nural: Насадка для бережного высушивания / Насадка-концентратор / Насадка-диффузор / Насадка для разглаживания / Насадка-гребень с широкими зубьями\nКорпус\nСтрана производителя\nМалайзия\nГарантия, мес\n12"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10009",
+          "name": "Снимок экрана 2025-05-11 в 23.13.55.png",
+          "description": "",
+          "type": "image/png",
+          "size": "305341",
+          "width": "832",
+          "height": "832",
+          "input_name": "PROP[15][3886301]",
+          "real_url": "https://rbs-store.ru/upload/iblock/e67/q9q5marcrezs8ea21e31zsfm56u81vf9.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/e67/200_200_1/q9q5marcrezs8ea21e31zsfm56u81vf9.png"
+        },
+        {
+          "file_id": "10005",
+          "name": "Снимок экрана 2025-05-11 в 23.11.07.png",
+          "description": "",
+          "type": "image/png",
+          "size": "419136",
+          "width": "1058",
+          "height": "832",
+          "input_name": "PROP[15][3886302]",
+          "real_url": "https://rbs-store.ru/upload/iblock/fea/uzot2ur01iznucr6mnepi5be6zwf64m6.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/fea/200_200_1/uzot2ur01iznucr6mnepi5be6zwf64m6.png"
+        },
+        {
+          "file_id": "10006",
+          "name": "Снимок экрана 2025-05-11 в 23.11.13.png",
+          "description": "",
+          "type": "image/png",
+          "size": "180960",
+          "width": "1058",
+          "height": "832",
+          "input_name": "PROP[15][3886303]",
+          "real_url": "https://rbs-store.ru/upload/iblock/2e0/0mhi4fgek0uuywdhjbyww1jf8wlj9hl4.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/2e0/200_200_1/0mhi4fgek0uuywdhjbyww1jf8wlj9hl4.png"
+        },
+        {
+          "file_id": "10007",
+          "name": "Снимок экрана 2025-05-11 в 23.11.16.png",
+          "description": "",
+          "type": "image/png",
+          "size": "277480",
+          "width": "1058",
+          "height": "832",
+          "input_name": "PROP[15][3886304]",
+          "real_url": "https://rbs-store.ru/upload/iblock/327/x8k9plv0v1y0094geprpaqn03q68dnmx.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/327/200_200_1/x8k9plv0v1y0094geprpaqn03q68dnmx.png"
+        },
+        {
+          "file_id": "10008",
+          "name": "Снимок экрана 2025-05-11 в 23.11.20.png",
+          "description": "",
+          "type": "image/png",
+          "size": "248165",
+          "width": "1058",
+          "height": "832",
+          "input_name": "PROP[15][3886311]",
+          "real_url": "https://rbs-store.ru/upload/iblock/267/ha119dmpe2pezrdonp77pdn8q2sbtsyy.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/267/200_200_1/ha119dmpe2pezrdonp77pdn8q2sbtsyy.png"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10009",
+          "name": "Снимок экрана 2025-05-11 в 23.13.55.png",
+          "description": "",
+          "type": "image/png",
+          "size": "305341",
+          "width": "832",
+          "height": "832",
+          "input_name": "PROP[15][3886301]",
+          "real_url": "https://rbs-store.ru/upload/iblock/e67/q9q5marcrezs8ea21e31zsfm56u81vf9.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/e67/200_200_1/q9q5marcrezs8ea21e31zsfm56u81vf9.png",
+          "local_path": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-05-11 в 23.13.55.png"
+        },
+        {
+          "file_id": "10005",
+          "name": "Снимок экрана 2025-05-11 в 23.11.07.png",
+          "description": "",
+          "type": "image/png",
+          "size": "419136",
+          "width": "1058",
+          "height": "832",
+          "input_name": "PROP[15][3886302]",
+          "real_url": "https://rbs-store.ru/upload/iblock/fea/uzot2ur01iznucr6mnepi5be6zwf64m6.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/fea/200_200_1/uzot2ur01iznucr6mnepi5be6zwf64m6.png",
+          "local_path": "photos/tr_PROPERTY_15/002_Снимок экрана 2025-05-11 в 23.11.07.png"
+        },
+        {
+          "file_id": "10006",
+          "name": "Снимок экрана 2025-05-11 в 23.11.13.png",
+          "description": "",
+          "type": "image/png",
+          "size": "180960",
+          "width": "1058",
+          "height": "832",
+          "input_name": "PROP[15][3886303]",
+          "real_url": "https://rbs-store.ru/upload/iblock/2e0/0mhi4fgek0uuywdhjbyww1jf8wlj9hl4.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/2e0/200_200_1/0mhi4fgek0uuywdhjbyww1jf8wlj9hl4.png",
+          "local_path": "photos/tr_PROPERTY_15/003_Снимок экрана 2025-05-11 в 23.11.13.png"
+        },
+        {
+          "file_id": "10007",
+          "name": "Снимок экрана 2025-05-11 в 23.11.16.png",
+          "description": "",
+          "type": "image/png",
+          "size": "277480",
+          "width": "1058",
+          "height": "832",
+          "input_name": "PROP[15][3886304]",
+          "real_url": "https://rbs-store.ru/upload/iblock/327/x8k9plv0v1y0094geprpaqn03q68dnmx.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/327/200_200_1/x8k9plv0v1y0094geprpaqn03q68dnmx.png",
+          "local_path": "photos/tr_PROPERTY_15/004_Снимок экрана 2025-05-11 в 23.11.16.png"
+        },
+        {
+          "file_id": "10008",
+          "name": "Снимок экрана 2025-05-11 в 23.11.20.png",
+          "description": "",
+          "type": "image/png",
+          "size": "248165",
+          "width": "1058",
+          "height": "832",
+          "input_name": "PROP[15][3886311]",
+          "real_url": "https://rbs-store.ru/upload/iblock/267/ha119dmpe2pezrdonp77pdn8q2sbtsyy.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/267/200_200_1/ha119dmpe2pezrdonp77pdn8q2sbtsyy.png",
+          "local_path": "photos/tr_PROPERTY_15/005_Снимок экрана 2025-05-11 в 23.11.20.png"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/e67/q9q5marcrezs8ea21e31zsfm56u81vf9.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/e67/q9q5marcrezs8ea21e31zsfm56u81vf9.png",
+      "name": "Снимок экрана 2025-05-11 в 23.13.55.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-05-11 в 23.13.55.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/fea/uzot2ur01iznucr6mnepi5be6zwf64m6.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/fea/uzot2ur01iznucr6mnepi5be6zwf64m6.png",
+      "name": "Снимок экрана 2025-05-11 в 23.11.07.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_Снимок экрана 2025-05-11 в 23.11.07.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/2e0/0mhi4fgek0uuywdhjbyww1jf8wlj9hl4.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/2e0/0mhi4fgek0uuywdhjbyww1jf8wlj9hl4.png",
+      "name": "Снимок экрана 2025-05-11 в 23.11.13.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_Снимок экрана 2025-05-11 в 23.11.13.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/327/x8k9plv0v1y0094geprpaqn03q68dnmx.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/327/x8k9plv0v1y0094geprpaqn03q68dnmx.png",
+      "name": "Снимок экрана 2025-05-11 в 23.11.16.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_Снимок экрана 2025-05-11 в 23.11.16.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/267/ha119dmpe2pezrdonp77pdn8q2sbtsyy.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/267/ha119dmpe2pezrdonp77pdn8q2sbtsyy.png",
+      "name": "Снимок экрана 2025-05-11 в 23.11.20.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/005_Снимок экрана 2025-05-11 в 23.11.20.png"
+    }
+  ],
+  "page_photo_candidates": []
+}

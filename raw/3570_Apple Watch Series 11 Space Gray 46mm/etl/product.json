@@ -1,0 +1,278 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=3570&WF=Y&find_section_section=313&lang=ru&type=catalog",
+    "product_id": "3570",
+    "fetched_at": "2026-04-02T11:15:27.633757+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Apple Watch Series 11 Space Gray 46mm - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Apple Watch Series 11 Space Gray 46mm - Редактирование",
+    "product_dir": "bitrix_export_output\\3570_Apple Watch Series 11 Space Gray 46mm"
+  },
+  "stats": {
+    "field_count": 113,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 1
+  },
+  "fields": {
+    "autosave_id": "26b6d8d4c41254e166e6b97a09444d15e",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Apple Watch Series 11 Space Gray 46mm",
+    "CODE": "apple-watch-series-11-space-gray-46mm",
+    "SORT": "500",
+    "PROP[15][7462618]": "10416",
+    "PROP[19][n0]": "",
+    "PROP[16][3570:16]": "Apple Watch Series 11 Space Gray 46mm",
+    "PROP[20][3570:20][VALUE]": "",
+    "PROP_20__3570_20__VALUE__TYPE_": "text",
+    "PROP_20__3570_20__VALUE__TEXT_": "Apple Watch Series 11 46mm — больше, мощнее, умнее\r\n\r\nНовые Apple Watch Series 11 46mm — это сочетание стильного дизайна, высокой производительности и максимального удобства.\r\nБольшой экран, усовершенствованные датчики и мощный процессор делают эти часы лучшим помощником для повседневной жизни и спорта.\r\n • Увеличенный дисплей 46 мм с яркостью до 2000 нит — идеально читаем даже под солнцем.\r\n • Новый чип S11 обеспечивает мгновенный отклик и плавную работу.\r\n • Расширенные возможности здоровья: ЭКГ, SpO₂, пульс, сон, активность и температура тела.\r\n • Поддержка звонков, уведомлений и приложений — оставайтесь на связи в любое время.\r\n • Влагозащита WR50 и пылезащита IP6X — можно плавать и тренироваться без ограничений.\r\n • До 36 часов автономной работы.\r\n\r\nApple Watch Series 11 46mm — это устройство, которое подстраивается под ваш ритм. Идеально подходит как для бизнеса, так и для активного образа жизни.",
+    "PROP[21][3570:21][VALUE]": "",
+    "PROP_21__3570_21__VALUE__TYPE_": "html",
+    "PROP_21__3570_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t Watch Series 11\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\tSpace Gray\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦиферблат\r\n\t</td>\r\n\t<td>\r\n\t\t 46 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес (алюминий)\r\n\t</td>\r\n\t<td>\r\n\t\t 36,8 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Общие\r\n\t</td>\r\n\t<td>\r\n\t\t Датчики\r\n\t</td>\r\n\t<td>\r\n\t\t Электрический и оптический датчики сердечного ритма 4 поколения / Датчик SpO₂ / Датчик температуры / Компас / Высотомер / Акселерометр / Гироскоп / Датчик освещённости\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Уведомления\r\n\t</td>\r\n\t<td>\r\n\t\t Входящие и пропущенные вызовы / SMS / Почта / Приложения\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Модель процессора\r\n\t</td>\r\n\t<td>\r\n\t\t Apple S11 SiP\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Беспроводная сеть\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi (802.11n) / Bluetooth 5.3 / GPS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t Всегда включённый OLED LTPO Retina\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Сенсорный дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Яркость\r\n\t</td>\r\n\t<td>\r\n\t\t до 2000 нит\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 484×540 пикселей\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стекло\r\n\t</td>\r\n\t<td>\r\n\t\t Сапфировое\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Тип аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\t Li-Ion\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Время автономной работы\r\n\t</td>\r\n\t<td>\r\n\t\t До 36 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Поддержка беспроводной зарядки\r\n\t</td>\r\n\t<td>\r\n\t\t Да, магнитная зарядка\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t Водонепроницаемость до 50 м, защита от пыли (IP6X)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t Apple Watch, ремешок, кабель USB-C с магнитным креплением, коробка\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия\r\n\t</td>\r\n\t<td>\r\n\t\t 12 месяцев\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8733502][VALUE][price]": "35990",
+    "PROP[78][8733502][VALUE][city]": "2350",
+    "PROP[78][8733502][VALUE][old_price]": "44990",
+    "PROP[78][8733503][VALUE][price]": "35990",
+    "PROP[78][8733503][VALUE][city]": "1372",
+    "PROP[78][8733503][VALUE][old_price]": "44990",
+    "PROP[78][8733504][VALUE][price]": "35990",
+    "PROP[78][8733504][VALUE][city]": "3182",
+    "PROP[78][8733504][VALUE][old_price]": "44990",
+    "PROP[78][8733505][VALUE][price]": "35990",
+    "PROP[78][8733505][VALUE][city]": "2752",
+    "PROP[78][8733505][VALUE][old_price]": "44990",
+    "PROP[78][8733506][VALUE][price]": "46990",
+    "PROP[78][8733506][VALUE][city]": "2347",
+    "PROP[78][8733506][VALUE][old_price]": "65990",
+    "PROP[78][8733507][VALUE][price]": "35990",
+    "PROP[78][8733507][VALUE][city]": "3054",
+    "PROP[78][8733507][VALUE][old_price]": "44990",
+    "PROP[78][8733508][VALUE][price]": "35990",
+    "PROP[78][8733508][VALUE][city]": "2314",
+    "PROP[78][8733508][VALUE][old_price]": "44990",
+    "PROP[78][8733509][VALUE][price]": "58990",
+    "PROP[78][8733509][VALUE][city]": "2345",
+    "PROP[78][8733509][VALUE][old_price]": "68990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Apple Watch Series 11 46mm Space Gray (Серый космос) купить в Альметьевске | Магазин RBS",
+      "Apple Watch Series 11 46mm Space Gray (Серый космос) купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Apple Watch Series 11 46 мм в корпусе «Серый космос» (Space Gray) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Apple Watch Series 11 46 мм в корпусе «Серый космос» (Space Gray) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Apple Watch Series 11 46 мм «Серый космос» (Space Gray)",
+      "Apple Watch Series 11 46 мм «Серый космос» (Space Gray)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple Watch Series 11 46mm Space Gray | RBS Альметьевск",
+      "Apple Watch Series 11 46mm Space Gray | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-watch-series-11-46mm-space-gray-#ELEMENT_ID#",
+      "apple-watch-series-11-46mm-space-gray-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple Watch Series 11 46mm Space Gray | RBS Альметьевск",
+      "Apple Watch Series 11 46mm Space Gray | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-watch-series-11-46mm-space-gray-#ELEMENT_ID#",
+      "apple-watch-series-11-46mm-space-gray-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "313",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "313",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "3570",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_21__3570_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t Watch Series 11\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\tSpace Gray\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦиферблат\r\n\t</td>\r\n\t<td>\r\n\t\t 46 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес (алюминий)\r\n\t</td>\r\n\t<td>\r\n\t\t 36,8 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Общие\r\n\t</td>\r\n\t<td>\r\n\t\t Датчики\r\n\t</td>\r\n\t<td>\r\n\t\t Электрический и оптический датчики сердечного ритма 4 поколения / Датчик SpO₂ / Датчик температуры / Компас / Высотомер / Акселерометр / Гироскоп / Датчик освещённости\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Уведомления\r\n\t</td>\r\n\t<td>\r\n\t\t Входящие и пропущенные вызовы / SMS / Почта / Приложения\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Модель процессора\r\n\t</td>\r\n\t<td>\r\n\t\t Apple S11 SiP\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Беспроводная сеть\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi (802.11n) / Bluetooth 5.3 / GPS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t Всегда включённый OLED LTPO Retina\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Сенсорный дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Яркость\r\n\t</td>\r\n\t<td>\r\n\t\t до 2000 нит\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 484×540 пикселей\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стекло\r\n\t</td>\r\n\t<td>\r\n\t\t Сапфировое\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Тип аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\t Li-Ion\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Время автономной работы\r\n\t</td>\r\n\t<td>\r\n\t\t До 36 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Поддержка беспроводной зарядки\r\n\t</td>\r\n\t<td>\r\n\t\t Да, магнитная зарядка\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t Водонепроницаемость до 50 м, защита от пыли (IP6X)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t Apple Watch, ремешок, кабель USB-C с магнитным креплением, коробка\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия\r\n\t</td>\r\n\t<td>\r\n\t\t 12 месяцев\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nСерия\nWatch Series 11\nЦвет\nSpace Gray\nЦиферблат\n46 мм\nВес (алюминий)\n36,8 г\nОбщие\nДатчики\nЭлектрический и оптический датчики сердечного ритма 4 поколения / Датчик SpO₂ / Датчик температуры / Компас / Высотомер / Акселерометр / Гироскоп / Датчик освещённости\nУведомления\nВходящие и пропущенные вызовы / SMS / Почта / Приложения\nПроцессор\nМодель процессора\nApple S11 SiP\nСвязь\nБеспроводная сеть\nWi-Fi (802.11n) / Bluetooth 5.3 / GPS\nДисплей\nТип дисплея\nВсегда включённый OLED LTPO Retina\nСенсорный дисплей\nДа\nЯркость\nдо 2000 нит\nРазрешение\n484×540 пикселей\nСтекло\nСапфировое\nПитание\nТип аккумулятора\nLi-Ion\nВремя автономной работы\nДо 36 часов\nПоддержка беспроводной зарядки\nДа, магнитная зарядка\nДополнительно\nЗащита\nВодонепроницаемость до 50 м, защита от пыли (IP6X)\nКомплектация\nВ комплекте\nApple Watch, ремешок, кабель USB-C с магнитным креплением, коробка\nЗаводские данные\nСтрана производителя\nКитай\nГарантия\n12 месяцев"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10416",
+          "name": "optimize.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "36618",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7462618]",
+          "real_url": "https://rbs-store.ru/upload/iblock/5a1/7djyojbw6xo147a2ldv6nj9drqipqoa5.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/5a1/200_200_1/7djyojbw6xo147a2ldv6nj9drqipqoa5.webp"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10416",
+          "name": "optimize.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "36618",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7462618]",
+          "real_url": "https://rbs-store.ru/upload/iblock/5a1/7djyojbw6xo147a2ldv6nj9drqipqoa5.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/5a1/200_200_1/7djyojbw6xo147a2ldv6nj9drqipqoa5.webp",
+          "local_path": "photos/tr_PROPERTY_15/001_optimize.webp"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/5a1/7djyojbw6xo147a2ldv6nj9drqipqoa5.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/5a1/7djyojbw6xo147a2ldv6nj9drqipqoa5.webp",
+      "name": "optimize.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_optimize.webp"
+    }
+  ],
+  "page_photo_candidates": []
+}

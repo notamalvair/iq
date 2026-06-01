@@ -1,0 +1,472 @@
+{
+  "name": "Apple MacBook Air 15 M3 8/256GB Space Gray (MRYM3)",
+  "description": "MacBook Air отлично подходит и для работы, и для игр, а чип M3 расширяет возможности самого популярного в мире ноутбука. Благодаря аккумулятору, работающему до 18 часов, вы можете взять с собой сверхпортативный MacBook Air куда угодно и с легкостью справиться с любыми задачами.\nСоздан для путешествий\nСверхлегкий, толщиной менее полдюйма MacBook Air легко впишется в вашу жизнь. Создан с заботой о планете и на 50 процентов изготовлен из переработанных материалов.\n13-дюймовая модель - идеальный портативный ноутбук, а 15-дюймовая модель с большей диагональю экрана для многозадачности.\nЧетыре великолепных цвета и к каждому из них прилагается соответствующий по цвету зарядный кабель MagSafe.\nПолная мощность\nMacBook Air готов ко всему и, независимо от интенсивности рабочей нагрузки, он работает бесшумно благодаря безвентиляторной конструкции. Выполняете ли вы многозадачность между приложениями, редактируете видео в iMovie или играете в Baldur’s Gate 3 в игровом режиме, чип M3 обеспечивает большую скорость и плавность всего, что вы делаете.\nMacBook Air с M3 использует невероятную производительность искусственного интеллекта Neural Engine для предоставления интеллектуальных функций macOS, которые повышают производительность и творческий потенциал, включая мощные функции камеры, преобразование речи в текст в реальном времени и визуальное понимание.\nАккумулятор, которого хватает на целый день\nMacBook Air с M2, и MacBook Air с M3 обеспечивают до 18 часов автономной работы, поэтому вы можете оставить адаптер питания дома.\nЯвный победитель\nДисплей Liquid Retina на MacBook Air - это зрелище, поддерживающее 1 миллиард цветов и вдвое превышающее разрешение по сравнению с сопоставимыми ноутбуками. Фотографии и видео отличаются высокой контрастностью и высокой детализацией, а текст выглядит сверхчетким.\nКамера высокого разрешения\nВыглядите лучше на всех видеозвонках с HD-камерой FaceTime 1080p. Разрешение и качество съемки при низкой освещенности улучшены вдвое по сравнению с моделями предыдущего поколения.\nИммерсивная звуковая система\nДинамики MacBook Air поддерживают Spatial Audio вместе с Dolby Atmos, поэтому вы можете наслаждаться трехмерными звуковыми сценами.\nКлавиатура\nУдобная и тихая клавиатура с подсветкой Magic Keyboard оснащена полноразмерными функциональными клавишами и Touch ID, который позволяет быстро, легко и безопасно разблокировать компьютер Mac, входить в приложения, совершать платежи - и все это одним касанием пальца.\nПодключайтесь легко\nЗарядный кабель MagSafe легко крепится и отсоединяется с помощью магнитов. Два порта Thunderbolt позволяют подключать высокоскоростные аксессуары и заряжать Mac. Модели с M3 поддерживают до двух внешних дисплеев при закрытой крышке ноутбука. А разъем для наушников поддерживает наушники с высоким импедансом.\nС моделью M3 вы можете получить доступ к Wi-Fi 6E, пропускная способность которого в два раза выше, чем у Wi-Fi 6.",
+  "short_description": "MacBook Air отлично подходит и для работы, и для игр, а чип M3 расширяет возможности самого популярного в мире ноутбука. Благодаря аккумулятору, работающему до 18 часов, вы можете взять с собой сверхпортативный MacBook Air куда угодно и с легкостью справиться с любыми задачами.",
+  "regular_price": "104990",
+  "sale_price": "99990",
+  "sku": "apple-macbook-air-15-m3-8-256gb-space-gray-mrym3",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Ноутбуки > Apple > MacBook"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-06 в 22.20.21.png",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_Снимок экрана 2025-04-06 в 22.20.35.png",
+    "photos/tr_PROPERTY_15/003_Снимок экрана 2025-04-06 в 22.20.43.png",
+    "photos/tr_PROPERTY_15/004_Снимок экрана 2025-04-06 в 22.20.59.png"
+  ],
+  "attributes": [
+    {
+      "name": "Год релиза",
+      "options": [
+        "2024"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Серия",
+      "options": [
+        "MacBook Air"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Процессор",
+      "options": [
+        "Apple M3"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "«Серый космос»"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Память",
+      "options": [
+        "256 ГБ"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Объем оперативной памяти",
+      "options": [
+        "8 ГБ"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Частота процессора",
+      "options": [
+        "4,05 ГГц"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Количество ядер процессора",
+      "options": [
+        "8"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Количество ядер Neural Engine",
+      "options": [
+        "16"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Тип оперативной памяти",
+      "options": [
+        "Apple M3"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Частота оперативной памяти",
+      "options": [
+        "4050 МГц"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Макс. объем памяти",
+      "options": [
+        "24 ГБ"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Тип накопителя",
+      "options": [
+        "SSD"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Диагональ",
+      "options": [
+        "15\""
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Тип дисплея",
+      "options": [
+        "Retina"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Разрешение",
+      "options": [
+        "2880x1864"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Яркость",
+      "options": [
+        "500 кд/м²"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    },
+    {
+      "name": "Цветовой охват",
+      "options": [
+        "Расширенный (P3)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 18
+    },
+    {
+      "name": "Плотность пикселей на дюйм",
+      "options": [
+        "224"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 19
+    },
+    {
+      "name": "Подсветка дисплея",
+      "options": [
+        "LED"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 20
+    },
+    {
+      "name": "Графика",
+      "options": [
+        "Интегрированная"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 21
+    },
+    {
+      "name": "Графический процессор",
+      "options": [
+        "Apple M3 (10 ядер)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 22
+    },
+    {
+      "name": "Количество Thunderbolt 3 (USB-C)",
+      "options": [
+        "2"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 23
+    },
+    {
+      "name": "Поддержка интерфейсов",
+      "options": [
+        "USB 3.1 / USB 4 / HDMI / DisplayPort / Thunderbolt 2 / Thunderbolt 3"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 24
+    },
+    {
+      "name": "Поддержка доп. мониторов",
+      "options": [
+        "1 монитор 6K / 1 монитор до 5K (при закрытой крышке MacBook Air)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 25
+    },
+    {
+      "name": "Беспроводная сеть",
+      "options": [
+        "Wi-Fi 6 (802.11ax) / Wi-Fi 6 (802.11ax) / Bluetooth 5.0"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 26
+    },
+    {
+      "name": "Веб-камера",
+      "options": [
+        "FaceTime 1080p (Full HD)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 27
+    },
+    {
+      "name": "Аудио",
+      "options": [
+        "Выход для наушников (3,5 мм) / Встроенные динамики"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 28
+    },
+    {
+      "name": "Количество микрофонов",
+      "options": [
+        "4"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 29
+    },
+    {
+      "name": "Трекпад",
+      "options": [
+        "Force Touch"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 30
+    },
+    {
+      "name": "Тип аккумулятора",
+      "options": [
+        "Li-Pol"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 31
+    },
+    {
+      "name": "Разъём питания",
+      "options": [
+        "MagSafe 3"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 32
+    },
+    {
+      "name": "Ёмкость аккумулятора",
+      "options": [
+        "66,5 Вт*ч"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 33
+    },
+    {
+      "name": "Мощность адаптера",
+      "options": [
+        "35 Вт"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 34
+    },
+    {
+      "name": "При работе в интернете",
+      "options": [
+        "До 15 часов"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 35
+    },
+    {
+      "name": "Воспроизведение видео",
+      "options": [
+        "До 18 часов"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 36
+    },
+    {
+      "name": "Материал",
+      "options": [
+        "Алюминий"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 37
+    },
+    {
+      "name": "Высота",
+      "options": [
+        "23,7 см"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 38
+    },
+    {
+      "name": "Ширина",
+      "options": [
+        "30,04 см"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 39
+    },
+    {
+      "name": "Толщина",
+      "options": [
+        "1,15 см"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 40
+    },
+    {
+      "name": "Вес",
+      "options": [
+        "1,51 кг"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 41
+    },
+    {
+      "name": "Доп. возможности",
+      "options": [
+        "Siri"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 42
+    },
+    {
+      "name": "В комплекте",
+      "options": [
+        "Кабель USB-C/MagSafe 3 (2 м)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 43
+    },
+    {
+      "name": "Страна производителя",
+      "options": [
+        "Китай"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 44
+    },
+    {
+      "name": "Срок службы",
+      "options": [
+        "12 мес"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 45
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 2493
+    },
+    {
+      "key": "product_key",
+      "value": "2493_Apple MacBook Air 15 M3 8_256GB Space Gray _MRYM3"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "2493_Apple MacBook Air 15 M3 8_256GB Space Gray _MRYM3\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "2493_Apple MacBook Air 15 M3 8_256GB Space Gray _MRYM3\\raw\\page.html"
+    },
+    {
+      "key": "property_29_id",
+      "value": 45
+    },
+    {
+      "key": "property_31_id",
+      "value": 1446
+    },
+    {
+      "key": "property_30_ids",
+      "value": [
+        2489
+      ]
+    },
+    {
+      "key": "property_32_ids",
+      "value": [
+        2492,
+        2494,
+        2495
+      ]
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": "1,51 кг",
+  "length": null,
+  "width": "30,04 см",
+  "height": "23,7 см",
+  "mapping_source": "mapping.php"
+}

@@ -1,0 +1,375 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=2514&WF=Y&find_section_section=252&lang=ru&type=catalog",
+    "product_id": "2514",
+    "fetched_at": "2026-04-02T09:53:52.516600+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Смарт-часы Apple Watch Series 10 (GPS) 42mm Silver Aluminum Case with Denim Sport Band (Серебристый) - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Смарт-часы Apple Watch Series 10 (GPS) 42mm Silver Aluminum Case with Denim Sport Band (Серебристый) - Редактирование",
+    "product_dir": "bitrix_export_output\\2514_Смарт-часы Apple Watch Series 10 _GPS_ 42mm Silver Aluminum Case with Denim Sport Band _Серебристый"
+  },
+  "stats": {
+    "field_count": 138,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 3
+  },
+  "fields": {
+    "autosave_id": "250e81be16b77bd331b4ef67ff419720f",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Смарт-часы Apple Watch Series 10 (GPS) 42mm Silver Aluminum Case with Denim Sport Band (Серебристый)",
+    "CODE": "smart-chasy-apple-watch-series-10-gps-42mm-silver-aluminum-case-with-denim-sport-band-serebristyy",
+    "SORT": "268",
+    "PROP[15][3819487]": "8165",
+    "PROP[15][3819488]": "8166",
+    "PROP[15][3819489]": "8167",
+    "PROP[19][n0]": "",
+    "PROP[16][2514:16]": "Смарт-часы Apple Watch Series 10 (GPS) 42mm Silver Aluminum Case with Denim Sport Band (Серебристый)",
+    "PROP[20][2514:20][VALUE]": "",
+    "PROP_20__2514_20__VALUE__TYPE_": "html",
+    "PROP_20__2514_20__VALUE__TEXT_": "<p>\r\n\t Apple Watch Series 10 — максимальные возможности на вашем запястье\r\n</p>\r\n<p>\r\n\t Монументальный экран<br>\r\n\t Apple Watch Series 10 оснащены самым большим и передовым дисплеем от Apple. Первый широкоугольный&nbsp;OLED-дисплей&nbsp;обеспечивает яркое и чёткое изображение даже под углом, делая информацию на экране легко читаемой с любого ракурса. Благодаря этому дисплею вы получите максимум информации за один взгляд.\r\n</p>\r\n<p>\r\n\t Круглосуточный мониторинг здоровья<br>\r\n\t С&nbsp;Apple Watch Series 10&nbsp;вы можете контролировать своё здоровье 24/7. Часы отслеживают ваш сон, сердечный ритм и предлагают расширенные функции мониторинга, включая уникальную возможность выявления признаков&nbsp;апноэ сна. Эти часы могут уведомлять вас о проблемах с дыханием во время сна, что поможет предотвратить развитие серьёзных заболеваний, таких как гипертония и сердечные болезни. Получайте подробные отчёты и обсуждайте их с врачом для более эффективного контроля здоровья.\r\n</p>\r\n<p>\r\n\t Для любого типа активности<br>\r\n\t Apple Watch Series 10&nbsp;— это ваш идеальный партнёр для активного образа жизни и спорта. Они отслеживают любые тренировки, мотивируя вас оставаться в форме. Новые датчики, такие как&nbsp;датчик температуры воды&nbsp;и&nbsp;датчик глубины, делают эти часы идеальным выбором для плавания и дайвинга. Погружайтесь в воду и тренируйтесь с уверенностью, что ваши показатели всегда под контролем.\r\n</p>\r\n<p>\r\n\t Помощь в любой ситуации<br>\r\n\t Apple Watch Series 10 всегда готовы прийти на помощь в нужный момент. С функцией уведомления о безопасном прибытии вы можете быть уверены, что близкие узнают о вашем благополучии, когда это важно.\r\n</p>",
+    "PROP[21][2514:21][VALUE]": "",
+    "PROP_21__2514_21__VALUE__TYPE_": "html",
+    "PROP_21__2514_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t Watch Series 10\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t «Silver»\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Циферблат\r\n\t</td>\r\n\t<td>\r\n\t\t 42 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес (алюминий)\r\n\t</td>\r\n\t<td>\r\n\t\t 30 гр\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Общие\r\n\t</td>\r\n\t<td>\r\n\t\t Датчики\r\n\t</td>\r\n\t<td>\r\n\t\t Электрический датчик сердечного ритма / Оптический датчик сердечного ритма третьего поколения / Датчик температуры / Компас / Постоянно включенный высотомер / Акселерометр с высокой перегрузкой / Гироскоп с высоким динамическим диапазоном / Датчик внешней освещенности / Глубиномер / Датчик температуры воды\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Уведомления\r\n\t</td>\r\n\t<td>\r\n\t\t Входящие вызовы / Пропущенные вызовы / SMS/MMS / Электронная почта\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Модель процессора\r\n\t</td>\r\n\t<td>\r\n\t\t S10 SiP\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Беспроводная сеть и сотовая связь\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi (802.11n)/ Bluetooth 5.3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t Всегда включённый дисплей OLED LTPO3 с технологией Retina\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Сенсорный дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Яркость\r\n\t</td>\r\n\t<td>\r\n\t\t до 2000 нит\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 374×446 Пикс\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стекло\r\n\t</td>\r\n\t<td>\r\n\t\t Сапфировое стекло\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Тип аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\t Li-Ion\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Время автономной работы\r\n\t</td>\r\n\t<td>\r\n\t\t До 18 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Поддержка беспроводной зарядки AirPower\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t Водонепроницаемость на глубине до 50 м, защита от пыли (IP6X)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t Кабель USB‑C с магнитным креплением для быстрой зарядки\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Срок службы\r\n\t</td>\r\n\t<td>\r\n\t\t 12 мес\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][2514:31]": "1445",
+    "PROP[32][3819533]": "2513",
+    "PROP[32][3819534]": "2515",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8696408][VALUE][price]": "31990",
+    "PROP[78][8696408][VALUE][city]": "1372",
+    "PROP[78][8696408][VALUE][old_price]": "42990",
+    "PROP[78][8696409][VALUE][price]": "33,990",
+    "PROP[78][8696409][VALUE][city]": "2316",
+    "PROP[78][8696409][VALUE][old_price]": "38,990",
+    "PROP[78][8696410][VALUE][price]": "33990",
+    "PROP[78][8696410][VALUE][city]": "2315",
+    "PROP[78][8696410][VALUE][old_price]": "38990",
+    "PROP[78][8696411][VALUE][price]": "31990",
+    "PROP[78][8696411][VALUE][city]": "2314",
+    "PROP[78][8696411][VALUE][old_price]": "42990",
+    "PROP[78][8696412][VALUE][price]": "35990",
+    "PROP[78][8696412][VALUE][city]": "2344",
+    "PROP[78][8696412][VALUE][old_price]": "38990",
+    "PROP[78][8696413][VALUE][price]": "35990",
+    "PROP[78][8696413][VALUE][city]": "2347",
+    "PROP[78][8696413][VALUE][old_price]": "38990",
+    "PROP[78][8696414][VALUE][price]": "33990",
+    "PROP[78][8696414][VALUE][city]": "2346",
+    "PROP[78][8696414][VALUE][old_price]": "38990",
+    "PROP[78][8696415][VALUE][price]": "31990",
+    "PROP[78][8696415][VALUE][city]": "2752",
+    "PROP[78][8696415][VALUE][old_price]": "42990",
+    "PROP[78][8696416][VALUE][price]": "33990",
+    "PROP[78][8696416][VALUE][city]": "2349",
+    "PROP[78][8696416][VALUE][old_price]": "38990",
+    "PROP[78][8696417][VALUE][price]": "31990",
+    "PROP[78][8696417][VALUE][city]": "3054",
+    "PROP[78][8696417][VALUE][old_price]": "42990",
+    "PROP[78][8696418][VALUE][price]": "31990",
+    "PROP[78][8696418][VALUE][city]": "3182",
+    "PROP[78][8696418][VALUE][old_price]": "42990",
+    "PROP[78][8696419][VALUE][price]": "33990",
+    "PROP[78][8696419][VALUE][city]": "3012",
+    "PROP[78][8696419][VALUE][old_price]": "38990",
+    "PROP[78][8696420][VALUE][price]": "33990",
+    "PROP[78][8696420][VALUE][city]": "3108",
+    "PROP[78][8696420][VALUE][old_price]": "38990",
+    "PROP[78][8696421][VALUE][price]": "31990",
+    "PROP[78][8696421][VALUE][city]": "2350",
+    "PROP[78][8696421][VALUE][old_price]": "42990",
+    "PROP[78][8696422][VALUE][price]": "33990",
+    "PROP[78][8696422][VALUE][city]": "3319",
+    "PROP[78][8696422][VALUE][old_price]": "38990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Apple Watch Series 10 42mm GPS Silver (Серебристый) Denim купить в Альметьевске | Магазин RBS",
+      "Apple Watch Series 10 42mm GPS Silver (Серебристый) Denim купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Apple Watch Series 10 (GPS) 42 мм в корпусе «Серебристый» (Silver) с ремешком «Джинсовый» (Denim) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Apple Watch Series 10 (GPS) 42 мм в корпусе «Серебристый» (Silver) с ремешком «Джинсовый» (Denim) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Apple Watch Series 10 (GPS) 42 мм «Серебристый» (Silver) с ремешком Denim",
+      "Apple Watch Series 10 (GPS) 42 мм «Серебристый» (Silver) с ремешком Denim"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple Watch Series 10 42mm GPS Silver Denim | RBS Альметьевск",
+      "Apple Watch Series 10 42mm GPS Silver Denim | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-watch-series-10-42mm-gps-silver-denim-#ELEMENT_ID#",
+      "apple-watch-series-10-42mm-gps-silver-denim-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple Watch Series 10 42mm GPS Silver Denim | RBS Альметьевск",
+      "Apple Watch Series 10 42mm GPS Silver Denim | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-watch-series-10-42mm-gps-silver-denim-#ELEMENT_ID#",
+      "apple-watch-series-10-42mm-gps-silver-denim-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "252",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "252",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "2514",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__2514_20__VALUE__TEXT_": {
+      "raw_html": "<p>\r\n\t Apple Watch Series 10 — максимальные возможности на вашем запястье\r\n</p>\r\n<p>\r\n\t Монументальный экран<br>\r\n\t Apple Watch Series 10 оснащены самым большим и передовым дисплеем от Apple. Первый широкоугольный&nbsp;OLED-дисплей&nbsp;обеспечивает яркое и чёткое изображение даже под углом, делая информацию на экране легко читаемой с любого ракурса. Благодаря этому дисплею вы получите максимум информации за один взгляд.\r\n</p>\r\n<p>\r\n\t Круглосуточный мониторинг здоровья<br>\r\n\t С&nbsp;Apple Watch Series 10&nbsp;вы можете контролировать своё здоровье 24/7. Часы отслеживают ваш сон, сердечный ритм и предлагают расширенные функции мониторинга, включая уникальную возможность выявления признаков&nbsp;апноэ сна. Эти часы могут уведомлять вас о проблемах с дыханием во время сна, что поможет предотвратить развитие серьёзных заболеваний, таких как гипертония и сердечные болезни. Получайте подробные отчёты и обсуждайте их с врачом для более эффективного контроля здоровья.\r\n</p>\r\n<p>\r\n\t Для любого типа активности<br>\r\n\t Apple Watch Series 10&nbsp;— это ваш идеальный партнёр для активного образа жизни и спорта. Они отслеживают любые тренировки, мотивируя вас оставаться в форме. Новые датчики, такие как&nbsp;датчик температуры воды&nbsp;и&nbsp;датчик глубины, делают эти часы идеальным выбором для плавания и дайвинга. Погружайтесь в воду и тренируйтесь с уверенностью, что ваши показатели всегда под контролем.\r\n</p>\r\n<p>\r\n\t Помощь в любой ситуации<br>\r\n\t Apple Watch Series 10 всегда готовы прийти на помощь в нужный момент. С функцией уведомления о безопасном прибытии вы можете быть уверены, что близкие узнают о вашем благополучии, когда это важно.\r\n</p>",
+      "clean_text": "Apple Watch Series 10 — максимальные возможности на вашем запястье\nМонументальный экран\nApple Watch Series 10 оснащены самым большим и передовым дисплеем от Apple. Первый широкоугольный OLED-дисплей обеспечивает яркое и чёткое изображение даже под углом, делая информацию на экране легко читаемой с любого ракурса. Благодаря этому дисплею вы получите максимум информации за один взгляд.\nКруглосуточный мониторинг здоровья\nС Apple Watch Series 10 вы можете контролировать своё здоровье 24/7. Часы отслеживают ваш сон, сердечный ритм и предлагают расширенные функции мониторинга, включая уникальную возможность выявления признаков апноэ сна. Эти часы могут уведомлять вас о проблемах с дыханием во время сна, что поможет предотвратить развитие серьёзных заболеваний, таких как гипертония и сердечные болезни. Получайте подробные отчёты и обсуждайте их с врачом для более эффективного контроля здоровья.\nДля любого типа активности\nApple Watch Series 10 — это ваш идеальный партнёр для активного образа жизни и спорта. Они отслеживают любые тренировки, мотивируя вас оставаться в форме. Новые датчики, такие как датчик температуры воды и датчик глубины, делают эти часы идеальным выбором для плавания и дайвинга. Погружайтесь в воду и тренируйтесь с уверенностью, что ваши показатели всегда под контролем.\nПомощь в любой ситуации\nApple Watch Series 10 всегда готовы прийти на помощь в нужный момент. С функцией уведомления о безопасном прибытии вы можете быть уверены, что близкие узнают о вашем благополучии, когда это важно."
+    },
+    "PROP_21__2514_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t Watch Series 10\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t «Silver»\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Циферблат\r\n\t</td>\r\n\t<td>\r\n\t\t 42 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес (алюминий)\r\n\t</td>\r\n\t<td>\r\n\t\t 30 гр\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Общие\r\n\t</td>\r\n\t<td>\r\n\t\t Датчики\r\n\t</td>\r\n\t<td>\r\n\t\t Электрический датчик сердечного ритма / Оптический датчик сердечного ритма третьего поколения / Датчик температуры / Компас / Постоянно включенный высотомер / Акселерометр с высокой перегрузкой / Гироскоп с высоким динамическим диапазоном / Датчик внешней освещенности / Глубиномер / Датчик температуры воды\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Уведомления\r\n\t</td>\r\n\t<td>\r\n\t\t Входящие вызовы / Пропущенные вызовы / SMS/MMS / Электронная почта\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Модель процессора\r\n\t</td>\r\n\t<td>\r\n\t\t S10 SiP\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Беспроводная сеть и сотовая связь\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi (802.11n)/ Bluetooth 5.3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t Всегда включённый дисплей OLED LTPO3 с технологией Retina\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Сенсорный дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Яркость\r\n\t</td>\r\n\t<td>\r\n\t\t до 2000 нит\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 374×446 Пикс\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стекло\r\n\t</td>\r\n\t<td>\r\n\t\t Сапфировое стекло\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Тип аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\t Li-Ion\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Время автономной работы\r\n\t</td>\r\n\t<td>\r\n\t\t До 18 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Поддержка беспроводной зарядки AirPower\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t Водонепроницаемость на глубине до 50 м, защита от пыли (IP6X)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t Кабель USB‑C с магнитным креплением для быстрой зарядки\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Срок службы\r\n\t</td>\r\n\t<td>\r\n\t\t 12 мес\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nСерия\nWatch Series 10\nЦвет\n«Silver»\nЦиферблат\n42 мм\nВес (алюминий)\n30 гр\nОбщие\nДатчики\nЭлектрический датчик сердечного ритма / Оптический датчик сердечного ритма третьего поколения / Датчик температуры / Компас / Постоянно включенный высотомер / Акселерометр с высокой перегрузкой / Гироскоп с высоким динамическим диапазоном / Датчик внешней освещенности / Глубиномер / Датчик температуры воды\nУведомления\nВходящие вызовы / Пропущенные вызовы / SMS/MMS / Электронная почта\nПроцессор\nМодель процессора\nS10 SiP\nСвязь\nБеспроводная сеть и сотовая связь\nWi-Fi (802.11n)/ Bluetooth 5.3\nДисплей\nТип дисплея\nВсегда включённый дисплей OLED LTPO3 с технологией Retina\nСенсорный дисплей\nДа\nЯркость\nдо 2000 нит\nРазрешение\n374×446 Пикс\nСтекло\nСапфировое стекло\nПитание\nТип аккумулятора\nLi-Ion\nВремя автономной работы\nДо 18 часов\nПоддержка беспроводной зарядки AirPower\nДа\nДополнительно\nЗащита\nВодонепроницаемость на глубине до 50 м, защита от пыли (IP6X)\nКомплектация\nВ комплекте\nКабель USB‑C с магнитным креплением для быстрой зарядки\nЗаводские данные\nСтрана производителя\nКитай\nСрок службы\n12 мес"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "8165",
+          "name": "Снимок экрана 2025-04-07 в 01.45.48.png",
+          "description": "",
+          "type": "image/png",
+          "size": "566288",
+          "width": "950",
+          "height": "1010",
+          "input_name": "PROP[15][3819487]",
+          "real_url": "https://rbs-store.ru/upload/iblock/32e/dmdefpkwp4hojoj2qiwfx0a0kh0665j1.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/32e/200_200_1/dmdefpkwp4hojoj2qiwfx0a0kh0665j1.png"
+        },
+        {
+          "file_id": "8166",
+          "name": "Снимок экрана 2025-04-07 в 01.45.58.png",
+          "description": "",
+          "type": "image/png",
+          "size": "283728",
+          "width": "950",
+          "height": "1010",
+          "input_name": "PROP[15][3819488]",
+          "real_url": "https://rbs-store.ru/upload/iblock/985/3al24flyojhutflzmwv93vtgotbefq2f.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/985/200_200_1/3al24flyojhutflzmwv93vtgotbefq2f.png"
+        },
+        {
+          "file_id": "8167",
+          "name": "Снимок экрана 2025-04-07 в 01.46.11.png",
+          "description": "",
+          "type": "image/png",
+          "size": "222049",
+          "width": "950",
+          "height": "842",
+          "input_name": "PROP[15][3819489]",
+          "real_url": "https://rbs-store.ru/upload/iblock/ce1/d2bx97ya30zi39pc2vfwyybz3af1wox5.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/ce1/200_200_1/d2bx97ya30zi39pc2vfwyybz3af1wox5.png"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "8165",
+          "name": "Снимок экрана 2025-04-07 в 01.45.48.png",
+          "description": "",
+          "type": "image/png",
+          "size": "566288",
+          "width": "950",
+          "height": "1010",
+          "input_name": "PROP[15][3819487]",
+          "real_url": "https://rbs-store.ru/upload/iblock/32e/dmdefpkwp4hojoj2qiwfx0a0kh0665j1.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/32e/200_200_1/dmdefpkwp4hojoj2qiwfx0a0kh0665j1.png",
+          "local_path": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-07 в 01.45.48.png"
+        },
+        {
+          "file_id": "8166",
+          "name": "Снимок экрана 2025-04-07 в 01.45.58.png",
+          "description": "",
+          "type": "image/png",
+          "size": "283728",
+          "width": "950",
+          "height": "1010",
+          "input_name": "PROP[15][3819488]",
+          "real_url": "https://rbs-store.ru/upload/iblock/985/3al24flyojhutflzmwv93vtgotbefq2f.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/985/200_200_1/3al24flyojhutflzmwv93vtgotbefq2f.png",
+          "local_path": "photos/tr_PROPERTY_15/002_Снимок экрана 2025-04-07 в 01.45.58.png"
+        },
+        {
+          "file_id": "8167",
+          "name": "Снимок экрана 2025-04-07 в 01.46.11.png",
+          "description": "",
+          "type": "image/png",
+          "size": "222049",
+          "width": "950",
+          "height": "842",
+          "input_name": "PROP[15][3819489]",
+          "real_url": "https://rbs-store.ru/upload/iblock/ce1/d2bx97ya30zi39pc2vfwyybz3af1wox5.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/ce1/200_200_1/d2bx97ya30zi39pc2vfwyybz3af1wox5.png",
+          "local_path": "photos/tr_PROPERTY_15/003_Снимок экрана 2025-04-07 в 01.46.11.png"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/32e/dmdefpkwp4hojoj2qiwfx0a0kh0665j1.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/32e/dmdefpkwp4hojoj2qiwfx0a0kh0665j1.png",
+      "name": "Снимок экрана 2025-04-07 в 01.45.48.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-07 в 01.45.48.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/985/3al24flyojhutflzmwv93vtgotbefq2f.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/985/3al24flyojhutflzmwv93vtgotbefq2f.png",
+      "name": "Снимок экрана 2025-04-07 в 01.45.58.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_Снимок экрана 2025-04-07 в 01.45.58.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/ce1/d2bx97ya30zi39pc2vfwyybz3af1wox5.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/ce1/d2bx97ya30zi39pc2vfwyybz3af1wox5.png",
+      "name": "Снимок экрана 2025-04-07 в 01.46.11.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_Снимок экрана 2025-04-07 в 01.46.11.png"
+    }
+  ],
+  "page_photo_candidates": []
+}

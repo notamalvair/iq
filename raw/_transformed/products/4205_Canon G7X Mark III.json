@@ -1,0 +1,408 @@
+{
+  "product_id": 4205,
+  "name": "Canon G7X Mark III",
+  "code": "canon-g7x-mark-iii",
+  "active": true,
+  "sort": 500,
+  "product_key": "4205_Canon G7X Mark III",
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4205&WF=Y&find_section_section=335&lang=ru&type=catalog",
+    "fetched_at": "2026-04-02T11:20:25.405751+00:00",
+    "raw_html_path": "raw/page.html",
+    "product_dir": "bitrix_export_output\\4205_Canon G7X Mark III"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Canon G7X Mark III - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Canon G7X Mark III - Редактирование"
+  },
+  "sections": {
+    "section_ids": [
+      335
+    ],
+    "primary_section_id": 0,
+    "find_section_section": 335
+  },
+  "content": {
+    "preview_text": "",
+    "preview_text_type": "text",
+    "detail_text": "",
+    "detail_text_type": "text",
+    "marketing_html": "Canon G7X Mark III — компактная цифровая камера для блогеров, путешественников и любителей качественной съёмки. Модель сочетает портативность с профессиональными функциями: 20,1 Мп сенсор, светосильный объектив f/1.8–2.8 и 4,2× оптический зум позволяют делать яркие фото и записывать видео в 4K. Удобный поворотный сенсорный экран идеально подходит для влогов и селфи. Камера оснащена стабилизацией изображения и возможностью прямой трансляции через YouTube, что делает её отличным выбором для современных контент-креаторов",
+    "marketing_text": "Canon G7X Mark III — компактная цифровая камера для блогеров, путешественников и любителей качественной съёмки. Модель сочетает портативность с профессиональными функциями: 20,1 Мп сенсор, светосильный объектив f/1.8–2.8 и 4,2× оптический зум позволяют делать яркие фото и записывать видео в 4K. Удобный поворотный сенсорный экран идеально подходит для влогов и селфи. Камера оснащена стабилизацией изображения и возможностью прямой трансляции через YouTube, что делает её отличным выбором для современных контент-креаторов",
+    "specs_html": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tCanon PowerShot G7 X Mark III\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tЧерный\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Матрица</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t20,1 Мп, 1″ CMOS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tDIGIC 8\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Объектив</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t8,8–36,8 мм (экв. 24–100 мм), f/1.8–2.8, 4,2× оптический зум\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Стабилизация</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tОптическая 5-осевая\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t3″ сенсорный поворотный, 1,04 млн точек\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Видео</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t4K до 30 fps, Full HD до 120 fps\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Фокусировка</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tАвтофокус с 31 точкой\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWi-Fi, Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСтереомикрофон, поддержка внешнего микрофона через адаптер\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аккумулятор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tNP-BX1, до 235 снимков на одной зарядке\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Зарядка</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tЧерез USB, поддержка быстрой зарядки\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Корпус</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tКомпактный, металлический, без защиты от влаги\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Габариты</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈105 × 60 × 41 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Вес</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈304 г (с аккумулятором и картой памяти)\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "specs_text": "Модель\nCanon PowerShot G7 X Mark III\nЦвет\nЧерный\nМатрица\n20,1 Мп, 1″ CMOS\nПроцессор\nDIGIC 8\nОбъектив\n8,8–36,8 мм (экв. 24–100 мм), f/1.8–2.8, 4,2× оптический зум\nСтабилизация\nОптическая 5-осевая\nЭкран\n3″ сенсорный поворотный, 1,04 млн точек\nВидео\n4K до 30 fps, Full HD до 120 fps\nФокусировка\nАвтофокус с 31 точкой\nСвязь\nWi-Fi, Bluetooth\nАудио\nСтереомикрофон, поддержка внешнего микрофона через адаптер\nАккумулятор\nNP-BX1, до 235 снимков на одной зарядке\nЗарядка\nЧерез USB, поддержка быстрой зарядки\nКорпус\nКомпактный, металлический, без защиты от влаги\nГабариты\n≈105 × 60 × 41 мм\nВес\n≈304 г (с аккумулятором и картой памяти)",
+    "spec_rows": [
+      {
+        "section": "",
+        "name": "Модель",
+        "value": "Canon PowerShot G7 X Mark III"
+      },
+      {
+        "section": "",
+        "name": "Цвет",
+        "value": "Черный"
+      },
+      {
+        "section": "",
+        "name": "Матрица",
+        "value": "20,1 Мп, 1″ CMOS"
+      },
+      {
+        "section": "",
+        "name": "Процессор",
+        "value": "DIGIC 8"
+      },
+      {
+        "section": "",
+        "name": "Объектив",
+        "value": "8,8–36,8 мм (экв. 24–100 мм), f/1.8–2.8, 4,2× оптический зум"
+      },
+      {
+        "section": "",
+        "name": "Стабилизация",
+        "value": "Оптическая 5-осевая"
+      },
+      {
+        "section": "",
+        "name": "Экран",
+        "value": "3″ сенсорный поворотный, 1,04 млн точек"
+      },
+      {
+        "section": "",
+        "name": "Видео",
+        "value": "4K до 30 fps, Full HD до 120 fps"
+      },
+      {
+        "section": "",
+        "name": "Фокусировка",
+        "value": "Автофокус с 31 точкой"
+      },
+      {
+        "section": "",
+        "name": "Связь",
+        "value": "Wi-Fi, Bluetooth"
+      },
+      {
+        "section": "",
+        "name": "Аудио",
+        "value": "Стереомикрофон, поддержка внешнего микрофона через адаптер"
+      },
+      {
+        "section": "",
+        "name": "Аккумулятор",
+        "value": "NP-BX1, до 235 снимков на одной зарядке"
+      },
+      {
+        "section": "",
+        "name": "Зарядка",
+        "value": "Через USB, поддержка быстрой зарядки"
+      },
+      {
+        "section": "",
+        "name": "Корпус",
+        "value": "Компактный, металлический, без защиты от влаги"
+      },
+      {
+        "section": "",
+        "name": "Габариты",
+        "value": "≈105 × 60 × 41 мм"
+      },
+      {
+        "section": "",
+        "name": "Вес",
+        "value": "≈304 г (с аккумулятором и картой памяти)"
+      }
+    ]
+  },
+  "seo": {
+    "meta_title": "Canon PowerShot G7 X Mark III купить в Альметьевске | Магазин RBS",
+    "meta_keywords": null,
+    "meta_description": "Купить компактную камеру Canon PowerShot G7 X Mark III в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+    "page_title": "Canon PowerShot G7 X Mark III",
+    "tags": ""
+  },
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/bdd/llowpo164las7q6jty6v1inprx7ys26m.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/bdd/llowpo164las7q6jty6v1inprx7ys26m.jpg",
+      "name": "d6c1b367420943388092e1f6f18b0a6f.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_d6c1b367420943388092e1f6f18b0a6f.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/b57/gat21jdfjeiwv80fhpolro1qd2y7rfn8.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/b57/gat21jdfjeiwv80fhpolro1qd2y7rfn8.jpg",
+      "name": "9d3d4a17a90a49f38ca95f0946715fb5.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_9d3d4a17a90a49f38ca95f0946715fb5.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/cd3/ntm1mint0nl7tkko93l5x8qy92oyoo7l.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/cd3/ntm1mint0nl7tkko93l5x8qy92oyoo7l.jpg",
+      "name": "1f153114d9fa4848a40d574e3257e4bf.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_1f153114d9fa4848a40d574e3257e4bf.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/bf5/yyb6mehep1evp6d5l236ckdwi19bqu66.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/bf5/yyb6mehep1evp6d5l236ckdwi19bqu66.jpg",
+      "name": "eb2020fa02d1489e9e7d5849d5ca44db.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_eb2020fa02d1489e9e7d5849d5ca44db.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/5e8/1jdhudcss28d321mcik0uco0cww48t49.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/5e8/1jdhudcss28d321mcik0uco0cww48t49.jpg",
+      "name": "719a6fde3f21421cb91ef22d5b27b3dd.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/005_719a6fde3f21421cb91ef22d5b27b3dd.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/70a/y00rmtjcpvibqny8rueqyy7lcrpqw9yp.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/70a/y00rmtjcpvibqny8rueqyy7lcrpqw9yp.jpg",
+      "name": "2979a03e2ab441eebaf9ce4cfef0cea7.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/006_2979a03e2ab441eebaf9ce4cfef0cea7.jpg"
+    }
+  ],
+  "photo_file_ids": [
+    10596,
+    10597,
+    10598,
+    10599,
+    10600,
+    10601
+  ],
+  "pricing": {
+    "offers": [
+      {
+        "row_key": "8700724",
+        "city_id": 2345,
+        "price": 99990,
+        "old_price": 109990,
+        "discount": 10000
+      },
+      {
+        "row_key": "8700725",
+        "city_id": 2350,
+        "price": 99990,
+        "old_price": 120990,
+        "discount": 21000
+      },
+      {
+        "row_key": "8700726",
+        "city_id": 1372,
+        "price": 99990,
+        "old_price": 120990,
+        "discount": 21000
+      },
+      {
+        "row_key": "8700727",
+        "city_id": 3182,
+        "price": 99990,
+        "old_price": 120990,
+        "discount": 21000
+      },
+      {
+        "row_key": "8700728",
+        "city_id": 2752,
+        "price": 99990,
+        "old_price": 120990,
+        "discount": 21000
+      },
+      {
+        "row_key": "8700729",
+        "city_id": 3054,
+        "price": 99990,
+        "old_price": 120990,
+        "discount": 21000
+      },
+      {
+        "row_key": "8700730",
+        "city_id": 2314,
+        "price": 99990,
+        "old_price": 120990,
+        "discount": 21000
+      }
+    ],
+    "min_price": 99990,
+    "max_price": 99990,
+    "cities": [
+      1372,
+      2314,
+      2345,
+      2350,
+      2752,
+      3054,
+      3182
+    ]
+  },
+  "relations": {
+    "property_30_ids": [],
+    "property_32_ids": [],
+    "property_29_id": null,
+    "property_31_id": null
+  },
+  "flags": {
+    "property_18": [
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "properties": {
+    "html": {
+      "20": {
+        "type": "html",
+        "text": "Canon G7X Mark III — компактная цифровая камера для блогеров, путешественников и любителей качественной съёмки. Модель сочетает портативность с профессиональными функциями: 20,1 Мп сенсор, светосильный объектив f/1.8–2.8 и 4,2× оптический зум позволяют делать яркие фото и записывать видео в 4K. Удобный поворотный сенсорный экран идеально подходит для влогов и селфи. Камера оснащена стабилизацией изображения и возможностью прямой трансляции через YouTube, что делает её отличным выбором для современных контент-креаторов",
+        "clean_text": "Canon G7X Mark III — компактная цифровая камера для блогеров, путешественников и любителей качественной съёмки. Модель сочетает портативность с профессиональными функциями: 20,1 Мп сенсор, светосильный объектив f/1.8–2.8 и 4,2× оптический зум позволяют делать яркие фото и записывать видео в 4K. Удобный поворотный сенсорный экран идеально подходит для влогов и селфи. Камера оснащена стабилизацией изображения и возможностью прямой трансляции через YouTube, что делает её отличным выбором для современных контент-креаторов"
+      },
+      "21": {
+        "type": "html",
+        "text": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tCanon PowerShot G7 X Mark III\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tЧерный\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Матрица</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t20,1 Мп, 1″ CMOS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tDIGIC 8\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Объектив</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t8,8–36,8 мм (экв. 24–100 мм), f/1.8–2.8, 4,2× оптический зум\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Стабилизация</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tОптическая 5-осевая\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t3″ сенсорный поворотный, 1,04 млн точек\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Видео</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t4K до 30 fps, Full HD до 120 fps\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Фокусировка</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tАвтофокус с 31 точкой\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWi-Fi, Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСтереомикрофон, поддержка внешнего микрофона через адаптер\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аккумулятор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tNP-BX1, до 235 снимков на одной зарядке\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Зарядка</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tЧерез USB, поддержка быстрой зарядки\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Корпус</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tКомпактный, металлический, без защиты от влаги\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Габариты</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈105 × 60 × 41 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Вес</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈304 г (с аккумулятором и картой памяти)\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+        "clean_text": "Модель\nCanon PowerShot G7 X Mark III\nЦвет\nЧерный\nМатрица\n20,1 Мп, 1″ CMOS\nПроцессор\nDIGIC 8\nОбъектив\n8,8–36,8 мм (экв. 24–100 мм), f/1.8–2.8, 4,2× оптический зум\nСтабилизация\nОптическая 5-осевая\nЭкран\n3″ сенсорный поворотный, 1,04 млн точек\nВидео\n4K до 30 fps, Full HD до 120 fps\nФокусировка\nАвтофокус с 31 точкой\nСвязь\nWi-Fi, Bluetooth\nАудио\nСтереомикрофон, поддержка внешнего микрофона через адаптер\nАккумулятор\nNP-BX1, до 235 снимков на одной зарядке\nЗарядка\nЧерез USB, поддержка быстрой зарядки\nКорпус\nКомпактный, металлический, без защиты от влаги\nГабариты\n≈105 × 60 × 41 мм\nВес\n≈304 г (с аккумулятором и картой памяти)"
+      }
+    },
+    "generic": {
+      "16": [
+        "Canon G7X Mark III"
+      ]
+    },
+    "raw_field_count": 115
+  },
+  "system_fields": {
+    "autosave_id": "2db962e9bf0c2080243d6a738f7766bca",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Canon PowerShot G7 X Mark III купить в Альметьевске | Магазин RBS",
+      "Canon PowerShot G7 X Mark III купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить компактную камеру Canon PowerShot G7 X Mark III в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить компактную камеру Canon PowerShot G7 X Mark III в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Canon PowerShot G7 X Mark III",
+      "Canon PowerShot G7 X Mark III"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Canon PowerShot G7 X Mark III | RBS Альметьевск",
+      "Canon PowerShot G7 X Mark III | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "canon-powershot-g7x-mark-iii-#ELEMENT_ID#",
+      "canon-powershot-g7x-mark-iii-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Canon PowerShot G7 X Mark III | RBS Альметьевск",
+      "Canon PowerShot G7 X Mark III | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "canon-powershot-g7x-mark-iii-#ELEMENT_ID#",
+      "canon-powershot-g7x-mark-iii-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "ck_TAGS": false,
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "TMP_ID": "0"
+  },
+  "summary": {
+    "photo_count": 6,
+    "price_count": 7,
+    "generic_property_count": 1,
+    "spec_row_count": 16
+  }
+}

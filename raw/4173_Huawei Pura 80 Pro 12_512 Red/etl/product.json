@@ -1,0 +1,384 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4173&WF=Y&find_section_section=323&lang=ru&type=catalog",
+    "product_id": "4173",
+    "fetched_at": "2026-04-02T11:18:46.657363+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Huawei Pura 80 Pro 12/512 Red - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Huawei Pura 80 Pro 12/512 Red - Редактирование",
+    "product_dir": "bitrix_export_output\\4173_Huawei Pura 80 Pro 12_512 Red"
+  },
+  "stats": {
+    "field_count": 113,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 4
+  },
+  "fields": {
+    "autosave_id": "2ecb673fef563119fbf7f3b33aa1528b4",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Huawei Pura 80 Pro 12/512 Red",
+    "CODE": "huawei-pura-80-pro-12-512-red",
+    "SORT": "500",
+    "PROP[15][7657756]": "10550",
+    "PROP[15][7657757]": "10551",
+    "PROP[15][7657758]": "10552",
+    "PROP[15][7657759]": "10553",
+    "PROP[19][n0]": "",
+    "PROP[16][4173:16]": "Huawei Pura 80 Pro 12/512 Red",
+    "PROP[20][4173:20][VALUE]": "",
+    "PROP_20__4173_20__VALUE__TYPE_": "html",
+    "PROP_20__4173_20__VALUE__TEXT_": "Huawei Pura 80 Pro 12/512 Red — это флагманский смартфон с современными аппаратными характеристиками и камерой, ориентированной на универсальную съёмку. Устройство оснащено крупным OLED‑экраном с адаптивной частотой обновления до 120 Гц и высокой плотностью пикселей, что обеспечивает плавное отображение интерфейса и контента. <br>\r\n HUAWEI<br>\r\n <br>\r\n Модель работает под управлением системы EMUI 15.0 и комплектуется 12 ГБ оперативной памяти в сочетании с 512 ГБ встроенного хранилища, что обеспечивает достаточный объём для приложений, фото и видео. <br>\r\n HUAWEI<br>\r\n <br>\r\n Основная камера включает три модуля с различными фокусными расстояниями и оптической стабилизацией, что расширяет возможности съёмки при различных условиях освещения. Фронтальная камера позволяет делать селфи и участвовать в видеозвонках. <br>\r\n HUAWEI<br>\r\n <br>\r\nЦветовое исполнение Red подчёркивает современный внешний вид корпуса и делает устройство заметным на фоне стандартных чёрных и серебристых моделей.",
+    "PROP[21][4173:21][VALUE]": "",
+    "PROP_21__4173_21__VALUE__TYPE_": "html",
+    "PROP_21__4173_21__VALUE__TEXT_": "<table class=\"product-specs\">\r\n  <tbody>\r\n    <tr>\r\n      <td><strong>Модель</strong></td>\r\n      <td>Huawei Pura 80 Pro</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Цвет</strong></td>\r\n      <td>Red</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Операционная система</strong></td>\r\n      <td>EMUI 15.0</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Память</strong></td>\r\n      <td>12 ГБ RAM / 512 ГБ встроенной памяти</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Экран</strong></td>\r\n      <td>6.8″ LTPO OLED, 2848 × 1276, адаптивные 1–120 Гц</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Процессор</strong></td>\r\n      <td>Kirin 9020 (восьмиядерный)</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Основная камера</strong></td>\r\n      <td>50 Мп (1″ сенсор, OIS) + 40 Мп (ультраширокая) + 48 Мп (телефото, OIS)</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Фронтальная камера</strong></td>\r\n      <td>13 Мп</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Видео</strong></td>\r\n      <td>Запись до 4K UHD</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Связь</strong></td>\r\n      <td>5G, Wi‑Fi 6/7, Bluetooth 5.2, NFC</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Навигация</strong></td>\r\n      <td>GPS, GLONASS, BDS, GALILEO, QZSS, NavIC</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Батарея</strong></td>\r\n      <td>5170 мА·ч</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Зарядка</strong></td>\r\n      <td>SuperCharge до 100 W (проводная), до 80 W (беспроводная)</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Защита корпуса</strong></td>\r\n      <td>IP68 / IP69 (влаго‑ и пыле‑ защита)</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Габариты</strong></td>\r\n      <td>163 × 76.1 × 8.3 мм</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Вес</strong></td>\r\n      <td>≈219 г</td>\r\n    </tr>\r\n  </tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8700633][VALUE][price]": "66990",
+    "PROP[78][8700633][VALUE][city]": "2350",
+    "PROP[78][8700633][VALUE][old_price]": "76990",
+    "PROP[78][8700634][VALUE][price]": "66990",
+    "PROP[78][8700634][VALUE][city]": "1372",
+    "PROP[78][8700634][VALUE][old_price]": "76990",
+    "PROP[78][8700635][VALUE][price]": "66990",
+    "PROP[78][8700635][VALUE][city]": "3182",
+    "PROP[78][8700635][VALUE][old_price]": "76990",
+    "PROP[78][8700636][VALUE][price]": "66990",
+    "PROP[78][8700636][VALUE][city]": "2752",
+    "PROP[78][8700636][VALUE][old_price]": "76990",
+    "PROP[78][8700637][VALUE][price]": "66990",
+    "PROP[78][8700637][VALUE][city]": "3054",
+    "PROP[78][8700637][VALUE][old_price]": "76990",
+    "PROP[78][8700638][VALUE][price]": "66990",
+    "PROP[78][8700638][VALUE][city]": "2314",
+    "PROP[78][8700638][VALUE][old_price]": "76990",
+    "PROP[78][8700639][VALUE][price]": "66990",
+    "PROP[78][8700639][VALUE][city]": "2345",
+    "PROP[78][8700639][VALUE][old_price]": "76990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Huawei Pura 80 Pro 12/512GB Red купить в Альметьевске | Магазин RBS",
+      "Huawei Pura 80 Pro 12/512GB Red купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Huawei Pura 80 Pro 12/512 ГБ в красном цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Huawei Pura 80 Pro 12/512 ГБ в красном цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Huawei Pura 80 Pro 12/512 ГБ Red (Красный)",
+      "Huawei Pura 80 Pro 12/512 ГБ Red (Красный)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Huawei Pura 80 Pro Red 12/512GB | RBS Альметьевск",
+      "Huawei Pura 80 Pro Red 12/512GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "huawei-pura-80-pro-red-12-512gb-#ELEMENT_ID#",
+      "huawei-pura-80-pro-red-12-512gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Huawei Pura 80 Pro Red 12/512GB | RBS Альметьевск",
+      "Huawei Pura 80 Pro Red 12/512GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "huawei-pura-80-pro-red-12-512gb-#ELEMENT_ID#",
+      "huawei-pura-80-pro-red-12-512gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "323",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "323",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "4173",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__4173_20__VALUE__TEXT_": {
+      "raw_html": "Huawei Pura 80 Pro 12/512 Red — это флагманский смартфон с современными аппаратными характеристиками и камерой, ориентированной на универсальную съёмку. Устройство оснащено крупным OLED‑экраном с адаптивной частотой обновления до 120 Гц и высокой плотностью пикселей, что обеспечивает плавное отображение интерфейса и контента. <br>\r\n HUAWEI<br>\r\n <br>\r\n Модель работает под управлением системы EMUI 15.0 и комплектуется 12 ГБ оперативной памяти в сочетании с 512 ГБ встроенного хранилища, что обеспечивает достаточный объём для приложений, фото и видео. <br>\r\n HUAWEI<br>\r\n <br>\r\n Основная камера включает три модуля с различными фокусными расстояниями и оптической стабилизацией, что расширяет возможности съёмки при различных условиях освещения. Фронтальная камера позволяет делать селфи и участвовать в видеозвонках. <br>\r\n HUAWEI<br>\r\n <br>\r\nЦветовое исполнение Red подчёркивает современный внешний вид корпуса и делает устройство заметным на фоне стандартных чёрных и серебристых моделей.",
+      "clean_text": "Huawei Pura 80 Pro 12/512 Red — это флагманский смартфон с современными аппаратными характеристиками и камерой, ориентированной на универсальную съёмку. Устройство оснащено крупным OLED‑экраном с адаптивной частотой обновления до 120 Гц и высокой плотностью пикселей, что обеспечивает плавное отображение интерфейса и контента.\nHUAWEI\nМодель работает под управлением системы EMUI 15.0 и комплектуется 12 ГБ оперативной памяти в сочетании с 512 ГБ встроенного хранилища, что обеспечивает достаточный объём для приложений, фото и видео.\nHUAWEI\nОсновная камера включает три модуля с различными фокусными расстояниями и оптической стабилизацией, что расширяет возможности съёмки при различных условиях освещения. Фронтальная камера позволяет делать селфи и участвовать в видеозвонках.\nHUAWEI\nЦветовое исполнение Red подчёркивает современный внешний вид корпуса и делает устройство заметным на фоне стандартных чёрных и серебристых моделей."
+    },
+    "PROP_21__4173_21__VALUE__TEXT_": {
+      "raw_html": "<table class=\"product-specs\">\r\n  <tbody>\r\n    <tr>\r\n      <td><strong>Модель</strong></td>\r\n      <td>Huawei Pura 80 Pro</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Цвет</strong></td>\r\n      <td>Red</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Операционная система</strong></td>\r\n      <td>EMUI 15.0</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Память</strong></td>\r\n      <td>12 ГБ RAM / 512 ГБ встроенной памяти</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Экран</strong></td>\r\n      <td>6.8″ LTPO OLED, 2848 × 1276, адаптивные 1–120 Гц</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Процессор</strong></td>\r\n      <td>Kirin 9020 (восьмиядерный)</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Основная камера</strong></td>\r\n      <td>50 Мп (1″ сенсор, OIS) + 40 Мп (ультраширокая) + 48 Мп (телефото, OIS)</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Фронтальная камера</strong></td>\r\n      <td>13 Мп</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Видео</strong></td>\r\n      <td>Запись до 4K UHD</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Связь</strong></td>\r\n      <td>5G, Wi‑Fi 6/7, Bluetooth 5.2, NFC</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Навигация</strong></td>\r\n      <td>GPS, GLONASS, BDS, GALILEO, QZSS, NavIC</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Батарея</strong></td>\r\n      <td>5170 мА·ч</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Зарядка</strong></td>\r\n      <td>SuperCharge до 100 W (проводная), до 80 W (беспроводная)</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Защита корпуса</strong></td>\r\n      <td>IP68 / IP69 (влаго‑ и пыле‑ защита)</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Габариты</strong></td>\r\n      <td>163 × 76.1 × 8.3 мм</td>\r\n    </tr>\r\n    <tr>\r\n      <td><strong>Вес</strong></td>\r\n      <td>≈219 г</td>\r\n    </tr>\r\n  </tbody>\r\n</table>",
+      "clean_text": "Модель\nHuawei Pura 80 Pro\nЦвет\nRed\nОперационная система\nEMUI 15.0\nПамять\n12 ГБ RAM / 512 ГБ встроенной памяти\nЭкран\n6.8″ LTPO OLED, 2848 × 1276, адаптивные 1–120 Гц\nПроцессор\nKirin 9020 (восьмиядерный)\nОсновная камера\n50 Мп (1″ сенсор, OIS) + 40 Мп (ультраширокая) + 48 Мп (телефото, OIS)\nФронтальная камера\n13 Мп\nВидео\nЗапись до 4K UHD\nСвязь\n5G, Wi‑Fi 6/7, Bluetooth 5.2, NFC\nНавигация\nGPS, GLONASS, BDS, GALILEO, QZSS, NavIC\nБатарея\n5170 мА·ч\nЗарядка\nSuperCharge до 100 W (проводная), до 80 W (беспроводная)\nЗащита корпуса\nIP68 / IP69 (влаго‑ и пыле‑ защита)\nГабариты\n163 × 76.1 × 8.3 мм\nВес\n≈219 г"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10550",
+          "name": "29539_big.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "36353",
+          "width": "600",
+          "height": "600",
+          "input_name": "PROP[15][7657756]",
+          "real_url": "https://rbs-store.ru/upload/iblock/20c/biytlktsfa38m1q7bfhbxtty91pjl71r.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/20c/200_200_1/biytlktsfa38m1q7bfhbxtty91pjl71r.jpg"
+        },
+        {
+          "file_id": "10551",
+          "name": "29540_big.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "32870",
+          "width": "600",
+          "height": "600",
+          "input_name": "PROP[15][7657757]",
+          "real_url": "https://rbs-store.ru/upload/iblock/bd5/r675b68hpaj2j57bbcuwof6zq0f02pps.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/bd5/200_200_1/r675b68hpaj2j57bbcuwof6zq0f02pps.jpg"
+        },
+        {
+          "file_id": "10552",
+          "name": "29541_big.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "19307",
+          "width": "600",
+          "height": "600",
+          "input_name": "PROP[15][7657758]",
+          "real_url": "https://rbs-store.ru/upload/iblock/192/o74wvhsoho88n1pqbulgkx9ic3cy61b4.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/192/200_200_1/o74wvhsoho88n1pqbulgkx9ic3cy61b4.jpg"
+        },
+        {
+          "file_id": "10553",
+          "name": "29542_big.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "31359",
+          "width": "600",
+          "height": "600",
+          "input_name": "PROP[15][7657759]",
+          "real_url": "https://rbs-store.ru/upload/iblock/539/1odcpw2k8hq6puwssbqn5b355hj2mkaq.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/539/200_200_1/1odcpw2k8hq6puwssbqn5b355hj2mkaq.jpg"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10550",
+          "name": "29539_big.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "36353",
+          "width": "600",
+          "height": "600",
+          "input_name": "PROP[15][7657756]",
+          "real_url": "https://rbs-store.ru/upload/iblock/20c/biytlktsfa38m1q7bfhbxtty91pjl71r.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/20c/200_200_1/biytlktsfa38m1q7bfhbxtty91pjl71r.jpg",
+          "local_path": "photos/tr_PROPERTY_15/001_29539_big.jpg"
+        },
+        {
+          "file_id": "10551",
+          "name": "29540_big.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "32870",
+          "width": "600",
+          "height": "600",
+          "input_name": "PROP[15][7657757]",
+          "real_url": "https://rbs-store.ru/upload/iblock/bd5/r675b68hpaj2j57bbcuwof6zq0f02pps.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/bd5/200_200_1/r675b68hpaj2j57bbcuwof6zq0f02pps.jpg",
+          "local_path": "photos/tr_PROPERTY_15/002_29540_big.jpg"
+        },
+        {
+          "file_id": "10552",
+          "name": "29541_big.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "19307",
+          "width": "600",
+          "height": "600",
+          "input_name": "PROP[15][7657758]",
+          "real_url": "https://rbs-store.ru/upload/iblock/192/o74wvhsoho88n1pqbulgkx9ic3cy61b4.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/192/200_200_1/o74wvhsoho88n1pqbulgkx9ic3cy61b4.jpg",
+          "local_path": "photos/tr_PROPERTY_15/003_29541_big.jpg"
+        },
+        {
+          "file_id": "10553",
+          "name": "29542_big.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "31359",
+          "width": "600",
+          "height": "600",
+          "input_name": "PROP[15][7657759]",
+          "real_url": "https://rbs-store.ru/upload/iblock/539/1odcpw2k8hq6puwssbqn5b355hj2mkaq.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/539/200_200_1/1odcpw2k8hq6puwssbqn5b355hj2mkaq.jpg",
+          "local_path": "photos/tr_PROPERTY_15/004_29542_big.jpg"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/20c/biytlktsfa38m1q7bfhbxtty91pjl71r.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/20c/biytlktsfa38m1q7bfhbxtty91pjl71r.jpg",
+      "name": "29539_big.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_29539_big.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/bd5/r675b68hpaj2j57bbcuwof6zq0f02pps.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/bd5/r675b68hpaj2j57bbcuwof6zq0f02pps.jpg",
+      "name": "29540_big.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_29540_big.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/192/o74wvhsoho88n1pqbulgkx9ic3cy61b4.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/192/o74wvhsoho88n1pqbulgkx9ic3cy61b4.jpg",
+      "name": "29541_big.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_29541_big.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/539/1odcpw2k8hq6puwssbqn5b355hj2mkaq.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/539/1odcpw2k8hq6puwssbqn5b355hj2mkaq.jpg",
+      "name": "29542_big.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_29542_big.jpg"
+    }
+  ],
+  "page_photo_candidates": []
+}

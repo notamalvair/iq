@@ -1,0 +1,302 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=3185&WF=Y&find_section_section=293&lang=ru&type=catalog",
+    "product_id": "3185",
+    "fetched_at": "2026-04-02T11:06:32.023688+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Apple Watch ULTRA 2, 49mm Black Titanium + ремешок ocean band Black - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Apple Watch ULTRA 2, 49mm Black Titanium + ремешок ocean band Black - Редактирование",
+    "product_dir": "bitrix_export_output\\3185_Apple Watch ULTRA 2_ 49mm Black Titanium _ ремешок ocean band Black"
+  },
+  "stats": {
+    "field_count": 133,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 1
+  },
+  "fields": {
+    "autosave_id": "253feb9e37ee9f16ffd4df3333761f5b2",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Apple Watch ULTRA 2, 49mm Black Titanium + ремешок ocean band Black",
+    "CODE": "apple-watch-ultra-2-49mm-black-titanium-remeshok-ocean-band-black",
+    "SORT": "500",
+    "PROP[15][4055504]": "10118",
+    "PROP[19][n0]": "",
+    "PROP[16][3185:16]": "Apple Watch ULTRA 2, 49mm Black Titanium + ремешок ocean band Black",
+    "PROP[20][3185:20][VALUE]": "",
+    "PROP_20__3185_20__VALUE__TYPE_": "html",
+    "PROP_20__3185_20__VALUE__TEXT_": "Apple Watch Ultra 2 — флагманская модель умных часов, разработанная для использования в экстремальных условиях.<br>\r\n <br>\r\n Прочный корпус из титана способен выдерживать сильные нагрузки, а обновленная система GPS точно отслеживает местонахождение пользователя в местах, где нет интернета.<br>\r\n <br>\r\n Часы получили строгий и лаконичный дизайн. Закругленный дисплей, покрытый сапфировым стеклом, теперь может отображать динамическую информацию. Например, высоту над уровнем моря, глубину погружения под воду и положение в пространстве. Устройство можно использовать с новыми тканевыми ремешками и ремешками, изготовленными из переработанных материалов, благодаря чему пользователю удастся кастомизировать гаджет по своим предпочтениям;Ребристая структура поворотного колесика упрощает управление часами.<br>\r\nПриведенные цены носят исключительно ознакомительный характер и не являются публичной офертой. Для получения подробной информации о наличии и стоимости устройства связывайтесь с менеджерами магазина.",
+    "PROP[21][3185:21][VALUE]": "",
+    "PROP_21__3185_21__VALUE__TYPE_": "html",
+    "PROP_21__3185_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t Apple Ultra\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Black Titanium\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Циферблат\r\n\t</td>\r\n\t<td>\r\n\t\t 49mm\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес (алюминий)\r\n\t</td>\r\n\t<td>\r\n\t\t 61,8 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Общие\r\n\t</td>\r\n\t<td>\r\n\t\t Датчики\r\n\t</td>\r\n\t<td>\r\n\t\t В умных часах Apple Watch Ultra 2 расположены различные датчики, которые отвечают за мониторинг здоровья и отслеживание физической активности. Они расположены на керамической панели, которая прилегает к запястью.&nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Уведомления\r\n\t</td>\r\n\t<td>\r\n\t\t Функция уведомлений на Apple Watch Ultra 2&nbsp;позволяет получать оповещения о звонках, сообщениях, почте, календаре и других событиях прямо на запястье. Уведомления приходят моментально, как только часы синхронизированы с iPhone.&nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Модель процессора\r\n\t</td>\r\n\t<td>\r\n\t\t Apple S9 SiP&nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Беспроводная сеть и сотовая связь\r\n\t</td>\r\n\t<td>\r\n\t\t<ul>\r\n\t\t\t<li>Стандарт Wi-Fi 4 (802.11n).</li>\r\n\t\t\t<li>Поддержка SIM-карт&nbsp;и eSIM.</li>\r\n\t\t\t<li>Модуль NFC.</li>\r\n\t\t</ul>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t Смарт-часы Apple Watch Ultra 2&nbsp;оснащены&nbsp;дисплеем OLED LTPO с технологией Retina&nbsp;и поддерживают&nbsp;связь через различные интерфейсы.&nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Сенсорный дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Яркость\r\n\t</td>\r\n\t<td>\r\n\t\t 3000 нит\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 410×502&nbsp;&nbsp;Пикс\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стекло\r\n\t</td>\r\n\t<td>\r\n\t\t Сапфировое стекло\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Тип аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\t Li-Ion\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Время автономной работы\r\n\t</td>\r\n\t<td>\r\n\t\t до 36 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Поддержка беспроводной зарядки AirPower\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t Водонепроницаемость на глубине до 50 м,&nbsp;IP68&nbsp;— класс пыле-влагозащиты (IP) умных часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t Кабель USB‑C с магнитным креплением для быстрой зарядки\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Срок службы\r\n\t</td>\r\n\t<td>\r\n\t\t 12 мес\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "PROP[22][4055508]": "2371",
+    "PROP[22][4055510]": "2502",
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][3185:31]": "127",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8703373][VALUE][price]": "71990",
+    "PROP[78][8703373][VALUE][city]": "",
+    "PROP[78][8703373][VALUE][old_price]": "82990",
+    "PROP[78][8703374][VALUE][price]": "65990",
+    "PROP[78][8703374][VALUE][city]": "3182",
+    "PROP[78][8703374][VALUE][old_price]": "84990",
+    "PROP[78][8703375][VALUE][price]": "65990",
+    "PROP[78][8703375][VALUE][city]": "1372",
+    "PROP[78][8703375][VALUE][old_price]": "84990",
+    "PROP[78][8703376][VALUE][price]": "65990",
+    "PROP[78][8703376][VALUE][city]": "2752",
+    "PROP[78][8703376][VALUE][old_price]": "84990",
+    "PROP[78][8703377][VALUE][price]": "65990",
+    "PROP[78][8703377][VALUE][city]": "3054",
+    "PROP[78][8703377][VALUE][old_price]": "84990",
+    "PROP[78][8703378][VALUE][price]": "65990",
+    "PROP[78][8703378][VALUE][city]": "2314",
+    "PROP[78][8703378][VALUE][old_price]": "84990",
+    "PROP[78][8703379][VALUE][price]": "71990",
+    "PROP[78][8703379][VALUE][city]": "2349",
+    "PROP[78][8703379][VALUE][old_price]": "82990",
+    "PROP[78][8703380][VALUE][price]": "71990",
+    "PROP[78][8703380][VALUE][city]": "2344",
+    "PROP[78][8703380][VALUE][old_price]": "82990",
+    "PROP[78][8703381][VALUE][price]": "71990",
+    "PROP[78][8703381][VALUE][city]": "3012",
+    "PROP[78][8703381][VALUE][old_price]": "82990",
+    "PROP[78][8703382][VALUE][price]": "71990",
+    "PROP[78][8703382][VALUE][city]": "3108",
+    "PROP[78][8703382][VALUE][old_price]": "82990",
+    "PROP[78][8703383][VALUE][price]": "65990",
+    "PROP[78][8703383][VALUE][city]": "2350",
+    "PROP[78][8703383][VALUE][old_price]": "84990",
+    "PROP[78][8703384][VALUE][price]": "84990",
+    "PROP[78][8703384][VALUE][city]": "2345",
+    "PROP[78][8703384][VALUE][old_price]": "94990",
+    "PROP[78][8703385][VALUE][price]": "71990",
+    "PROP[78][8703385][VALUE][city]": "3319",
+    "PROP[78][8703385][VALUE][old_price]": "82990",
+    "PROP[78][8703386][VALUE][price]": "71990",
+    "PROP[78][8703386][VALUE][city]": "2347",
+    "PROP[78][8703386][VALUE][old_price]": "82990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Apple Watch Ultra 2 49mm Black Titanium (Черный титан) Ocean Band Black купить в Альметьевске | Магазин RBS",
+      "Apple Watch Ultra 2 49mm Black Titanium (Черный титан) Ocean Band Black купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Apple Watch Ultra 2 49 мм в корпусе «Черный титан» (Black Titanium) с океанским ремешком черного цвета (Ocean Band Black) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Apple Watch Ultra 2 49 мм в корпусе «Черный титан» (Black Titanium) с океанским ремешком черного цвета (Ocean Band Black) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Apple Watch Ultra 2 49 мм «Черный титан» (Black Titanium) с океанским ремешком Black",
+      "Apple Watch Ultra 2 49 мм «Черный титан» (Black Titanium) с океанским ремешком Black"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple Watch Ultra 2 49mm Black Titanium Ocean Band Black | RBS Альметьевск",
+      "Apple Watch Ultra 2 49mm Black Titanium Ocean Band Black | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-watch-ultra-2-49mm-black-titanium-ocean-band-black-#ELEMENT_ID#",
+      "apple-watch-ultra-2-49mm-black-titanium-ocean-band-black-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple Watch Ultra 2 49mm Black Titanium Ocean Band Black | RBS Альметьевск",
+      "Apple Watch Ultra 2 49mm Black Titanium Ocean Band Black | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-watch-ultra-2-49mm-black-titanium-ocean-band-black-#ELEMENT_ID#",
+      "apple-watch-ultra-2-49mm-black-titanium-ocean-band-black-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "293",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "293",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "3185",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__3185_20__VALUE__TEXT_": {
+      "raw_html": "Apple Watch Ultra 2 — флагманская модель умных часов, разработанная для использования в экстремальных условиях.<br>\r\n <br>\r\n Прочный корпус из титана способен выдерживать сильные нагрузки, а обновленная система GPS точно отслеживает местонахождение пользователя в местах, где нет интернета.<br>\r\n <br>\r\n Часы получили строгий и лаконичный дизайн. Закругленный дисплей, покрытый сапфировым стеклом, теперь может отображать динамическую информацию. Например, высоту над уровнем моря, глубину погружения под воду и положение в пространстве. Устройство можно использовать с новыми тканевыми ремешками и ремешками, изготовленными из переработанных материалов, благодаря чему пользователю удастся кастомизировать гаджет по своим предпочтениям;Ребристая структура поворотного колесика упрощает управление часами.<br>\r\nПриведенные цены носят исключительно ознакомительный характер и не являются публичной офертой. Для получения подробной информации о наличии и стоимости устройства связывайтесь с менеджерами магазина.",
+      "clean_text": "Apple Watch Ultra 2 — флагманская модель умных часов, разработанная для использования в экстремальных условиях.\nПрочный корпус из титана способен выдерживать сильные нагрузки, а обновленная система GPS точно отслеживает местонахождение пользователя в местах, где нет интернета.\nЧасы получили строгий и лаконичный дизайн. Закругленный дисплей, покрытый сапфировым стеклом, теперь может отображать динамическую информацию. Например, высоту над уровнем моря, глубину погружения под воду и положение в пространстве. Устройство можно использовать с новыми тканевыми ремешками и ремешками, изготовленными из переработанных материалов, благодаря чему пользователю удастся кастомизировать гаджет по своим предпочтениям;Ребристая структура поворотного колесика упрощает управление часами.\nПриведенные цены носят исключительно ознакомительный характер и не являются публичной офертой. Для получения подробной информации о наличии и стоимости устройства связывайтесь с менеджерами магазина."
+    },
+    "PROP_21__3185_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t Apple Ultra\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Black Titanium\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Циферблат\r\n\t</td>\r\n\t<td>\r\n\t\t 49mm\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес (алюминий)\r\n\t</td>\r\n\t<td>\r\n\t\t 61,8 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Общие\r\n\t</td>\r\n\t<td>\r\n\t\t Датчики\r\n\t</td>\r\n\t<td>\r\n\t\t В умных часах Apple Watch Ultra 2 расположены различные датчики, которые отвечают за мониторинг здоровья и отслеживание физической активности. Они расположены на керамической панели, которая прилегает к запястью.&nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Уведомления\r\n\t</td>\r\n\t<td>\r\n\t\t Функция уведомлений на Apple Watch Ultra 2&nbsp;позволяет получать оповещения о звонках, сообщениях, почте, календаре и других событиях прямо на запястье. Уведомления приходят моментально, как только часы синхронизированы с iPhone.&nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Модель процессора\r\n\t</td>\r\n\t<td>\r\n\t\t Apple S9 SiP&nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Беспроводная сеть и сотовая связь\r\n\t</td>\r\n\t<td>\r\n\t\t<ul>\r\n\t\t\t<li>Стандарт Wi-Fi 4 (802.11n).</li>\r\n\t\t\t<li>Поддержка SIM-карт&nbsp;и eSIM.</li>\r\n\t\t\t<li>Модуль NFC.</li>\r\n\t\t</ul>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t Смарт-часы Apple Watch Ultra 2&nbsp;оснащены&nbsp;дисплеем OLED LTPO с технологией Retina&nbsp;и поддерживают&nbsp;связь через различные интерфейсы.&nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Сенсорный дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Яркость\r\n\t</td>\r\n\t<td>\r\n\t\t 3000 нит\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 410×502&nbsp;&nbsp;Пикс\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стекло\r\n\t</td>\r\n\t<td>\r\n\t\t Сапфировое стекло\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Тип аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\t Li-Ion\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Время автономной работы\r\n\t</td>\r\n\t<td>\r\n\t\t до 36 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Поддержка беспроводной зарядки AirPower\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t Водонепроницаемость на глубине до 50 м,&nbsp;IP68&nbsp;— класс пыле-влагозащиты (IP) умных часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t Кабель USB‑C с магнитным креплением для быстрой зарядки\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Срок службы\r\n\t</td>\r\n\t<td>\r\n\t\t 12 мес\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nСерия\nApple Ultra\nЦвет\nBlack Titanium\nЦиферблат\n49mm\nВес (алюминий)\n61,8 г\nОбщие\nДатчики\nВ умных часах Apple Watch Ultra 2 расположены различные датчики, которые отвечают за мониторинг здоровья и отслеживание физической активности. Они расположены на керамической панели, которая прилегает к запястью.\nУведомления\nФункция уведомлений на Apple Watch Ultra 2 позволяет получать оповещения о звонках, сообщениях, почте, календаре и других событиях прямо на запястье. Уведомления приходят моментально, как только часы синхронизированы с iPhone.\nПроцессор\nМодель процессора\nApple S9 SiP\nСвязь\nБеспроводная сеть и сотовая связь\nСтандарт Wi-Fi 4 (802.11n).\nПоддержка SIM-карт и eSIM.\nМодуль NFC.\nДисплей\nТип дисплея\nСмарт-часы Apple Watch Ultra 2 оснащены дисплеем OLED LTPO с технологией Retina и поддерживают связь через различные интерфейсы.\nСенсорный дисплей\nДа\nЯркость\n3000 нит\nРазрешение\n410×502  Пикс\nСтекло\nСапфировое стекло\nПитание\nТип аккумулятора\nLi-Ion\nВремя автономной работы\nдо 36 часов\nПоддержка беспроводной зарядки AirPower\nДа\nДополнительно\nЗащита\nВодонепроницаемость на глубине до 50 м, IP68 — класс пыле-влагозащиты (IP) умных часов\nКомплектация\nВ комплекте\nКабель USB‑C с магнитным креплением для быстрой зарядки\nЗаводские данные\nСтрана производителя\nКитай\nСрок службы\n12 мес"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10118",
+          "name": "49730754.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "88890",
+          "width": "1500",
+          "height": "1500",
+          "input_name": "PROP[15][4055504]",
+          "real_url": "https://rbs-store.ru/upload/iblock/857/w8fs5p7kbkiq7d7wkohnh1gylmcrdfqj.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/857/200_200_1/w8fs5p7kbkiq7d7wkohnh1gylmcrdfqj.webp"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10118",
+          "name": "49730754.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "88890",
+          "width": "1500",
+          "height": "1500",
+          "input_name": "PROP[15][4055504]",
+          "real_url": "https://rbs-store.ru/upload/iblock/857/w8fs5p7kbkiq7d7wkohnh1gylmcrdfqj.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/857/200_200_1/w8fs5p7kbkiq7d7wkohnh1gylmcrdfqj.webp",
+          "local_path": "photos/tr_PROPERTY_15/001_49730754.jpg.webp"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/857/w8fs5p7kbkiq7d7wkohnh1gylmcrdfqj.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/857/w8fs5p7kbkiq7d7wkohnh1gylmcrdfqj.webp",
+      "name": "49730754.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_49730754.jpg.webp"
+    }
+  ],
+  "page_photo_candidates": []
+}

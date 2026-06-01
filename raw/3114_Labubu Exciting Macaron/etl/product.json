@@ -1,0 +1,338 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=3114&WF=Y&find_section_section=292&lang=ru&type=catalog",
+    "product_id": "3114",
+    "fetched_at": "2026-04-02T11:06:18.762457+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Labubu Exciting Macaron - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Labubu Exciting Macaron - Редактирование",
+    "product_dir": "bitrix_export_output\\3114_Labubu Exciting Macaron"
+  },
+  "stats": {
+    "field_count": 135,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 2
+  },
+  "fields": {
+    "autosave_id": "22b418114c18b72a60998ca32193eda73",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Labubu Exciting Macaron",
+    "CODE": "labubu-exciting-macaron",
+    "SORT": "500",
+    "PROP[15][4014839]": "10090",
+    "PROP[15][4014840]": "10091",
+    "PROP[19][n0]": "",
+    "PROP[16][3114:16]": "Labubu Exciting Macaron",
+    "PROP[20][3114:20][VALUE]": "",
+    "PROP_20__3114_20__VALUE__TYPE_": "html",
+    "PROP_20__3114_20__VALUE__TEXT_": "Labubu Exiting Macaron&nbsp;— коллекционная фигурка из серии The Monsters. Эта модель выполнена в мягких пастельных оттенках и отличается высоким качеством проработки деталей.<br>\r\n <br>\r\n Материал: высококачественный PVC<br>\r\n Высота: около 10 см<br>\r\n Упаковка: фирменная коробка<br>\r\n <br>\r\nИдеально подойдёт для пополнения коллекции или в качестве оригинального подарка ценителям дизайнерских фигурок.",
+    "PROP[21][3114:21][VALUE]": "",
+    "PROP_21__3114_21__VALUE__TYPE_": "html",
+    "PROP_21__3114_21__VALUE__TEXT_": "Материал: высококачественный PVC<br>\r\n Высота: около 10 см<br>\r\nУпаковка: фирменная коробка",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8699546][VALUE][price]": "6490",
+    "PROP[78][8699546][VALUE][city]": "",
+    "PROP[78][8699546][VALUE][old_price]": "",
+    "PROP[78][8699547][VALUE][price]": "6490",
+    "PROP[78][8699547][VALUE][city]": "",
+    "PROP[78][8699547][VALUE][old_price]": "9990",
+    "PROP[78][8699548][VALUE][price]": "9990",
+    "PROP[78][8699548][VALUE][city]": "1372",
+    "PROP[78][8699548][VALUE][old_price]": "9990",
+    "PROP[78][8699549][VALUE][price]": "9990",
+    "PROP[78][8699549][VALUE][city]": "3182",
+    "PROP[78][8699549][VALUE][old_price]": "9990",
+    "PROP[78][8699550][VALUE][price]": "9990",
+    "PROP[78][8699550][VALUE][city]": "2752",
+    "PROP[78][8699550][VALUE][old_price]": "9990",
+    "PROP[78][8699551][VALUE][price]": "9990",
+    "PROP[78][8699551][VALUE][city]": "3054",
+    "PROP[78][8699551][VALUE][old_price]": "9990",
+    "PROP[78][8699552][VALUE][price]": "9990",
+    "PROP[78][8699552][VALUE][city]": "2314",
+    "PROP[78][8699552][VALUE][old_price]": "9990",
+    "PROP[78][8699553][VALUE][price]": "6490",
+    "PROP[78][8699553][VALUE][city]": "2349",
+    "PROP[78][8699553][VALUE][old_price]": "10990",
+    "PROP[78][8699554][VALUE][price]": "6490",
+    "PROP[78][8699554][VALUE][city]": "2344",
+    "PROP[78][8699554][VALUE][old_price]": "10990",
+    "PROP[78][8699555][VALUE][price]": "6490",
+    "PROP[78][8699555][VALUE][city]": "3012",
+    "PROP[78][8699555][VALUE][old_price]": "10990",
+    "PROP[78][8699556][VALUE][price]": "6490",
+    "PROP[78][8699556][VALUE][city]": "3108",
+    "PROP[78][8699556][VALUE][old_price]": "10990",
+    "PROP[78][8699557][VALUE][price]": "9990",
+    "PROP[78][8699557][VALUE][city]": "2350",
+    "PROP[78][8699557][VALUE][old_price]": "9990",
+    "PROP[78][8699558][VALUE][price]": "9990",
+    "PROP[78][8699558][VALUE][city]": "2345",
+    "PROP[78][8699558][VALUE][old_price]": "19990",
+    "PROP[78][8699559][VALUE][price]": "6490",
+    "PROP[78][8699559][VALUE][city]": "3319",
+    "PROP[78][8699559][VALUE][old_price]": "10990",
+    "PROP[78][8699560][VALUE][price]": "6490",
+    "PROP[78][8699560][VALUE][city]": "2347",
+    "PROP[78][8699560][VALUE][old_price]": "10990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Labubu Exciting Macaron купить в Альметьевске | Магазин RBS",
+      "Labubu Exciting Macaron купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить фигурку Labubu Exciting Macaron в магазине RBS в Альметьевске. Официальная гарантия. Оригинальный продукт.",
+      "Купить фигурку Labubu Exciting Macaron в магазине RBS в Альметьевске. Официальная гарантия. Оригинальный продукт."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Labubu Exciting Macaron",
+      "Labubu Exciting Macaron"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Labubu Exciting Macaron | RBS Альметьевск",
+      "Labubu Exciting Macaron | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "labubu-exciting-macaron-#ELEMENT_ID#",
+      "labubu-exciting-macaron-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Labubu Exciting Macaron | RBS Альметьевск",
+      "Labubu Exciting Macaron | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "labubu-exciting-macaron-#ELEMENT_ID#",
+      "labubu-exciting-macaron-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "292",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "292",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "3114",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__3114_20__VALUE__TEXT_": {
+      "raw_html": "Labubu Exiting Macaron&nbsp;— коллекционная фигурка из серии The Monsters. Эта модель выполнена в мягких пастельных оттенках и отличается высоким качеством проработки деталей.<br>\r\n <br>\r\n Материал: высококачественный PVC<br>\r\n Высота: около 10 см<br>\r\n Упаковка: фирменная коробка<br>\r\n <br>\r\nИдеально подойдёт для пополнения коллекции или в качестве оригинального подарка ценителям дизайнерских фигурок.",
+      "clean_text": "Labubu Exiting Macaron — коллекционная фигурка из серии The Monsters. Эта модель выполнена в мягких пастельных оттенках и отличается высоким качеством проработки деталей.\nМатериал: высококачественный PVC\nВысота: около 10 см\nУпаковка: фирменная коробка\nИдеально подойдёт для пополнения коллекции или в качестве оригинального подарка ценителям дизайнерских фигурок."
+    },
+    "PROP_21__3114_21__VALUE__TEXT_": {
+      "raw_html": "Материал: высококачественный PVC<br>\r\n Высота: около 10 см<br>\r\nУпаковка: фирменная коробка",
+      "clean_text": "Материал: высококачественный PVC\nВысота: около 10 см\nУпаковка: фирменная коробка"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10090",
+          "name": "orig.jpeg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "52970",
+          "width": "640",
+          "height": "640",
+          "input_name": "PROP[15][4014839]",
+          "real_url": "https://rbs-store.ru/upload/iblock/8d7/394jswfi8jev1m62q297m2z59hwjl2yo.jpeg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/8d7/200_200_1/394jswfi8jev1m62q297m2z59hwjl2yo.jpeg"
+        },
+        {
+          "file_id": "10091",
+          "name": "orig (1).jpeg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "171009",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][4014840]",
+          "real_url": "https://rbs-store.ru/upload/iblock/85c/i3jm53ly4bbs16hldyfvathqbua23kcb.jpeg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/85c/200_200_1/i3jm53ly4bbs16hldyfvathqbua23kcb.jpeg"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10090",
+          "name": "orig.jpeg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "52970",
+          "width": "640",
+          "height": "640",
+          "input_name": "PROP[15][4014839]",
+          "real_url": "https://rbs-store.ru/upload/iblock/8d7/394jswfi8jev1m62q297m2z59hwjl2yo.jpeg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/8d7/200_200_1/394jswfi8jev1m62q297m2z59hwjl2yo.jpeg",
+          "local_path": "photos/tr_PROPERTY_15/001_orig.jpeg"
+        },
+        {
+          "file_id": "10091",
+          "name": "orig (1).jpeg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "171009",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][4014840]",
+          "real_url": "https://rbs-store.ru/upload/iblock/85c/i3jm53ly4bbs16hldyfvathqbua23kcb.jpeg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/85c/200_200_1/i3jm53ly4bbs16hldyfvathqbua23kcb.jpeg",
+          "local_path": "photos/tr_PROPERTY_15/002_orig _1_.jpeg"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/8d7/394jswfi8jev1m62q297m2z59hwjl2yo.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/8d7/394jswfi8jev1m62q297m2z59hwjl2yo.jpeg",
+      "name": "orig.jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_orig.jpeg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/85c/i3jm53ly4bbs16hldyfvathqbua23kcb.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/85c/i3jm53ly4bbs16hldyfvathqbua23kcb.jpeg",
+      "name": "orig (1).jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_orig _1_.jpeg"
+    }
+  ],
+  "page_photo_candidates": []
+}

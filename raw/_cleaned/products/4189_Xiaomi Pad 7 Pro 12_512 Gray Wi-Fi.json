@@ -1,0 +1,349 @@
+{
+  "product_id": 4189,
+  "product_key": "4189_Xiaomi Pad 7 Pro 12_512 Gray Wi-Fi",
+  "name": "Xiaomi Pad 7 Pro 12/512 Gray Wi-Fi",
+  "code": "xiaomi-pad-7-pro-12-512-gray-wi-fi",
+  "active": true,
+  "sort": 500,
+  "description": "Xiaomi Pad 7 Pro в конфигурации с 12 ГБ оперативной памяти и 512 ГБ встроенного хранилища - это планшет с большим 11,2-дюймовым экраном и современной аппаратной платформой, рассчитанный на ежедневные задачи, мультимедиа и многозадачность. Устройство оснащено ярким IPS-дисплеем с разрешением 3200×2136 px и частотой обновления 144 Гц, что делает изображение чётким и плавным при прокрутке интерфейса и видео.\nСердцем планшета служит восьмиядерный процессор Qualcomm Snapdragon 8s Gen 3, в сочетании с графикой Adreno 735, благодаря чему устройство справляется с ресурсоёмкими приложениями и многозадачностью. Объём оперативной памяти 12 ГБ и накопителя 512 ГБ позволяют хранить большие файлы и запускать приложения без задержек.\nОсновная камера имеет разрешение 50 Мп, а фронтальная - 32 Мп, что подходит для фотосъёмки и видеозвонков. Планшет поддерживает запись видео в 4K и современные стандарты связи Wi-Fi 7 и Bluetooth 5.4, обеспечивая высокую скорость беспроводной передачи данных.\nЗа автономную работу отвечает аккумулятор ёмкостью 8850 мА·ч с поддержкой быстрой зарядки 67 Вт. Звук воспроизводят четыре стереодинамика, а корпус выполнен в сером цвете.",
+  "specifications_text": "Модель: Xiaomi Pad 7 Pro\nЦвет: Gray\nПамять: 12 ГБ RAM / 512 ГБ встроенной памяти\nОперационная система: Android 기반 Xiaomi HyperOS 2\nЭкран: 11.2″ IPS, 3200×2136, 144 Гц\nПроцессор: Qualcomm Snapdragon 8s Gen 3\nГрафика: Adreno 735\nОсновная камера: 50 Мп\nФронтальная камера: 32 Мп\nВидео: Запись до 4K\nСвязь: Wi-Fi 7, Bluetooth 5.4\nАудио: 4 стереодинамика\nАккумулятор: 8850 мА·ч\nЗарядка: 67 W быстрая зарядка\nЗащита корпуса: Нет специализированной защиты\nГабариты: ≈251.22 × 173.42 × 6.18 мм\nВес: ≈500 г",
+  "specifications": [
+    {
+      "section": "",
+      "name": "Модель",
+      "value": "Xiaomi Pad 7 Pro"
+    },
+    {
+      "section": "",
+      "name": "Цвет",
+      "value": "Gray"
+    },
+    {
+      "section": "",
+      "name": "Память",
+      "value": "12 ГБ RAM / 512 ГБ встроенной памяти"
+    },
+    {
+      "section": "",
+      "name": "Операционная система",
+      "value": "Android 기반 Xiaomi HyperOS 2"
+    },
+    {
+      "section": "",
+      "name": "Экран",
+      "value": "11.2″ IPS, 3200×2136, 144 Гц"
+    },
+    {
+      "section": "",
+      "name": "Процессор",
+      "value": "Qualcomm Snapdragon 8s Gen 3"
+    },
+    {
+      "section": "",
+      "name": "Графика",
+      "value": "Adreno 735"
+    },
+    {
+      "section": "",
+      "name": "Основная камера",
+      "value": "50 Мп"
+    },
+    {
+      "section": "",
+      "name": "Фронтальная камера",
+      "value": "32 Мп"
+    },
+    {
+      "section": "",
+      "name": "Видео",
+      "value": "Запись до 4K"
+    },
+    {
+      "section": "",
+      "name": "Связь",
+      "value": "Wi-Fi 7, Bluetooth 5.4"
+    },
+    {
+      "section": "",
+      "name": "Аудио",
+      "value": "4 стереодинамика"
+    },
+    {
+      "section": "",
+      "name": "Аккумулятор",
+      "value": "8850 мА·ч"
+    },
+    {
+      "section": "",
+      "name": "Зарядка",
+      "value": "67 W быстрая зарядка"
+    },
+    {
+      "section": "",
+      "name": "Защита корпуса",
+      "value": "Нет специализированной защиты"
+    },
+    {
+      "section": "",
+      "name": "Габариты",
+      "value": "≈251.22 × 173.42 × 6.18 мм"
+    },
+    {
+      "section": "",
+      "name": "Вес",
+      "value": "≈500 г"
+    }
+  ],
+  "category_path": [
+    "Электроника",
+    "Планшеты",
+    "Xiaomi"
+  ],
+  "categories": [
+    "Электроника > Планшеты > Xiaomi"
+  ],
+  "prices": [
+    {
+      "city_id": "2350",
+      "price": 47990,
+      "old_price": 47990
+    },
+    {
+      "city_id": "1372",
+      "price": 47990,
+      "old_price": 47990
+    },
+    {
+      "city_id": "2752",
+      "price": 47990,
+      "old_price": 47990
+    },
+    {
+      "city_id": "3054",
+      "price": 47990,
+      "old_price": 47990
+    },
+    {
+      "city_id": "3182",
+      "price": 47990,
+      "old_price": 47990
+    },
+    {
+      "city_id": "2314",
+      "price": 47990,
+      "old_price": 47990
+    },
+    {
+      "city_id": "2345",
+      "price": 47990,
+      "old_price": 57990
+    }
+  ],
+  "relations": {
+    "property_29_id": null,
+    "property_31_id": null,
+    "property_30_ids": [],
+    "property_32_ids": []
+  },
+  "photos": [
+    "photos/tr_PROPERTY_15/001_40524.970.webp"
+  ],
+  "source": {
+    "product_json_path": "4189_Xiaomi Pad 7 Pro 12_512 Gray Wi-Fi\\etl\\product.json",
+    "page_html_path": "4189_Xiaomi Pad 7 Pro 12_512 Gray Wi-Fi\\raw\\page.html"
+  },
+  "woocommerce": {
+    "name": "Xiaomi Pad 7 Pro 12/512 Gray Wi-Fi",
+    "description": "Xiaomi Pad 7 Pro в конфигурации с 12 ГБ оперативной памяти и 512 ГБ встроенного хранилища - это планшет с большим 11,2-дюймовым экраном и современной аппаратной платформой, рассчитанный на ежедневные задачи, мультимедиа и многозадачность. Устройство оснащено ярким IPS-дисплеем с разрешением 3200×2136 px и частотой обновления 144 Гц, что делает изображение чётким и плавным при прокрутке интерфейса и видео.\nСердцем планшета служит восьмиядерный процессор Qualcomm Snapdragon 8s Gen 3, в сочетании с графикой Adreno 735, благодаря чему устройство справляется с ресурсоёмкими приложениями и многозадачностью. Объём оперативной памяти 12 ГБ и накопителя 512 ГБ позволяют хранить большие файлы и запускать приложения без задержек.\nОсновная камера имеет разрешение 50 Мп, а фронтальная - 32 Мп, что подходит для фотосъёмки и видеозвонков. Планшет поддерживает запись видео в 4K и современные стандарты связи Wi-Fi 7 и Bluetooth 5.4, обеспечивая высокую скорость беспроводной передачи данных.\nЗа автономную работу отвечает аккумулятор ёмкостью 8850 мА·ч с поддержкой быстрой зарядки 67 Вт. Звук воспроизводят четыре стереодинамика, а корпус выполнен в сером цвете.",
+    "short_description": "Xiaomi Pad 7 Pro в конфигурации с 12 ГБ оперативной памяти и 512 ГБ встроенного хранилища - это планшет с большим 11,2-дюймовым экраном и современной аппаратной платформой, рассчитанный на ежедневные задачи, мультимедиа и многозадачность. Устройство оснащено ярким IPS-дисплеем с разрешением 3200×2136 px и частотой обновления 144 Гц, что делает изображение чётким и плавным при прокрутке интерфейса и видео.",
+    "regular_price": "47990",
+    "sale_price": null,
+    "sku": "xiaomi-pad-7-pro-12-512-gray-wi-fi",
+    "stock_quantity": null,
+    "categories": [
+      "Электроника > Планшеты > Xiaomi"
+    ],
+    "image": "photos/tr_PROPERTY_15/001_40524.970.webp",
+    "gallery": [],
+    "attributes": [
+      {
+        "name": "Модель",
+        "options": [
+          "Xiaomi Pad 7 Pro"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 1
+      },
+      {
+        "name": "Цвет",
+        "options": [
+          "Gray"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 2
+      },
+      {
+        "name": "Память",
+        "options": [
+          "12 ГБ RAM / 512 ГБ встроенной памяти"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 3
+      },
+      {
+        "name": "Операционная система",
+        "options": [
+          "Android 기반 Xiaomi HyperOS 2"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 4
+      },
+      {
+        "name": "Экран",
+        "options": [
+          "11.2″ IPS, 3200×2136, 144 Гц"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 5
+      },
+      {
+        "name": "Процессор",
+        "options": [
+          "Qualcomm Snapdragon 8s Gen 3"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 6
+      },
+      {
+        "name": "Графика",
+        "options": [
+          "Adreno 735"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 7
+      },
+      {
+        "name": "Основная камера",
+        "options": [
+          "50 Мп"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 8
+      },
+      {
+        "name": "Фронтальная камера",
+        "options": [
+          "32 Мп"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 9
+      },
+      {
+        "name": "Видео",
+        "options": [
+          "Запись до 4K"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 10
+      },
+      {
+        "name": "Связь",
+        "options": [
+          "Wi-Fi 7, Bluetooth 5.4"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 11
+      },
+      {
+        "name": "Аудио",
+        "options": [
+          "4 стереодинамика"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 12
+      },
+      {
+        "name": "Аккумулятор",
+        "options": [
+          "8850 мА·ч"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 13
+      },
+      {
+        "name": "Зарядка",
+        "options": [
+          "67 W быстрая зарядка"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 14
+      },
+      {
+        "name": "Защита корпуса",
+        "options": [
+          "Нет специализированной защиты"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 15
+      },
+      {
+        "name": "Габариты",
+        "options": [
+          "≈251.22 × 173.42 × 6.18 мм"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 16
+      },
+      {
+        "name": "Вес",
+        "options": [
+          "≈500 г"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 17
+      }
+    ],
+    "meta": [
+      {
+        "key": "source_product_id",
+        "value": 4189
+      },
+      {
+        "key": "product_key",
+        "value": "4189_Xiaomi Pad 7 Pro 12_512 Gray Wi-Fi"
+      },
+      {
+        "key": "source_product_json_path",
+        "value": "4189_Xiaomi Pad 7 Pro 12_512 Gray Wi-Fi\\etl\\product.json"
+      },
+      {
+        "key": "source_page_html_path",
+        "value": "4189_Xiaomi Pad 7 Pro 12_512 Gray Wi-Fi\\raw\\page.html"
+      }
+    ],
+    "tags": [],
+    "status": "publish",
+    "weight": "≈500 г",
+    "length": null,
+    "width": null,
+    "height": null,
+    "mapping_source": "mapping.php"
+  }
+}

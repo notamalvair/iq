@@ -1,0 +1,411 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=2527&WF=Y&find_section_section=262&lang=ru&type=catalog",
+    "product_id": "2527",
+    "fetched_at": "2026-04-02T10:02:18.240205+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Игровая консоль Sony Playstation 5 Pro 2TB - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Игровая консоль Sony Playstation 5 Pro 2TB - Редактирование",
+    "product_dir": "bitrix_export_output\\2527_Игровая консоль Sony Playstation 5 Pro 2TB"
+  },
+  "stats": {
+    "field_count": 140,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 4
+  },
+  "fields": {
+    "autosave_id": "2a06558c517a1d536787dd31fe4319340",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Игровая консоль Sony Playstation 5 Pro 2TB",
+    "CODE": "igrovaya-konsol-sony-playstation-5-pro",
+    "SORT": "281",
+    "PROP[15][3819637]": "8212",
+    "PROP[15][3819638]": "8209",
+    "PROP[15][3819639]": "8210",
+    "PROP[15][3819640]": "8211",
+    "PROP[19][n0]": "",
+    "PROP[16][2527:16]": "Игровая консоль Sony Playstation 5 Pro",
+    "PROP[20][2527:20][VALUE]": "",
+    "PROP_20__2527_20__VALUE__TYPE_": "html",
+    "PROP_20__2527_20__VALUE__TEXT_": "<h3>Непревзойденная производительность нового поколения</h3>\r\n<p>\r\n\t Игровая консоль Sony PlayStation 5 Pro – это настоящий прорыв в мире гейминга. Благодаря кастомному 8-ядерному процессору Zen 2 с тактовой частотой 3.85 ГГц и 16 потоками, это устройство обеспечивает безупречную производительность для самых требовательных игр. Плавный геймплей на частоте до 120 кадров в секунду и поддержка 4K-графики создают невероятный игровой опыт. Благодаря этой мощности, PS5 Pro обеспечивает динамические сцены и высокодетализированные миры, которые выглядят впечатляюще реалистично.\r\n</p>",
+    "PROP[21][2527:21][VALUE]": "",
+    "PROP_21__2527_21__VALUE__TYPE_": "html",
+    "PROP_21__2527_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Белый\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Рекомендуемый возраст\r\n\t</td>\r\n\t<td>\r\n\t\t 12+\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Подсветка и индикация\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Встроенная память\r\n\t</td>\r\n\t<td>\r\n\t\t 2 Тб\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Дополнительные функции\r\n\t</td>\r\n\t<td>\r\n\t\t Процессор: AMD Ryzen Zen 2 x86-64. Производительность системы: 3500 МГц. Графический процессор: AMD RDNA 3. Тип оперативной памяти: GDDR6/256-бит. VRR со спецификацией HDMI версии 2. Поддержка телевизоров 8K. Поддержка 3D.\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Звук\r\n\t</td>\r\n\t<td>\r\n\t\t Встроенный динамик\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Конструкция\r\n\t</td>\r\n\t<td>\r\n\t\t Индикация включения\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][2527:31]": "1445",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8733113][VALUE][price]": "82990",
+    "PROP[78][8733113][VALUE][city]": "1372",
+    "PROP[78][8733113][VALUE][old_price]": "95990",
+    "PROP[78][8733114][VALUE][price]": "80,990",
+    "PROP[78][8733114][VALUE][city]": "2316",
+    "PROP[78][8733114][VALUE][old_price]": "89,990",
+    "PROP[78][8733115][VALUE][price]": "79990",
+    "PROP[78][8733115][VALUE][city]": "2315",
+    "PROP[78][8733115][VALUE][old_price]": "84990",
+    "PROP[78][8733116][VALUE][price]": "82990",
+    "PROP[78][8733116][VALUE][city]": "2314",
+    "PROP[78][8733116][VALUE][old_price]": "95990",
+    "PROP[78][8733117][VALUE][price]": "69990",
+    "PROP[78][8733117][VALUE][city]": "2345",
+    "PROP[78][8733117][VALUE][old_price]": "79990",
+    "PROP[78][8733118][VALUE][price]": "82990",
+    "PROP[78][8733118][VALUE][city]": "2347",
+    "PROP[78][8733118][VALUE][old_price]": "84990",
+    "PROP[78][8733119][VALUE][price]": "84990",
+    "PROP[78][8733119][VALUE][city]": "2346",
+    "PROP[78][8733119][VALUE][old_price]": "91990",
+    "PROP[78][8733120][VALUE][price]": "82990",
+    "PROP[78][8733120][VALUE][city]": "2752",
+    "PROP[78][8733120][VALUE][old_price]": "95990",
+    "PROP[78][8733121][VALUE][price]": "82990",
+    "PROP[78][8733121][VALUE][city]": "2349",
+    "PROP[78][8733121][VALUE][old_price]": "84990",
+    "PROP[78][8733122][VALUE][price]": "82990",
+    "PROP[78][8733122][VALUE][city]": "2344",
+    "PROP[78][8733122][VALUE][old_price]": "84990",
+    "PROP[78][8733123][VALUE][price]": "82990",
+    "PROP[78][8733123][VALUE][city]": "3054",
+    "PROP[78][8733123][VALUE][old_price]": "95990",
+    "PROP[78][8733124][VALUE][price]": "82990",
+    "PROP[78][8733124][VALUE][city]": "3182",
+    "PROP[78][8733124][VALUE][old_price]": "95990",
+    "PROP[78][8733125][VALUE][price]": "79990",
+    "PROP[78][8733125][VALUE][city]": "3012",
+    "PROP[78][8733125][VALUE][old_price]": "84990",
+    "PROP[78][8733126][VALUE][price]": "79990",
+    "PROP[78][8733126][VALUE][city]": "3108",
+    "PROP[78][8733126][VALUE][old_price]": "84990",
+    "PROP[78][8733127][VALUE][price]": "82990",
+    "PROP[78][8733127][VALUE][city]": "2350",
+    "PROP[78][8733127][VALUE][old_price]": "95990",
+    "PROP[78][8733128][VALUE][price]": "82990",
+    "PROP[78][8733128][VALUE][city]": "3319",
+    "PROP[78][8733128][VALUE][old_price]": "84990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Sony PlayStation 5 Pro 2TB купить в Альметьевске | Магазин RBS",
+      "Sony PlayStation 5 Pro 2TB купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Sony PlayStation 5 Pro 2 ТБ в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Sony PlayStation 5 Pro 2 ТБ в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Sony PlayStation 5 Pro 2 ТБ",
+      "Sony PlayStation 5 Pro 2 ТБ"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Sony PlayStation 5 Pro 2TB | RBS Альметьевск",
+      "Sony PlayStation 5 Pro 2TB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "sony-playstation-5-pro-2tb-#ELEMENT_ID#",
+      "sony-playstation-5-pro-2tb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Sony PlayStation 5 Pro 2TB | RBS Альметьевск",
+      "Sony PlayStation 5 Pro 2TB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "sony-playstation-5-pro-2tb-#ELEMENT_ID#",
+      "sony-playstation-5-pro-2tb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "262",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "262",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "2527",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__2527_20__VALUE__TEXT_": {
+      "raw_html": "<h3>Непревзойденная производительность нового поколения</h3>\r\n<p>\r\n\t Игровая консоль Sony PlayStation 5 Pro – это настоящий прорыв в мире гейминга. Благодаря кастомному 8-ядерному процессору Zen 2 с тактовой частотой 3.85 ГГц и 16 потоками, это устройство обеспечивает безупречную производительность для самых требовательных игр. Плавный геймплей на частоте до 120 кадров в секунду и поддержка 4K-графики создают невероятный игровой опыт. Благодаря этой мощности, PS5 Pro обеспечивает динамические сцены и высокодетализированные миры, которые выглядят впечатляюще реалистично.\r\n</p>",
+      "clean_text": "Непревзойденная производительность нового поколения\nИгровая консоль Sony PlayStation 5 Pro – это настоящий прорыв в мире гейминга. Благодаря кастомному 8-ядерному процессору Zen 2 с тактовой частотой 3.85 ГГц и 16 потоками, это устройство обеспечивает безупречную производительность для самых требовательных игр. Плавный геймплей на частоте до 120 кадров в секунду и поддержка 4K-графики создают невероятный игровой опыт. Благодаря этой мощности, PS5 Pro обеспечивает динамические сцены и высокодетализированные миры, которые выглядят впечатляюще реалистично."
+    },
+    "PROP_21__2527_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Белый\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Рекомендуемый возраст\r\n\t</td>\r\n\t<td>\r\n\t\t 12+\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Подсветка и индикация\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Встроенная память\r\n\t</td>\r\n\t<td>\r\n\t\t 2 Тб\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Дополнительные функции\r\n\t</td>\r\n\t<td>\r\n\t\t Процессор: AMD Ryzen Zen 2 x86-64. Производительность системы: 3500 МГц. Графический процессор: AMD RDNA 3. Тип оперативной памяти: GDDR6/256-бит. VRR со спецификацией HDMI версии 2. Поддержка телевизоров 8K. Поддержка 3D.\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Звук\r\n\t</td>\r\n\t<td>\r\n\t\t Встроенный динамик\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Конструкция\r\n\t</td>\r\n\t<td>\r\n\t\t Индикация включения\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Заводские данные\nЦвет\nБелый\nДополнительно\nРекомендуемый возраст\n12+\nПодсветка и индикация\nДа\nВстроенная память\n2 Тб\nДополнительные функции\nПроцессор: AMD Ryzen Zen 2 x86-64. Производительность системы: 3500 МГц. Графический процессор: AMD RDNA 3. Тип оперативной памяти: GDDR6/256-бит. VRR со спецификацией HDMI версии 2. Поддержка телевизоров 8K. Поддержка 3D.\nЗвук\nВстроенный динамик\nДа\nКонструкция\nИндикация включения\nДа\nКорпус\nСтрана производителя\nКитай\nГарантия, мес\n12"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "8212",
+          "name": "Снимок экрана 2025-04-07 в 02.37.25.png",
+          "description": "",
+          "type": "image/png",
+          "size": "647772",
+          "width": "1238",
+          "height": "1174",
+          "input_name": "PROP[15][3819637]",
+          "real_url": "https://rbs-store.ru/upload/iblock/58e/9olcuvqku7z38ugxolz074y73dec07dw.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/58e/200_200_1/9olcuvqku7z38ugxolz074y73dec07dw.png"
+        },
+        {
+          "file_id": "8209",
+          "name": "Снимок экрана 2025-04-07 в 02.36.43.png",
+          "description": "",
+          "type": "image/png",
+          "size": "364221",
+          "width": "724",
+          "height": "1174",
+          "input_name": "PROP[15][3819638]",
+          "real_url": "https://rbs-store.ru/upload/iblock/b3d/i8fa0838gzxkjchpw7ydrwfpi7eja9hh.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/b3d/200_200_1/i8fa0838gzxkjchpw7ydrwfpi7eja9hh.png"
+        },
+        {
+          "file_id": "8210",
+          "name": "Снимок экрана 2025-04-07 в 02.37.03.png",
+          "description": "",
+          "type": "image/png",
+          "size": "530528",
+          "width": "1238",
+          "height": "1116",
+          "input_name": "PROP[15][3819639]",
+          "real_url": "https://rbs-store.ru/upload/iblock/620/xnxy53vlahwm1eoir9fm7h0u2io5cdq3.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/620/200_200_1/xnxy53vlahwm1eoir9fm7h0u2io5cdq3.png"
+        },
+        {
+          "file_id": "8211",
+          "name": "Снимок экрана 2025-04-07 в 02.37.13.png",
+          "description": "",
+          "type": "image/png",
+          "size": "636922",
+          "width": "1238",
+          "height": "1114",
+          "input_name": "PROP[15][3819640]",
+          "real_url": "https://rbs-store.ru/upload/iblock/a54/rjtisj6ie6b6bkz3306o86gjnj520eg8.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/a54/200_200_1/rjtisj6ie6b6bkz3306o86gjnj520eg8.png"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "8212",
+          "name": "Снимок экрана 2025-04-07 в 02.37.25.png",
+          "description": "",
+          "type": "image/png",
+          "size": "647772",
+          "width": "1238",
+          "height": "1174",
+          "input_name": "PROP[15][3819637]",
+          "real_url": "https://rbs-store.ru/upload/iblock/58e/9olcuvqku7z38ugxolz074y73dec07dw.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/58e/200_200_1/9olcuvqku7z38ugxolz074y73dec07dw.png",
+          "local_path": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-07 в 02.37.25.png"
+        },
+        {
+          "file_id": "8209",
+          "name": "Снимок экрана 2025-04-07 в 02.36.43.png",
+          "description": "",
+          "type": "image/png",
+          "size": "364221",
+          "width": "724",
+          "height": "1174",
+          "input_name": "PROP[15][3819638]",
+          "real_url": "https://rbs-store.ru/upload/iblock/b3d/i8fa0838gzxkjchpw7ydrwfpi7eja9hh.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/b3d/200_200_1/i8fa0838gzxkjchpw7ydrwfpi7eja9hh.png",
+          "local_path": "photos/tr_PROPERTY_15/002_Снимок экрана 2025-04-07 в 02.36.43.png"
+        },
+        {
+          "file_id": "8210",
+          "name": "Снимок экрана 2025-04-07 в 02.37.03.png",
+          "description": "",
+          "type": "image/png",
+          "size": "530528",
+          "width": "1238",
+          "height": "1116",
+          "input_name": "PROP[15][3819639]",
+          "real_url": "https://rbs-store.ru/upload/iblock/620/xnxy53vlahwm1eoir9fm7h0u2io5cdq3.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/620/200_200_1/xnxy53vlahwm1eoir9fm7h0u2io5cdq3.png",
+          "local_path": "photos/tr_PROPERTY_15/003_Снимок экрана 2025-04-07 в 02.37.03.png"
+        },
+        {
+          "file_id": "8211",
+          "name": "Снимок экрана 2025-04-07 в 02.37.13.png",
+          "description": "",
+          "type": "image/png",
+          "size": "636922",
+          "width": "1238",
+          "height": "1114",
+          "input_name": "PROP[15][3819640]",
+          "real_url": "https://rbs-store.ru/upload/iblock/a54/rjtisj6ie6b6bkz3306o86gjnj520eg8.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/a54/200_200_1/rjtisj6ie6b6bkz3306o86gjnj520eg8.png",
+          "local_path": "photos/tr_PROPERTY_15/004_Снимок экрана 2025-04-07 в 02.37.13.png"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/58e/9olcuvqku7z38ugxolz074y73dec07dw.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/58e/9olcuvqku7z38ugxolz074y73dec07dw.png",
+      "name": "Снимок экрана 2025-04-07 в 02.37.25.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-07 в 02.37.25.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/b3d/i8fa0838gzxkjchpw7ydrwfpi7eja9hh.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/b3d/i8fa0838gzxkjchpw7ydrwfpi7eja9hh.png",
+      "name": "Снимок экрана 2025-04-07 в 02.36.43.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_Снимок экрана 2025-04-07 в 02.36.43.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/620/xnxy53vlahwm1eoir9fm7h0u2io5cdq3.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/620/xnxy53vlahwm1eoir9fm7h0u2io5cdq3.png",
+      "name": "Снимок экрана 2025-04-07 в 02.37.03.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_Снимок экрана 2025-04-07 в 02.37.03.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/a54/rjtisj6ie6b6bkz3306o86gjnj520eg8.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/a54/rjtisj6ie6b6bkz3306o86gjnj520eg8.png",
+      "name": "Снимок экрана 2025-04-07 в 02.37.13.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_Снимок экрана 2025-04-07 в 02.37.13.png"
+    }
+  ],
+  "page_photo_candidates": []
+}

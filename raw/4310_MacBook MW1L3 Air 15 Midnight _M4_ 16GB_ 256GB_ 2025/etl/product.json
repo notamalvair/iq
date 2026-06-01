@@ -1,0 +1,451 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4310&WF=Y&find_section_section=351&lang=ru&type=catalog",
+    "product_id": "4310",
+    "fetched_at": "2026-04-02T11:22:53.935356+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: MacBook MW1L3 Air 15 Midnight (M4, 16GB, 256GB) 2025 - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: MacBook MW1L3 Air 15 Midnight (M4, 16GB, 256GB) 2025 - Редактирование",
+    "product_dir": "bitrix_export_output\\4310_MacBook MW1L3 Air 15 Midnight _M4_ 16GB_ 256GB_ 2025"
+  },
+  "stats": {
+    "field_count": 112,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 6
+  },
+  "fields": {
+    "autosave_id": "2b182ab2d256526970873e9a6ee291655",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "MacBook MW1L3 Air 15 Midnight (M4, 16GB, 256GB) 2025",
+    "CODE": "macbook-mw1l3-air-15-midnight-m4-16gb-256gb-2025",
+    "SORT": "500",
+    "PROP[15][7772909]": "10675",
+    "PROP[15][7772910]": "10676",
+    "PROP[15][7772911]": "10677",
+    "PROP[15][7772912]": "10678",
+    "PROP[15][7772913]": "10679",
+    "PROP[15][7772914]": "10680",
+    "PROP[19][n0]": "",
+    "PROP[16][4310:16]": "MacBook MW1L3 Air 15 Midnight (M4, 16GB, 256GB) 2025",
+    "PROP[20][4310:20][VALUE]": "",
+    "PROP_20__4310_20__VALUE__TYPE_": "html",
+    "PROP_20__4310_20__VALUE__TEXT_": "MacBook Air 15″ 2025 в цвете Midnight — это идеальный баланс между размером экрана и портативностью. Благодаря мощному чипу Apple M4 этот ноутбук легко справляется с повседневными задачами, рабочими проектами и мультимедиа, обеспечивая быструю и плавную работу системы.<br>\r\n <br>\r\n Объём 16 ГБ оперативной памяти позволяет одновременно запускать множество приложений без потерь в производительности, а 256 ГБ SSD обеспечивает быстрый доступ к файлам и приложениям. 15‑дюймовый дисплей Retina с широкой цветовой гаммой делает просмотр видео, редактирование фото и работу с текстом особенно комфортными и детальными.<br>\r\n <br>\r\nЛёгкий и тонкий корпус из алюминия обеспечивает мобильность и стильный внешний вид, а длительное время автономной работы позволяет оставаться продуктивным вне зависимости от места. Цвет Midnight придаёт устройству элегантности и универсальности.",
+    "PROP[21][4310:21][VALUE]": "",
+    "PROP_21__4310_21__VALUE__TYPE_": "html",
+    "PROP_21__4310_21__VALUE__TEXT_": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tMacBook Air 15″ (2025)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tMidnight\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tApple M4\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Оперативная память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t16 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Встроенная память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t256 ГБ SSD\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t15.3″ Retina, IPS, высокое разрешение\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Графика</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенная графика Apple\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Клавиатура</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tMagic Keyboard с подсветкой\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Трекпад</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tForce Touch\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСтереодинамики с пространственным звуком\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tHD‑камера для видеосвязи\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWi‑Fi, Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Порты</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tUSB‑C/Thunderbolt, аудио‑разъём 3.5 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Питание</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенный аккумулятор, зарядка USB‑C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Операционная система</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tmacOS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Материал корпуса</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tАлюминий\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Комплектация</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tMacBook Air, адаптер питания, USB‑C кабель, документация\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][4310:29]": "45",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8714084][VALUE][price]": "121990",
+    "PROP[78][8714084][VALUE][city]": "2350",
+    "PROP[78][8714084][VALUE][old_price]": "115990",
+    "PROP[78][8714085][VALUE][price]": "121990",
+    "PROP[78][8714085][VALUE][city]": "1372",
+    "PROP[78][8714085][VALUE][old_price]": "115990",
+    "PROP[78][8714086][VALUE][price]": "121990",
+    "PROP[78][8714086][VALUE][city]": "2752",
+    "PROP[78][8714086][VALUE][old_price]": "115990",
+    "PROP[78][8714087][VALUE][price]": "121990",
+    "PROP[78][8714087][VALUE][city]": "3054",
+    "PROP[78][8714087][VALUE][old_price]": "115990",
+    "PROP[78][8714088][VALUE][price]": "121990",
+    "PROP[78][8714088][VALUE][city]": "3182",
+    "PROP[78][8714088][VALUE][old_price]": "115990",
+    "PROP[78][8714089][VALUE][price]": "121990",
+    "PROP[78][8714089][VALUE][city]": "2314",
+    "PROP[78][8714089][VALUE][old_price]": "115990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "MacBook Air 15 M4 16GB 256GB Midnight (Полночь) купить в Альметьевске | Магазин RBS",
+      "MacBook Air 15 M4 16GB 256GB Midnight (Полночь) купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить MacBook Air 15 (M4, 16 ГБ, 256 ГБ) в цвете «Полночь» (Midnight) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить MacBook Air 15 (M4, 16 ГБ, 256 ГБ) в цвете «Полночь» (Midnight) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "MacBook Air 15 M4 16 ГБ 256 ГБ «Полночь» (Midnight) 2025",
+      "MacBook Air 15 M4 16 ГБ 256 ГБ «Полночь» (Midnight) 2025"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "MacBook Air 15 M4 Midnight 16GB 256GB | RBS Альметьевск",
+      "MacBook Air 15 M4 Midnight 16GB 256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "macbook-air-15-m4-midnight-16gb-256gb-#ELEMENT_ID#",
+      "macbook-air-15-m4-midnight-16gb-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "MacBook Air 15 M4 Midnight 16GB 256GB | RBS Альметьевск",
+      "MacBook Air 15 M4 Midnight 16GB 256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "macbook-air-15-m4-midnight-16gb-256gb-#ELEMENT_ID#",
+      "macbook-air-15-m4-midnight-16gb-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "351",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "351",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "4310",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__4310_20__VALUE__TEXT_": {
+      "raw_html": "MacBook Air 15″ 2025 в цвете Midnight — это идеальный баланс между размером экрана и портативностью. Благодаря мощному чипу Apple M4 этот ноутбук легко справляется с повседневными задачами, рабочими проектами и мультимедиа, обеспечивая быструю и плавную работу системы.<br>\r\n <br>\r\n Объём 16 ГБ оперативной памяти позволяет одновременно запускать множество приложений без потерь в производительности, а 256 ГБ SSD обеспечивает быстрый доступ к файлам и приложениям. 15‑дюймовый дисплей Retina с широкой цветовой гаммой делает просмотр видео, редактирование фото и работу с текстом особенно комфортными и детальными.<br>\r\n <br>\r\nЛёгкий и тонкий корпус из алюминия обеспечивает мобильность и стильный внешний вид, а длительное время автономной работы позволяет оставаться продуктивным вне зависимости от места. Цвет Midnight придаёт устройству элегантности и универсальности.",
+      "clean_text": "MacBook Air 15″ 2025 в цвете Midnight — это идеальный баланс между размером экрана и портативностью. Благодаря мощному чипу Apple M4 этот ноутбук легко справляется с повседневными задачами, рабочими проектами и мультимедиа, обеспечивая быструю и плавную работу системы.\nОбъём 16 ГБ оперативной памяти позволяет одновременно запускать множество приложений без потерь в производительности, а 256 ГБ SSD обеспечивает быстрый доступ к файлам и приложениям. 15‑дюймовый дисплей Retina с широкой цветовой гаммой делает просмотр видео, редактирование фото и работу с текстом особенно комфортными и детальными.\nЛёгкий и тонкий корпус из алюминия обеспечивает мобильность и стильный внешний вид, а длительное время автономной работы позволяет оставаться продуктивным вне зависимости от места. Цвет Midnight придаёт устройству элегантности и универсальности."
+    },
+    "PROP_21__4310_21__VALUE__TEXT_": {
+      "raw_html": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tMacBook Air 15″ (2025)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tMidnight\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tApple M4\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Оперативная память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t16 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Встроенная память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t256 ГБ SSD\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t15.3″ Retina, IPS, высокое разрешение\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Графика</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенная графика Apple\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Клавиатура</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tMagic Keyboard с подсветкой\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Трекпад</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tForce Touch\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСтереодинамики с пространственным звуком\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tHD‑камера для видеосвязи\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWi‑Fi, Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Порты</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tUSB‑C/Thunderbolt, аудио‑разъём 3.5 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Питание</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенный аккумулятор, зарядка USB‑C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Операционная система</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tmacOS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Материал корпуса</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tАлюминий\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Комплектация</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tMacBook Air, адаптер питания, USB‑C кабель, документация\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Модель\nMacBook Air 15″ (2025)\nЦвет\nMidnight\nПроцессор\nApple M4\nОперативная память\n16 ГБ\nВстроенная память\n256 ГБ SSD\nЭкран\n15.3″ Retina, IPS, высокое разрешение\nГрафика\nВстроенная графика Apple\nКлавиатура\nMagic Keyboard с подсветкой\nТрекпад\nForce Touch\nАудио\nСтереодинамики с пространственным звуком\nКамера\nHD‑камера для видеосвязи\nСвязь\nWi‑Fi, Bluetooth\nПорты\nUSB‑C/Thunderbolt, аудио‑разъём 3.5 мм\nПитание\nВстроенный аккумулятор, зарядка USB‑C\nОперационная система\nmacOS\nМатериал корпуса\nАлюминий\nКомплектация\nMacBook Air, адаптер питания, USB‑C кабель, документация"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10675",
+          "name": "32201_big.jpeg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "118838",
+          "width": "970",
+          "height": "970",
+          "input_name": "PROP[15][7772909]",
+          "real_url": "https://rbs-store.ru/upload/iblock/170/g3tlbw8ky8t83ay2j62912tgdkyrriy3.jpeg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/170/200_200_1/g3tlbw8ky8t83ay2j62912tgdkyrriy3.jpeg"
+        },
+        {
+          "file_id": "10676",
+          "name": "32202_big.jpeg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "34546",
+          "width": "970",
+          "height": "970",
+          "input_name": "PROP[15][7772910]",
+          "real_url": "https://rbs-store.ru/upload/iblock/796/j7odixrkx3vfe8ab3653domaiuqrirwo.jpeg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/796/200_200_1/j7odixrkx3vfe8ab3653domaiuqrirwo.jpeg"
+        },
+        {
+          "file_id": "10677",
+          "name": "32206_big.jpeg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "33266",
+          "width": "970",
+          "height": "970",
+          "input_name": "PROP[15][7772911]",
+          "real_url": "https://rbs-store.ru/upload/iblock/315/9p1zdoegygm8lcqkmq05n0dp9jm0qwlk.jpeg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/315/200_200_1/9p1zdoegygm8lcqkmq05n0dp9jm0qwlk.jpeg"
+        },
+        {
+          "file_id": "10678",
+          "name": "32205_big.jpeg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "33074",
+          "width": "970",
+          "height": "970",
+          "input_name": "PROP[15][7772912]",
+          "real_url": "https://rbs-store.ru/upload/iblock/281/v6r29o78ezkyn1qwqnqwpb3041uio25j.jpeg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/281/200_200_1/v6r29o78ezkyn1qwqnqwpb3041uio25j.jpeg"
+        },
+        {
+          "file_id": "10679",
+          "name": "32204_big.jpeg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "30407",
+          "width": "970",
+          "height": "970",
+          "input_name": "PROP[15][7772913]",
+          "real_url": "https://rbs-store.ru/upload/iblock/9f3/xyvws5ebkiqpbh0qayb3wnfcmij0gjrc.jpeg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/9f3/200_200_1/xyvws5ebkiqpbh0qayb3wnfcmij0gjrc.jpeg"
+        },
+        {
+          "file_id": "10680",
+          "name": "32203_big.jpeg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "30328",
+          "width": "970",
+          "height": "970",
+          "input_name": "PROP[15][7772914]",
+          "real_url": "https://rbs-store.ru/upload/iblock/fec/dzvx1ajo3pws2aq4kxqjk7hogppvcjd3.jpeg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/fec/200_200_1/dzvx1ajo3pws2aq4kxqjk7hogppvcjd3.jpeg"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10675",
+          "name": "32201_big.jpeg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "118838",
+          "width": "970",
+          "height": "970",
+          "input_name": "PROP[15][7772909]",
+          "real_url": "https://rbs-store.ru/upload/iblock/170/g3tlbw8ky8t83ay2j62912tgdkyrriy3.jpeg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/170/200_200_1/g3tlbw8ky8t83ay2j62912tgdkyrriy3.jpeg",
+          "local_path": "photos/tr_PROPERTY_15/001_32201_big.jpeg"
+        },
+        {
+          "file_id": "10676",
+          "name": "32202_big.jpeg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "34546",
+          "width": "970",
+          "height": "970",
+          "input_name": "PROP[15][7772910]",
+          "real_url": "https://rbs-store.ru/upload/iblock/796/j7odixrkx3vfe8ab3653domaiuqrirwo.jpeg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/796/200_200_1/j7odixrkx3vfe8ab3653domaiuqrirwo.jpeg",
+          "local_path": "photos/tr_PROPERTY_15/002_32202_big.jpeg"
+        },
+        {
+          "file_id": "10677",
+          "name": "32206_big.jpeg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "33266",
+          "width": "970",
+          "height": "970",
+          "input_name": "PROP[15][7772911]",
+          "real_url": "https://rbs-store.ru/upload/iblock/315/9p1zdoegygm8lcqkmq05n0dp9jm0qwlk.jpeg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/315/200_200_1/9p1zdoegygm8lcqkmq05n0dp9jm0qwlk.jpeg",
+          "local_path": "photos/tr_PROPERTY_15/003_32206_big.jpeg"
+        },
+        {
+          "file_id": "10678",
+          "name": "32205_big.jpeg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "33074",
+          "width": "970",
+          "height": "970",
+          "input_name": "PROP[15][7772912]",
+          "real_url": "https://rbs-store.ru/upload/iblock/281/v6r29o78ezkyn1qwqnqwpb3041uio25j.jpeg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/281/200_200_1/v6r29o78ezkyn1qwqnqwpb3041uio25j.jpeg",
+          "local_path": "photos/tr_PROPERTY_15/004_32205_big.jpeg"
+        },
+        {
+          "file_id": "10679",
+          "name": "32204_big.jpeg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "30407",
+          "width": "970",
+          "height": "970",
+          "input_name": "PROP[15][7772913]",
+          "real_url": "https://rbs-store.ru/upload/iblock/9f3/xyvws5ebkiqpbh0qayb3wnfcmij0gjrc.jpeg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/9f3/200_200_1/xyvws5ebkiqpbh0qayb3wnfcmij0gjrc.jpeg",
+          "local_path": "photos/tr_PROPERTY_15/005_32204_big.jpeg"
+        },
+        {
+          "file_id": "10680",
+          "name": "32203_big.jpeg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "30328",
+          "width": "970",
+          "height": "970",
+          "input_name": "PROP[15][7772914]",
+          "real_url": "https://rbs-store.ru/upload/iblock/fec/dzvx1ajo3pws2aq4kxqjk7hogppvcjd3.jpeg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/fec/200_200_1/dzvx1ajo3pws2aq4kxqjk7hogppvcjd3.jpeg",
+          "local_path": "photos/tr_PROPERTY_15/006_32203_big.jpeg"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/170/g3tlbw8ky8t83ay2j62912tgdkyrriy3.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/170/g3tlbw8ky8t83ay2j62912tgdkyrriy3.jpeg",
+      "name": "32201_big.jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_32201_big.jpeg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/796/j7odixrkx3vfe8ab3653domaiuqrirwo.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/796/j7odixrkx3vfe8ab3653domaiuqrirwo.jpeg",
+      "name": "32202_big.jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_32202_big.jpeg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/315/9p1zdoegygm8lcqkmq05n0dp9jm0qwlk.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/315/9p1zdoegygm8lcqkmq05n0dp9jm0qwlk.jpeg",
+      "name": "32206_big.jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_32206_big.jpeg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/281/v6r29o78ezkyn1qwqnqwpb3041uio25j.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/281/v6r29o78ezkyn1qwqnqwpb3041uio25j.jpeg",
+      "name": "32205_big.jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_32205_big.jpeg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/9f3/xyvws5ebkiqpbh0qayb3wnfcmij0gjrc.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/9f3/xyvws5ebkiqpbh0qayb3wnfcmij0gjrc.jpeg",
+      "name": "32204_big.jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/005_32204_big.jpeg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/fec/dzvx1ajo3pws2aq4kxqjk7hogppvcjd3.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/fec/dzvx1ajo3pws2aq4kxqjk7hogppvcjd3.jpeg",
+      "name": "32203_big.jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/006_32203_big.jpeg"
+    }
+  ],
+  "page_photo_candidates": []
+}

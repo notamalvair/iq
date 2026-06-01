@@ -1,0 +1,411 @@
+{
+  "product_id": 4307,
+  "name": "MacBook MC6C4 Air 13 Midnight (M4, 24GB, 512GB) 2025",
+  "code": "macbook-mc6c4-air-13-midnight-m4-24gb-512gb-2025",
+  "active": true,
+  "sort": 500,
+  "product_key": "4307_MacBook MC6C4 Air 13 Midnight _M4_ 24GB_ 512GB_ 2025",
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4307&WF=Y&find_section_section=350&lang=ru&type=catalog",
+    "fetched_at": "2026-04-02T11:22:25.837384+00:00",
+    "raw_html_path": "raw/page.html",
+    "product_dir": "bitrix_export_output\\4307_MacBook MC6C4 Air 13 Midnight _M4_ 24GB_ 512GB_ 2025"
+  },
+  "document": {
+    "title": "Каталог: Элемент: MacBook MC6C4 Air 13 Midnight (M4, 24GB, 512GB) 2025 - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: MacBook MC6C4 Air 13 Midnight (M4, 24GB, 512GB) 2025 - Редактирование"
+  },
+  "sections": {
+    "section_ids": [
+      350
+    ],
+    "primary_section_id": 0,
+    "find_section_section": 350
+  },
+  "content": {
+    "preview_text": "",
+    "preview_text_type": "text",
+    "detail_text": "",
+    "detail_text_type": "text",
+    "marketing_html": "MacBook Air 13″ 2025 в элегантном цвете Midnight — это сочетание выдающейся производительности и портативности для профессионалов и творческих пользователей. Оснащённый высокопроизводительным чипом Apple M4 и расширенным объёмом оперативной памяти в 24 ГБ, этот ноутбук легко справляется с ресурсоёмкими задачами: от обработки фото и видео до одновременной работы множества приложений.\r\n\r\nБлагодаря быстрому твердотельному накопителю объёмом 512 ГБ вы получаете больше пространства для хранения проектов, мультимедиа и важных файлов, а скоростная архитектура SSD обеспечивает мгновенный доступ к данным. Яркий 13-дюймовый Retina-дисплей с чёткой цветопередачей создаёт комфортные условия для работы, просмотра и творчества.\r\n\r\nПродуманный дизайн, лёгкий алюминиевый корпус и длительное время автономной работы делают его отличным выбором как для профессиональных задач, так и для повседневного использования в дороге или дома. Эстетичный цвет Midnight подчеркивает современный стиль и универсальность этого устройства.",
+    "marketing_text": "MacBook Air 13″ 2025 в элегантном цвете Midnight — это сочетание выдающейся производительности и портативности для профессионалов и творческих пользователей. Оснащённый высокопроизводительным чипом Apple M4 и расширенным объёмом оперативной памяти в 24 ГБ, этот ноутбук легко справляется с ресурсоёмкими задачами: от обработки фото и видео до одновременной работы множества приложений.\r\n\r\nБлагодаря быстрому твердотельному накопителю объёмом 512 ГБ вы получаете больше пространства для хранения проектов, мультимедиа и важных файлов, а скоростная архитектура SSD обеспечивает мгновенный доступ к данным. Яркий 13-дюймовый Retina-дисплей с чёткой цветопередачей создаёт комфортные условия для работы, просмотра и творчества.\r\n\r\nПродуманный дизайн, лёгкий алюминиевый корпус и длительное время автономной работы делают его отличным выбором как для профессиональных задач, так и для повседневного использования в дороге или дома. Эстетичный цвет Midnight подчеркивает современный стиль и универсальность этого устройства.",
+    "specs_html": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tMacBook Air 13″ (2025)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tMidnight\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tApple M4\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Оперативная память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t24 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Встроенная память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t512 ГБ SSD\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t13.6″ Retina, IPS, высокое разрешение\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Графика</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенная графика Apple\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Клавиатура</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tMagic Keyboard с подсветкой\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Трекпад</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tForce Touch\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСтереодинамики с пространственным звучанием\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tHD-камера для видеосвязи\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWi-Fi, Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Порты</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tUSB-C/Thunderbolt, аудиоразъём 3.5 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Питание</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенный аккумулятор, зарядка USB-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Операционная система</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tmacOS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Материал корпуса</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tАлюминий\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Комплектация</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tMacBook Air, адаптер питания, USB-C кабель, документация\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "specs_text": "Модель\nMacBook Air 13″ (2025)\nЦвет\nMidnight\nПроцессор\nApple M4\nОперативная память\n24 ГБ\nВстроенная память\n512 ГБ SSD\nЭкран\n13.6″ Retina, IPS, высокое разрешение\nГрафика\nВстроенная графика Apple\nКлавиатура\nMagic Keyboard с подсветкой\nТрекпад\nForce Touch\nАудио\nСтереодинамики с пространственным звучанием\nКамера\nHD-камера для видеосвязи\nСвязь\nWi-Fi, Bluetooth\nПорты\nUSB-C/Thunderbolt, аудиоразъём 3.5 мм\nПитание\nВстроенный аккумулятор, зарядка USB-C\nОперационная система\nmacOS\nМатериал корпуса\nАлюминий\nКомплектация\nMacBook Air, адаптер питания, USB-C кабель, документация",
+    "spec_rows": [
+      {
+        "section": "",
+        "name": "Модель",
+        "value": "MacBook Air 13″ (2025)"
+      },
+      {
+        "section": "",
+        "name": "Цвет",
+        "value": "Midnight"
+      },
+      {
+        "section": "",
+        "name": "Процессор",
+        "value": "Apple M4"
+      },
+      {
+        "section": "",
+        "name": "Оперативная память",
+        "value": "24 ГБ"
+      },
+      {
+        "section": "",
+        "name": "Встроенная память",
+        "value": "512 ГБ SSD"
+      },
+      {
+        "section": "",
+        "name": "Экран",
+        "value": "13.6″ Retina, IPS, высокое разрешение"
+      },
+      {
+        "section": "",
+        "name": "Графика",
+        "value": "Встроенная графика Apple"
+      },
+      {
+        "section": "",
+        "name": "Клавиатура",
+        "value": "Magic Keyboard с подсветкой"
+      },
+      {
+        "section": "",
+        "name": "Трекпад",
+        "value": "Force Touch"
+      },
+      {
+        "section": "",
+        "name": "Аудио",
+        "value": "Стереодинамики с пространственным звучанием"
+      },
+      {
+        "section": "",
+        "name": "Камера",
+        "value": "HD-камера для видеосвязи"
+      },
+      {
+        "section": "",
+        "name": "Связь",
+        "value": "Wi-Fi, Bluetooth"
+      },
+      {
+        "section": "",
+        "name": "Порты",
+        "value": "USB-C/Thunderbolt, аудиоразъём 3.5 мм"
+      },
+      {
+        "section": "",
+        "name": "Питание",
+        "value": "Встроенный аккумулятор, зарядка USB-C"
+      },
+      {
+        "section": "",
+        "name": "Операционная система",
+        "value": "macOS"
+      },
+      {
+        "section": "",
+        "name": "Материал корпуса",
+        "value": "Алюминий"
+      },
+      {
+        "section": "",
+        "name": "Комплектация",
+        "value": "MacBook Air, адаптер питания, USB-C кабель, документация"
+      }
+    ]
+  },
+  "seo": {
+    "meta_title": "MacBook Air 13 M4 24GB 512GB Midnight (Полночь) купить в Альметьевске | Магазин RBS",
+    "meta_keywords": null,
+    "meta_description": "Купить MacBook Air 13 (M4, 24 ГБ, 512 ГБ) в цвете «Полночь» (Midnight) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+    "page_title": "MacBook Air 13 M4 24 ГБ 512 ГБ «Полночь» (Midnight) 2025",
+    "tags": ""
+  },
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/170/g3tlbw8ky8t83ay2j62912tgdkyrriy3.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/170/g3tlbw8ky8t83ay2j62912tgdkyrriy3.jpeg",
+      "name": "32183_big.jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_32183_big.jpeg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/796/j7odixrkx3vfe8ab3653domaiuqrirwo.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/796/j7odixrkx3vfe8ab3653domaiuqrirwo.jpeg",
+      "name": "32184_big.jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_32184_big.jpeg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/315/9p1zdoegygm8lcqkmq05n0dp9jm0qwlk.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/315/9p1zdoegygm8lcqkmq05n0dp9jm0qwlk.jpeg",
+      "name": "32188_big.jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_32188_big.jpeg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/281/v6r29o78ezkyn1qwqnqwpb3041uio25j.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/281/v6r29o78ezkyn1qwqnqwpb3041uio25j.jpeg",
+      "name": "32187_big.jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_32187_big.jpeg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/9f3/xyvws5ebkiqpbh0qayb3wnfcmij0gjrc.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/9f3/xyvws5ebkiqpbh0qayb3wnfcmij0gjrc.jpeg",
+      "name": "32186_big.jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/005_32186_big.jpeg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/fec/dzvx1ajo3pws2aq4kxqjk7hogppvcjd3.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/fec/dzvx1ajo3pws2aq4kxqjk7hogppvcjd3.jpeg",
+      "name": "32185_big.jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/006_32185_big.jpeg"
+    }
+  ],
+  "photo_file_ids": [
+    10663,
+    10664,
+    10665,
+    10666,
+    10667,
+    10668
+  ],
+  "pricing": {
+    "offers": [
+      {
+        "row_key": "8714072",
+        "city_id": 2350,
+        "price": 145990,
+        "old_price": 118990,
+        "discount": -27000
+      },
+      {
+        "row_key": "8714073",
+        "city_id": 1372,
+        "price": 145990,
+        "old_price": 118990,
+        "discount": -27000
+      },
+      {
+        "row_key": "8714074",
+        "city_id": 2752,
+        "price": 145990,
+        "old_price": 118990,
+        "discount": -27000
+      },
+      {
+        "row_key": "8714075",
+        "city_id": 3054,
+        "price": 145990,
+        "old_price": 118990,
+        "discount": -27000
+      },
+      {
+        "row_key": "8714076",
+        "city_id": 3182,
+        "price": 145990,
+        "old_price": 118990,
+        "discount": -27000
+      },
+      {
+        "row_key": "8714077",
+        "city_id": 2314,
+        "price": 145990,
+        "old_price": 118990,
+        "discount": -27000
+      }
+    ],
+    "min_price": 145990,
+    "max_price": 145990,
+    "cities": [
+      1372,
+      2314,
+      2350,
+      2752,
+      3054,
+      3182
+    ]
+  },
+  "relations": {
+    "property_30_ids": [],
+    "property_32_ids": [],
+    "property_29_id": 46,
+    "property_31_id": null
+  },
+  "flags": {
+    "property_18": [
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "properties": {
+    "html": {
+      "20": {
+        "type": "text",
+        "text": "MacBook Air 13″ 2025 в элегантном цвете Midnight — это сочетание выдающейся производительности и портативности для профессионалов и творческих пользователей. Оснащённый высокопроизводительным чипом Apple M4 и расширенным объёмом оперативной памяти в 24 ГБ, этот ноутбук легко справляется с ресурсоёмкими задачами: от обработки фото и видео до одновременной работы множества приложений.\r\n\r\nБлагодаря быстрому твердотельному накопителю объёмом 512 ГБ вы получаете больше пространства для хранения проектов, мультимедиа и важных файлов, а скоростная архитектура SSD обеспечивает мгновенный доступ к данным. Яркий 13-дюймовый Retina-дисплей с чёткой цветопередачей создаёт комфортные условия для работы, просмотра и творчества.\r\n\r\nПродуманный дизайн, лёгкий алюминиевый корпус и длительное время автономной работы делают его отличным выбором как для профессиональных задач, так и для повседневного использования в дороге или дома. Эстетичный цвет Midnight подчеркивает современный стиль и универсальность этого устройства.",
+        "clean_text": "MacBook Air 13″ 2025 в элегантном цвете Midnight — это сочетание выдающейся производительности и портативности для профессионалов и творческих пользователей. Оснащённый высокопроизводительным чипом Apple M4 и расширенным объёмом оперативной памяти в 24 ГБ, этот ноутбук легко справляется с ресурсоёмкими задачами: от обработки фото и видео до одновременной работы множества приложений.\r\n\r\nБлагодаря быстрому твердотельному накопителю объёмом 512 ГБ вы получаете больше пространства для хранения проектов, мультимедиа и важных файлов, а скоростная архитектура SSD обеспечивает мгновенный доступ к данным. Яркий 13-дюймовый Retina-дисплей с чёткой цветопередачей создаёт комфортные условия для работы, просмотра и творчества.\r\n\r\nПродуманный дизайн, лёгкий алюминиевый корпус и длительное время автономной работы делают его отличным выбором как для профессиональных задач, так и для повседневного использования в дороге или дома. Эстетичный цвет Midnight подчеркивает современный стиль и универсальность этого устройства."
+      },
+      "21": {
+        "type": "html",
+        "text": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tMacBook Air 13″ (2025)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tMidnight\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tApple M4\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Оперативная память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t24 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Встроенная память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t512 ГБ SSD\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t13.6″ Retina, IPS, высокое разрешение\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Графика</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенная графика Apple\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Клавиатура</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tMagic Keyboard с подсветкой\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Трекпад</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tForce Touch\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСтереодинамики с пространственным звучанием\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tHD-камера для видеосвязи\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWi-Fi, Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Порты</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tUSB-C/Thunderbolt, аудиоразъём 3.5 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Питание</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенный аккумулятор, зарядка USB-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Операционная система</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tmacOS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Материал корпуса</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tАлюминий\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Комплектация</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tMacBook Air, адаптер питания, USB-C кабель, документация\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+        "clean_text": "Модель\nMacBook Air 13″ (2025)\nЦвет\nMidnight\nПроцессор\nApple M4\nОперативная память\n24 ГБ\nВстроенная память\n512 ГБ SSD\nЭкран\n13.6″ Retina, IPS, высокое разрешение\nГрафика\nВстроенная графика Apple\nКлавиатура\nMagic Keyboard с подсветкой\nТрекпад\nForce Touch\nАудио\nСтереодинамики с пространственным звучанием\nКамера\nHD-камера для видеосвязи\nСвязь\nWi-Fi, Bluetooth\nПорты\nUSB-C/Thunderbolt, аудиоразъём 3.5 мм\nПитание\nВстроенный аккумулятор, зарядка USB-C\nОперационная система\nmacOS\nМатериал корпуса\nАлюминий\nКомплектация\nMacBook Air, адаптер питания, USB-C кабель, документация"
+      }
+    },
+    "generic": {
+      "16": [
+        "MacBook MC6C4 Air 13 Midnight (M4, 24GB, 512GB) 2025"
+      ],
+      "22": [
+        "3329"
+      ],
+      "29": [
+        "46"
+      ]
+    },
+    "raw_field_count": 113
+  },
+  "system_fields": {
+    "autosave_id": "2f740f228d2535fc92f53d50d13876f43",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "MacBook Air 13 M4 24GB 512GB Midnight (Полночь) купить в Альметьевске | Магазин RBS",
+      "MacBook Air 13 M4 24GB 512GB Midnight (Полночь) купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить MacBook Air 13 (M4, 24 ГБ, 512 ГБ) в цвете «Полночь» (Midnight) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить MacBook Air 13 (M4, 24 ГБ, 512 ГБ) в цвете «Полночь» (Midnight) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "MacBook Air 13 M4 24 ГБ 512 ГБ «Полночь» (Midnight) 2025",
+      "MacBook Air 13 M4 24 ГБ 512 ГБ «Полночь» (Midnight) 2025"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "MacBook Air 13 M4 Midnight 24GB 512GB | RBS Альметьевск",
+      "MacBook Air 13 M4 Midnight 24GB 512GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "macbook-air-13-m4-midnight-24gb-512gb-#ELEMENT_ID#",
+      "macbook-air-13-m4-midnight-24gb-512gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "MacBook Air 13 M4 Midnight 24GB 512GB | RBS Альметьевск",
+      "MacBook Air 13 M4 Midnight 24GB 512GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "macbook-air-13-m4-midnight-24gb-512gb-#ELEMENT_ID#",
+      "macbook-air-13-m4-midnight-24gb-512gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "ck_TAGS": false,
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "TMP_ID": "0"
+  },
+  "summary": {
+    "photo_count": 6,
+    "price_count": 6,
+    "generic_property_count": 3,
+    "spec_row_count": 17
+  }
+}

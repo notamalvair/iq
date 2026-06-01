@@ -1,0 +1,194 @@
+{
+  "name": "Samsung Galaxy S26 12/256GB Silver Shadow",
+  "description": "Samsung Galaxy S26 12 GB / 256 GB Silver Shadow\nФлагманский смартфон Samsung Galaxy S26 в цвете Silver Shadow с 12 GB оперативной памяти и 256 GB встроенного хранилища. Оснащён 6.3″ Dynamic AMOLED 2X дисплеем с частотой обновления 120 Hz, мощным процессором, 5G-связью и тройной камерой для фото и видео высокого качества. Устройство защищено по стандарту IP68, поддерживает быструю проводную и беспроводную зарядку и работает под управлением Android 16 с интерфейсом One UI.",
+  "short_description": "Samsung Galaxy S26 12 GB / 256 GB Silver Shadow",
+  "regular_price": "79990",
+  "sale_price": "71990",
+  "sku": "samsung-galaxy-s26-12-256gb-silver-shadow",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Смартфоны > Samsung > Galaxy"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_au_galaxy_s26_s942_578622_sm_s942bzsfats_550887689.png",
+  "gallery": [],
+  "attributes": [
+    {
+      "name": "Модель",
+      "options": [
+        "Samsung Galaxy S26 (2026)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "Silver Shadow (серебристый)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Память",
+      "options": [
+        "12 GB RAM / 256 GB ROM"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Тип дисплея",
+      "options": [
+        "Dynamic AMOLED 2X, 120 Hz"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Размер и параметры",
+      "options": [
+        "6.3″, FHD+ 2340×1080"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Процессор",
+      "options": [
+        "Snapdragon 8 Elite Gen 5 / Exynos 2600* (в зависимости от региона)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Операционная система",
+      "options": [
+        "Android 16, One UI 8.5"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Связь",
+      "options": [
+        "5G / Wi-Fi / Bluetooth / NFC / GPS"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Основная камера",
+      "options": [
+        "50 MP (широк.) + 12 MP (ультраширок.) + 10 MP (телефото)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Фронтальная камера",
+      "options": [
+        "12 MP"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Возможности",
+      "options": [
+        "OIS, автофокус, запись до 8K"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Видео",
+      "options": [
+        "8K@30fps / 4K@60fps"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Емкость",
+      "options": [
+        "≈4300 mAh"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Зарядка",
+      "options": [
+        "Проводная 25 W / Беспроводная / Реверсивная"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Размеры",
+      "options": [
+        "149.6 × 71.7 × 7.2 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Вес",
+      "options": [
+        "≈167 г"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Защита",
+      "options": [
+        "IP68 (влаго- и пылезащита)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 4575
+    },
+    {
+      "key": "product_key",
+      "value": "4575_Samsung Galaxy S26 12_256GB Silver Shadow"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "4575_Samsung Galaxy S26 12_256GB Silver Shadow\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "4575_Samsung Galaxy S26 12_256GB Silver Shadow\\raw\\page.html"
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": "≈167 г",
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-04-02T13:29:07.525537+00:00",
+  "input_dir": "bitrix_export_output",
+  "output_dir": "bitrix_export_output\\_transformed",
+  "stats": {
+    "product_count": 507,
+    "price_count": 6342,
+    "photo_count": 2036
+  },
+  "files": {
+    "products_jsonl": "bitrix_export_output\\_transformed\\products.jsonl",
+    "prices_jsonl": "bitrix_export_output\\_transformed\\prices.jsonl",
+    "photos_jsonl": "bitrix_export_output\\_transformed\\photos.jsonl",
+    "relations_jsonl": "bitrix_export_output\\_transformed\\relations.jsonl",
+    "field_summary": "bitrix_export_output\\_transformed\\field_summary.json",
+    "per_product_dir": "bitrix_export_output\\_transformed\\products"
+  }
+}

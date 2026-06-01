@@ -1,0 +1,364 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=3231&WF=Y&find_section_section=295&lang=ru&type=catalog",
+    "product_id": "3231",
+    "fetched_at": "2026-04-02T11:08:33.480566+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Pixel 7 Pro 12/512 Obsidian - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Pixel 7 Pro 12/512 Obsidian - Редактирование",
+    "product_dir": "bitrix_export_output\\3231_Pixel 7 Pro 12_512 Obsidian"
+  },
+  "stats": {
+    "field_count": 127,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 3
+  },
+  "fields": {
+    "autosave_id": "23fa93bf6c72af088578428d11d538131",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Pixel 7 Pro 12/512 Obsidian",
+    "CODE": "pixel-7-pro-12-512-obsidian",
+    "SORT": "500",
+    "PROP[15][5499477]": "10172",
+    "PROP[15][5499478]": "10173",
+    "PROP[15][5499479]": "10174",
+    "PROP[19][n0]": "",
+    "PROP[16][3231:16]": "Pixel 7 Pro 12/512 Obsidian",
+    "PROP[20][3231:20][VALUE]": "",
+    "PROP_20__3231_20__VALUE__TYPE_": "html",
+    "PROP_20__3231_20__VALUE__TEXT_": "Pixel от компании Google стало ещё быстрее с процессором Google Tensor G2, служащим для обработки множества различных задач одновременно, и чипом безопасности Titan M2, отвечающим за сохранность всех ваших данных. При этом общий дизайн смартфона получил соответствующее обновление, а система камер, расположенных на тыльной стороне устройства, вышла на новый уровень.<br>\r\n 6.7-дюймовый QHD+ экран смартфона обеспечивает яркую и чёткую картинку, позволяя разглядеть на фотографиях и видео даже самые неприметные детали. Каждое движение, каждая анимация отдаёт плавностью, ведь максимальная частота дисплея варьируется от 10 до 120 Гц - в зависимости от того, какое приложение запущено и отдаётся ли приоритет энергоэффективности или производительности. Экран Pixel стал на 25% ярче, что особенно заметно при использовании смартфона вне дома: общайтесь, читайте и узнавайте последние новости даже при ярком солнечном свете.<br>\r\n PixelPixel 7 спроектирован с заботой об окружающей среде: смартфон на 100% выполнен из переработанного алюминия. Устройство защищено от ударов и царапин с помощью стекла Corning Gorilla Glass Victus, а также обладает устойчивостью к влаге, соответствуя установленному стандарту IP68.<br>\r\n Ядро любого смартфона - это его процессор, и важно, чтобы он отличался как высокой производительностью, так и энергоэффективностью. Tensor G2, разработанный компанией Google, полностью отвечает этим двум критериям. Pixel способен переводить с одного языка на другой в реальном времени, стирая языковые барьеры между собеседниками из любых стран. А с системой фильтрации шумов вы будете четче слышать звонящих вам людей: смартфон самостоятельно уберет фоновые помехи и усилит голос собеседника, позволяя воспринимать его без усилий даже при нахождении в шумном помещении.<br>\r\n С адаптивной батареей Pixel 7 Pro проработает свыше 24 часа без необходимости обращения к розетке: в простое смартфон сам снизит энергопотребление, увеличив таким образом общее время работы. И даже больше: в режиме Extreme Battery Saver время активности Пиксель продлится до 72 часов.<br>\r\nОт мельчайших снежинок до завораживающих раскинувшихся пейзажей - с Pixel 7 Pro вы запечатлеете любой момент жизни с максимумом деталями. Pixel оборудован системой из трех камер, расположенных на тыльной стороне смартфона: ультраширокая камера 12 МП с углом обзора 125.8, камера 50 МП с сенсором, захватывающим теперь больше света, чем раньше, а также телефотокамера 48 МП с возможностью увеличения изображения до 5-10 раз.",
+    "PROP[21][3231:21][VALUE]": "",
+    "PROP_21__3231_21__VALUE__TYPE_": "html",
+    "PROP_21__3231_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t Pixel 7 Pro\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 512 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Hazel\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Google Tensor G2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t 6.7\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 3120x1440&nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Плотность пикселей на дюйм\r\n\t</td>\r\n\t<td>\r\n\t\t 512&nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t AMOLED<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение камеры\r\n\t</td>\r\n\t<td>\r\n\t\t 50 Мп + 12 Мп + 10 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип объектива\r\n\t</td>\r\n\t<td>\r\n\t\t Основной / Сверхширокоугольный / Телефото\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Диафрагма\r\n\t</td>\r\n\t<td>\r\n\t\t<ul>\r\n\t\t\t<li>Основная камера&nbsp;—&nbsp;50 Мп&nbsp;(широкоугольная, f/1.85);</li>\r\n\t\t\t<li>Сверхширокоугольная камера&nbsp;—&nbsp;12 Мп&nbsp;(f/2.2);</li>\r\n\t\t\t<li>Телеобъектив&nbsp;—&nbsp;48 Мп&nbsp;(f/3.5).</li>\r\n\t\t</ul>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стабилизация изображения\r\n\t</td>\r\n\t<td>\r\n\t\t Оптическая стабилизация изображения\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции камеры\r\n\t</td>\r\n\t<td>\r\n\t\t автофокусировка, оптическая стабилизация, основная камера, фронтальная камера<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Связь и подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Стандарт связи\r\n\t</td>\r\n\t<td>\r\n\t\t 2G, 3G, 4G LTE, 5G<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Беспроводные интерфейсы<br>\r\n\t</td>\r\n\t<td>\r\n\t\t Bluetooth, NFC, Wi-Fi, USB Type-C<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t &nbsp; &nbsp; Стандарт Wi-Fi<br>\r\n\t</td>\r\n\t<td>\r\n\t\t 802.11ax<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Поддержка NFC<br>\r\n\t</td>\r\n\t<td>\r\n\t\t Есть\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Емкость аккумулятора<br>\r\n\t</td>\r\n\t<td>\r\n\t\t 4000 мА⋅ч<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t От сети / От компьютера&nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Время работы\r\n\t</td>\r\n\t<td>\r\n\t\t Воспроизведение видео\r\n\t</td>\r\n\t<td>\r\n\t\t До 28 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции зарядки<br>\r\n\t</td>\r\n\t<td>\r\n\t\t беспроводная зарядка, быстрая зарядка<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Аккумулятор<br>\r\n\t</td>\r\n\t<td>\r\n\t\t несъёмный\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал\r\n\t</td>\r\n\t<td>\r\n\t\t металл\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Высота\r\n\t</td>\r\n\t<td>\r\n\t\t 147 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ширина\r\n\t</td>\r\n\t<td>\r\n\t\t 70 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Толщина\r\n\t</td>\r\n\t<td>\r\n\t\t 7,6 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t 0.39 с учётом коробки<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Датчики<br>\r\n\t</td>\r\n\t<td>\r\n <br>\r\n\t\t<li>акселерометр, барометр, гироскоп, датчик освещённости, датчик приближения, компас</li>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t USB кабель; Инструкция; Ключ-скрепка;\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][3231:31]": "1420",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8699703][VALUE][price]": "47990",
+    "PROP[78][8699703][VALUE][city]": "",
+    "PROP[78][8699703][VALUE][old_price]": "62990",
+    "PROP[78][8699704][VALUE][price]": "56990",
+    "PROP[78][8699704][VALUE][city]": "1372",
+    "PROP[78][8699704][VALUE][old_price]": "56990",
+    "PROP[78][8699705][VALUE][price]": "56990",
+    "PROP[78][8699705][VALUE][city]": "3182",
+    "PROP[78][8699705][VALUE][old_price]": "56990",
+    "PROP[78][8699706][VALUE][price]": "56990",
+    "PROP[78][8699706][VALUE][city]": "2752",
+    "PROP[78][8699706][VALUE][old_price]": "56990",
+    "PROP[78][8699707][VALUE][price]": "56990",
+    "PROP[78][8699707][VALUE][city]": "3054",
+    "PROP[78][8699707][VALUE][old_price]": "56990",
+    "PROP[78][8699708][VALUE][price]": "56990",
+    "PROP[78][8699708][VALUE][city]": "2314",
+    "PROP[78][8699708][VALUE][old_price]": "56990",
+    "PROP[78][8699709][VALUE][price]": "56990",
+    "PROP[78][8699709][VALUE][city]": "2350",
+    "PROP[78][8699709][VALUE][old_price]": "56990",
+    "PROP[78][8699710][VALUE][price]": "47990",
+    "PROP[78][8699710][VALUE][city]": "2344",
+    "PROP[78][8699710][VALUE][old_price]": "61990",
+    "PROP[78][8699711][VALUE][price]": "56990",
+    "PROP[78][8699711][VALUE][city]": "2345",
+    "PROP[78][8699711][VALUE][old_price]": "66990",
+    "PROP[78][8699712][VALUE][price]": "47990",
+    "PROP[78][8699712][VALUE][city]": "3319",
+    "PROP[78][8699712][VALUE][old_price]": "61990",
+    "PROP[78][8699713][VALUE][price]": "47990",
+    "PROP[78][8699713][VALUE][city]": "2347",
+    "PROP[78][8699713][VALUE][old_price]": "61990",
+    "PROP[78][8699714][VALUE][price]": "47990",
+    "PROP[78][8699714][VALUE][city]": "2349",
+    "PROP[78][8699714][VALUE][old_price]": "61990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Google Pixel 7 Pro 12/512GB Obsidian купить в Альметьевске | Магазин RBS",
+      "Google Pixel 7 Pro 12/512GB Obsidian купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Google Pixel 7 Pro 12/512 ГБ в цвете Obsidian (обсидиан) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Google Pixel 7 Pro 12/512 ГБ в цвете Obsidian (обсидиан) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Google Pixel 7 Pro 12/512 ГБ Obsidian (Обсидиан)",
+      "Google Pixel 7 Pro 12/512 ГБ Obsidian (Обсидиан)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Google Pixel 7 Pro Obsidian 12/512GB | RBS Альметьевск",
+      "Google Pixel 7 Pro Obsidian 12/512GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "google-pixel-7-pro-obsidian-12-512gb-#ELEMENT_ID#",
+      "google-pixel-7-pro-obsidian-12-512gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Google Pixel 7 Pro Obsidian 12/512GB | RBS Альметьевск",
+      "Google Pixel 7 Pro Obsidian 12/512GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "google-pixel-7-pro-obsidian-12-512gb-#ELEMENT_ID#",
+      "google-pixel-7-pro-obsidian-12-512gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "295",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "295",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "3231",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__3231_20__VALUE__TEXT_": {
+      "raw_html": "Pixel от компании Google стало ещё быстрее с процессором Google Tensor G2, служащим для обработки множества различных задач одновременно, и чипом безопасности Titan M2, отвечающим за сохранность всех ваших данных. При этом общий дизайн смартфона получил соответствующее обновление, а система камер, расположенных на тыльной стороне устройства, вышла на новый уровень.<br>\r\n 6.7-дюймовый QHD+ экран смартфона обеспечивает яркую и чёткую картинку, позволяя разглядеть на фотографиях и видео даже самые неприметные детали. Каждое движение, каждая анимация отдаёт плавностью, ведь максимальная частота дисплея варьируется от 10 до 120 Гц - в зависимости от того, какое приложение запущено и отдаётся ли приоритет энергоэффективности или производительности. Экран Pixel стал на 25% ярче, что особенно заметно при использовании смартфона вне дома: общайтесь, читайте и узнавайте последние новости даже при ярком солнечном свете.<br>\r\n PixelPixel 7 спроектирован с заботой об окружающей среде: смартфон на 100% выполнен из переработанного алюминия. Устройство защищено от ударов и царапин с помощью стекла Corning Gorilla Glass Victus, а также обладает устойчивостью к влаге, соответствуя установленному стандарту IP68.<br>\r\n Ядро любого смартфона - это его процессор, и важно, чтобы он отличался как высокой производительностью, так и энергоэффективностью. Tensor G2, разработанный компанией Google, полностью отвечает этим двум критериям. Pixel способен переводить с одного языка на другой в реальном времени, стирая языковые барьеры между собеседниками из любых стран. А с системой фильтрации шумов вы будете четче слышать звонящих вам людей: смартфон самостоятельно уберет фоновые помехи и усилит голос собеседника, позволяя воспринимать его без усилий даже при нахождении в шумном помещении.<br>\r\n С адаптивной батареей Pixel 7 Pro проработает свыше 24 часа без необходимости обращения к розетке: в простое смартфон сам снизит энергопотребление, увеличив таким образом общее время работы. И даже больше: в режиме Extreme Battery Saver время активности Пиксель продлится до 72 часов.<br>\r\nОт мельчайших снежинок до завораживающих раскинувшихся пейзажей - с Pixel 7 Pro вы запечатлеете любой момент жизни с максимумом деталями. Pixel оборудован системой из трех камер, расположенных на тыльной стороне смартфона: ультраширокая камера 12 МП с углом обзора 125.8, камера 50 МП с сенсором, захватывающим теперь больше света, чем раньше, а также телефотокамера 48 МП с возможностью увеличения изображения до 5-10 раз.",
+      "clean_text": "Pixel от компании Google стало ещё быстрее с процессором Google Tensor G2, служащим для обработки множества различных задач одновременно, и чипом безопасности Titan M2, отвечающим за сохранность всех ваших данных. При этом общий дизайн смартфона получил соответствующее обновление, а система камер, расположенных на тыльной стороне устройства, вышла на новый уровень.\n6.7-дюймовый QHD+ экран смартфона обеспечивает яркую и чёткую картинку, позволяя разглядеть на фотографиях и видео даже самые неприметные детали. Каждое движение, каждая анимация отдаёт плавностью, ведь максимальная частота дисплея варьируется от 10 до 120 Гц - в зависимости от того, какое приложение запущено и отдаётся ли приоритет энергоэффективности или производительности. Экран Pixel стал на 25% ярче, что особенно заметно при использовании смартфона вне дома: общайтесь, читайте и узнавайте последние новости даже при ярком солнечном свете.\nPixelPixel 7 спроектирован с заботой об окружающей среде: смартфон на 100% выполнен из переработанного алюминия. Устройство защищено от ударов и царапин с помощью стекла Corning Gorilla Glass Victus, а также обладает устойчивостью к влаге, соответствуя установленному стандарту IP68.\nЯдро любого смартфона - это его процессор, и важно, чтобы он отличался как высокой производительностью, так и энергоэффективностью. Tensor G2, разработанный компанией Google, полностью отвечает этим двум критериям. Pixel способен переводить с одного языка на другой в реальном времени, стирая языковые барьеры между собеседниками из любых стран. А с системой фильтрации шумов вы будете четче слышать звонящих вам людей: смартфон самостоятельно уберет фоновые помехи и усилит голос собеседника, позволяя воспринимать его без усилий даже при нахождении в шумном помещении.\nС адаптивной батареей Pixel 7 Pro проработает свыше 24 часа без необходимости обращения к розетке: в простое смартфон сам снизит энергопотребление, увеличив таким образом общее время работы. И даже больше: в режиме Extreme Battery Saver время активности Пиксель продлится до 72 часов.\nОт мельчайших снежинок до завораживающих раскинувшихся пейзажей - с Pixel 7 Pro вы запечатлеете любой момент жизни с максимумом деталями. Pixel оборудован системой из трех камер, расположенных на тыльной стороне смартфона: ультраширокая камера 12 МП с углом обзора 125.8, камера 50 МП с сенсором, захватывающим теперь больше света, чем раньше, а также телефотокамера 48 МП с возможностью увеличения изображения до 5-10 раз."
+    },
+    "PROP_21__3231_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t Pixel 7 Pro\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 512 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Hazel\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Google Tensor G2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t 6.7\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 3120x1440&nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Плотность пикселей на дюйм\r\n\t</td>\r\n\t<td>\r\n\t\t 512&nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t AMOLED<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение камеры\r\n\t</td>\r\n\t<td>\r\n\t\t 50 Мп + 12 Мп + 10 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип объектива\r\n\t</td>\r\n\t<td>\r\n\t\t Основной / Сверхширокоугольный / Телефото\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Диафрагма\r\n\t</td>\r\n\t<td>\r\n\t\t<ul>\r\n\t\t\t<li>Основная камера&nbsp;—&nbsp;50 Мп&nbsp;(широкоугольная, f/1.85);</li>\r\n\t\t\t<li>Сверхширокоугольная камера&nbsp;—&nbsp;12 Мп&nbsp;(f/2.2);</li>\r\n\t\t\t<li>Телеобъектив&nbsp;—&nbsp;48 Мп&nbsp;(f/3.5).</li>\r\n\t\t</ul>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стабилизация изображения\r\n\t</td>\r\n\t<td>\r\n\t\t Оптическая стабилизация изображения\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции камеры\r\n\t</td>\r\n\t<td>\r\n\t\t автофокусировка, оптическая стабилизация, основная камера, фронтальная камера<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Связь и подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Стандарт связи\r\n\t</td>\r\n\t<td>\r\n\t\t 2G, 3G, 4G LTE, 5G<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Беспроводные интерфейсы<br>\r\n\t</td>\r\n\t<td>\r\n\t\t Bluetooth, NFC, Wi-Fi, USB Type-C<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t &nbsp; &nbsp; Стандарт Wi-Fi<br>\r\n\t</td>\r\n\t<td>\r\n\t\t 802.11ax<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Поддержка NFC<br>\r\n\t</td>\r\n\t<td>\r\n\t\t Есть\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Емкость аккумулятора<br>\r\n\t</td>\r\n\t<td>\r\n\t\t 4000 мА⋅ч<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t От сети / От компьютера&nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Время работы\r\n\t</td>\r\n\t<td>\r\n\t\t Воспроизведение видео\r\n\t</td>\r\n\t<td>\r\n\t\t До 28 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции зарядки<br>\r\n\t</td>\r\n\t<td>\r\n\t\t беспроводная зарядка, быстрая зарядка<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Аккумулятор<br>\r\n\t</td>\r\n\t<td>\r\n\t\t несъёмный\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал\r\n\t</td>\r\n\t<td>\r\n\t\t металл\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Высота\r\n\t</td>\r\n\t<td>\r\n\t\t 147 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ширина\r\n\t</td>\r\n\t<td>\r\n\t\t 70 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Толщина\r\n\t</td>\r\n\t<td>\r\n\t\t 7,6 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t 0.39 с учётом коробки<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Датчики<br>\r\n\t</td>\r\n\t<td>\r\n <br>\r\n\t\t<li>акселерометр, барометр, гироскоп, датчик освещённости, датчик приближения, компас</li>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t USB кабель; Инструкция; Ключ-скрепка;\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nСерия\nPixel 7 Pro\nПамять\n512 ГБ\nЦвет\nHazel\nПроцессор\nПроцессор\nGoogle Tensor G2\nДисплей\nДиагональ\n6.7\"\nРазрешение\n3120x1440\nПлотность пикселей на дюйм\n512\nТип дисплея\nAMOLED\nКамера\nРазрешение камеры\n50 Мп + 12 Мп + 10 Мп\nТип объектива\nОсновной / Сверхширокоугольный / Телефото\nДиафрагма\nОсновная камера — 50 Мп (широкоугольная, f/1.85);\nСверхширокоугольная камера — 12 Мп (f/2.2);\nТелеобъектив — 48 Мп (f/3.5).\nСтабилизация изображения\nОптическая стабилизация изображения\nФункции камеры\nавтофокусировка, оптическая стабилизация, основная камера, фронтальная камера\nСвязь и подключение\nСтандарт связи\n2G, 3G, 4G LTE, 5G\nБеспроводные интерфейсы\nBluetooth, NFC, Wi-Fi, USB Type-C\nСтандарт Wi-Fi\n802.11ax\nПоддержка NFC\nЕсть\nПитание\nЕмкость аккумулятора\n4000 мА⋅ч\nЗарядка\nОт сети / От компьютера\nВремя работы\nВоспроизведение видео\nДо 28 часов\nФункции зарядки\nбеспроводная зарядка, быстрая зарядка\nАккумулятор\nнесъёмный\nКорпус\nМатериал\nметалл\nВысота\n147 мм\nШирина\n70 мм\nТолщина\n7,6 мм\nВес\n0.39 с учётом коробки\nДополнительно\nДатчики\nакселерометр, барометр, гироскоп, датчик освещённости, датчик приближения, компас\nКомплектация\nВ комплекте\nUSB кабель; Инструкция; Ключ-скрепка;"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10172",
+          "name": "optimize (91).webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "115146",
+          "width": "1158",
+          "height": "2000",
+          "input_name": "PROP[15][5499477]",
+          "real_url": "https://rbs-store.ru/upload/iblock/82d/png13igg6eb9xnl9bzou1uvldbr83stj.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/82d/200_200_1/png13igg6eb9xnl9bzou1uvldbr83stj.webp"
+        },
+        {
+          "file_id": "10173",
+          "name": "optimize (90).webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "26494",
+          "width": "963",
+          "height": "2000",
+          "input_name": "PROP[15][5499478]",
+          "real_url": "https://rbs-store.ru/upload/iblock/b00/hyausjh97f45h52xfs7fkz89vtism3m8.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/b00/200_200_1/hyausjh97f45h52xfs7fkz89vtism3m8.webp"
+        },
+        {
+          "file_id": "10174",
+          "name": "optimize (89).webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "156212",
+          "width": "1607",
+          "height": "2000",
+          "input_name": "PROP[15][5499479]",
+          "real_url": "https://rbs-store.ru/upload/iblock/35e/ahhhhhumh6un7rbmc2uf80h89psb2eum.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/35e/200_200_1/ahhhhhumh6un7rbmc2uf80h89psb2eum.webp"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10172",
+          "name": "optimize (91).webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "115146",
+          "width": "1158",
+          "height": "2000",
+          "input_name": "PROP[15][5499477]",
+          "real_url": "https://rbs-store.ru/upload/iblock/82d/png13igg6eb9xnl9bzou1uvldbr83stj.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/82d/200_200_1/png13igg6eb9xnl9bzou1uvldbr83stj.webp",
+          "local_path": "photos/tr_PROPERTY_15/001_optimize _91_.webp"
+        },
+        {
+          "file_id": "10173",
+          "name": "optimize (90).webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "26494",
+          "width": "963",
+          "height": "2000",
+          "input_name": "PROP[15][5499478]",
+          "real_url": "https://rbs-store.ru/upload/iblock/b00/hyausjh97f45h52xfs7fkz89vtism3m8.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/b00/200_200_1/hyausjh97f45h52xfs7fkz89vtism3m8.webp",
+          "local_path": "photos/tr_PROPERTY_15/002_optimize _90_.webp"
+        },
+        {
+          "file_id": "10174",
+          "name": "optimize (89).webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "156212",
+          "width": "1607",
+          "height": "2000",
+          "input_name": "PROP[15][5499479]",
+          "real_url": "https://rbs-store.ru/upload/iblock/35e/ahhhhhumh6un7rbmc2uf80h89psb2eum.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/35e/200_200_1/ahhhhhumh6un7rbmc2uf80h89psb2eum.webp",
+          "local_path": "photos/tr_PROPERTY_15/003_optimize _89_.webp"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/82d/png13igg6eb9xnl9bzou1uvldbr83stj.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/82d/png13igg6eb9xnl9bzou1uvldbr83stj.webp",
+      "name": "optimize (91).webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_optimize _91_.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/b00/hyausjh97f45h52xfs7fkz89vtism3m8.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/b00/hyausjh97f45h52xfs7fkz89vtism3m8.webp",
+      "name": "optimize (90).webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_optimize _90_.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/35e/ahhhhhumh6un7rbmc2uf80h89psb2eum.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/35e/ahhhhhumh6un7rbmc2uf80h89psb2eum.webp",
+      "name": "optimize (89).webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_optimize _89_.webp"
+    }
+  ],
+  "page_photo_candidates": []
+}

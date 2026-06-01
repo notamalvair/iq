@@ -1,0 +1,256 @@
+{
+  "product_id": 4178,
+  "product_key": "4178_PS Portal White",
+  "name": "PS Portal White",
+  "code": "ps-portal-white",
+  "active": true,
+  "sort": 500,
+  "description": "PlayStation Portal Remote Player White - портативное устройство для удалённого доступа к играм с игровой консоли PS5 через домашнюю сеть Wi-Fi. Оно оснащено встроенными элементами управления, аналогичными контроллеру DualSense®, с адаптивными триггерами и тактильной обратной связью, что делает игровой процесс близким к оригинальному интерфейсу консоли. Для работы требуется консоль PS5 и стабильное подключение к интернету.\nPlayStation\n+1\nУстройство позволяет воспроизводить совместимые игры, установленные на PS5, на ярком 8-дюймовом LCD-экране в разрешении Full HD (1080p) с частотой до 60 fps. Такой формат позволяет играть без использования телевизора в любой комнате, где доступна домашняя сеть Wi-Fi.\nsuperwarehouse.com\nЦвет White обеспечивает сдержанный и универсальный внешний вид, гармонирующий с остальными аксессуарами PlayStation и бытовой техникой.\nPlayStation",
+  "specifications_text": "Модель: PlayStation Portal Remote Player\nЦвет: White\nТип устройства: Портативный Remote Play-плеер для PS5\nЭкран: 8″ LCD, 1920×1080 (Full HD), до 60 fps\nУправление: Встроенные контроллеры с адаптивными триггерами и тактильной отдачей DualSense\nСвязь: Wi-Fi для удалённого подключения к PS5\nАудио: Встроенные динамики, 3.5 мм аудио-разъём\nСовместимость: PS5 Remote Play, потоковая игра через Wi-Fi\nПитание: Встроенный аккумулятор\nКомплектация: PS Portal Remote Player, USB-C кабель, документация",
+  "specifications": [
+    {
+      "section": "",
+      "name": "Модель",
+      "value": "PlayStation Portal Remote Player"
+    },
+    {
+      "section": "",
+      "name": "Цвет",
+      "value": "White"
+    },
+    {
+      "section": "",
+      "name": "Тип устройства",
+      "value": "Портативный Remote Play-плеер для PS5"
+    },
+    {
+      "section": "",
+      "name": "Экран",
+      "value": "8″ LCD, 1920×1080 (Full HD), до 60 fps"
+    },
+    {
+      "section": "",
+      "name": "Управление",
+      "value": "Встроенные контроллеры с адаптивными триггерами и тактильной отдачей DualSense"
+    },
+    {
+      "section": "",
+      "name": "Связь",
+      "value": "Wi-Fi для удалённого подключения к PS5"
+    },
+    {
+      "section": "",
+      "name": "Аудио",
+      "value": "Встроенные динамики, 3.5 мм аудио-разъём"
+    },
+    {
+      "section": "",
+      "name": "Совместимость",
+      "value": "PS5 Remote Play, потоковая игра через Wi-Fi"
+    },
+    {
+      "section": "",
+      "name": "Питание",
+      "value": "Встроенный аккумулятор"
+    },
+    {
+      "section": "",
+      "name": "Комплектация",
+      "value": "PS Portal Remote Player, USB-C кабель, документация"
+    }
+  ],
+  "category_path": [
+    "Игры",
+    "Игровые консоли",
+    "Sony PlayStation"
+  ],
+  "categories": [
+    "Игры > Игровые консоли > Sony PlayStation"
+  ],
+  "prices": [
+    {
+      "city_id": "2350",
+      "price": 28990,
+      "old_price": 28990
+    },
+    {
+      "city_id": "1372",
+      "price": 28990,
+      "old_price": 28990
+    },
+    {
+      "city_id": "3182",
+      "price": 28990,
+      "old_price": 28990
+    },
+    {
+      "city_id": "2752",
+      "price": 28990,
+      "old_price": 28990
+    },
+    {
+      "city_id": "3054",
+      "price": 28990,
+      "old_price": 28990
+    },
+    {
+      "city_id": "2314",
+      "price": 28990,
+      "old_price": 28990
+    },
+    {
+      "city_id": "2345",
+      "price": 28990,
+      "old_price": 38990
+    }
+  ],
+  "relations": {
+    "property_29_id": null,
+    "property_31_id": null,
+    "property_30_ids": [],
+    "property_32_ids": []
+  },
+  "photos": [
+    "photos/tr_PROPERTY_15/001_7b3d57da77c5464aba67154ad03a1ebf.jpg",
+    "photos/tr_PROPERTY_15/002_c94a32432c8847279ae1bcf1d6fbad80.jpg",
+    "photos/tr_PROPERTY_15/003_dde3d9cc7eb5485d8ddcc36fcf746cc6.jpg"
+  ],
+  "source": {
+    "product_json_path": "4178_PS Portal White\\etl\\product.json",
+    "page_html_path": "4178_PS Portal White\\raw\\page.html"
+  },
+  "woocommerce": {
+    "name": "PS Portal White",
+    "description": "PlayStation Portal Remote Player White - портативное устройство для удалённого доступа к играм с игровой консоли PS5 через домашнюю сеть Wi-Fi. Оно оснащено встроенными элементами управления, аналогичными контроллеру DualSense®, с адаптивными триггерами и тактильной обратной связью, что делает игровой процесс близким к оригинальному интерфейсу консоли. Для работы требуется консоль PS5 и стабильное подключение к интернету.\nPlayStation\n+1\nУстройство позволяет воспроизводить совместимые игры, установленные на PS5, на ярком 8-дюймовом LCD-экране в разрешении Full HD (1080p) с частотой до 60 fps. Такой формат позволяет играть без использования телевизора в любой комнате, где доступна домашняя сеть Wi-Fi.\nsuperwarehouse.com\nЦвет White обеспечивает сдержанный и универсальный внешний вид, гармонирующий с остальными аксессуарами PlayStation и бытовой техникой.\nPlayStation",
+    "short_description": "PlayStation Portal Remote Player White - портативное устройство для удалённого доступа к играм с игровой консоли PS5 через домашнюю сеть Wi-Fi. Оно оснащено встроенными элементами управления, аналогичными контроллеру DualSense®, с адаптивными триггерами и тактильной обратной связью, что делает игровой процесс близким к оригинальному интерфейсу консоли. Для работы требуется консоль PS5 и стабильное подключение к интернету.",
+    "regular_price": "28990",
+    "sale_price": null,
+    "sku": "ps-portal-white",
+    "stock_quantity": null,
+    "categories": [
+      "Игры > Игровые консоли > Sony PlayStation"
+    ],
+    "image": "photos/tr_PROPERTY_15/001_7b3d57da77c5464aba67154ad03a1ebf.jpg",
+    "gallery": [
+      "photos/tr_PROPERTY_15/002_c94a32432c8847279ae1bcf1d6fbad80.jpg",
+      "photos/tr_PROPERTY_15/003_dde3d9cc7eb5485d8ddcc36fcf746cc6.jpg"
+    ],
+    "attributes": [
+      {
+        "name": "Модель",
+        "options": [
+          "PlayStation Portal Remote Player"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 1
+      },
+      {
+        "name": "Цвет",
+        "options": [
+          "White"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 2
+      },
+      {
+        "name": "Тип устройства",
+        "options": [
+          "Портативный Remote Play-плеер для PS5"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 3
+      },
+      {
+        "name": "Экран",
+        "options": [
+          "8″ LCD, 1920×1080 (Full HD), до 60 fps"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 4
+      },
+      {
+        "name": "Управление",
+        "options": [
+          "Встроенные контроллеры с адаптивными триггерами и тактильной отдачей DualSense"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 5
+      },
+      {
+        "name": "Связь",
+        "options": [
+          "Wi-Fi для удалённого подключения к PS5"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 6
+      },
+      {
+        "name": "Аудио",
+        "options": [
+          "Встроенные динамики, 3.5 мм аудио-разъём"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 7
+      },
+      {
+        "name": "Совместимость",
+        "options": [
+          "PS5 Remote Play, потоковая игра через Wi-Fi"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 8
+      },
+      {
+        "name": "Питание",
+        "options": [
+          "Встроенный аккумулятор"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 9
+      },
+      {
+        "name": "Комплектация",
+        "options": [
+          "PS Portal Remote Player, USB-C кабель, документация"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 10
+      }
+    ],
+    "meta": [
+      {
+        "key": "source_product_id",
+        "value": 4178
+      },
+      {
+        "key": "product_key",
+        "value": "4178_PS Portal White"
+      },
+      {
+        "key": "source_product_json_path",
+        "value": "4178_PS Portal White\\etl\\product.json"
+      },
+      {
+        "key": "source_page_html_path",
+        "value": "4178_PS Portal White\\raw\\page.html"
+      }
+    ],
+    "tags": [],
+    "status": "publish",
+    "weight": null,
+    "length": null,
+    "width": null,
+    "height": null,
+    "mapping_source": "mapping.php"
+  }
+}

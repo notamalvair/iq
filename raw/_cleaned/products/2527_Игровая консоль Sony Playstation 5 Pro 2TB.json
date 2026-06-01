@@ -1,0 +1,293 @@
+{
+  "product_id": 2527,
+  "product_key": "2527_Игровая консоль Sony Playstation 5 Pro 2TB",
+  "name": "Игровая консоль Sony Playstation 5 Pro 2TB",
+  "code": "igrovaya-konsol-sony-playstation-5-pro",
+  "active": true,
+  "sort": 281,
+  "description": "Непревзойденная производительность нового поколения\nИгровая консоль Sony PlayStation 5 Pro - это настоящий прорыв в мире гейминга. Благодаря кастомному 8-ядерному процессору Zen 2 с тактовой частотой 3.85 ГГц и 16 потоками, это устройство обеспечивает безупречную производительность для самых требовательных игр. Плавный геймплей на частоте до 120 кадров в секунду и поддержка 4K-графики создают невероятный игровой опыт. Благодаря этой мощности, PS5 Pro обеспечивает динамические сцены и высокодетализированные миры, которые выглядят впечатляюще реалистично.",
+  "specifications_text": "Заводские данные\nЦвет: Белый\nДополнительно\nРекомендуемый возраст: 12+\nПодсветка и индикация: Да\nВстроенная память: 2 Тб\nДополнительные функции: Процессор: AMD Ryzen Zen 2 x86-64. Производительность системы: 3500 МГц. Графический процессор: AMD RDNA 3. Тип оперативной памяти: GDDR6/256-бит. VRR со спецификацией HDMI версии 2. Поддержка телевизоров 8K. Поддержка 3D.\nЗвук\nВстроенный динамик: Да\nКонструкция\nИндикация включения: Да\nКорпус\nСтрана производителя: Китай\nГарантия, мес: 12",
+  "specifications": [
+    {
+      "section": "Заводские данные",
+      "name": "Цвет",
+      "value": "Белый"
+    },
+    {
+      "section": "Дополнительно",
+      "name": "Рекомендуемый возраст",
+      "value": "12+"
+    },
+    {
+      "section": "Дополнительно",
+      "name": "Подсветка и индикация",
+      "value": "Да"
+    },
+    {
+      "section": "Дополнительно",
+      "name": "Встроенная память",
+      "value": "2 Тб"
+    },
+    {
+      "section": "Дополнительно",
+      "name": "Дополнительные функции",
+      "value": "Процессор: AMD Ryzen Zen 2 x86-64. Производительность системы: 3500 МГц. Графический процессор: AMD RDNA 3. Тип оперативной памяти: GDDR6/256-бит. VRR со спецификацией HDMI версии 2. Поддержка телевизоров 8K. Поддержка 3D."
+    },
+    {
+      "section": "Звук",
+      "name": "Встроенный динамик",
+      "value": "Да"
+    },
+    {
+      "section": "Конструкция",
+      "name": "Индикация включения",
+      "value": "Да"
+    },
+    {
+      "section": "Корпус",
+      "name": "Страна производителя",
+      "value": "Китай"
+    },
+    {
+      "section": "Корпус",
+      "name": "Гарантия, мес",
+      "value": "12"
+    }
+  ],
+  "category_path": [
+    "Игры",
+    "Игровые консоли",
+    "Sony PlayStation"
+  ],
+  "categories": [
+    "Игры > Игровые консоли > Sony PlayStation"
+  ],
+  "prices": [
+    {
+      "city_id": "1372",
+      "price": 82990,
+      "old_price": 95990
+    },
+    {
+      "city_id": "2316",
+      "price": 80990,
+      "old_price": 89990
+    },
+    {
+      "city_id": "2315",
+      "price": 79990,
+      "old_price": 84990
+    },
+    {
+      "city_id": "2314",
+      "price": 82990,
+      "old_price": 95990
+    },
+    {
+      "city_id": "2345",
+      "price": 69990,
+      "old_price": 79990
+    },
+    {
+      "city_id": "2347",
+      "price": 82990,
+      "old_price": 84990
+    },
+    {
+      "city_id": "2346",
+      "price": 84990,
+      "old_price": 91990
+    },
+    {
+      "city_id": "2752",
+      "price": 82990,
+      "old_price": 95990
+    },
+    {
+      "city_id": "2349",
+      "price": 82990,
+      "old_price": 84990
+    },
+    {
+      "city_id": "2344",
+      "price": 82990,
+      "old_price": 84990
+    },
+    {
+      "city_id": "3054",
+      "price": 82990,
+      "old_price": 95990
+    },
+    {
+      "city_id": "3182",
+      "price": 82990,
+      "old_price": 95990
+    },
+    {
+      "city_id": "3012",
+      "price": 79990,
+      "old_price": 84990
+    },
+    {
+      "city_id": "3108",
+      "price": 79990,
+      "old_price": 84990
+    },
+    {
+      "city_id": "2350",
+      "price": 82990,
+      "old_price": 95990
+    },
+    {
+      "city_id": "3319",
+      "price": 82990,
+      "old_price": 84990
+    }
+  ],
+  "relations": {
+    "property_29_id": null,
+    "property_31_id": 1445,
+    "property_30_ids": [],
+    "property_32_ids": []
+  },
+  "photos": [
+    "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-07 в 02.37.25.png",
+    "photos/tr_PROPERTY_15/002_Снимок экрана 2025-04-07 в 02.36.43.png",
+    "photos/tr_PROPERTY_15/003_Снимок экрана 2025-04-07 в 02.37.03.png",
+    "photos/tr_PROPERTY_15/004_Снимок экрана 2025-04-07 в 02.37.13.png"
+  ],
+  "source": {
+    "product_json_path": "2527_Игровая консоль Sony Playstation 5 Pro 2TB\\etl\\product.json",
+    "page_html_path": "2527_Игровая консоль Sony Playstation 5 Pro 2TB\\raw\\page.html"
+  },
+  "woocommerce": {
+    "name": "Игровая консоль Sony Playstation 5 Pro 2TB",
+    "description": "Непревзойденная производительность нового поколения\nИгровая консоль Sony PlayStation 5 Pro - это настоящий прорыв в мире гейминга. Благодаря кастомному 8-ядерному процессору Zen 2 с тактовой частотой 3.85 ГГц и 16 потоками, это устройство обеспечивает безупречную производительность для самых требовательных игр. Плавный геймплей на частоте до 120 кадров в секунду и поддержка 4K-графики создают невероятный игровой опыт. Благодаря этой мощности, PS5 Pro обеспечивает динамические сцены и высокодетализированные миры, которые выглядят впечатляюще реалистично.",
+    "short_description": "Непревзойденная производительность нового поколения",
+    "regular_price": "79990",
+    "sale_price": "69990",
+    "sku": "igrovaya-konsol-sony-playstation-5-pro",
+    "stock_quantity": null,
+    "categories": [
+      "Игры > Игровые консоли > Sony PlayStation"
+    ],
+    "image": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-07 в 02.37.25.png",
+    "gallery": [
+      "photos/tr_PROPERTY_15/002_Снимок экрана 2025-04-07 в 02.36.43.png",
+      "photos/tr_PROPERTY_15/003_Снимок экрана 2025-04-07 в 02.37.03.png",
+      "photos/tr_PROPERTY_15/004_Снимок экрана 2025-04-07 в 02.37.13.png"
+    ],
+    "attributes": [
+      {
+        "name": "Цвет",
+        "options": [
+          "Белый"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 1
+      },
+      {
+        "name": "Рекомендуемый возраст",
+        "options": [
+          "12+"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 2
+      },
+      {
+        "name": "Подсветка и индикация",
+        "options": [
+          "Да"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 3
+      },
+      {
+        "name": "Встроенная память",
+        "options": [
+          "2 Тб"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 4
+      },
+      {
+        "name": "Дополнительные функции",
+        "options": [
+          "Процессор: AMD Ryzen Zen 2 x86-64. Производительность системы: 3500 МГц. Графический процессор: AMD RDNA 3. Тип оперативной памяти: GDDR6/256-бит. VRR со спецификацией HDMI версии 2. Поддержка телевизоров 8K. Поддержка 3D."
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 5
+      },
+      {
+        "name": "Встроенный динамик",
+        "options": [
+          "Да"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 6
+      },
+      {
+        "name": "Индикация включения",
+        "options": [
+          "Да"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 7
+      },
+      {
+        "name": "Страна производителя",
+        "options": [
+          "Китай"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 8
+      },
+      {
+        "name": "Гарантия, мес",
+        "options": [
+          "12"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 9
+      }
+    ],
+    "meta": [
+      {
+        "key": "source_product_id",
+        "value": 2527
+      },
+      {
+        "key": "product_key",
+        "value": "2527_Игровая консоль Sony Playstation 5 Pro 2TB"
+      },
+      {
+        "key": "source_product_json_path",
+        "value": "2527_Игровая консоль Sony Playstation 5 Pro 2TB\\etl\\product.json"
+      },
+      {
+        "key": "source_page_html_path",
+        "value": "2527_Игровая консоль Sony Playstation 5 Pro 2TB\\raw\\page.html"
+      },
+      {
+        "key": "property_31_id",
+        "value": 1445
+      }
+    ],
+    "tags": [],
+    "status": "publish",
+    "weight": null,
+    "length": null,
+    "width": null,
+    "height": null,
+    "mapping_source": "mapping.php"
+  }
+}

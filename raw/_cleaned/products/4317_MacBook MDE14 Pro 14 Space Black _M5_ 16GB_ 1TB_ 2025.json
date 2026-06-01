@@ -1,0 +1,331 @@
+{
+  "product_id": 4317,
+  "product_key": "4317_MacBook MDE14 Pro 14 Space Black _M5_ 16GB_ 1TB_ 2025",
+  "name": "MacBook MDE14 Pro 14 Space Black (M5, 16GB, 1TB) 2025",
+  "code": "macbook-mde14-pro-14-space-black-m5-16gb-1tb-2025",
+  "active": true,
+  "sort": 500,
+  "description": "Новый MacBook Pro 14″ 2025 в стильном цвете Space Black - это профессиональный ноутбук, созданный для самых сложных задач. Он оснащён новейшим процессором Apple M5, который обеспечивает невероятную мощность, быстродействие и энергоэффективность для работы с тяжёлыми приложениями, видеомонтажом, 3D-рендерингом и интеллектуальными задачами искусственного интеллекта.\nКонфигурация с 16 ГБ оперативной памяти и быстрым SSD-накопителем объёмом 1 ТБ сочетает в себе скорость отклика системы и достаточное пространство для хранения проектов, данных и мультимедиа. Liquid Retina XDR-дисплей с высоким разрешением и яркостью погружает в картинку с насыщенными цветами и глубокими контрастами - идеальный инструмент для дизайнеров, фотографов и видеографов.\nMacBook Pro 14″ также предлагает длительное время автономной работы - до 24 часов, что делает его отличным выбором для профессионалов, работающих в движении, творческих задач в пути или продуктивной работы без частой подзарядки. Эргономичный дизайн, продвинутые возможности подключения и высококачественный звук обеспечивают полноценный рабочий опыт в любой среде.",
+  "specifications_text": "Модель: MacBook Pro 14″ (2025)\nЦвет: Space Black\nПроцессор: Apple M5 с 10-ядерным CPU и 10-ядерным GPU\nОперативная память: 16 ГБ Unified Memory\nВстроенная память: 1 ТБ SSD\nЭкран: 14.2″ Liquid Retina XDR, высокая яркость и контраст\nГрафика: Интегрированная графика Apple с Neural Accelerators\nКлавиатура: Magic Keyboard с подсветкой и Touch ID\nАудио: Шестидинамичная система с поддержкой пространственного звука\nКамера: 12 MP Center Stage-камера\nСвязь: Wi-Fi, Bluetooth\nПорты: 3× Thunderbolt 4 (USB-C), HDMI, SDXC, MagSafe 3, аудио-разъём\nПитание: Аккумулятор с до 24 ч автономной работы, зарядка MagSafe 3\nОперационная система: macOS Tahoe\nМатериал корпуса: Алюминий\nКомплектация: MacBook Pro, адаптер питания, кабель MagSafe 3, документация",
+  "specifications": [
+    {
+      "section": "",
+      "name": "Модель",
+      "value": "MacBook Pro 14″ (2025)"
+    },
+    {
+      "section": "",
+      "name": "Цвет",
+      "value": "Space Black"
+    },
+    {
+      "section": "",
+      "name": "Процессор",
+      "value": "Apple M5 с 10-ядерным CPU и 10-ядерным GPU"
+    },
+    {
+      "section": "",
+      "name": "Оперативная память",
+      "value": "16 ГБ Unified Memory"
+    },
+    {
+      "section": "",
+      "name": "Встроенная память",
+      "value": "1 ТБ SSD"
+    },
+    {
+      "section": "",
+      "name": "Экран",
+      "value": "14.2″ Liquid Retina XDR, высокая яркость и контраст"
+    },
+    {
+      "section": "",
+      "name": "Графика",
+      "value": "Интегрированная графика Apple с Neural Accelerators"
+    },
+    {
+      "section": "",
+      "name": "Клавиатура",
+      "value": "Magic Keyboard с подсветкой и Touch ID"
+    },
+    {
+      "section": "",
+      "name": "Аудио",
+      "value": "Шестидинамичная система с поддержкой пространственного звука"
+    },
+    {
+      "section": "",
+      "name": "Камера",
+      "value": "12 MP Center Stage-камера"
+    },
+    {
+      "section": "",
+      "name": "Связь",
+      "value": "Wi-Fi, Bluetooth"
+    },
+    {
+      "section": "",
+      "name": "Порты",
+      "value": "3× Thunderbolt 4 (USB-C), HDMI, SDXC, MagSafe 3, аудио-разъём"
+    },
+    {
+      "section": "",
+      "name": "Питание",
+      "value": "Аккумулятор с до 24 ч автономной работы, зарядка MagSafe 3"
+    },
+    {
+      "section": "",
+      "name": "Операционная система",
+      "value": "macOS Tahoe"
+    },
+    {
+      "section": "",
+      "name": "Материал корпуса",
+      "value": "Алюминий"
+    },
+    {
+      "section": "",
+      "name": "Комплектация",
+      "value": "MacBook Pro, адаптер питания, кабель MagSafe 3, документация"
+    }
+  ],
+  "category_path": [
+    "Электроника",
+    "Ноутбуки",
+    "Apple",
+    "MacBook"
+  ],
+  "categories": [
+    "Электроника > Ноутбуки > Apple > MacBook"
+  ],
+  "prices": [
+    {
+      "city_id": "2350",
+      "price": 165990,
+      "old_price": 165990
+    },
+    {
+      "city_id": "1372",
+      "price": 165990,
+      "old_price": 165990
+    },
+    {
+      "city_id": "2752",
+      "price": 165990,
+      "old_price": 165990
+    },
+    {
+      "city_id": "3054",
+      "price": 165990,
+      "old_price": 165990
+    },
+    {
+      "city_id": "3182",
+      "price": 165990,
+      "old_price": 165990
+    },
+    {
+      "city_id": "2314",
+      "price": 165990,
+      "old_price": 165990
+    }
+  ],
+  "relations": {
+    "property_29_id": null,
+    "property_31_id": null,
+    "property_30_ids": [],
+    "property_32_ids": []
+  },
+  "photos": [
+    "photos/tr_PROPERTY_15/001_38857_big.png"
+  ],
+  "source": {
+    "product_json_path": "4317_MacBook MDE14 Pro 14 Space Black _M5_ 16GB_ 1TB_ 2025\\etl\\product.json",
+    "page_html_path": "4317_MacBook MDE14 Pro 14 Space Black _M5_ 16GB_ 1TB_ 2025\\raw\\page.html"
+  },
+  "woocommerce": {
+    "name": "MacBook MDE14 Pro 14 Space Black (M5, 16GB, 1TB) 2025",
+    "description": "Новый MacBook Pro 14″ 2025 в стильном цвете Space Black - это профессиональный ноутбук, созданный для самых сложных задач. Он оснащён новейшим процессором Apple M5, который обеспечивает невероятную мощность, быстродействие и энергоэффективность для работы с тяжёлыми приложениями, видеомонтажом, 3D-рендерингом и интеллектуальными задачами искусственного интеллекта.\nКонфигурация с 16 ГБ оперативной памяти и быстрым SSD-накопителем объёмом 1 ТБ сочетает в себе скорость отклика системы и достаточное пространство для хранения проектов, данных и мультимедиа. Liquid Retina XDR-дисплей с высоким разрешением и яркостью погружает в картинку с насыщенными цветами и глубокими контрастами - идеальный инструмент для дизайнеров, фотографов и видеографов.\nMacBook Pro 14″ также предлагает длительное время автономной работы - до 24 часов, что делает его отличным выбором для профессионалов, работающих в движении, творческих задач в пути или продуктивной работы без частой подзарядки. Эргономичный дизайн, продвинутые возможности подключения и высококачественный звук обеспечивают полноценный рабочий опыт в любой среде.",
+    "short_description": "Новый MacBook Pro 14″ 2025 в стильном цвете Space Black - это профессиональный ноутбук, созданный для самых сложных задач. Он оснащён новейшим процессором Apple M5, который обеспечивает невероятную мощность, быстродействие и энергоэффективность для работы с тяжёлыми приложениями, видеомонтажом, 3D-рендерингом и интеллектуальными задачами искусственного интеллекта.",
+    "regular_price": "165990",
+    "sale_price": null,
+    "sku": "macbook-mde14-pro-14-space-black-m5-16gb-1tb-2025",
+    "stock_quantity": null,
+    "categories": [
+      "Электроника > Ноутбуки > Apple > MacBook"
+    ],
+    "image": "photos/tr_PROPERTY_15/001_38857_big.png",
+    "gallery": [],
+    "attributes": [
+      {
+        "name": "Модель",
+        "options": [
+          "MacBook Pro 14″ (2025)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 1
+      },
+      {
+        "name": "Цвет",
+        "options": [
+          "Space Black"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 2
+      },
+      {
+        "name": "Процессор",
+        "options": [
+          "Apple M5 с 10-ядерным CPU и 10-ядерным GPU"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 3
+      },
+      {
+        "name": "Оперативная память",
+        "options": [
+          "16 ГБ Unified Memory"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 4
+      },
+      {
+        "name": "Встроенная память",
+        "options": [
+          "1 ТБ SSD"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 5
+      },
+      {
+        "name": "Экран",
+        "options": [
+          "14.2″ Liquid Retina XDR, высокая яркость и контраст"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 6
+      },
+      {
+        "name": "Графика",
+        "options": [
+          "Интегрированная графика Apple с Neural Accelerators"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 7
+      },
+      {
+        "name": "Клавиатура",
+        "options": [
+          "Magic Keyboard с подсветкой и Touch ID"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 8
+      },
+      {
+        "name": "Аудио",
+        "options": [
+          "Шестидинамичная система с поддержкой пространственного звука"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 9
+      },
+      {
+        "name": "Камера",
+        "options": [
+          "12 MP Center Stage-камера"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 10
+      },
+      {
+        "name": "Связь",
+        "options": [
+          "Wi-Fi, Bluetooth"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 11
+      },
+      {
+        "name": "Порты",
+        "options": [
+          "3× Thunderbolt 4 (USB-C), HDMI, SDXC, MagSafe 3, аудио-разъём"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 12
+      },
+      {
+        "name": "Питание",
+        "options": [
+          "Аккумулятор с до 24 ч автономной работы, зарядка MagSafe 3"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 13
+      },
+      {
+        "name": "Операционная система",
+        "options": [
+          "macOS Tahoe"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 14
+      },
+      {
+        "name": "Материал корпуса",
+        "options": [
+          "Алюминий"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 15
+      },
+      {
+        "name": "Комплектация",
+        "options": [
+          "MacBook Pro, адаптер питания, кабель MagSafe 3, документация"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 16
+      }
+    ],
+    "meta": [
+      {
+        "key": "source_product_id",
+        "value": 4317
+      },
+      {
+        "key": "product_key",
+        "value": "4317_MacBook MDE14 Pro 14 Space Black _M5_ 16GB_ 1TB_ 2025"
+      },
+      {
+        "key": "source_product_json_path",
+        "value": "4317_MacBook MDE14 Pro 14 Space Black _M5_ 16GB_ 1TB_ 2025\\etl\\product.json"
+      },
+      {
+        "key": "source_page_html_path",
+        "value": "4317_MacBook MDE14 Pro 14 Space Black _M5_ 16GB_ 1TB_ 2025\\raw\\page.html"
+      }
+    ],
+    "tags": [],
+    "status": "publish",
+    "weight": null,
+    "length": null,
+    "width": null,
+    "height": null,
+    "mapping_source": "mapping.php"
+  }
+}

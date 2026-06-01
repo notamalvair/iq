@@ -1,0 +1,395 @@
+{
+  "product_id": 4629,
+  "name": "Xiaomi Note 15 8/256 Purple",
+  "code": "xiaomi-note-15-8-256-purple",
+  "active": true,
+  "sort": 500,
+  "product_key": "4629_Xiaomi Note 15 8_256 Purple",
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4629&WF=Y&find_section_section=359&lang=ru&type=catalog",
+    "fetched_at": "2026-04-02T11:28:09.292650+00:00",
+    "raw_html_path": "raw/page.html",
+    "product_dir": "bitrix_export_output\\4629_Xiaomi Note 15 8_256 Purple"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Xiaomi Note 15 8/256 Purple - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Xiaomi Note 15 8/256 Purple - Редактирование"
+  },
+  "sections": {
+    "section_ids": [
+      359
+    ],
+    "primary_section_id": 0,
+    "find_section_section": 359
+  },
+  "content": {
+    "preview_text": "",
+    "preview_text_type": "text",
+    "detail_text": "",
+    "detail_text_type": "text",
+    "marketing_html": "Стильный и выразительный смартфон с акцентом на дизайн и производительность. Redmi Note 15 в цвете Purple — это выбор для тех, кто хочет выделяться, не жертвуя функциональностью.<br>\r\n <br>\r\n Глубокий фиолетовый оттенок придаёт устройству современный и премиальный внешний вид. Большой AMOLED-дисплей с высокой яркостью и частотой обновления 120 Гц обеспечивает насыщенное и плавное изображение — комфортно для видео, игр и повседневного использования.&nbsp;<br>\r\n <br>\r\n Конфигурация 8 ГБ оперативной памяти и 256 ГБ хранилища позволяет без проблем работать в многозадачном режиме, запускать требовательные приложения и хранить большой объём данных.&nbsp;<br>\r\n <br>\r\nОсновная камера на 108 МП делает детализированные снимки с хорошей резкостью, а фронтальная камера отлично подойдёт для селфи и видеозвонков. Ёмкий аккумулятор более 5500 мАч обеспечивает длительную автономную работу даже при активном использовании.",
+    "marketing_text": "Стильный и выразительный смартфон с акцентом на дизайн и производительность. Redmi Note 15 в цвете Purple — это выбор для тех, кто хочет выделяться, не жертвуя функциональностью.\nГлубокий фиолетовый оттенок придаёт устройству современный и премиальный внешний вид. Большой AMOLED-дисплей с высокой яркостью и частотой обновления 120 Гц обеспечивает насыщенное и плавное изображение — комфортно для видео, игр и повседневного использования.\nКонфигурация 8 ГБ оперативной памяти и 256 ГБ хранилища позволяет без проблем работать в многозадачном режиме, запускать требовательные приложения и хранить большой объём данных.\nОсновная камера на 108 МП делает детализированные снимки с хорошей резкостью, а фронтальная камера отлично подойдёт для селфи и видеозвонков. Ёмкий аккумулятор более 5500 мАч обеспечивает длительную автономную работу даже при активном использовании.",
+    "specs_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Модель\r\n\t</td>\r\n\t<td>\r\n\t\t Xiaomi Redmi Note 15\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Purple\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 8 ГБ ОЗУ / 256 ГБ ПЗУ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t SIM\r\n\t</td>\r\n\t<td>\r\n\t\t Dual SIM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t 6.77\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t AMOLED\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 2400 × 1080 (FHD+)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота обновления\r\n\t</td>\r\n\t<td>\r\n\t\t 120 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Чипсет\r\n\t</td>\r\n\t<td>\r\n\t\t Snapdragon / MediaTek (в зависимости от версии)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ядер\r\n\t</td>\r\n\t<td>\r\n\t\t 8\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота\r\n\t</td>\r\n\t<td>\r\n\t\t до 2.2–2.4 ГГц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Основная\r\n\t</td>\r\n\t<td>\r\n\t\t 108 МП + 8 МП + 2 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Фронтальная\r\n\t</td>\r\n\t<td>\r\n\t\t 20 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Видео\r\n\t</td>\r\n\t<td>\r\n\t\t Full HD / 4K (в зависимости от версии)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Сеть\r\n\t</td>\r\n\t<td>\r\n\t\t 4G / 5G\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Интерфейсы\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi, Bluetooth, NFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Аккумулятор\r\n\t</td>\r\n\t<td>\r\n\t\t Ёмкость\r\n\t</td>\r\n\t<td>\r\n\t\t ~5520 мАч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Быстрая зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t 45W\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t ~178 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t IP65 (пыле- и влагозащита)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Сканер отпечатка в экране, Face Unlock, стереодинамики\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "specs_text": "Основные характеристики\nМодель\nXiaomi Redmi Note 15\nЦвет\nPurple\nПамять\n8 ГБ ОЗУ / 256 ГБ ПЗУ\nSIM\nDual SIM\nДисплей\nДиагональ\n6.77\"\nТип дисплея\nAMOLED\nРазрешение\n2400 × 1080 (FHD+)\nЧастота обновления\n120 Гц\nПроцессор\nЧипсет\nSnapdragon / MediaTek (в зависимости от версии)\nЯдер\n8\nЧастота\nдо 2.2–2.4 ГГц\nКамера\nОсновная\n108 МП + 8 МП + 2 МП\nФронтальная\n20 МП\nВидео\nFull HD / 4K (в зависимости от версии)\nСвязь\nСеть\n4G / 5G\nИнтерфейсы\nWi-Fi, Bluetooth, NFC\nАккумулятор\nЁмкость\n~5520 мАч\nБыстрая зарядка\n45W\nКорпус\nВес\n~178 г\nЗащита\nIP65 (пыле- и влагозащита)\nДополнительно\nОсобенности\nСканер отпечатка в экране, Face Unlock, стереодинамики",
+    "spec_rows": [
+      {
+        "section": "Основные характеристики",
+        "name": "Модель",
+        "value": "Xiaomi Redmi Note 15"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "Цвет",
+        "value": "Purple"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "Память",
+        "value": "8 ГБ ОЗУ / 256 ГБ ПЗУ"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "SIM",
+        "value": "Dual SIM"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Диагональ",
+        "value": "6.77\""
+      },
+      {
+        "section": "Дисплей",
+        "name": "Тип дисплея",
+        "value": "AMOLED"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Разрешение",
+        "value": "2400 × 1080 (FHD+)"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Частота обновления",
+        "value": "120 Гц"
+      },
+      {
+        "section": "Процессор",
+        "name": "Чипсет",
+        "value": "Snapdragon / MediaTek (в зависимости от версии)"
+      },
+      {
+        "section": "Процессор",
+        "name": "Ядер",
+        "value": "8"
+      },
+      {
+        "section": "Процессор",
+        "name": "Частота",
+        "value": "до 2.2–2.4 ГГц"
+      },
+      {
+        "section": "Камера",
+        "name": "Основная",
+        "value": "108 МП + 8 МП + 2 МП"
+      },
+      {
+        "section": "Камера",
+        "name": "Фронтальная",
+        "value": "20 МП"
+      },
+      {
+        "section": "Камера",
+        "name": "Видео",
+        "value": "Full HD / 4K (в зависимости от версии)"
+      },
+      {
+        "section": "Связь",
+        "name": "Сеть",
+        "value": "4G / 5G"
+      },
+      {
+        "section": "Связь",
+        "name": "Интерфейсы",
+        "value": "Wi-Fi, Bluetooth, NFC"
+      },
+      {
+        "section": "Аккумулятор",
+        "name": "Ёмкость",
+        "value": "~5520 мАч"
+      },
+      {
+        "section": "Аккумулятор",
+        "name": "Быстрая зарядка",
+        "value": "45W"
+      },
+      {
+        "section": "Корпус",
+        "name": "Вес",
+        "value": "~178 г"
+      },
+      {
+        "section": "Корпус",
+        "name": "Защита",
+        "value": "IP65 (пыле- и влагозащита)"
+      },
+      {
+        "section": "Дополнительно",
+        "name": "Особенности",
+        "value": "Сканер отпечатка в экране, Face Unlock, стереодинамики"
+      }
+    ]
+  },
+  "seo": {
+    "meta_title": "Xiaomi Note 15 8/256GB Purple купить в Альметьевске | Магазин RBS",
+    "meta_keywords": null,
+    "meta_description": "Купить Xiaomi Note 15 8/256 ГБ в фиолетовом цвете (Purple) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+    "page_title": "Xiaomi Note 15 8/256 ГБ Purple (Фиолетовый)",
+    "tags": ""
+  },
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/bd4/hg2259hrqqccvoyclxta1w9eo02t2iie.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/bd4/hg2259hrqqccvoyclxta1w9eo02t2iie.webp",
+      "name": "a662e75ef917077eb0d47e569d9f9414772b4924ca149453a1b3627ef86ade00.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_a662e75ef917077eb0d47e569d9f9414772b4924ca149453a1b3627ef86ade00.jpg.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/945/q561doip1zssamqd291db4n9a9rzxujg.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/945/q561doip1zssamqd291db4n9a9rzxujg.webp",
+      "name": "21777159138683f310e082a0ff300c6bc19e3c1d0729c9bcf58b000fcf29cb17.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_21777159138683f310e082a0ff300c6bc19e3c1d0729c9bcf58b000fcf29cb17.jpg.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/f66/q15iqzffsp6sgehgwpdqden21t3rswrd.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/f66/q15iqzffsp6sgehgwpdqden21t3rswrd.webp",
+      "name": "421e7267427e47a534f43bec13fb753a8dbd9e15676faf5cf497fc26f7373b5f.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_421e7267427e47a534f43bec13fb753a8dbd9e15676faf5cf497fc26f7373b5f.jpg.webp"
+    }
+  ],
+  "photo_file_ids": [
+    10799,
+    10800,
+    10801
+  ],
+  "pricing": {
+    "offers": [
+      {
+        "row_key": "8719185",
+        "city_id": 2350,
+        "price": 18990,
+        "old_price": 18990,
+        "discount": 0
+      },
+      {
+        "row_key": "8719186",
+        "city_id": 1372,
+        "price": 18990,
+        "old_price": 18990,
+        "discount": 0
+      },
+      {
+        "row_key": "8719187",
+        "city_id": 3182,
+        "price": 18990,
+        "old_price": 18990,
+        "discount": 0
+      },
+      {
+        "row_key": "8719188",
+        "city_id": 2752,
+        "price": 18990,
+        "old_price": 18990,
+        "discount": 0
+      },
+      {
+        "row_key": "8719189",
+        "city_id": 3054,
+        "price": 18990,
+        "old_price": 18990,
+        "discount": 0
+      },
+      {
+        "row_key": "8719190",
+        "city_id": 2314,
+        "price": 18990,
+        "old_price": 18990,
+        "discount": 0
+      }
+    ],
+    "min_price": 18990,
+    "max_price": 18990,
+    "cities": [
+      1372,
+      2314,
+      2350,
+      2752,
+      3054,
+      3182
+    ]
+  },
+  "relations": {
+    "property_30_ids": [],
+    "property_32_ids": [],
+    "property_29_id": null,
+    "property_31_id": null
+  },
+  "flags": {
+    "property_18": [
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "properties": {
+    "html": {
+      "20": {
+        "type": "html",
+        "text": "Стильный и выразительный смартфон с акцентом на дизайн и производительность. Redmi Note 15 в цвете Purple — это выбор для тех, кто хочет выделяться, не жертвуя функциональностью.<br>\r\n <br>\r\n Глубокий фиолетовый оттенок придаёт устройству современный и премиальный внешний вид. Большой AMOLED-дисплей с высокой яркостью и частотой обновления 120 Гц обеспечивает насыщенное и плавное изображение — комфортно для видео, игр и повседневного использования.&nbsp;<br>\r\n <br>\r\n Конфигурация 8 ГБ оперативной памяти и 256 ГБ хранилища позволяет без проблем работать в многозадачном режиме, запускать требовательные приложения и хранить большой объём данных.&nbsp;<br>\r\n <br>\r\nОсновная камера на 108 МП делает детализированные снимки с хорошей резкостью, а фронтальная камера отлично подойдёт для селфи и видеозвонков. Ёмкий аккумулятор более 5500 мАч обеспечивает длительную автономную работу даже при активном использовании.",
+        "clean_text": "Стильный и выразительный смартфон с акцентом на дизайн и производительность. Redmi Note 15 в цвете Purple — это выбор для тех, кто хочет выделяться, не жертвуя функциональностью.\nГлубокий фиолетовый оттенок придаёт устройству современный и премиальный внешний вид. Большой AMOLED-дисплей с высокой яркостью и частотой обновления 120 Гц обеспечивает насыщенное и плавное изображение — комфортно для видео, игр и повседневного использования.\nКонфигурация 8 ГБ оперативной памяти и 256 ГБ хранилища позволяет без проблем работать в многозадачном режиме, запускать требовательные приложения и хранить большой объём данных.\nОсновная камера на 108 МП делает детализированные снимки с хорошей резкостью, а фронтальная камера отлично подойдёт для селфи и видеозвонков. Ёмкий аккумулятор более 5500 мАч обеспечивает длительную автономную работу даже при активном использовании."
+      },
+      "21": {
+        "type": "html",
+        "text": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Модель\r\n\t</td>\r\n\t<td>\r\n\t\t Xiaomi Redmi Note 15\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Purple\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 8 ГБ ОЗУ / 256 ГБ ПЗУ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t SIM\r\n\t</td>\r\n\t<td>\r\n\t\t Dual SIM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t 6.77\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t AMOLED\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 2400 × 1080 (FHD+)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота обновления\r\n\t</td>\r\n\t<td>\r\n\t\t 120 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Чипсет\r\n\t</td>\r\n\t<td>\r\n\t\t Snapdragon / MediaTek (в зависимости от версии)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ядер\r\n\t</td>\r\n\t<td>\r\n\t\t 8\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота\r\n\t</td>\r\n\t<td>\r\n\t\t до 2.2–2.4 ГГц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Основная\r\n\t</td>\r\n\t<td>\r\n\t\t 108 МП + 8 МП + 2 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Фронтальная\r\n\t</td>\r\n\t<td>\r\n\t\t 20 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Видео\r\n\t</td>\r\n\t<td>\r\n\t\t Full HD / 4K (в зависимости от версии)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Сеть\r\n\t</td>\r\n\t<td>\r\n\t\t 4G / 5G\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Интерфейсы\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi, Bluetooth, NFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Аккумулятор\r\n\t</td>\r\n\t<td>\r\n\t\t Ёмкость\r\n\t</td>\r\n\t<td>\r\n\t\t ~5520 мАч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Быстрая зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t 45W\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t ~178 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t IP65 (пыле- и влагозащита)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Сканер отпечатка в экране, Face Unlock, стереодинамики\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+        "clean_text": "Основные характеристики\nМодель\nXiaomi Redmi Note 15\nЦвет\nPurple\nПамять\n8 ГБ ОЗУ / 256 ГБ ПЗУ\nSIM\nDual SIM\nДисплей\nДиагональ\n6.77\"\nТип дисплея\nAMOLED\nРазрешение\n2400 × 1080 (FHD+)\nЧастота обновления\n120 Гц\nПроцессор\nЧипсет\nSnapdragon / MediaTek (в зависимости от версии)\nЯдер\n8\nЧастота\nдо 2.2–2.4 ГГц\nКамера\nОсновная\n108 МП + 8 МП + 2 МП\nФронтальная\n20 МП\nВидео\nFull HD / 4K (в зависимости от версии)\nСвязь\nСеть\n4G / 5G\nИнтерфейсы\nWi-Fi, Bluetooth, NFC\nАккумулятор\nЁмкость\n~5520 мАч\nБыстрая зарядка\n45W\nКорпус\nВес\n~178 г\nЗащита\nIP65 (пыле- и влагозащита)\nДополнительно\nОсобенности\nСканер отпечатка в экране, Face Unlock, стереодинамики"
+      }
+    },
+    "generic": {
+      "16": [
+        "Xiaomi Note 15 8/256 Purple"
+      ]
+    },
+    "raw_field_count": 109
+  },
+  "system_fields": {
+    "autosave_id": "23167e10da2af1abb37bc31b02a46c5ea",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Xiaomi Note 15 8/256GB Purple купить в Альметьевске | Магазин RBS",
+      "Xiaomi Note 15 8/256GB Purple купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Xiaomi Note 15 8/256 ГБ в фиолетовом цвете (Purple) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Xiaomi Note 15 8/256 ГБ в фиолетовом цвете (Purple) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Xiaomi Note 15 8/256 ГБ Purple (Фиолетовый)",
+      "Xiaomi Note 15 8/256 ГБ Purple (Фиолетовый)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Xiaomi Note 15 Purple 8/256GB | RBS Альметьевск",
+      "Xiaomi Note 15 Purple 8/256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "xiaomi-note-15-purple-#ELEMENT_ID#",
+      "xiaomi-note-15-purple-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Xiaomi Note 15 Purple 8/256GB | RBS Альметьевск",
+      "Xiaomi Note 15 Purple 8/256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "xiaomi-note-15-purple-detail-#ELEMENT_ID#",
+      "xiaomi-note-15-purple-detail-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "ck_TAGS": false,
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "TMP_ID": "0"
+  },
+  "summary": {
+    "photo_count": 3,
+    "price_count": 6,
+    "generic_property_count": 1,
+    "spec_row_count": 21
+  }
+}

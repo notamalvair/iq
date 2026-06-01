@@ -1,0 +1,345 @@
+{
+  "product_id": 4584,
+  "product_key": "4584_Samsung Galaxy S26 12_512 GB Pink Gold",
+  "name": "Samsung Galaxy S26 12/512 GB Pink Gold",
+  "code": "samsung-galaxy-s26-12-512-gb-pink-gold",
+  "active": true,
+  "sort": 500,
+  "description": "Samsung Galaxy S26 12 GB / 512GB Pink Gold\nФлагманский смартфон Samsung Galaxy S26 в цвете Pink Gold с 12 GB оперативной памяти и 256 GB встроенного хранилища. Оснащён ярким 6,3″ Dynamic AMOLED 2X дисплеем с частотой обновления 120 Hz, мощным процессором и поддержкой 5G-связи. Тройная основная камера (50 МП + 12 МП + 10 МП) обеспечивает качественные фото и видео, а фронтальная камера 12 МП - отличные селфи. Смартфон защищён от воды и пыли по стандарту IP68, поддерживает быструю проводную и беспроводную зарядку и работает на базе Android 16 с интерфейсом One UI.",
+  "specifications_text": "Основные характеристики\nМодель: Samsung Galaxy S26 (2026)\nЦвет: Pink Gold (розовое золото)\nПамять: 12 GB RAM / 512GB ROM\nЭкран\nТип дисплея: Dynamic AMOLED 2X, 120 Hz\nРазмер и параметры: 6.3″, FHD+ 2340×1080\nПроизводительность\nПроцессор: Snapdragon 8 Elite Gen 5 / Exynos 2600 (в зависимости от региона)\nОперационная система: Android 16 / One UI 8.5\nСвязь: 5G / Wi-Fi / Bluetooth / NFC / GPS\nКамера\nОсновная камера: 50 MP (широк.) + 12 MP (ультраширок.) + 10 MP (телефото)\nФронтальная камера: 12 MP\nОсобенности: OIS, автофокус, ночной режим\nВидео: Запись до 8K\nБатарея\nЕмкость: ≈4300 mAh\nЗарядка: Быстрая проводная и беспроводная\nКорпус\nРазмеры: 149.6 × 71.7 × 7.2 мм\nВес: ≈167 г\nДополнительно\nЗащита: IP68 (влаго- и пылезащита)",
+  "specifications": [
+    {
+      "section": "Основные характеристики",
+      "name": "Модель",
+      "value": "Samsung Galaxy S26 (2026)"
+    },
+    {
+      "section": "Основные характеристики",
+      "name": "Цвет",
+      "value": "Pink Gold (розовое золото)"
+    },
+    {
+      "section": "Основные характеристики",
+      "name": "Память",
+      "value": "12 GB RAM / 512GB ROM"
+    },
+    {
+      "section": "Экран",
+      "name": "Тип дисплея",
+      "value": "Dynamic AMOLED 2X, 120 Hz"
+    },
+    {
+      "section": "Экран",
+      "name": "Размер и параметры",
+      "value": "6.3″, FHD+ 2340×1080"
+    },
+    {
+      "section": "Производительность",
+      "name": "Процессор",
+      "value": "Snapdragon 8 Elite Gen 5 / Exynos 2600 (в зависимости от региона)"
+    },
+    {
+      "section": "Производительность",
+      "name": "Операционная система",
+      "value": "Android 16 / One UI 8.5"
+    },
+    {
+      "section": "Производительность",
+      "name": "Связь",
+      "value": "5G / Wi-Fi / Bluetooth / NFC / GPS"
+    },
+    {
+      "section": "Камера",
+      "name": "Основная камера",
+      "value": "50 MP (широк.) + 12 MP (ультраширок.) + 10 MP (телефото)"
+    },
+    {
+      "section": "Камера",
+      "name": "Фронтальная камера",
+      "value": "12 MP"
+    },
+    {
+      "section": "Камера",
+      "name": "Особенности",
+      "value": "OIS, автофокус, ночной режим"
+    },
+    {
+      "section": "Камера",
+      "name": "Видео",
+      "value": "Запись до 8K"
+    },
+    {
+      "section": "Батарея",
+      "name": "Емкость",
+      "value": "≈4300 mAh"
+    },
+    {
+      "section": "Батарея",
+      "name": "Зарядка",
+      "value": "Быстрая проводная и беспроводная"
+    },
+    {
+      "section": "Корпус",
+      "name": "Размеры",
+      "value": "149.6 × 71.7 × 7.2 мм"
+    },
+    {
+      "section": "Корпус",
+      "name": "Вес",
+      "value": "≈167 г"
+    },
+    {
+      "section": "Дополнительно",
+      "name": "Защита",
+      "value": "IP68 (влаго- и пылезащита)"
+    }
+  ],
+  "category_path": [
+    "Электроника",
+    "Смартфоны",
+    "Samsung",
+    "Galaxy"
+  ],
+  "categories": [
+    "Электроника > Смартфоны > Samsung > Galaxy"
+  ],
+  "prices": [
+    {
+      "city_id": "2350",
+      "price": 85990,
+      "old_price": 96990
+    },
+    {
+      "city_id": "1372",
+      "price": 85990,
+      "old_price": 96990
+    },
+    {
+      "city_id": "3182",
+      "price": 85990,
+      "old_price": 96990
+    },
+    {
+      "city_id": "2752",
+      "price": 85990,
+      "old_price": 96990
+    },
+    {
+      "city_id": "3054",
+      "price": 85990,
+      "old_price": 96990
+    },
+    {
+      "city_id": "2314",
+      "price": 85990,
+      "old_price": 96990
+    }
+  ],
+  "relations": {
+    "property_29_id": null,
+    "property_31_id": null,
+    "property_30_ids": [],
+    "property_32_ids": []
+  },
+  "photos": [
+    "photos/tr_PROPERTY_15/001_au_galaxy_s26_s942_578622_sm_s942bzdfats_550887613.png"
+  ],
+  "source": {
+    "product_json_path": "4584_Samsung Galaxy S26 12_512 GB Pink Gold\\etl\\product.json",
+    "page_html_path": "4584_Samsung Galaxy S26 12_512 GB Pink Gold\\raw\\page.html"
+  },
+  "woocommerce": {
+    "name": "Samsung Galaxy S26 12/512 GB Pink Gold",
+    "description": "Samsung Galaxy S26 12 GB / 512GB Pink Gold\nФлагманский смартфон Samsung Galaxy S26 в цвете Pink Gold с 12 GB оперативной памяти и 256 GB встроенного хранилища. Оснащён ярким 6,3″ Dynamic AMOLED 2X дисплеем с частотой обновления 120 Hz, мощным процессором и поддержкой 5G-связи. Тройная основная камера (50 МП + 12 МП + 10 МП) обеспечивает качественные фото и видео, а фронтальная камера 12 МП - отличные селфи. Смартфон защищён от воды и пыли по стандарту IP68, поддерживает быструю проводную и беспроводную зарядку и работает на базе Android 16 с интерфейсом One UI.",
+    "short_description": "Samsung Galaxy S26 12 GB / 512GB Pink Gold",
+    "regular_price": "96990",
+    "sale_price": "85990",
+    "sku": "samsung-galaxy-s26-12-512-gb-pink-gold",
+    "stock_quantity": null,
+    "categories": [
+      "Электроника > Смартфоны > Samsung > Galaxy"
+    ],
+    "image": "photos/tr_PROPERTY_15/001_au_galaxy_s26_s942_578622_sm_s942bzdfats_550887613.png",
+    "gallery": [],
+    "attributes": [
+      {
+        "name": "Модель",
+        "options": [
+          "Samsung Galaxy S26 (2026)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 1
+      },
+      {
+        "name": "Цвет",
+        "options": [
+          "Pink Gold (розовое золото)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 2
+      },
+      {
+        "name": "Память",
+        "options": [
+          "12 GB RAM / 512GB ROM"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 3
+      },
+      {
+        "name": "Тип дисплея",
+        "options": [
+          "Dynamic AMOLED 2X, 120 Hz"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 4
+      },
+      {
+        "name": "Размер и параметры",
+        "options": [
+          "6.3″, FHD+ 2340×1080"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 5
+      },
+      {
+        "name": "Процессор",
+        "options": [
+          "Snapdragon 8 Elite Gen 5 / Exynos 2600 (в зависимости от региона)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 6
+      },
+      {
+        "name": "Операционная система",
+        "options": [
+          "Android 16 / One UI 8.5"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 7
+      },
+      {
+        "name": "Связь",
+        "options": [
+          "5G / Wi-Fi / Bluetooth / NFC / GPS"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 8
+      },
+      {
+        "name": "Основная камера",
+        "options": [
+          "50 MP (широк.) + 12 MP (ультраширок.) + 10 MP (телефото)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 9
+      },
+      {
+        "name": "Фронтальная камера",
+        "options": [
+          "12 MP"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 10
+      },
+      {
+        "name": "Особенности",
+        "options": [
+          "OIS, автофокус, ночной режим"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 11
+      },
+      {
+        "name": "Видео",
+        "options": [
+          "Запись до 8K"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 12
+      },
+      {
+        "name": "Емкость",
+        "options": [
+          "≈4300 mAh"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 13
+      },
+      {
+        "name": "Зарядка",
+        "options": [
+          "Быстрая проводная и беспроводная"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 14
+      },
+      {
+        "name": "Размеры",
+        "options": [
+          "149.6 × 71.7 × 7.2 мм"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 15
+      },
+      {
+        "name": "Вес",
+        "options": [
+          "≈167 г"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 16
+      },
+      {
+        "name": "Защита",
+        "options": [
+          "IP68 (влаго- и пылезащита)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 17
+      }
+    ],
+    "meta": [
+      {
+        "key": "source_product_id",
+        "value": 4584
+      },
+      {
+        "key": "product_key",
+        "value": "4584_Samsung Galaxy S26 12_512 GB Pink Gold"
+      },
+      {
+        "key": "source_product_json_path",
+        "value": "4584_Samsung Galaxy S26 12_512 GB Pink Gold\\etl\\product.json"
+      },
+      {
+        "key": "source_page_html_path",
+        "value": "4584_Samsung Galaxy S26 12_512 GB Pink Gold\\raw\\page.html"
+      }
+    ],
+    "tags": [],
+    "status": "publish",
+    "weight": "≈167 г",
+    "length": null,
+    "width": null,
+    "height": null,
+    "mapping_source": "mapping.php"
+  }
+}

@@ -1,0 +1,363 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=3224&WF=Y&find_section_section=262&lang=ru&type=catalog",
+    "product_id": "3224",
+    "fetched_at": "2026-04-02T11:07:37.186201+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Геймпад DualSense - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Геймпад DualSense - Редактирование",
+    "product_dir": "bitrix_export_output\\3224_Геймпад DualSense"
+  },
+  "stats": {
+    "field_count": 130,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 3
+  },
+  "fields": {
+    "autosave_id": "26cead958903dad9d763b5638b6330a22",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Геймпад DualSense",
+    "CODE": "geympad-dualsense",
+    "SORT": "500",
+    "PROP[15][5499398]": "10150",
+    "PROP[15][5499399]": "10151",
+    "PROP[15][5499400]": "10152",
+    "PROP[19][n0]": "",
+    "PROP[16][3224:16]": "Геймпад DualSense",
+    "PROP[20][3224:20][VALUE]": "",
+    "PROP_20__3224_20__VALUE__TYPE_": "text",
+    "PROP_20__3224_20__VALUE__TEXT_": "Погружайтесь в уникальный игровой опыт с контроллером DualSense, флагманом технологий интерактивного управления. Этот революционный контроллер не просто инструмент — это ваше окно в захватывающий виртуальный мир, где каждое действие ощущается по-новому.",
+    "PROP[21][3224:21][VALUE]": "",
+    "PROP_21__3224_21__VALUE__TYPE_": "text",
+    "PROP_21__3224_21__VALUE__TEXT_": "Почему DualSense — это ваш идеальный контроллер?<br>\r\n<ul>\r\n\t<li>Тактильная обратная связь:&nbsp;Ощутите каждый момент игры с продвинутой тактильной технологией. Чувствуйте движение, текстуры и детали, как никогда раньше, благодаря динамичным вибрациям, которые придают глубину вашим игровым ощущениям.</li>\r\n\t<li>Адаптивные курки:&nbsp;Испытайте новый уровень контроля с адаптивными курками, которые изменяют усилие в зависимости от действий в игре. Почувствуйте сопротивление при натяжении лука или ускорении гоночного автомобиля!</li>\r\n\t<li>Эргономичный дизайн:&nbsp;DualSense разработан с учетом комфорта. Легкий и удобный для длительных игровых сессий, он идеально лежит в руках, позволяя вам сосредоточиться на игре, не отвлекаясь на усталость.</li>\r\n\t<li>Встроенный микрофон и динамик:&nbsp;Общайтесь с друзьями и командой в игре без дополнительного оборудования благодаря встроенному микрофону. Обменяйтесь стратегиями или просто наслаждайтесь общением во время игры!</li>\r\n\t<li>Поддержка технологии PS5:&nbsp;Полная интеграция с PlayStation 5 открывает доступ к множеству новых функций, включая специальный режим игры и возможность кастомизации под ваши предпочтения.</li>\r\n</ul>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][5499401]": "2526",
+    "PROP[22][5499402]": "2527",
+    "PROP[22][5499403]": "2525",
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][3224:31]": "1442",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8724580][VALUE][price]": "6990",
+    "PROP[78][8724580][VALUE][city]": "",
+    "PROP[78][8724580][VALUE][old_price]": "8990",
+    "PROP[78][8724581][VALUE][price]": "7990",
+    "PROP[78][8724581][VALUE][city]": "1372",
+    "PROP[78][8724581][VALUE][old_price]": "10990",
+    "PROP[78][8724582][VALUE][price]": "7990",
+    "PROP[78][8724582][VALUE][city]": "3182",
+    "PROP[78][8724582][VALUE][old_price]": "10990",
+    "PROP[78][8724583][VALUE][price]": "7990",
+    "PROP[78][8724583][VALUE][city]": "2752",
+    "PROP[78][8724583][VALUE][old_price]": "10990",
+    "PROP[78][8724584][VALUE][price]": "7990",
+    "PROP[78][8724584][VALUE][city]": "3054",
+    "PROP[78][8724584][VALUE][old_price]": "10990",
+    "PROP[78][8724585][VALUE][price]": "7990",
+    "PROP[78][8724585][VALUE][city]": "2314",
+    "PROP[78][8724585][VALUE][old_price]": "10990",
+    "PROP[78][8724586][VALUE][price]": "7990",
+    "PROP[78][8724586][VALUE][city]": "2350",
+    "PROP[78][8724586][VALUE][old_price]": "10990",
+    "PROP[78][8724587][VALUE][price]": "7490",
+    "PROP[78][8724587][VALUE][city]": "2344",
+    "PROP[78][8724587][VALUE][old_price]": "8990",
+    "PROP[78][8724588][VALUE][price]": "7500",
+    "PROP[78][8724588][VALUE][city]": "2345",
+    "PROP[78][8724588][VALUE][old_price]": "17500",
+    "PROP[78][8724589][VALUE][price]": "6490",
+    "PROP[78][8724589][VALUE][city]": "3319",
+    "PROP[78][8724589][VALUE][old_price]": "8990",
+    "PROP[78][8724590][VALUE][price]": "7490",
+    "PROP[78][8724590][VALUE][city]": "2347",
+    "PROP[78][8724590][VALUE][old_price]": "8990",
+    "PROP[78][8724591][VALUE][price]": "6490",
+    "PROP[78][8724591][VALUE][city]": "2349",
+    "PROP[78][8724591][VALUE][old_price]": "8990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Геймпад Sony DualSense купить в Альметьевске | Магазин RBS",
+      "Геймпад Sony DualSense купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить беспроводной геймпад Sony DualSense для PlayStation 5 в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить беспроводной геймпад Sony DualSense для PlayStation 5 в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Геймпад Sony DualSense",
+      "Геймпад Sony DualSense"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Геймпад Sony DualSense | RBS Альметьевск",
+      "Геймпад Sony DualSense | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "sony-dualsense-gamepad-#ELEMENT_ID#",
+      "sony-dualsense-gamepad-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Геймпад Sony DualSense | RBS Альметьевск",
+      "Геймпад Sony DualSense | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "sony-dualsense-gamepad-#ELEMENT_ID#",
+      "sony-dualsense-gamepad-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "262",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "262",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "3224",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_21__3224_21__VALUE__TEXT_": {
+      "raw_html": "Почему DualSense — это ваш идеальный контроллер?<br>\r\n<ul>\r\n\t<li>Тактильная обратная связь:&nbsp;Ощутите каждый момент игры с продвинутой тактильной технологией. Чувствуйте движение, текстуры и детали, как никогда раньше, благодаря динамичным вибрациям, которые придают глубину вашим игровым ощущениям.</li>\r\n\t<li>Адаптивные курки:&nbsp;Испытайте новый уровень контроля с адаптивными курками, которые изменяют усилие в зависимости от действий в игре. Почувствуйте сопротивление при натяжении лука или ускорении гоночного автомобиля!</li>\r\n\t<li>Эргономичный дизайн:&nbsp;DualSense разработан с учетом комфорта. Легкий и удобный для длительных игровых сессий, он идеально лежит в руках, позволяя вам сосредоточиться на игре, не отвлекаясь на усталость.</li>\r\n\t<li>Встроенный микрофон и динамик:&nbsp;Общайтесь с друзьями и командой в игре без дополнительного оборудования благодаря встроенному микрофону. Обменяйтесь стратегиями или просто наслаждайтесь общением во время игры!</li>\r\n\t<li>Поддержка технологии PS5:&nbsp;Полная интеграция с PlayStation 5 открывает доступ к множеству новых функций, включая специальный режим игры и возможность кастомизации под ваши предпочтения.</li>\r\n</ul>",
+      "clean_text": "Почему DualSense — это ваш идеальный контроллер?\nТактильная обратная связь: Ощутите каждый момент игры с продвинутой тактильной технологией. Чувствуйте движение, текстуры и детали, как никогда раньше, благодаря динамичным вибрациям, которые придают глубину вашим игровым ощущениям.\nАдаптивные курки: Испытайте новый уровень контроля с адаптивными курками, которые изменяют усилие в зависимости от действий в игре. Почувствуйте сопротивление при натяжении лука или ускорении гоночного автомобиля!\nЭргономичный дизайн: DualSense разработан с учетом комфорта. Легкий и удобный для длительных игровых сессий, он идеально лежит в руках, позволяя вам сосредоточиться на игре, не отвлекаясь на усталость.\nВстроенный микрофон и динамик: Общайтесь с друзьями и командой в игре без дополнительного оборудования благодаря встроенному микрофону. Обменяйтесь стратегиями или просто наслаждайтесь общением во время игры!\nПоддержка технологии PS5: Полная интеграция с PlayStation 5 открывает доступ к множеству новых функций, включая специальный режим игры и возможность кастомизации под ваши предпочтения."
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10150",
+          "name": "optimize (80).webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "65744",
+          "width": "1400",
+          "height": "961",
+          "input_name": "PROP[15][5499398]",
+          "real_url": "https://rbs-store.ru/upload/iblock/6a6/qkntxope5k09u7nvpqpd0f669qih97oa.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/6a6/200_200_1/qkntxope5k09u7nvpqpd0f669qih97oa.webp"
+        },
+        {
+          "file_id": "10151",
+          "name": "optimize (79).webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "48706",
+          "width": "1400",
+          "height": "680",
+          "input_name": "PROP[15][5499399]",
+          "real_url": "https://rbs-store.ru/upload/iblock/6cc/8jcpimlaemi7txgxvnvsai5awnkfqe3x.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/6cc/200_200_1/8jcpimlaemi7txgxvnvsai5awnkfqe3x.webp"
+        },
+        {
+          "file_id": "10152",
+          "name": "optimize (78).webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "55378",
+          "width": "1400",
+          "height": "940",
+          "input_name": "PROP[15][5499400]",
+          "real_url": "https://rbs-store.ru/upload/iblock/ff3/6xhidw1ttiiv7nv4o7g43zyw39cyc8j0.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/ff3/200_200_1/6xhidw1ttiiv7nv4o7g43zyw39cyc8j0.webp"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10150",
+          "name": "optimize (80).webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "65744",
+          "width": "1400",
+          "height": "961",
+          "input_name": "PROP[15][5499398]",
+          "real_url": "https://rbs-store.ru/upload/iblock/6a6/qkntxope5k09u7nvpqpd0f669qih97oa.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/6a6/200_200_1/qkntxope5k09u7nvpqpd0f669qih97oa.webp",
+          "local_path": "photos/tr_PROPERTY_15/001_optimize _80_.webp"
+        },
+        {
+          "file_id": "10151",
+          "name": "optimize (79).webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "48706",
+          "width": "1400",
+          "height": "680",
+          "input_name": "PROP[15][5499399]",
+          "real_url": "https://rbs-store.ru/upload/iblock/6cc/8jcpimlaemi7txgxvnvsai5awnkfqe3x.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/6cc/200_200_1/8jcpimlaemi7txgxvnvsai5awnkfqe3x.webp",
+          "local_path": "photos/tr_PROPERTY_15/002_optimize _79_.webp"
+        },
+        {
+          "file_id": "10152",
+          "name": "optimize (78).webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "55378",
+          "width": "1400",
+          "height": "940",
+          "input_name": "PROP[15][5499400]",
+          "real_url": "https://rbs-store.ru/upload/iblock/ff3/6xhidw1ttiiv7nv4o7g43zyw39cyc8j0.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/ff3/200_200_1/6xhidw1ttiiv7nv4o7g43zyw39cyc8j0.webp",
+          "local_path": "photos/tr_PROPERTY_15/003_optimize _78_.webp"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/6a6/qkntxope5k09u7nvpqpd0f669qih97oa.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/6a6/qkntxope5k09u7nvpqpd0f669qih97oa.webp",
+      "name": "optimize (80).webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_optimize _80_.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/6cc/8jcpimlaemi7txgxvnvsai5awnkfqe3x.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/6cc/8jcpimlaemi7txgxvnvsai5awnkfqe3x.webp",
+      "name": "optimize (79).webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_optimize _79_.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/ff3/6xhidw1ttiiv7nv4o7g43zyw39cyc8j0.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/ff3/6xhidw1ttiiv7nv4o7g43zyw39cyc8j0.webp",
+      "name": "optimize (78).webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_optimize _78_.webp"
+    }
+  ],
+  "page_photo_candidates": []
+}

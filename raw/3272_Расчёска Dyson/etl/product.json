@@ -1,0 +1,326 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=3272&WF=Y&find_section_section=305&lang=ru&type=catalog",
+    "product_id": "3272",
+    "fetched_at": "2026-04-02T11:08:57.655564+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Расчёска Dyson  - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Расчёска Dyson  - Редактирование",
+    "product_dir": "bitrix_export_output\\3272_Расчёска Dyson"
+  },
+  "stats": {
+    "field_count": 127,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 2
+  },
+  "fields": {
+    "autosave_id": "27cfb29f3a6f8a724bfdcc86b14087d4c",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Расчёска Dyson ",
+    "CODE": "raschyeska-dyson-",
+    "SORT": "500",
+    "PROP[15][6196814]": "10206",
+    "PROP[15][6196815]": "10207",
+    "PROP[19][n0]": "",
+    "PROP[16][3272:16]": "Расчёска Dyson ",
+    "PROP[20][3272:20][VALUE]": "",
+    "PROP_20__3272_20__VALUE__TYPE_": "html",
+    "PROP_20__3272_20__VALUE__TEXT_": "Важная информация: данный товар отправляется из-за рубежа. Пожалуйста, имейте в виду, что сроки могут быть изменены, в том числе из-за таможенных процедур или непредвиденных обстоятельств.<br>\r\n Массажная щетка для волос Dyson Paddle Brush обеспечивает не только идеальный уход за волосами, но и незабываемые моменты расслабления и удовольствия при укладке. Ее объемная рабочая поверхность со встроенной воздушной подушкой обеспечивает деликатное воздействие на кожу головы, стимулируя приток крови к волосяным луковицам для улучшения роста и силы ваших волос. Благодаря удобному расчесыванию с массажным эффектом, вы сможете достичь идеальной укладки без дискомфорта.<br>\r\n Dyson Paddle Brush подходит для всех типов волос и идеально совмещается с фенами Dyson. Ее утяжеленная ручка обеспечивает баланс, воздушная подушка - комфорт, а анодированное покрытие - долговечность, делая использование еще более приятным и удобным.<br>\r\n Термостойкость до 150°С позволяет безопасно использовать щетку вместе с феном. Уникальная конструкция с мягкими щетинками минимизирует повреждения волос, обеспечивая бережное расчесывание без ломкости и секущихся кончиков.<br>\r\n Наслаждайтесь моментами ухода за собой с массажной щеткой для волос Paddle Brush от Dyson - вашим надежным помощником для идеальной укладки и здоровья волос.<br>\r\nУважаемые покупатели, обращаем ваше внимание, что реальный вид товара может отличаться от изображений на сайте, так как производитель оставляет за собой право изменять дизайн упаковки без предварительного уведомления. Благодарим за понимание!",
+    "PROP[21][3272:21][VALUE]": "",
+    "PROP_21__3272_21__VALUE__TYPE_": "text",
+    "PROP_21__3272_21__VALUE__TEXT_": "Способ применения:\r\nИспользуйте Paddle Brush для сушки волос феном, создания прикорневого объема или выпрямления волос.\r\n\r\nСостав: Пластик.",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][6196819]": "2894",
+    "PROP[22][6196820]": "2896",
+    "PROP[22][6196821]": "2895",
+    "PROP[22][6196822]": "2888",
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8699739][VALUE][price]": "4990",
+    "PROP[78][8699739][VALUE][city]": "",
+    "PROP[78][8699739][VALUE][old_price]": "7990",
+    "PROP[78][8699740][VALUE][price]": "2990",
+    "PROP[78][8699740][VALUE][city]": "2350",
+    "PROP[78][8699740][VALUE][old_price]": "2990",
+    "PROP[78][8699741][VALUE][price]": "2990",
+    "PROP[78][8699741][VALUE][city]": "1372",
+    "PROP[78][8699741][VALUE][old_price]": "2990",
+    "PROP[78][8699742][VALUE][price]": "2990",
+    "PROP[78][8699742][VALUE][city]": "3182",
+    "PROP[78][8699742][VALUE][old_price]": "2990",
+    "PROP[78][8699743][VALUE][price]": "2990",
+    "PROP[78][8699743][VALUE][city]": "2752",
+    "PROP[78][8699743][VALUE][old_price]": "2990",
+    "PROP[78][8699744][VALUE][price]": "2990",
+    "PROP[78][8699744][VALUE][city]": "3054",
+    "PROP[78][8699744][VALUE][old_price]": "2990",
+    "PROP[78][8699745][VALUE][price]": "2990",
+    "PROP[78][8699745][VALUE][city]": "2314",
+    "PROP[78][8699745][VALUE][old_price]": "2990",
+    "PROP[78][8699746][VALUE][price]": "1990",
+    "PROP[78][8699746][VALUE][city]": "3319",
+    "PROP[78][8699746][VALUE][old_price]": "4990",
+    "PROP[78][8699747][VALUE][price]": "1990",
+    "PROP[78][8699747][VALUE][city]": "2344",
+    "PROP[78][8699747][VALUE][old_price]": "4990",
+    "PROP[78][8699748][VALUE][price]": "1990",
+    "PROP[78][8699748][VALUE][city]": "2347",
+    "PROP[78][8699748][VALUE][old_price]": "4990",
+    "PROP[78][8699749][VALUE][price]": "1990",
+    "PROP[78][8699749][VALUE][city]": "2349",
+    "PROP[78][8699749][VALUE][old_price]": "4990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Расческа Dyson купить в Альметьевске | Магазин RBS",
+      "Расческа Dyson купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить расческу Dyson для стайлера Airwrap в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить расческу Dyson для стайлера Airwrap в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Расческа Dyson",
+      "Расческа Dyson"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Расческа Dyson | RBS Альметьевск",
+      "Расческа Dyson | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "dyson-comb-#ELEMENT_ID#",
+      "dyson-comb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Расческа Dyson | RBS Альметьевск",
+      "Расческа Dyson | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "dyson-comb-#ELEMENT_ID#",
+      "dyson-comb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "305",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "305",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "3272",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__3272_20__VALUE__TEXT_": {
+      "raw_html": "Важная информация: данный товар отправляется из-за рубежа. Пожалуйста, имейте в виду, что сроки могут быть изменены, в том числе из-за таможенных процедур или непредвиденных обстоятельств.<br>\r\n Массажная щетка для волос Dyson Paddle Brush обеспечивает не только идеальный уход за волосами, но и незабываемые моменты расслабления и удовольствия при укладке. Ее объемная рабочая поверхность со встроенной воздушной подушкой обеспечивает деликатное воздействие на кожу головы, стимулируя приток крови к волосяным луковицам для улучшения роста и силы ваших волос. Благодаря удобному расчесыванию с массажным эффектом, вы сможете достичь идеальной укладки без дискомфорта.<br>\r\n Dyson Paddle Brush подходит для всех типов волос и идеально совмещается с фенами Dyson. Ее утяжеленная ручка обеспечивает баланс, воздушная подушка - комфорт, а анодированное покрытие - долговечность, делая использование еще более приятным и удобным.<br>\r\n Термостойкость до 150°С позволяет безопасно использовать щетку вместе с феном. Уникальная конструкция с мягкими щетинками минимизирует повреждения волос, обеспечивая бережное расчесывание без ломкости и секущихся кончиков.<br>\r\n Наслаждайтесь моментами ухода за собой с массажной щеткой для волос Paddle Brush от Dyson - вашим надежным помощником для идеальной укладки и здоровья волос.<br>\r\nУважаемые покупатели, обращаем ваше внимание, что реальный вид товара может отличаться от изображений на сайте, так как производитель оставляет за собой право изменять дизайн упаковки без предварительного уведомления. Благодарим за понимание!",
+      "clean_text": "Важная информация: данный товар отправляется из-за рубежа. Пожалуйста, имейте в виду, что сроки могут быть изменены, в том числе из-за таможенных процедур или непредвиденных обстоятельств.\nМассажная щетка для волос Dyson Paddle Brush обеспечивает не только идеальный уход за волосами, но и незабываемые моменты расслабления и удовольствия при укладке. Ее объемная рабочая поверхность со встроенной воздушной подушкой обеспечивает деликатное воздействие на кожу головы, стимулируя приток крови к волосяным луковицам для улучшения роста и силы ваших волос. Благодаря удобному расчесыванию с массажным эффектом, вы сможете достичь идеальной укладки без дискомфорта.\nDyson Paddle Brush подходит для всех типов волос и идеально совмещается с фенами Dyson. Ее утяжеленная ручка обеспечивает баланс, воздушная подушка - комфорт, а анодированное покрытие - долговечность, делая использование еще более приятным и удобным.\nТермостойкость до 150°С позволяет безопасно использовать щетку вместе с феном. Уникальная конструкция с мягкими щетинками минимизирует повреждения волос, обеспечивая бережное расчесывание без ломкости и секущихся кончиков.\nНаслаждайтесь моментами ухода за собой с массажной щеткой для волос Paddle Brush от Dyson - вашим надежным помощником для идеальной укладки и здоровья волос.\nУважаемые покупатели, обращаем ваше внимание, что реальный вид товара может отличаться от изображений на сайте, так как производитель оставляет за собой право изменять дизайн упаковки без предварительного уведомления. Благодарим за понимание!"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10206",
+          "name": "EX_f6ac1d05-bd86-44d0-afe5-6fc7933b3668.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "19808",
+          "width": "845",
+          "height": "845",
+          "input_name": "PROP[15][6196814]",
+          "real_url": "https://rbs-store.ru/upload/iblock/a0e/a9ypamjolhhlef6d59umdgjnv9jjo8wr.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/a0e/200_200_1/a9ypamjolhhlef6d59umdgjnv9jjo8wr.webp"
+        },
+        {
+          "file_id": "10207",
+          "name": "EX_d70e853f-4b42-4663-b776-1633436acdc2.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "15634",
+          "width": "845",
+          "height": "845",
+          "input_name": "PROP[15][6196815]",
+          "real_url": "https://rbs-store.ru/upload/iblock/22f/b4olp195pf2mkm5rp5azvr8oneg7a2kl.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/22f/200_200_1/b4olp195pf2mkm5rp5azvr8oneg7a2kl.webp"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10206",
+          "name": "EX_f6ac1d05-bd86-44d0-afe5-6fc7933b3668.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "19808",
+          "width": "845",
+          "height": "845",
+          "input_name": "PROP[15][6196814]",
+          "real_url": "https://rbs-store.ru/upload/iblock/a0e/a9ypamjolhhlef6d59umdgjnv9jjo8wr.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/a0e/200_200_1/a9ypamjolhhlef6d59umdgjnv9jjo8wr.webp",
+          "local_path": "photos/tr_PROPERTY_15/001_EX_f6ac1d05-bd86-44d0-afe5-6fc7933b3668.webp"
+        },
+        {
+          "file_id": "10207",
+          "name": "EX_d70e853f-4b42-4663-b776-1633436acdc2.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "15634",
+          "width": "845",
+          "height": "845",
+          "input_name": "PROP[15][6196815]",
+          "real_url": "https://rbs-store.ru/upload/iblock/22f/b4olp195pf2mkm5rp5azvr8oneg7a2kl.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/22f/200_200_1/b4olp195pf2mkm5rp5azvr8oneg7a2kl.webp",
+          "local_path": "photos/tr_PROPERTY_15/002_EX_d70e853f-4b42-4663-b776-1633436acdc2.webp"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/a0e/a9ypamjolhhlef6d59umdgjnv9jjo8wr.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/a0e/a9ypamjolhhlef6d59umdgjnv9jjo8wr.webp",
+      "name": "EX_f6ac1d05-bd86-44d0-afe5-6fc7933b3668.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_EX_f6ac1d05-bd86-44d0-afe5-6fc7933b3668.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/22f/b4olp195pf2mkm5rp5azvr8oneg7a2kl.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/22f/b4olp195pf2mkm5rp5azvr8oneg7a2kl.webp",
+      "name": "EX_d70e853f-4b42-4663-b776-1633436acdc2.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_EX_d70e853f-4b42-4663-b776-1633436acdc2.webp"
+    }
+  ],
+  "page_photo_candidates": []
+}

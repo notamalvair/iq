@@ -1,0 +1,204 @@
+{
+  "name": "MacBook MC6A4 Air 13 Starlight (M4, 24GB, 512GB) 2025",
+  "description": "MacBook Air 13″ 2025 в изысканном цвете Starlight сочетает в себе мощь и мобильность, делая его отличным выбором как для профессиональных задач, так и для повседневного использования. Благодаря современному чипу Apple M4 и расширенному объёму оперативной памяти - 24 ГБ, ноутбук легко справляется с ресурсоёмкими программами, монтажом видео, графическими проектами и многозадачностью.\nВстроенный твердотельный накопитель объёмом 512 ГБ SSD обеспечивает быстрый доступ к файлам и достаточное пространство для хранения рабочих данных, мультимедиа и приложений. Яркий 13-дюймовый Retina-дисплей с живыми цветами и высокой чёткостью делает работу и развлечение ещё более комфортными.\nТонкий и лёгкий корпус из алюминия обеспечивает высокую портативность, а улучшенное время автономной работы позволяет оставаться продуктивным вне зависимости от места. Цвет Starlight добавляет тонкий акцент стиля и элегантности, подчёркивая индивидуальность устройства.",
+  "short_description": "MacBook Air 13″ 2025 в изысканном цвете Starlight сочетает в себе мощь и мобильность, делая его отличным выбором как для профессиональных задач, так и для повседневного использования. Благодаря современному чипу Apple M4 и расширенному объёму оперативной памяти - 24 ГБ, ноутбук легко справляется с ресурсоёмкими программами, монтажом видео, графическими проектами и многозадачностью.",
+  "regular_price": "145990",
+  "sale_price": null,
+  "sku": "macbook-mc6a4-air-13-starlight-m4-24gb-512gb-2025",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Ноутбуки > Apple > MacBook"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_31951_big.jpeg",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_31952_big.jpeg",
+    "photos/tr_PROPERTY_15/003_31956_big.jpeg",
+    "photos/tr_PROPERTY_15/004_31955_big.jpeg",
+    "photos/tr_PROPERTY_15/005_31954_big.jpeg",
+    "photos/tr_PROPERTY_15/006_31953_big.jpeg"
+  ],
+  "attributes": [
+    {
+      "name": "Модель",
+      "options": [
+        "MacBook Air 13″ (2025)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "Starlight"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Процессор",
+      "options": [
+        "Apple M4"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Оперативная память",
+      "options": [
+        "24 ГБ"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Встроенная память",
+      "options": [
+        "512 ГБ SSD"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Экран",
+      "options": [
+        "13.6″ Retina, IPS, высокое разрешение"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Графика",
+      "options": [
+        "Встроенная графика Apple"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Клавиатура",
+      "options": [
+        "Magic Keyboard с подсветкой"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Трекпад",
+      "options": [
+        "Force Touch"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Аудио",
+      "options": [
+        "Стереодинамики с пространственным звуком"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Камера",
+      "options": [
+        "HD-камера для видеозвонков"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Связь",
+      "options": [
+        "Wi-Fi, Bluetooth"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Порты",
+      "options": [
+        "USB-C/Thunderbolt, аудио-разъём 3.5 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Питание",
+      "options": [
+        "Встроенный аккумулятор, зарядка USB-C"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Операционная система",
+      "options": [
+        "macOS"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Материал корпуса",
+      "options": [
+        "Алюминий"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Комплектация",
+      "options": [
+        "MacBook Air, адаптер питания, USB-C кабель, документация"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 4308
+    },
+    {
+      "key": "product_key",
+      "value": "4308_MacBook MC6A4 Air 13 Starlight _M4_ 24GB_ 512GB_ 2025"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "4308_MacBook MC6A4 Air 13 Starlight _M4_ 24GB_ 512GB_ 2025\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "4308_MacBook MC6A4 Air 13 Starlight _M4_ 24GB_ 512GB_ 2025\\raw\\page.html"
+    },
+    {
+      "key": "property_29_id",
+      "value": 46
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": null,
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

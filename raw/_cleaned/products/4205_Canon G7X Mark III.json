@@ -1,0 +1,346 @@
+{
+  "product_id": 4205,
+  "product_key": "4205_Canon G7X Mark III",
+  "name": "Canon G7X Mark III",
+  "code": "canon-g7x-mark-iii",
+  "active": true,
+  "sort": 500,
+  "description": "Canon G7X Mark III - компактная цифровая камера для блогеров, путешественников и любителей качественной съёмки. Модель сочетает портативность с профессиональными функциями: 20,1 Мп сенсор, светосильный объектив f/1.8-2.8 и 4,2× оптический зум позволяют делать яркие фото и записывать видео в 4K. Удобный поворотный сенсорный экран идеально подходит для влогов и селфи. Камера оснащена стабилизацией изображения и возможностью прямой трансляции через YouTube, что делает её отличным выбором для современных контент-креаторов",
+  "specifications_text": "Модель: Canon PowerShot G7 X Mark III\nЦвет: Черный\nМатрица: 20,1 Мп, 1″ CMOS\nПроцессор: DIGIC 8\nОбъектив: 8,8-36,8 мм (экв. 24-100 мм), f/1.8-2.8, 4,2× оптический зум\nСтабилизация: Оптическая 5-осевая\nЭкран: 3″ сенсорный поворотный, 1,04 млн точек\nВидео: 4K до 30 fps, Full HD до 120 fps\nФокусировка: Автофокус с 31 точкой\nСвязь: Wi-Fi, Bluetooth\nАудио: Стереомикрофон, поддержка внешнего микрофона через адаптер\nАккумулятор: NP-BX1, до 235 снимков на одной зарядке\nЗарядка: Через USB, поддержка быстрой зарядки\nКорпус: Компактный, металлический, без защиты от влаги\nГабариты: ≈105 × 60 × 41 мм\nВес: ≈304 г (с аккумулятором и картой памяти)",
+  "specifications": [
+    {
+      "section": "",
+      "name": "Модель",
+      "value": "Canon PowerShot G7 X Mark III"
+    },
+    {
+      "section": "",
+      "name": "Цвет",
+      "value": "Черный"
+    },
+    {
+      "section": "",
+      "name": "Матрица",
+      "value": "20,1 Мп, 1″ CMOS"
+    },
+    {
+      "section": "",
+      "name": "Процессор",
+      "value": "DIGIC 8"
+    },
+    {
+      "section": "",
+      "name": "Объектив",
+      "value": "8,8-36,8 мм (экв. 24-100 мм), f/1.8-2.8, 4,2× оптический зум"
+    },
+    {
+      "section": "",
+      "name": "Стабилизация",
+      "value": "Оптическая 5-осевая"
+    },
+    {
+      "section": "",
+      "name": "Экран",
+      "value": "3″ сенсорный поворотный, 1,04 млн точек"
+    },
+    {
+      "section": "",
+      "name": "Видео",
+      "value": "4K до 30 fps, Full HD до 120 fps"
+    },
+    {
+      "section": "",
+      "name": "Фокусировка",
+      "value": "Автофокус с 31 точкой"
+    },
+    {
+      "section": "",
+      "name": "Связь",
+      "value": "Wi-Fi, Bluetooth"
+    },
+    {
+      "section": "",
+      "name": "Аудио",
+      "value": "Стереомикрофон, поддержка внешнего микрофона через адаптер"
+    },
+    {
+      "section": "",
+      "name": "Аккумулятор",
+      "value": "NP-BX1, до 235 снимков на одной зарядке"
+    },
+    {
+      "section": "",
+      "name": "Зарядка",
+      "value": "Через USB, поддержка быстрой зарядки"
+    },
+    {
+      "section": "",
+      "name": "Корпус",
+      "value": "Компактный, металлический, без защиты от влаги"
+    },
+    {
+      "section": "",
+      "name": "Габариты",
+      "value": "≈105 × 60 × 41 мм"
+    },
+    {
+      "section": "",
+      "name": "Вес",
+      "value": "≈304 г (с аккумулятором и картой памяти)"
+    }
+  ],
+  "category_path": [
+    "Фото и видео",
+    "Фотоаппараты",
+    "Canon"
+  ],
+  "categories": [
+    "Фото и видео > Фотоаппараты > Canon"
+  ],
+  "prices": [
+    {
+      "city_id": "2345",
+      "price": 99990,
+      "old_price": 109990
+    },
+    {
+      "city_id": "2350",
+      "price": 99990,
+      "old_price": 120990
+    },
+    {
+      "city_id": "1372",
+      "price": 99990,
+      "old_price": 120990
+    },
+    {
+      "city_id": "3182",
+      "price": 99990,
+      "old_price": 120990
+    },
+    {
+      "city_id": "2752",
+      "price": 99990,
+      "old_price": 120990
+    },
+    {
+      "city_id": "3054",
+      "price": 99990,
+      "old_price": 120990
+    },
+    {
+      "city_id": "2314",
+      "price": 99990,
+      "old_price": 120990
+    }
+  ],
+  "relations": {
+    "property_29_id": null,
+    "property_31_id": null,
+    "property_30_ids": [],
+    "property_32_ids": []
+  },
+  "photos": [
+    "photos/tr_PROPERTY_15/001_d6c1b367420943388092e1f6f18b0a6f.jpg",
+    "photos/tr_PROPERTY_15/002_9d3d4a17a90a49f38ca95f0946715fb5.jpg",
+    "photos/tr_PROPERTY_15/003_1f153114d9fa4848a40d574e3257e4bf.jpg",
+    "photos/tr_PROPERTY_15/004_eb2020fa02d1489e9e7d5849d5ca44db.jpg",
+    "photos/tr_PROPERTY_15/005_719a6fde3f21421cb91ef22d5b27b3dd.jpg",
+    "photos/tr_PROPERTY_15/006_2979a03e2ab441eebaf9ce4cfef0cea7.jpg"
+  ],
+  "source": {
+    "product_json_path": "4205_Canon G7X Mark III\\etl\\product.json",
+    "page_html_path": "4205_Canon G7X Mark III\\raw\\page.html"
+  },
+  "woocommerce": {
+    "name": "Canon G7X Mark III",
+    "description": "Canon G7X Mark III - компактная цифровая камера для блогеров, путешественников и любителей качественной съёмки. Модель сочетает портативность с профессиональными функциями: 20,1 Мп сенсор, светосильный объектив f/1.8-2.8 и 4,2× оптический зум позволяют делать яркие фото и записывать видео в 4K. Удобный поворотный сенсорный экран идеально подходит для влогов и селфи. Камера оснащена стабилизацией изображения и возможностью прямой трансляции через YouTube, что делает её отличным выбором для современных контент-креаторов",
+    "short_description": "Canon G7X Mark III - компактная цифровая камера для блогеров, путешественников и любителей качественной съёмки. Модель сочетает портативность с профессиональными функциями: 20,1 Мп сенсор, светосильный объектив f/1.8-2.8 и 4,2× оптический зум позволяют делать яркие фото и записывать видео в 4K. Удобный поворотный сенсорный экран идеально подходит для влогов и селфи. Камера оснащена стабилизацией изображения и возможностью прямой трансляции через YouTube, что делает её отличным выбором для современных контент-креаторов",
+    "regular_price": "109990",
+    "sale_price": "99990",
+    "sku": "canon-g7x-mark-iii",
+    "stock_quantity": null,
+    "categories": [
+      "Фото и видео > Фотоаппараты > Canon"
+    ],
+    "image": "photos/tr_PROPERTY_15/001_d6c1b367420943388092e1f6f18b0a6f.jpg",
+    "gallery": [
+      "photos/tr_PROPERTY_15/002_9d3d4a17a90a49f38ca95f0946715fb5.jpg",
+      "photos/tr_PROPERTY_15/003_1f153114d9fa4848a40d574e3257e4bf.jpg",
+      "photos/tr_PROPERTY_15/004_eb2020fa02d1489e9e7d5849d5ca44db.jpg",
+      "photos/tr_PROPERTY_15/005_719a6fde3f21421cb91ef22d5b27b3dd.jpg",
+      "photos/tr_PROPERTY_15/006_2979a03e2ab441eebaf9ce4cfef0cea7.jpg"
+    ],
+    "attributes": [
+      {
+        "name": "Модель",
+        "options": [
+          "Canon PowerShot G7 X Mark III"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 1
+      },
+      {
+        "name": "Цвет",
+        "options": [
+          "Черный"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 2
+      },
+      {
+        "name": "Матрица",
+        "options": [
+          "20,1 Мп, 1″ CMOS"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 3
+      },
+      {
+        "name": "Процессор",
+        "options": [
+          "DIGIC 8"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 4
+      },
+      {
+        "name": "Объектив",
+        "options": [
+          "8,8-36,8 мм (экв. 24-100 мм), f/1.8-2.8, 4,2× оптический зум"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 5
+      },
+      {
+        "name": "Стабилизация",
+        "options": [
+          "Оптическая 5-осевая"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 6
+      },
+      {
+        "name": "Экран",
+        "options": [
+          "3″ сенсорный поворотный, 1,04 млн точек"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 7
+      },
+      {
+        "name": "Видео",
+        "options": [
+          "4K до 30 fps, Full HD до 120 fps"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 8
+      },
+      {
+        "name": "Фокусировка",
+        "options": [
+          "Автофокус с 31 точкой"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 9
+      },
+      {
+        "name": "Связь",
+        "options": [
+          "Wi-Fi, Bluetooth"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 10
+      },
+      {
+        "name": "Аудио",
+        "options": [
+          "Стереомикрофон, поддержка внешнего микрофона через адаптер"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 11
+      },
+      {
+        "name": "Аккумулятор",
+        "options": [
+          "NP-BX1, до 235 снимков на одной зарядке"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 12
+      },
+      {
+        "name": "Зарядка",
+        "options": [
+          "Через USB, поддержка быстрой зарядки"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 13
+      },
+      {
+        "name": "Корпус",
+        "options": [
+          "Компактный, металлический, без защиты от влаги"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 14
+      },
+      {
+        "name": "Габариты",
+        "options": [
+          "≈105 × 60 × 41 мм"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 15
+      },
+      {
+        "name": "Вес",
+        "options": [
+          "≈304 г (с аккумулятором и картой памяти)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 16
+      }
+    ],
+    "meta": [
+      {
+        "key": "source_product_id",
+        "value": 4205
+      },
+      {
+        "key": "product_key",
+        "value": "4205_Canon G7X Mark III"
+      },
+      {
+        "key": "source_product_json_path",
+        "value": "4205_Canon G7X Mark III\\etl\\product.json"
+      },
+      {
+        "key": "source_page_html_path",
+        "value": "4205_Canon G7X Mark III\\raw\\page.html"
+      }
+    ],
+    "tags": [],
+    "status": "publish",
+    "weight": "≈304 г (с аккумулятором и картой памяти)",
+    "length": null,
+    "width": null,
+    "height": null,
+    "mapping_source": "mapping.php"
+  }
+}

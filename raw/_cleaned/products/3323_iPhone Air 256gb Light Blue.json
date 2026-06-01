@@ -1,0 +1,739 @@
+{
+  "product_id": 3323,
+  "product_key": "3323_iPhone Air 256gb Light Blue",
+  "name": "iPhone Air 256gb Light Blue",
+  "code": "iphone-air-256gb-light-blue",
+  "active": true,
+  "sort": 500,
+  "description": "iPhone Air - будущее в твоей руке\nСамый тонкий iPhone в истории - всего 5,6 мм и 165 г. Лёгкий в руке, но с мощью флагманского чипа A19 Pro.\nНевесомый и прочный\nКорпус из титана премиум-класса (80% переработанного) - изящный и надёжный. Ceramic Shield 2 делает экран в 3 раза устойчивее к царапинам, а задняя панель - в 4 раза прочнее при падениях.\nФантастический дисплей\n6,5″ Super Retina XDR с яркостью до 3000 нит и частотой 120 Гц - сочная картинка и отличная читаемость даже на солнце.\nКамеры, которые влюбляют\n48 МП Fusion камера - ультрачёткие фото «как на профессиональный фотоаппарат».\nНовая 18 МП фронтальная камера с Center Stage - умные селфи и групповые кадры.\nОдновременная запись с фронтальной и основной камер, 4K Dolby Vision - для блогеров и путешествий.\nЭмоции, а не настройки\nФокусируйтесь на моменте - ИИ подстроит кадр и сохранит вас в центре внимания на звонках и видео.\nАвтономность на весь день\nПродуманная архитектура и эффективный A19 Pro обеспечивают заряд «с утра до позднего вечера» - даже при играх, съёмке и активном использовании.\nВсё быстрее и умнее\nApple Intelligence - помощник для фото, заметок, креатива и работы.\nПоддержка Wi Fi 7, Bluetooth 6 и 5G - молниеносные соединения.\nКнопка Action - мгновенный доступ к любимым функциям.\nНовый ремешок Crossbody - носите iPhone Air как стильный аксессуар и освобождайте руки.\nЛёгкость, прочность, технологии\niPhone Air сочетает невесомость, надёжные материалы и умные возможности, которые делают жизнь проще и ярче.",
+  "specifications_text": "Основные характеристики\nСерия: iPhone Air\nПамять: 256ГБ (доступны версии на 512 ГБ и 1 ТБ)\nЦвет: Light Blue\nПроцессор\nПроцессор: A19 Pro Bionic\nДисплей\nДиагональ: 6,5 дюймов\nРазрешение: 2736x1260\nЯркость: 3000 нит (пиковая)\nКонтрастность: 2 000 000:1\nПлотность пикселей на дюйм: 460 пикс/дюйм\nТип дисплея: OLED Super Retina XDR с технологией ProMotion\nТехнологии дисплея: True Tone, Always-On Display\nКамера\nРазрешение камеры: 48 Мп\nТип объектива: Dual Fusion\nДиафрагма: ƒ/1.6\nСтабилизация изображения: Оптическая стабилизация со сдвигом матрицы\nЗум (фото): 1x, 2x (оптического качества), до 10x (цифровой)\nЗащита объектива: Сапфировое стекло\nФункции камеры: Smart HDR 5, Ночной режим, Портретный режим\nРазрешение видео: 4K Dolby Vision при 60 кадрах/с\nФронтальная камера\nРазрешение фронтальной камеры: 18 Мп\nДиафрагма фронтальной камеры: ƒ/1.9\nФункции фронтальной камеры: Center Stage, Dual Capture\nРазрешение видео фронтальной камеры: 4K при 60 кадрах/с\nСвязь и подключение\nСотовая и беспроводная сеть: 5G, Wi-Fi 7, Bluetooth 6\nНавигация: GPS, ГЛОНАСС, Galileo, QZSS, BeiDou\nРазъём: USB Type-C\nSIM-карта: Dual eSIM\nПитание\nТип аккумулятора: Li-Ion\nЗарядка: Беспроводная (MagSafe), быстрая проводная\nВремя работы\nВоспроизведение видео: До 27 часов\nПросмотр видео в режиме стриминга: До 22 часов\nВоспроизведение аудио: До 80 часов\nКорпус\nМатериал: Титан\nВысота: 156,2 мм\nШирина: 74,7 мм\nТолщина: 5,6 мм\nВес: 165 г\nДополнительно\nПоддержка MagSafe: Да\nТип разблокировки: Face ID\nКнопка Action: Да\nЗащита от воды: IP68 (до 6 метров в течение 30 минут)\nДоп. возможности: Apple Intelligence, экстренный вызов SOS через спутник\nКомплектация: Кабель USB-C (1 м)",
+  "specifications": [
+    {
+      "section": "Основные характеристики",
+      "name": "Серия",
+      "value": "iPhone Air"
+    },
+    {
+      "section": "Основные характеристики",
+      "name": "Память",
+      "value": "256ГБ (доступны версии на 512 ГБ и 1 ТБ)"
+    },
+    {
+      "section": "Основные характеристики",
+      "name": "Цвет",
+      "value": "Light Blue"
+    },
+    {
+      "section": "Процессор",
+      "name": "Процессор",
+      "value": "A19 Pro Bionic"
+    },
+    {
+      "section": "Дисплей",
+      "name": "Диагональ",
+      "value": "6,5 дюймов"
+    },
+    {
+      "section": "Дисплей",
+      "name": "Разрешение",
+      "value": "2736x1260"
+    },
+    {
+      "section": "Дисплей",
+      "name": "Яркость",
+      "value": "3000 нит (пиковая)"
+    },
+    {
+      "section": "Дисплей",
+      "name": "Контрастность",
+      "value": "2 000 000:1"
+    },
+    {
+      "section": "Дисплей",
+      "name": "Плотность пикселей на дюйм",
+      "value": "460 пикс/дюйм"
+    },
+    {
+      "section": "Дисплей",
+      "name": "Тип дисплея",
+      "value": "OLED Super Retina XDR с технологией ProMotion"
+    },
+    {
+      "section": "Дисплей",
+      "name": "Технологии дисплея",
+      "value": "True Tone, Always-On Display"
+    },
+    {
+      "section": "Камера",
+      "name": "Разрешение камеры",
+      "value": "48 Мп"
+    },
+    {
+      "section": "Камера",
+      "name": "Тип объектива",
+      "value": "Dual Fusion"
+    },
+    {
+      "section": "Камера",
+      "name": "Диафрагма",
+      "value": "ƒ/1.6"
+    },
+    {
+      "section": "Камера",
+      "name": "Стабилизация изображения",
+      "value": "Оптическая стабилизация со сдвигом матрицы"
+    },
+    {
+      "section": "Камера",
+      "name": "Зум (фото)",
+      "value": "1x, 2x (оптического качества), до 10x (цифровой)"
+    },
+    {
+      "section": "Камера",
+      "name": "Защита объектива",
+      "value": "Сапфировое стекло"
+    },
+    {
+      "section": "Камера",
+      "name": "Функции камеры",
+      "value": "Smart HDR 5, Ночной режим, Портретный режим"
+    },
+    {
+      "section": "Камера",
+      "name": "Разрешение видео",
+      "value": "4K Dolby Vision при 60 кадрах/с"
+    },
+    {
+      "section": "Фронтальная камера",
+      "name": "Разрешение фронтальной камеры",
+      "value": "18 Мп"
+    },
+    {
+      "section": "Фронтальная камера",
+      "name": "Диафрагма фронтальной камеры",
+      "value": "ƒ/1.9"
+    },
+    {
+      "section": "Фронтальная камера",
+      "name": "Функции фронтальной камеры",
+      "value": "Center Stage, Dual Capture"
+    },
+    {
+      "section": "Фронтальная камера",
+      "name": "Разрешение видео фронтальной камеры",
+      "value": "4K при 60 кадрах/с"
+    },
+    {
+      "section": "Связь и подключение",
+      "name": "Сотовая и беспроводная сеть",
+      "value": "5G, Wi-Fi 7, Bluetooth 6"
+    },
+    {
+      "section": "Связь и подключение",
+      "name": "Навигация",
+      "value": "GPS, ГЛОНАСС, Galileo, QZSS, BeiDou"
+    },
+    {
+      "section": "Связь и подключение",
+      "name": "Разъём",
+      "value": "USB Type-C"
+    },
+    {
+      "section": "Связь и подключение",
+      "name": "SIM-карта",
+      "value": "Dual eSIM"
+    },
+    {
+      "section": "Питание",
+      "name": "Тип аккумулятора",
+      "value": "Li-Ion"
+    },
+    {
+      "section": "Питание",
+      "name": "Зарядка",
+      "value": "Беспроводная (MagSafe), быстрая проводная"
+    },
+    {
+      "section": "Время работы",
+      "name": "Воспроизведение видео",
+      "value": "До 27 часов"
+    },
+    {
+      "section": "Время работы",
+      "name": "Просмотр видео в режиме стриминга",
+      "value": "До 22 часов"
+    },
+    {
+      "section": "Время работы",
+      "name": "Воспроизведение аудио",
+      "value": "До 80 часов"
+    },
+    {
+      "section": "Корпус",
+      "name": "Материал",
+      "value": "Титан"
+    },
+    {
+      "section": "Корпус",
+      "name": "Высота",
+      "value": "156,2 мм"
+    },
+    {
+      "section": "Корпус",
+      "name": "Ширина",
+      "value": "74,7 мм"
+    },
+    {
+      "section": "Корпус",
+      "name": "Толщина",
+      "value": "5,6 мм"
+    },
+    {
+      "section": "Корпус",
+      "name": "Вес",
+      "value": "165 г"
+    },
+    {
+      "section": "Дополнительно",
+      "name": "Поддержка MagSafe",
+      "value": "Да"
+    },
+    {
+      "section": "Дополнительно",
+      "name": "Тип разблокировки",
+      "value": "Face ID"
+    },
+    {
+      "section": "Дополнительно",
+      "name": "Кнопка Action",
+      "value": "Да"
+    },
+    {
+      "section": "Дополнительно",
+      "name": "Защита от воды",
+      "value": "IP68 (до 6 метров в течение 30 минут)"
+    },
+    {
+      "section": "Дополнительно",
+      "name": "Доп. возможности",
+      "value": "Apple Intelligence, экстренный вызов SOS через спутник"
+    },
+    {
+      "section": "Дополнительно",
+      "name": "Комплектация",
+      "value": "Кабель USB-C (1 м)"
+    }
+  ],
+  "category_path": [
+    "Электроника",
+    "Смартфоны",
+    "Apple",
+    "iPhone"
+  ],
+  "categories": [
+    "Электроника > Смартфоны > Apple > iPhone"
+  ],
+  "prices": [
+    {
+      "city_id": null,
+      "price": 189990,
+      "old_price": 210990
+    },
+    {
+      "city_id": "2350",
+      "price": 71990,
+      "old_price": 106990
+    },
+    {
+      "city_id": "1372",
+      "price": 71990,
+      "old_price": 106990
+    },
+    {
+      "city_id": "3182",
+      "price": 71990,
+      "old_price": 106990
+    },
+    {
+      "city_id": "2752",
+      "price": 71990,
+      "old_price": 106990
+    },
+    {
+      "city_id": "3054",
+      "price": 71990,
+      "old_price": 106990
+    },
+    {
+      "city_id": "2345",
+      "price": 79990,
+      "old_price": 92990
+    },
+    {
+      "city_id": "3319",
+      "price": 92000,
+      "old_price": 199990
+    },
+    {
+      "city_id": "2314",
+      "price": 71990,
+      "old_price": 106990
+    },
+    {
+      "city_id": "2344",
+      "price": 74990,
+      "old_price": 199990
+    },
+    {
+      "city_id": "2347",
+      "price": 74990,
+      "old_price": 199990
+    },
+    {
+      "city_id": "2349",
+      "price": 105990,
+      "old_price": 110990
+    }
+  ],
+  "relations": {
+    "property_29_id": null,
+    "property_31_id": null,
+    "property_30_ids": [],
+    "property_32_ids": []
+  },
+  "photos": [
+    "photos/tr_PROPERTY_15/001_47395440.jpg.webp"
+  ],
+  "source": {
+    "product_json_path": "3323_iPhone Air 256gb Light Blue\\etl\\product.json",
+    "page_html_path": "3323_iPhone Air 256gb Light Blue\\raw\\page.html"
+  },
+  "woocommerce": {
+    "name": "iPhone Air 256gb Light Blue",
+    "description": "iPhone Air - будущее в твоей руке\nСамый тонкий iPhone в истории - всего 5,6 мм и 165 г. Лёгкий в руке, но с мощью флагманского чипа A19 Pro.\nНевесомый и прочный\nКорпус из титана премиум-класса (80% переработанного) - изящный и надёжный. Ceramic Shield 2 делает экран в 3 раза устойчивее к царапинам, а задняя панель - в 4 раза прочнее при падениях.\nФантастический дисплей\n6,5″ Super Retina XDR с яркостью до 3000 нит и частотой 120 Гц - сочная картинка и отличная читаемость даже на солнце.\nКамеры, которые влюбляют\n48 МП Fusion камера - ультрачёткие фото «как на профессиональный фотоаппарат».\nНовая 18 МП фронтальная камера с Center Stage - умные селфи и групповые кадры.\nОдновременная запись с фронтальной и основной камер, 4K Dolby Vision - для блогеров и путешествий.\nЭмоции, а не настройки\nФокусируйтесь на моменте - ИИ подстроит кадр и сохранит вас в центре внимания на звонках и видео.\nАвтономность на весь день\nПродуманная архитектура и эффективный A19 Pro обеспечивают заряд «с утра до позднего вечера» - даже при играх, съёмке и активном использовании.\nВсё быстрее и умнее\nApple Intelligence - помощник для фото, заметок, креатива и работы.\nПоддержка Wi Fi 7, Bluetooth 6 и 5G - молниеносные соединения.\nКнопка Action - мгновенный доступ к любимым функциям.\nНовый ремешок Crossbody - носите iPhone Air как стильный аксессуар и освобождайте руки.\nЛёгкость, прочность, технологии\niPhone Air сочетает невесомость, надёжные материалы и умные возможности, которые делают жизнь проще и ярче.",
+    "short_description": "iPhone Air - будущее в твоей руке",
+    "regular_price": "210990",
+    "sale_price": "189990",
+    "sku": "iphone-air-256gb-light-blue",
+    "stock_quantity": null,
+    "categories": [
+      "Электроника > Смартфоны > Apple > iPhone"
+    ],
+    "image": "photos/tr_PROPERTY_15/001_47395440.jpg.webp",
+    "gallery": [],
+    "attributes": [
+      {
+        "name": "Серия",
+        "options": [
+          "iPhone Air"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 1
+      },
+      {
+        "name": "Память",
+        "options": [
+          "256ГБ (доступны версии на 512 ГБ и 1 ТБ)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 2
+      },
+      {
+        "name": "Цвет",
+        "options": [
+          "Light Blue"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 3
+      },
+      {
+        "name": "Процессор",
+        "options": [
+          "A19 Pro Bionic"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 4
+      },
+      {
+        "name": "Диагональ",
+        "options": [
+          "6,5 дюймов"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 5
+      },
+      {
+        "name": "Разрешение",
+        "options": [
+          "2736x1260"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 6
+      },
+      {
+        "name": "Яркость",
+        "options": [
+          "3000 нит (пиковая)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 7
+      },
+      {
+        "name": "Контрастность",
+        "options": [
+          "2 000 000:1"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 8
+      },
+      {
+        "name": "Плотность пикселей на дюйм",
+        "options": [
+          "460 пикс/дюйм"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 9
+      },
+      {
+        "name": "Тип дисплея",
+        "options": [
+          "OLED Super Retina XDR с технологией ProMotion"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 10
+      },
+      {
+        "name": "Технологии дисплея",
+        "options": [
+          "True Tone, Always-On Display"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 11
+      },
+      {
+        "name": "Разрешение камеры",
+        "options": [
+          "48 Мп"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 12
+      },
+      {
+        "name": "Тип объектива",
+        "options": [
+          "Dual Fusion"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 13
+      },
+      {
+        "name": "Диафрагма",
+        "options": [
+          "ƒ/1.6"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 14
+      },
+      {
+        "name": "Стабилизация изображения",
+        "options": [
+          "Оптическая стабилизация со сдвигом матрицы"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 15
+      },
+      {
+        "name": "Зум (фото)",
+        "options": [
+          "1x, 2x (оптического качества), до 10x (цифровой)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 16
+      },
+      {
+        "name": "Защита объектива",
+        "options": [
+          "Сапфировое стекло"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 17
+      },
+      {
+        "name": "Функции камеры",
+        "options": [
+          "Smart HDR 5, Ночной режим, Портретный режим"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 18
+      },
+      {
+        "name": "Разрешение видео",
+        "options": [
+          "4K Dolby Vision при 60 кадрах/с"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 19
+      },
+      {
+        "name": "Разрешение фронтальной камеры",
+        "options": [
+          "18 Мп"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 20
+      },
+      {
+        "name": "Диафрагма фронтальной камеры",
+        "options": [
+          "ƒ/1.9"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 21
+      },
+      {
+        "name": "Функции фронтальной камеры",
+        "options": [
+          "Center Stage, Dual Capture"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 22
+      },
+      {
+        "name": "Разрешение видео фронтальной камеры",
+        "options": [
+          "4K при 60 кадрах/с"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 23
+      },
+      {
+        "name": "Сотовая и беспроводная сеть",
+        "options": [
+          "5G, Wi-Fi 7, Bluetooth 6"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 24
+      },
+      {
+        "name": "Навигация",
+        "options": [
+          "GPS, ГЛОНАСС, Galileo, QZSS, BeiDou"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 25
+      },
+      {
+        "name": "Разъём",
+        "options": [
+          "USB Type-C"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 26
+      },
+      {
+        "name": "SIM-карта",
+        "options": [
+          "Dual eSIM"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 27
+      },
+      {
+        "name": "Тип аккумулятора",
+        "options": [
+          "Li-Ion"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 28
+      },
+      {
+        "name": "Зарядка",
+        "options": [
+          "Беспроводная (MagSafe), быстрая проводная"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 29
+      },
+      {
+        "name": "Воспроизведение видео",
+        "options": [
+          "До 27 часов"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 30
+      },
+      {
+        "name": "Просмотр видео в режиме стриминга",
+        "options": [
+          "До 22 часов"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 31
+      },
+      {
+        "name": "Воспроизведение аудио",
+        "options": [
+          "До 80 часов"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 32
+      },
+      {
+        "name": "Материал",
+        "options": [
+          "Титан"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 33
+      },
+      {
+        "name": "Высота",
+        "options": [
+          "156,2 мм"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 34
+      },
+      {
+        "name": "Ширина",
+        "options": [
+          "74,7 мм"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 35
+      },
+      {
+        "name": "Толщина",
+        "options": [
+          "5,6 мм"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 36
+      },
+      {
+        "name": "Вес",
+        "options": [
+          "165 г"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 37
+      },
+      {
+        "name": "Поддержка MagSafe",
+        "options": [
+          "Да"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 38
+      },
+      {
+        "name": "Тип разблокировки",
+        "options": [
+          "Face ID"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 39
+      },
+      {
+        "name": "Кнопка Action",
+        "options": [
+          "Да"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 40
+      },
+      {
+        "name": "Защита от воды",
+        "options": [
+          "IP68 (до 6 метров в течение 30 минут)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 41
+      },
+      {
+        "name": "Доп. возможности",
+        "options": [
+          "Apple Intelligence, экстренный вызов SOS через спутник"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 42
+      },
+      {
+        "name": "Комплектация",
+        "options": [
+          "Кабель USB-C (1 м)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 43
+      }
+    ],
+    "meta": [
+      {
+        "key": "source_product_id",
+        "value": 3323
+      },
+      {
+        "key": "product_key",
+        "value": "3323_iPhone Air 256gb Light Blue"
+      },
+      {
+        "key": "source_product_json_path",
+        "value": "3323_iPhone Air 256gb Light Blue\\etl\\product.json"
+      },
+      {
+        "key": "source_page_html_path",
+        "value": "3323_iPhone Air 256gb Light Blue\\raw\\page.html"
+      }
+    ],
+    "tags": [],
+    "status": "publish",
+    "weight": "165 г",
+    "length": null,
+    "width": "74,7 мм",
+    "height": "156,2 мм",
+    "mapping_source": "mapping.php"
+  }
+}

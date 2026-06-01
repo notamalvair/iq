@@ -1,0 +1,272 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4598&WF=Y&find_section_section=356&lang=ru&type=catalog",
+    "product_id": "4598",
+    "fetched_at": "2026-04-02T11:27:04.794829+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Samsung S26 Ultra 12/512 White - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Samsung S26 Ultra 12/512 White - Редактирование",
+    "product_dir": "bitrix_export_output\\4598_Samsung S26 Ultra 12_512 White"
+  },
+  "stats": {
+    "field_count": 107,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 1
+  },
+  "fields": {
+    "autosave_id": "2f0ecdbf12161513840da964eb562474d",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Samsung S26 Ultra 12/512 White",
+    "CODE": "samsung-s26-ultra-12-512-white",
+    "SORT": "500",
+    "PROP[15][8709619]": "10777",
+    "PROP[19][n0]": "",
+    "PROP[16][4598:16]": "Samsung S26 Ultra 12/512 White",
+    "PROP[20][4598:20][VALUE]": "",
+    "PROP_20__4598_20__VALUE__TYPE_": "html",
+    "PROP_20__4598_20__VALUE__TEXT_": "Samsung Galaxy S26 Ultra 12 GB / 512GB White — флагманский смартфон Samsung с большим 6.9″ дисплеем Dynamic AMOLED 2X с частотой обновления 120 Гц и высоким разрешением QHD+. Смартфон оснащён мощным процессором нового поколения, поддержкой 5G-связи и профессиональной системой камер с основным сенсором 200 МП. Устройство поддерживает стилус S Pen, имеет аккумулятор 5000 mAh с поддержкой быстрой проводной и беспроводной зарядки. Корпус защищён от воды и пыли по стандарту IP68. Работает на базе Android 16 с интерфейсом One UI 8.5.",
+    "PROP[21][4598:21][VALUE]": "",
+    "PROP_21__4598_21__VALUE__TYPE_": "html",
+    "PROP_21__4598_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tОсновные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\tМодель\r\n\t</td>\r\n\t<td>\r\n\t\tSamsung Galaxy S26 Ultra (2026)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет\r\n\t</td>\r\n\t<td>\r\n\t\tWhite (белый)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПамять\r\n\t</td>\r\n\t<td>\r\n\t\t12 GB RAM / 512GB ROM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tЭкран\r\n\t</td>\r\n\t<td>\r\n\t\tТип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\tDynamic AMOLED 2X, 120 Hz\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазмер и параметры\r\n\t</td>\r\n\t<td>\r\n\t\t6.9″, QHD+ 3200 × 1440\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tПроизводительность\r\n\t</td>\r\n\t<td>\r\n\t\tПроцессор\r\n\t</td>\r\n\t<td>\r\n\t\tSnapdragon 8 Elite Gen 5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tОперационная система\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid 16 / One UI 8.5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСвязь\r\n\t</td>\r\n\t<td>\r\n\t\t5G / Wi-Fi 7 / Bluetooth 5.4 / NFC / GPS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\tКамера\r\n\t</td>\r\n\t<td>\r\n\t\tОсновная камера\r\n\t</td>\r\n\t<td>\r\n\t\t200 MP (широк.) + 50 MP (перископ) + 12 MP (ультраширок.) + 10 MP (телефото)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tФронтальная камера\r\n\t</td>\r\n\t<td>\r\n\t\t12 MP\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tОсобенности\r\n\t</td>\r\n\t<td>\r\n\t\tOIS, лазерный автофокус, ночной режим, Space Zoom\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВидео\r\n\t</td>\r\n\t<td>\r\n\t\tЗапись до 8K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tБатарея\r\n\t</td>\r\n\t<td>\r\n\t\tЕмкость\r\n\t</td>\r\n\t<td>\r\n\t\t5000 mAh\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЗарядка\r\n\t</td>\r\n\t<td>\r\n\t\tБыстрая проводная / беспроводная / реверсивная\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tКорпус\r\n\t</td>\r\n\t<td>\r\n\t\tРазмеры\r\n\t</td>\r\n\t<td>\r\n\t\t163.4 × 78.1 × 8.6 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t≈233 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tДополнительно\r\n\t</td>\r\n\t<td>\r\n\t\tСтилус\r\n\t</td>\r\n\t<td>\r\n\t\tS Pen (встроенный)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЗащита\r\n\t</td>\r\n\t<td>\r\n\t\tIP68 (влаго- и пылезащита)\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8733660][VALUE][price]": "109990",
+    "PROP[78][8733660][VALUE][city]": "2350",
+    "PROP[78][8733660][VALUE][old_price]": "119990",
+    "PROP[78][8733661][VALUE][price]": "109990",
+    "PROP[78][8733661][VALUE][city]": "1372",
+    "PROP[78][8733661][VALUE][old_price]": "119990",
+    "PROP[78][8733662][VALUE][price]": "109990",
+    "PROP[78][8733662][VALUE][city]": "3182",
+    "PROP[78][8733662][VALUE][old_price]": "119990",
+    "PROP[78][8733663][VALUE][price]": "109990",
+    "PROP[78][8733663][VALUE][city]": "2752",
+    "PROP[78][8733663][VALUE][old_price]": "119990",
+    "PROP[78][8733664][VALUE][price]": "109990",
+    "PROP[78][8733664][VALUE][city]": "3054",
+    "PROP[78][8733664][VALUE][old_price]": "119990",
+    "PROP[78][8733665][VALUE][price]": "109990",
+    "PROP[78][8733665][VALUE][city]": "2314",
+    "PROP[78][8733665][VALUE][old_price]": "119990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Samsung Galaxy S26 Ultra 12/512GB White купить в Альметьевске | Магазин RBS",
+      "Samsung Galaxy S26 Ultra 12/512GB White купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Samsung Galaxy S26 Ultra 12/512 ГБ в белом цвете (White) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Samsung Galaxy S26 Ultra 12/512 ГБ в белом цвете (White) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Samsung Galaxy S26 Ultra 12/512 ГБ White (Белый)",
+      "Samsung Galaxy S26 Ultra 12/512 ГБ White (Белый)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Samsung Galaxy S26 Ultra White 12/512GB | RBS Альметьевск",
+      "Samsung Galaxy S26 Ultra White 12/512GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "samsung-galaxy-s26-ultra-white-12-512-#ELEMENT_ID#",
+      "samsung-galaxy-s26-ultra-white-12-512-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Samsung Galaxy S26 Ultra White 12/512GB | RBS Альметьевск",
+      "Samsung Galaxy S26 Ultra White 12/512GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "samsung-galaxy-s26-ultra-white-12-512-#ELEMENT_ID#",
+      "samsung-galaxy-s26-ultra-white-12-512-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "356",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "356",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "4598",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_21__4598_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tОсновные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\tМодель\r\n\t</td>\r\n\t<td>\r\n\t\tSamsung Galaxy S26 Ultra (2026)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет\r\n\t</td>\r\n\t<td>\r\n\t\tWhite (белый)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПамять\r\n\t</td>\r\n\t<td>\r\n\t\t12 GB RAM / 512GB ROM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tЭкран\r\n\t</td>\r\n\t<td>\r\n\t\tТип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\tDynamic AMOLED 2X, 120 Hz\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазмер и параметры\r\n\t</td>\r\n\t<td>\r\n\t\t6.9″, QHD+ 3200 × 1440\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tПроизводительность\r\n\t</td>\r\n\t<td>\r\n\t\tПроцессор\r\n\t</td>\r\n\t<td>\r\n\t\tSnapdragon 8 Elite Gen 5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tОперационная система\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid 16 / One UI 8.5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСвязь\r\n\t</td>\r\n\t<td>\r\n\t\t5G / Wi-Fi 7 / Bluetooth 5.4 / NFC / GPS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\tКамера\r\n\t</td>\r\n\t<td>\r\n\t\tОсновная камера\r\n\t</td>\r\n\t<td>\r\n\t\t200 MP (широк.) + 50 MP (перископ) + 12 MP (ультраширок.) + 10 MP (телефото)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tФронтальная камера\r\n\t</td>\r\n\t<td>\r\n\t\t12 MP\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tОсобенности\r\n\t</td>\r\n\t<td>\r\n\t\tOIS, лазерный автофокус, ночной режим, Space Zoom\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВидео\r\n\t</td>\r\n\t<td>\r\n\t\tЗапись до 8K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tБатарея\r\n\t</td>\r\n\t<td>\r\n\t\tЕмкость\r\n\t</td>\r\n\t<td>\r\n\t\t5000 mAh\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЗарядка\r\n\t</td>\r\n\t<td>\r\n\t\tБыстрая проводная / беспроводная / реверсивная\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tКорпус\r\n\t</td>\r\n\t<td>\r\n\t\tРазмеры\r\n\t</td>\r\n\t<td>\r\n\t\t163.4 × 78.1 × 8.6 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t≈233 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tДополнительно\r\n\t</td>\r\n\t<td>\r\n\t\tСтилус\r\n\t</td>\r\n\t<td>\r\n\t\tS Pen (встроенный)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЗащита\r\n\t</td>\r\n\t<td>\r\n\t\tIP68 (влаго- и пылезащита)\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nМодель\nSamsung Galaxy S26 Ultra (2026)\nЦвет\nWhite (белый)\nПамять\n12 GB RAM / 512GB ROM\nЭкран\nТип дисплея\nDynamic AMOLED 2X, 120 Hz\nРазмер и параметры\n6.9″, QHD+ 3200 × 1440\nПроизводительность\nПроцессор\nSnapdragon 8 Elite Gen 5\nОперационная система\nAndroid 16 / One UI 8.5\nСвязь\n5G / Wi-Fi 7 / Bluetooth 5.4 / NFC / GPS\nКамера\nОсновная камера\n200 MP (широк.) + 50 MP (перископ) + 12 MP (ультраширок.) + 10 MP (телефото)\nФронтальная камера\n12 MP\nОсобенности\nOIS, лазерный автофокус, ночной режим, Space Zoom\nВидео\nЗапись до 8K\nБатарея\nЕмкость\n5000 mAh\nЗарядка\nБыстрая проводная / беспроводная / реверсивная\nКорпус\nРазмеры\n163.4 × 78.1 × 8.6 мм\nВес\n≈233 г\nДополнительно\nСтилус\nS Pen (встроенный)\nЗащита\nIP68 (влаго- и пылезащита)"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10777",
+          "name": "32494_big (1).jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "26569",
+          "width": "600",
+          "height": "600",
+          "input_name": "PROP[15][8709619]",
+          "real_url": "https://rbs-store.ru/upload/iblock/511/ohvn4z5xutiqeq8i6gnbdjh1xjcktl0m.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/511/200_200_1/ohvn4z5xutiqeq8i6gnbdjh1xjcktl0m.jpg"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10777",
+          "name": "32494_big (1).jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "26569",
+          "width": "600",
+          "height": "600",
+          "input_name": "PROP[15][8709619]",
+          "real_url": "https://rbs-store.ru/upload/iblock/511/ohvn4z5xutiqeq8i6gnbdjh1xjcktl0m.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/511/200_200_1/ohvn4z5xutiqeq8i6gnbdjh1xjcktl0m.jpg",
+          "local_path": "photos/tr_PROPERTY_15/001_32494_big _1_.jpg"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/511/ohvn4z5xutiqeq8i6gnbdjh1xjcktl0m.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/511/ohvn4z5xutiqeq8i6gnbdjh1xjcktl0m.jpg",
+      "name": "32494_big (1).jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_32494_big _1_.jpg"
+    }
+  ],
+  "page_photo_candidates": []
+}

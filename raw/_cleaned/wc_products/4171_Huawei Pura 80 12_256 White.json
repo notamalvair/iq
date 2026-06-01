@@ -1,0 +1,185 @@
+{
+  "name": "Huawei Pura 80 12/256 White",
+  "description": "Huawei Pura 80 12/256 White - современный смартфон с крупным экраном, тройной основной камерой и продуманной аппаратной платформой. Устройство оснащено OLED-дисплеем с диагональю около 6,6 дюйма и адаптивной частотой обновления до 120 Гц, что обеспечивает плавное отображение интерфейса и контента.\nHUAWEI\nСмартфон работает под управлением EMUI или HarmonyOS в зависимости от региона и оснащён 12 ГБ оперативной памяти и 256 ГБ встроенной памяти, что обеспечивает достаточный объём для приложений, фото и видео. Расширение памяти с помощью карт памяти не поддерживается.\nHUAWEI\nТройная основная камера включает сенсоры с разрешениями до 50 Мп и поддержкой оптической стабилизации, а фронтальная камера предназначена для видеосвязи и селфи. Аккумулятор поддерживает проводную и беспроводную зарядку, а корпус защищён по стандартам водо- и пылезащиты.\nMobGadgets\nЦвет White придаёт устройству сдержанный внешний вид, сочетающий стиль и универсальность.",
+  "short_description": "Huawei Pura 80 12/256 White - современный смартфон с крупным экраном, тройной основной камерой и продуманной аппаратной платформой. Устройство оснащено OLED-дисплеем с диагональю около 6,6 дюйма и адаптивной частотой обновления до 120 Гц, что обеспечивает плавное отображение интерфейса и контента.",
+  "regular_price": "54990",
+  "sale_price": "47990",
+  "sku": "huawei-pura-80-12-256-white",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Смартфоны > Huawei"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_45984.970.webp",
+  "gallery": [],
+  "attributes": [
+    {
+      "name": "Модель",
+      "options": [
+        "Huawei Pura 80"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "White"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Операционная система",
+      "options": [
+        "EMUI 15.0 (международная) / HarmonyOS 5.1 (Китай)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Память",
+      "options": [
+        "12 ГБ RAM / 256 ГБ встроенной памяти"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Экран",
+      "options": [
+        "6.6″ LTPO OLED, 2760×1256, 1-120 Гц, 1.07 млрд цветов"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Процессор",
+      "options": [
+        "Kirin 9010S Octa-core"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Основная камера",
+      "options": [
+        "50 Мп (широкая, OIS) + 12 Мп (перископ) + 13 Мп (ультраширокая)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Фронтальная камера",
+      "options": [
+        "13 Мп"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Видео",
+      "options": [
+        "Запись до 4K"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Связь",
+      "options": [
+        "5G, Wi-Fi 6/7, Bluetooth 5.2, NFC"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Навигация",
+      "options": [
+        "GPS, GLONASS, BDS, GALILEO, QZSS, NavIC"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Батарея",
+      "options": [
+        "≈5170-5600 мА·ч"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Зарядка",
+      "options": [
+        "66 W проводная / 50 W беспроводная / реверсивная"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Защита корпуса",
+      "options": [
+        "IP68/IP69 (влаго- и пылезащита)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Габариты",
+      "options": [
+        "157.7 × 74.4 × 8.2 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Вес",
+      "options": [
+        "≈211 г"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 4171
+    },
+    {
+      "key": "product_key",
+      "value": "4171_Huawei Pura 80 12_256 White"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "4171_Huawei Pura 80 12_256 White\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "4171_Huawei Pura 80 12_256 White\\raw\\page.html"
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": "≈211 г",
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

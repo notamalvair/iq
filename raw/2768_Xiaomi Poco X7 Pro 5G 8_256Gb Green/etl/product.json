@@ -1,0 +1,621 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=2768&WF=Y&find_section_section=280&lang=ru&type=catalog",
+    "product_id": "2768",
+    "fetched_at": "2026-04-02T10:48:53.768976+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Xiaomi Poco X7 Pro 5G 8/256Gb Green - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Xiaomi Poco X7 Pro 5G 8/256Gb Green - Редактирование",
+    "product_dir": "bitrix_export_output\\2768_Xiaomi Poco X7 Pro 5G 8_256Gb Green"
+  },
+  "stats": {
+    "field_count": 146,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 10
+  },
+  "fields": {
+    "autosave_id": "2f0581fe0ebb64c27fbd0d0c3f5edfc67",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Xiaomi Poco X7 Pro 5G 8/256Gb Green",
+    "CODE": "xiaomi-poco-x7-pro-5g-8-256gb-green",
+    "SORT": "525",
+    "PROP[15][3852279]": "9545",
+    "PROP[15][3852280]": "9546",
+    "PROP[15][3852281]": "9547",
+    "PROP[15][3852282]": "9548",
+    "PROP[15][3852283]": "9549",
+    "PROP[15][3852284]": "9550",
+    "PROP[15][3852285]": "9551",
+    "PROP[15][3852286]": "9552",
+    "PROP[15][3852287]": "9553",
+    "PROP[15][3852288]": "9554",
+    "PROP[19][n0]": "",
+    "PROP[16][2768:16]": "Xiaomi Poco X7 Pro 5G 8/256Gb Green",
+    "PROP[20][2768:20][VALUE]": "",
+    "PROP_20__2768_20__VALUE__TYPE_": "html",
+    "PROP_20__2768_20__VALUE__TEXT_": "<h3>Новая радость для геймеров</h3>\r\n<p>\r\n\t Когда Xiaomi запустили POCO, они сразу дали понять: этот бренд для тех, кто любит мощь, скорость и доступность. А линейка “X” и вовсе стала настоящим хитом среди мобильных геймеров, а теперь пришло время её нового поколения. POCO X7 Pro сохранил все сильные стороны серии и при этом стал ещё лучше: экран стал чётче и плавнее, батарея – мощнее, корпус прочнее, а камера – достойной похвалы. Смартфон, который легко справляется с топовыми играми, долго держит заряд и делает классные фото? Да, теперь и такое возможно.\r\n</p>\r\n<h3>Видно мельчайшие детали</h3>\r\n<p>\r\n\t Все геймеры знают, что в шутерах и MOBA важна не только скорость реакции, но и то, насколько быстро все показывает экран. У POCO X7 Pro 6,67-дюймовый AMOLED-дисплей с разрешением 1,5K и частотой обновления 120 Гц, что значит, что каждое движение на экране плавное, а управление точное до миллиметра. Ловить пиксели больше не нужно, персонажи двигаются чётко, без размытий, а картинка остаётся детализированной даже в динамике. Ну а благодаря 3200 нит пиковой яркости дисплей остаётся читаемым даже под ярким солнцем. Можно набивать стрики прямо на улице, пока друзья залипают в телефон, разглядывая текстуры.\r\n</p>\r\n<h3>Неожиданно и приятно</h3>\r\n<p>\r\n\t Геймерский смартфон – это про скорость и производительность, но с камерой в этой серии обычно было не всё так радужно. Однако POCO X7 Pro ломает шаблоны: 50 Мп основная камера с оптической стабилизацией делает чёткие снимки даже на бегу. Ночная съёмка стала в разы лучше, а детализация позволяет снимать действительно крутые кадры. 8 Мп ультраширокий модуль захватывает больше пространства, и это идеально для пейзажей и групповых фото. В итоге теперь можно немного выйти в ирл и наделать множество классных снимков.\r\n</p>\r\n<h3>Смартфон, который не подведёт</h3>\r\n<p>\r\n\t Любой геймер знает, что самое страшное – это когда смартфон разряжается в разгар матча. POCO X7 Pro решает эту проблему с батареей на 6000 мАч. Играть, смотреть видео, листать ленту – всё это можно делать часами без страха увидеть 1% заряда. А если всё же умудрился посадить батарею, 90-ваттная быстрая зарядка восполнит энергию быстрее, чем вы успеете сделать перерыв на кофе. Всего 30 минут и можно снова уходить в игровой марафон.\r\n</p>",
+    "PROP[21][2768:21][VALUE]": "",
+    "PROP_21__2768_21__VALUE__TYPE_": "html",
+    "PROP_21__2768_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Производитель\r\n\t</td>\r\n\t<td>\r\n\t\t Xiaomi\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Оперативная память / Память\r\n\t</td>\r\n\t<td>\r\n\t\t 8/256 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t «green»\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t<p>\r\n\t\t\t MediaTek&nbsp;Dimensity 8400 Ultra / 3250 ГГц / 8 ядер\r\n\t\t</p>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"7\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t<p>\r\n\t\t\t 6.67\"\r\n\t\t</p>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t<p>\r\n\t\t\t 2712x1220<br>\r\n\t\t</p>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Макс. яркость\r\n\t</td>\r\n\t<td>\r\n\t\t 3200 нит<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота обновления\r\n\t</td>\r\n\t<td>\r\n\t\t 120 ГЦ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Плотность пикселей на дюйм\r\n\t</td>\r\n\t<td>\r\n\t\t 446 пикс/дюйм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t AMOLED\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стекло\r\n\t</td>\r\n\t<td>\r\n\t\t защитное стекло&nbsp;Corning Gorilla Glass 7i<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"8\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение камеры\r\n\t</td>\r\n\t<td>\r\n\t\t 50 Мп + 8&nbsp;Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Макс. разрешение видео<br>\r\n\t</td>\r\n\t<td>\r\n\t\t 4K в 24, 30, 60 fps<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Диафрагма\r\n\t</td>\r\n\t<td>\r\n\t\t Широкоугольная — 50&nbsp;Мп, диафрагма f/1.5;<br>\r\n\t\t сверхширокоугольная — 8 Мп, диафрагма f/2.2;<br>\r\n\t\t Фронтальная: 20&nbsp;Мп, диафрагма f/2.2<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стабилизация изображения\r\n\t</td>\r\n\t<td>\r\n\t\t Оптическая стабилизация изображения&nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зум (фото)\r\n\t</td>\r\n\t<td>\r\n\t\t Оптический зум 2.0х\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Установленные объективы<br>\r\n\t</td>\r\n\t<td>\r\n\t\t Широкоугольный, Сверхширокоугольный<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вспышка&nbsp;\r\n\t</td>\r\n\t<td>\r\n\t\t LED\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции камер\r\n\t</td>\r\n\t<td>\r\n\t\t распознавание лиц<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Связь и подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Сотовая и беспроводная сеть\r\n\t</td>\r\n\t<td>\r\n\t\t 2G, 3G, 4G(LTE), 5G&nbsp;&nbsp;/&nbsp;802.11a, 802.11ac (Wi-Fi 5), 802.11ax (Wi-Fi 6), 802.11b, 802.11g, 802.11n<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Датчики\r\n\t</td>\r\n\t<td>\r\n\t\t Акселерометр, Гироскоп, Датчик освещенности, Датчик приближения, Компас<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разъём\r\n\t</td>\r\n\t<td>\r\n\t\t USB Type-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t SIM-карта\r\n\t</td>\r\n\t<td>\r\n\t\t dual-SIM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Тип аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\t Li-polymer\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Емкость аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\t 6000 mAh\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал\r\n\t</td>\r\n\t<td>\r\n\t\t Экокожа, пластик\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Высота\r\n\t</td>\r\n\t<td>\r\n\t\t 161&nbsp;мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ширина\r\n\t</td>\r\n\t<td>\r\n\t\t 75 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Толщина\r\n\t</td>\r\n\t<td>\r\n\t\t 8,3&nbsp;мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t 198&nbsp;г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Срок службы, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t Адаптер питания, Документация, Защитный чехол, Инструкция, Кабель Type-C, Скрепка, Смартфон\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][2768:29]": "45",
+    "PROP[31][2768:31]": "1441",
+    "PROP[32][3852372]": "2767",
+    "PROP[32][3852373]": "2769",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][3852371]": "2771",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8718782][VALUE][price]": "38990",
+    "PROP[78][8718782][VALUE][city]": "2345",
+    "PROP[78][8718782][VALUE][old_price]": "48990",
+    "PROP[78][8718783][VALUE][price]": "31990",
+    "PROP[78][8718783][VALUE][city]": "1372",
+    "PROP[78][8718783][VALUE][old_price]": "48990",
+    "PROP[78][8718784][VALUE][price]": "31990",
+    "PROP[78][8718784][VALUE][city]": "2752",
+    "PROP[78][8718784][VALUE][old_price]": "48990",
+    "PROP[78][8718785][VALUE][price]": "31990",
+    "PROP[78][8718785][VALUE][city]": "2314",
+    "PROP[78][8718785][VALUE][old_price]": "48990",
+    "PROP[78][8718786][VALUE][price]": "31990",
+    "PROP[78][8718786][VALUE][city]": "2315",
+    "PROP[78][8718786][VALUE][old_price]": "36990",
+    "PROP[78][8718787][VALUE][price]": "38990",
+    "PROP[78][8718787][VALUE][city]": "2349",
+    "PROP[78][8718787][VALUE][old_price]": "43990",
+    "PROP[78][8718788][VALUE][price]": "38990",
+    "PROP[78][8718788][VALUE][city]": "2347",
+    "PROP[78][8718788][VALUE][old_price]": "43990",
+    "PROP[78][8718789][VALUE][price]": "27990",
+    "PROP[78][8718789][VALUE][city]": "2346",
+    "PROP[78][8718789][VALUE][old_price]": "33490",
+    "PROP[78][8718790][VALUE][price]": "38990",
+    "PROP[78][8718790][VALUE][city]": "2344",
+    "PROP[78][8718790][VALUE][old_price]": "43990",
+    "PROP[78][8718791][VALUE][price]": "31990",
+    "PROP[78][8718791][VALUE][city]": "3054",
+    "PROP[78][8718791][VALUE][old_price]": "48990",
+    "PROP[78][8718792][VALUE][price]": "31990",
+    "PROP[78][8718792][VALUE][city]": "3182",
+    "PROP[78][8718792][VALUE][old_price]": "48990",
+    "PROP[78][8718793][VALUE][price]": "38990",
+    "PROP[78][8718793][VALUE][city]": "3012",
+    "PROP[78][8718793][VALUE][old_price]": "43990",
+    "PROP[78][8718794][VALUE][price]": "38990",
+    "PROP[78][8718794][VALUE][city]": "3108",
+    "PROP[78][8718794][VALUE][old_price]": "43990",
+    "PROP[78][8718795][VALUE][price]": "31990",
+    "PROP[78][8718795][VALUE][city]": "2350",
+    "PROP[78][8718795][VALUE][old_price]": "48990",
+    "PROP[78][8718796][VALUE][price]": "38990",
+    "PROP[78][8718796][VALUE][city]": "3319",
+    "PROP[78][8718796][VALUE][old_price]": "43990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Xiaomi Poco X7 Pro 5G 8/256GB Green купить в Альметьевске | Магазин RBS",
+      "Xiaomi Poco X7 Pro 5G 8/256GB Green купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Xiaomi Poco X7 Pro 5G 8/256 ГБ в зеленом цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Xiaomi Poco X7 Pro 5G 8/256 ГБ в зеленом цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Xiaomi Poco X7 Pro 5G 8/256 ГБ Green (Зеленый)",
+      "Xiaomi Poco X7 Pro 5G 8/256 ГБ Green (Зеленый)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Xiaomi Poco X7 Pro 5G Green 8/256GB | RBS Альметьевск",
+      "Xiaomi Poco X7 Pro 5G Green 8/256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "xiaomi-poco-x7-pro-5g-green-8-256gb-#ELEMENT_ID#",
+      "xiaomi-poco-x7-pro-5g-green-8-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Xiaomi Poco X7 Pro 5G Green 8/256GB | RBS Альметьевск",
+      "Xiaomi Poco X7 Pro 5G Green 8/256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "xiaomi-poco-x7-pro-5g-green-8-256gb-#ELEMENT_ID#",
+      "xiaomi-poco-x7-pro-5g-green-8-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "280",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "280",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "2768",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__2768_20__VALUE__TEXT_": {
+      "raw_html": "<h3>Новая радость для геймеров</h3>\r\n<p>\r\n\t Когда Xiaomi запустили POCO, они сразу дали понять: этот бренд для тех, кто любит мощь, скорость и доступность. А линейка “X” и вовсе стала настоящим хитом среди мобильных геймеров, а теперь пришло время её нового поколения. POCO X7 Pro сохранил все сильные стороны серии и при этом стал ещё лучше: экран стал чётче и плавнее, батарея – мощнее, корпус прочнее, а камера – достойной похвалы. Смартфон, который легко справляется с топовыми играми, долго держит заряд и делает классные фото? Да, теперь и такое возможно.\r\n</p>\r\n<h3>Видно мельчайшие детали</h3>\r\n<p>\r\n\t Все геймеры знают, что в шутерах и MOBA важна не только скорость реакции, но и то, насколько быстро все показывает экран. У POCO X7 Pro 6,67-дюймовый AMOLED-дисплей с разрешением 1,5K и частотой обновления 120 Гц, что значит, что каждое движение на экране плавное, а управление точное до миллиметра. Ловить пиксели больше не нужно, персонажи двигаются чётко, без размытий, а картинка остаётся детализированной даже в динамике. Ну а благодаря 3200 нит пиковой яркости дисплей остаётся читаемым даже под ярким солнцем. Можно набивать стрики прямо на улице, пока друзья залипают в телефон, разглядывая текстуры.\r\n</p>\r\n<h3>Неожиданно и приятно</h3>\r\n<p>\r\n\t Геймерский смартфон – это про скорость и производительность, но с камерой в этой серии обычно было не всё так радужно. Однако POCO X7 Pro ломает шаблоны: 50 Мп основная камера с оптической стабилизацией делает чёткие снимки даже на бегу. Ночная съёмка стала в разы лучше, а детализация позволяет снимать действительно крутые кадры. 8 Мп ультраширокий модуль захватывает больше пространства, и это идеально для пейзажей и групповых фото. В итоге теперь можно немного выйти в ирл и наделать множество классных снимков.\r\n</p>\r\n<h3>Смартфон, который не подведёт</h3>\r\n<p>\r\n\t Любой геймер знает, что самое страшное – это когда смартфон разряжается в разгар матча. POCO X7 Pro решает эту проблему с батареей на 6000 мАч. Играть, смотреть видео, листать ленту – всё это можно делать часами без страха увидеть 1% заряда. А если всё же умудрился посадить батарею, 90-ваттная быстрая зарядка восполнит энергию быстрее, чем вы успеете сделать перерыв на кофе. Всего 30 минут и можно снова уходить в игровой марафон.\r\n</p>",
+      "clean_text": "Новая радость для геймеров\nКогда Xiaomi запустили POCO, они сразу дали понять: этот бренд для тех, кто любит мощь, скорость и доступность. А линейка “X” и вовсе стала настоящим хитом среди мобильных геймеров, а теперь пришло время её нового поколения. POCO X7 Pro сохранил все сильные стороны серии и при этом стал ещё лучше: экран стал чётче и плавнее, батарея – мощнее, корпус прочнее, а камера – достойной похвалы. Смартфон, который легко справляется с топовыми играми, долго держит заряд и делает классные фото? Да, теперь и такое возможно.\nВидно мельчайшие детали\nВсе геймеры знают, что в шутерах и MOBA важна не только скорость реакции, но и то, насколько быстро все показывает экран. У POCO X7 Pro 6,67-дюймовый AMOLED-дисплей с разрешением 1,5K и частотой обновления 120 Гц, что значит, что каждое движение на экране плавное, а управление точное до миллиметра. Ловить пиксели больше не нужно, персонажи двигаются чётко, без размытий, а картинка остаётся детализированной даже в динамике. Ну а благодаря 3200 нит пиковой яркости дисплей остаётся читаемым даже под ярким солнцем. Можно набивать стрики прямо на улице, пока друзья залипают в телефон, разглядывая текстуры.\nНеожиданно и приятно\nГеймерский смартфон – это про скорость и производительность, но с камерой в этой серии обычно было не всё так радужно. Однако POCO X7 Pro ломает шаблоны: 50 Мп основная камера с оптической стабилизацией делает чёткие снимки даже на бегу. Ночная съёмка стала в разы лучше, а детализация позволяет снимать действительно крутые кадры. 8 Мп ультраширокий модуль захватывает больше пространства, и это идеально для пейзажей и групповых фото. В итоге теперь можно немного выйти в ирл и наделать множество классных снимков.\nСмартфон, который не подведёт\nЛюбой геймер знает, что самое страшное – это когда смартфон разряжается в разгар матча. POCO X7 Pro решает эту проблему с батареей на 6000 мАч. Играть, смотреть видео, листать ленту – всё это можно делать часами без страха увидеть 1% заряда. А если всё же умудрился посадить батарею, 90-ваттная быстрая зарядка восполнит энергию быстрее, чем вы успеете сделать перерыв на кофе. Всего 30 минут и можно снова уходить в игровой марафон."
+    },
+    "PROP_21__2768_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Производитель\r\n\t</td>\r\n\t<td>\r\n\t\t Xiaomi\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Оперативная память / Память\r\n\t</td>\r\n\t<td>\r\n\t\t 8/256 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t «green»\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t<p>\r\n\t\t\t MediaTek&nbsp;Dimensity 8400 Ultra / 3250 ГГц / 8 ядер\r\n\t\t</p>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"7\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t<p>\r\n\t\t\t 6.67\"\r\n\t\t</p>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t<p>\r\n\t\t\t 2712x1220<br>\r\n\t\t</p>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Макс. яркость\r\n\t</td>\r\n\t<td>\r\n\t\t 3200 нит<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота обновления\r\n\t</td>\r\n\t<td>\r\n\t\t 120 ГЦ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Плотность пикселей на дюйм\r\n\t</td>\r\n\t<td>\r\n\t\t 446 пикс/дюйм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t AMOLED\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стекло\r\n\t</td>\r\n\t<td>\r\n\t\t защитное стекло&nbsp;Corning Gorilla Glass 7i<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"8\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение камеры\r\n\t</td>\r\n\t<td>\r\n\t\t 50 Мп + 8&nbsp;Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Макс. разрешение видео<br>\r\n\t</td>\r\n\t<td>\r\n\t\t 4K в 24, 30, 60 fps<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Диафрагма\r\n\t</td>\r\n\t<td>\r\n\t\t Широкоугольная — 50&nbsp;Мп, диафрагма f/1.5;<br>\r\n\t\t сверхширокоугольная — 8 Мп, диафрагма f/2.2;<br>\r\n\t\t Фронтальная: 20&nbsp;Мп, диафрагма f/2.2<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стабилизация изображения\r\n\t</td>\r\n\t<td>\r\n\t\t Оптическая стабилизация изображения&nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зум (фото)\r\n\t</td>\r\n\t<td>\r\n\t\t Оптический зум 2.0х\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Установленные объективы<br>\r\n\t</td>\r\n\t<td>\r\n\t\t Широкоугольный, Сверхширокоугольный<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вспышка&nbsp;\r\n\t</td>\r\n\t<td>\r\n\t\t LED\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции камер\r\n\t</td>\r\n\t<td>\r\n\t\t распознавание лиц<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Связь и подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Сотовая и беспроводная сеть\r\n\t</td>\r\n\t<td>\r\n\t\t 2G, 3G, 4G(LTE), 5G&nbsp;&nbsp;/&nbsp;802.11a, 802.11ac (Wi-Fi 5), 802.11ax (Wi-Fi 6), 802.11b, 802.11g, 802.11n<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Датчики\r\n\t</td>\r\n\t<td>\r\n\t\t Акселерометр, Гироскоп, Датчик освещенности, Датчик приближения, Компас<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разъём\r\n\t</td>\r\n\t<td>\r\n\t\t USB Type-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t SIM-карта\r\n\t</td>\r\n\t<td>\r\n\t\t dual-SIM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Тип аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\t Li-polymer\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Емкость аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\t 6000 mAh\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал\r\n\t</td>\r\n\t<td>\r\n\t\t Экокожа, пластик\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Высота\r\n\t</td>\r\n\t<td>\r\n\t\t 161&nbsp;мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ширина\r\n\t</td>\r\n\t<td>\r\n\t\t 75 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Толщина\r\n\t</td>\r\n\t<td>\r\n\t\t 8,3&nbsp;мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t 198&nbsp;г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Срок службы, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t Адаптер питания, Документация, Защитный чехол, Инструкция, Кабель Type-C, Скрепка, Смартфон\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nПроизводитель\nXiaomi\nОперативная память / Память\n8/256 ГБ\nЦвет\n«green»\nПроцессор\nПроцессор\nMediaTek Dimensity 8400 Ultra / 3250 ГГц / 8 ядер\nДисплей\nДиагональ\n6.67\"\nРазрешение\n2712x1220\nМакс. яркость\n3200 нит\nЧастота обновления\n120 ГЦ\nПлотность пикселей на дюйм\n446 пикс/дюйм\nТип дисплея\nAMOLED\nСтекло\nзащитное стекло Corning Gorilla Glass 7i\nКамера\nРазрешение камеры\n50 Мп + 8 Мп\nМакс. разрешение видео\n4K в 24, 30, 60 fps\nДиафрагма\nШирокоугольная — 50 Мп, диафрагма f/1.5;\nсверхширокоугольная — 8 Мп, диафрагма f/2.2;\nФронтальная: 20 Мп, диафрагма f/2.2\nСтабилизация изображения\nОптическая стабилизация изображения\nЗум (фото)\nОптический зум 2.0х\nУстановленные объективы\nШирокоугольный, Сверхширокоугольный\nВспышка\nLED\nФункции камер\nраспознавание лиц\nСвязь и подключение\nСотовая и беспроводная сеть\n2G, 3G, 4G(LTE), 5G  / 802.11a, 802.11ac (Wi-Fi 5), 802.11ax (Wi-Fi 6), 802.11b, 802.11g, 802.11n\nДатчики\nАкселерометр, Гироскоп, Датчик освещенности, Датчик приближения, Компас\nРазъём\nUSB Type-C\nSIM-карта\ndual-SIM\nПитание\nТип аккумулятора\nLi-polymer\nЕмкость аккумулятора\n6000 mAh\nКорпус\nМатериал\nЭкокожа, пластик\nВысота\n161 мм\nШирина\n75 мм\nТолщина\n8,3 мм\nВес\n198 г\nЗаводские данные\nСтрана производителя\nКитай\nГарантия, мес\n12\nСрок службы, мес\n12\nКомплектация\nВ комплекте\nАдаптер питания, Документация, Защитный чехол, Инструкция, Кабель Type-C, Скрепка, Смартфон"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "9545",
+          "name": "Снимок экрана 2025-04-19 в 01.50.05.png",
+          "description": "",
+          "type": "image/png",
+          "size": "454397",
+          "width": "674",
+          "height": "710",
+          "input_name": "PROP[15][3852279]",
+          "real_url": "https://rbs-store.ru/upload/iblock/a04/srhofauf8xc8d2ehiqi8r3srekx0td3k.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/a04/200_200_1/srhofauf8xc8d2ehiqi8r3srekx0td3k.png"
+        },
+        {
+          "file_id": "9546",
+          "name": "Снимок экрана 2025-04-19 в 01.50.08.png",
+          "description": "",
+          "type": "image/png",
+          "size": "308509",
+          "width": "674",
+          "height": "710",
+          "input_name": "PROP[15][3852280]",
+          "real_url": "https://rbs-store.ru/upload/iblock/741/c17xrs75vwfzm4q9dpcssv651k23az0v.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/741/200_200_1/c17xrs75vwfzm4q9dpcssv651k23az0v.png"
+        },
+        {
+          "file_id": "9547",
+          "name": "Снимок экрана 2025-04-19 в 01.50.11.png",
+          "description": "",
+          "type": "image/png",
+          "size": "231803",
+          "width": "674",
+          "height": "710",
+          "input_name": "PROP[15][3852281]",
+          "real_url": "https://rbs-store.ru/upload/iblock/953/3hd8azliwf2wozw5hdl25ajwgt02uxjs.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/953/200_200_1/3hd8azliwf2wozw5hdl25ajwgt02uxjs.png"
+        },
+        {
+          "file_id": "9548",
+          "name": "Снимок экрана 2025-04-19 в 01.50.15.png",
+          "description": "",
+          "type": "image/png",
+          "size": "195570",
+          "width": "674",
+          "height": "710",
+          "input_name": "PROP[15][3852282]",
+          "real_url": "https://rbs-store.ru/upload/iblock/10b/0d1qqtkscv95c5ksk1zjmsozk24nn3ih.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/10b/200_200_1/0d1qqtkscv95c5ksk1zjmsozk24nn3ih.png"
+        },
+        {
+          "file_id": "9549",
+          "name": "Снимок экрана 2025-04-19 в 01.50.19.png",
+          "description": "",
+          "type": "image/png",
+          "size": "85437",
+          "width": "674",
+          "height": "710",
+          "input_name": "PROP[15][3852283]",
+          "real_url": "https://rbs-store.ru/upload/iblock/140/bvrkka1prvbkoq484as31gre44k83621.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/140/200_200_1/bvrkka1prvbkoq484as31gre44k83621.png"
+        },
+        {
+          "file_id": "9550",
+          "name": "Снимок экрана 2025-04-19 в 01.50.21.png",
+          "description": "",
+          "type": "image/png",
+          "size": "191967",
+          "width": "674",
+          "height": "710",
+          "input_name": "PROP[15][3852284]",
+          "real_url": "https://rbs-store.ru/upload/iblock/897/e5imb7ww8mwub4k9fejxierpt64ccm1s.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/897/200_200_1/e5imb7ww8mwub4k9fejxierpt64ccm1s.png"
+        },
+        {
+          "file_id": "9551",
+          "name": "Снимок экрана 2025-04-19 в 01.50.24.png",
+          "description": "",
+          "type": "image/png",
+          "size": "225383",
+          "width": "674",
+          "height": "710",
+          "input_name": "PROP[15][3852285]",
+          "real_url": "https://rbs-store.ru/upload/iblock/0bd/9fdi3ewzbqwr4qu8xr71qkia0op30vfx.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/0bd/200_200_1/9fdi3ewzbqwr4qu8xr71qkia0op30vfx.png"
+        },
+        {
+          "file_id": "9552",
+          "name": "Снимок экрана 2025-04-19 в 01.50.28.png",
+          "description": "",
+          "type": "image/png",
+          "size": "75023",
+          "width": "674",
+          "height": "710",
+          "input_name": "PROP[15][3852286]",
+          "real_url": "https://rbs-store.ru/upload/iblock/b6d/wrza184knypqth7efpk198zv4f4miukb.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/b6d/200_200_1/wrza184knypqth7efpk198zv4f4miukb.png"
+        },
+        {
+          "file_id": "9553",
+          "name": "Снимок экрана 2025-04-19 в 01.50.31.png",
+          "description": "",
+          "type": "image/png",
+          "size": "357990",
+          "width": "674",
+          "height": "710",
+          "input_name": "PROP[15][3852287]",
+          "real_url": "https://rbs-store.ru/upload/iblock/344/6ynz4q14o9kh64xznnyrx7w6rdl90bmw.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/344/200_200_1/6ynz4q14o9kh64xznnyrx7w6rdl90bmw.png"
+        },
+        {
+          "file_id": "9554",
+          "name": "Снимок экрана 2025-04-19 в 01.50.34.png",
+          "description": "",
+          "type": "image/png",
+          "size": "232684",
+          "width": "674",
+          "height": "710",
+          "input_name": "PROP[15][3852288]",
+          "real_url": "https://rbs-store.ru/upload/iblock/20f/go7nqs8nlok7bnyxcmz99pf8jkmpygv4.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/20f/200_200_1/go7nqs8nlok7bnyxcmz99pf8jkmpygv4.png"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "9545",
+          "name": "Снимок экрана 2025-04-19 в 01.50.05.png",
+          "description": "",
+          "type": "image/png",
+          "size": "454397",
+          "width": "674",
+          "height": "710",
+          "input_name": "PROP[15][3852279]",
+          "real_url": "https://rbs-store.ru/upload/iblock/a04/srhofauf8xc8d2ehiqi8r3srekx0td3k.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/a04/200_200_1/srhofauf8xc8d2ehiqi8r3srekx0td3k.png",
+          "local_path": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-19 в 01.50.05.png"
+        },
+        {
+          "file_id": "9546",
+          "name": "Снимок экрана 2025-04-19 в 01.50.08.png",
+          "description": "",
+          "type": "image/png",
+          "size": "308509",
+          "width": "674",
+          "height": "710",
+          "input_name": "PROP[15][3852280]",
+          "real_url": "https://rbs-store.ru/upload/iblock/741/c17xrs75vwfzm4q9dpcssv651k23az0v.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/741/200_200_1/c17xrs75vwfzm4q9dpcssv651k23az0v.png",
+          "local_path": "photos/tr_PROPERTY_15/002_Снимок экрана 2025-04-19 в 01.50.08.png"
+        },
+        {
+          "file_id": "9547",
+          "name": "Снимок экрана 2025-04-19 в 01.50.11.png",
+          "description": "",
+          "type": "image/png",
+          "size": "231803",
+          "width": "674",
+          "height": "710",
+          "input_name": "PROP[15][3852281]",
+          "real_url": "https://rbs-store.ru/upload/iblock/953/3hd8azliwf2wozw5hdl25ajwgt02uxjs.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/953/200_200_1/3hd8azliwf2wozw5hdl25ajwgt02uxjs.png",
+          "local_path": "photos/tr_PROPERTY_15/003_Снимок экрана 2025-04-19 в 01.50.11.png"
+        },
+        {
+          "file_id": "9548",
+          "name": "Снимок экрана 2025-04-19 в 01.50.15.png",
+          "description": "",
+          "type": "image/png",
+          "size": "195570",
+          "width": "674",
+          "height": "710",
+          "input_name": "PROP[15][3852282]",
+          "real_url": "https://rbs-store.ru/upload/iblock/10b/0d1qqtkscv95c5ksk1zjmsozk24nn3ih.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/10b/200_200_1/0d1qqtkscv95c5ksk1zjmsozk24nn3ih.png",
+          "local_path": "photos/tr_PROPERTY_15/004_Снимок экрана 2025-04-19 в 01.50.15.png"
+        },
+        {
+          "file_id": "9549",
+          "name": "Снимок экрана 2025-04-19 в 01.50.19.png",
+          "description": "",
+          "type": "image/png",
+          "size": "85437",
+          "width": "674",
+          "height": "710",
+          "input_name": "PROP[15][3852283]",
+          "real_url": "https://rbs-store.ru/upload/iblock/140/bvrkka1prvbkoq484as31gre44k83621.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/140/200_200_1/bvrkka1prvbkoq484as31gre44k83621.png",
+          "local_path": "photos/tr_PROPERTY_15/005_Снимок экрана 2025-04-19 в 01.50.19.png"
+        },
+        {
+          "file_id": "9550",
+          "name": "Снимок экрана 2025-04-19 в 01.50.21.png",
+          "description": "",
+          "type": "image/png",
+          "size": "191967",
+          "width": "674",
+          "height": "710",
+          "input_name": "PROP[15][3852284]",
+          "real_url": "https://rbs-store.ru/upload/iblock/897/e5imb7ww8mwub4k9fejxierpt64ccm1s.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/897/200_200_1/e5imb7ww8mwub4k9fejxierpt64ccm1s.png",
+          "local_path": "photos/tr_PROPERTY_15/006_Снимок экрана 2025-04-19 в 01.50.21.png"
+        },
+        {
+          "file_id": "9551",
+          "name": "Снимок экрана 2025-04-19 в 01.50.24.png",
+          "description": "",
+          "type": "image/png",
+          "size": "225383",
+          "width": "674",
+          "height": "710",
+          "input_name": "PROP[15][3852285]",
+          "real_url": "https://rbs-store.ru/upload/iblock/0bd/9fdi3ewzbqwr4qu8xr71qkia0op30vfx.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/0bd/200_200_1/9fdi3ewzbqwr4qu8xr71qkia0op30vfx.png",
+          "local_path": "photos/tr_PROPERTY_15/007_Снимок экрана 2025-04-19 в 01.50.24.png"
+        },
+        {
+          "file_id": "9552",
+          "name": "Снимок экрана 2025-04-19 в 01.50.28.png",
+          "description": "",
+          "type": "image/png",
+          "size": "75023",
+          "width": "674",
+          "height": "710",
+          "input_name": "PROP[15][3852286]",
+          "real_url": "https://rbs-store.ru/upload/iblock/b6d/wrza184knypqth7efpk198zv4f4miukb.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/b6d/200_200_1/wrza184knypqth7efpk198zv4f4miukb.png",
+          "local_path": "photos/tr_PROPERTY_15/008_Снимок экрана 2025-04-19 в 01.50.28.png"
+        },
+        {
+          "file_id": "9553",
+          "name": "Снимок экрана 2025-04-19 в 01.50.31.png",
+          "description": "",
+          "type": "image/png",
+          "size": "357990",
+          "width": "674",
+          "height": "710",
+          "input_name": "PROP[15][3852287]",
+          "real_url": "https://rbs-store.ru/upload/iblock/344/6ynz4q14o9kh64xznnyrx7w6rdl90bmw.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/344/200_200_1/6ynz4q14o9kh64xznnyrx7w6rdl90bmw.png",
+          "local_path": "photos/tr_PROPERTY_15/009_Снимок экрана 2025-04-19 в 01.50.31.png"
+        },
+        {
+          "file_id": "9554",
+          "name": "Снимок экрана 2025-04-19 в 01.50.34.png",
+          "description": "",
+          "type": "image/png",
+          "size": "232684",
+          "width": "674",
+          "height": "710",
+          "input_name": "PROP[15][3852288]",
+          "real_url": "https://rbs-store.ru/upload/iblock/20f/go7nqs8nlok7bnyxcmz99pf8jkmpygv4.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/20f/200_200_1/go7nqs8nlok7bnyxcmz99pf8jkmpygv4.png",
+          "local_path": "photos/tr_PROPERTY_15/010_Снимок экрана 2025-04-19 в 01.50.34.png"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/a04/srhofauf8xc8d2ehiqi8r3srekx0td3k.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/a04/srhofauf8xc8d2ehiqi8r3srekx0td3k.png",
+      "name": "Снимок экрана 2025-04-19 в 01.50.05.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-19 в 01.50.05.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/741/c17xrs75vwfzm4q9dpcssv651k23az0v.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/741/c17xrs75vwfzm4q9dpcssv651k23az0v.png",
+      "name": "Снимок экрана 2025-04-19 в 01.50.08.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_Снимок экрана 2025-04-19 в 01.50.08.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/953/3hd8azliwf2wozw5hdl25ajwgt02uxjs.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/953/3hd8azliwf2wozw5hdl25ajwgt02uxjs.png",
+      "name": "Снимок экрана 2025-04-19 в 01.50.11.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_Снимок экрана 2025-04-19 в 01.50.11.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/10b/0d1qqtkscv95c5ksk1zjmsozk24nn3ih.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/10b/0d1qqtkscv95c5ksk1zjmsozk24nn3ih.png",
+      "name": "Снимок экрана 2025-04-19 в 01.50.15.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_Снимок экрана 2025-04-19 в 01.50.15.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/140/bvrkka1prvbkoq484as31gre44k83621.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/140/bvrkka1prvbkoq484as31gre44k83621.png",
+      "name": "Снимок экрана 2025-04-19 в 01.50.19.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/005_Снимок экрана 2025-04-19 в 01.50.19.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/897/e5imb7ww8mwub4k9fejxierpt64ccm1s.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/897/e5imb7ww8mwub4k9fejxierpt64ccm1s.png",
+      "name": "Снимок экрана 2025-04-19 в 01.50.21.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/006_Снимок экрана 2025-04-19 в 01.50.21.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/0bd/9fdi3ewzbqwr4qu8xr71qkia0op30vfx.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/0bd/9fdi3ewzbqwr4qu8xr71qkia0op30vfx.png",
+      "name": "Снимок экрана 2025-04-19 в 01.50.24.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/007_Снимок экрана 2025-04-19 в 01.50.24.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/b6d/wrza184knypqth7efpk198zv4f4miukb.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/b6d/wrza184knypqth7efpk198zv4f4miukb.png",
+      "name": "Снимок экрана 2025-04-19 в 01.50.28.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/008_Снимок экрана 2025-04-19 в 01.50.28.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/344/6ynz4q14o9kh64xznnyrx7w6rdl90bmw.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/344/6ynz4q14o9kh64xznnyrx7w6rdl90bmw.png",
+      "name": "Снимок экрана 2025-04-19 в 01.50.31.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/009_Снимок экрана 2025-04-19 в 01.50.31.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/20f/go7nqs8nlok7bnyxcmz99pf8jkmpygv4.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/20f/go7nqs8nlok7bnyxcmz99pf8jkmpygv4.png",
+      "name": "Снимок экрана 2025-04-19 в 01.50.34.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/010_Снимок экрана 2025-04-19 в 01.50.34.png"
+    }
+  ],
+  "page_photo_candidates": []
+}

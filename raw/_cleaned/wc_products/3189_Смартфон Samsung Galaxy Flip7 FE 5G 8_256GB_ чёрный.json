@@ -1,0 +1,384 @@
+{
+  "name": "Смартфон Samsung Galaxy Flip7 FE 5G 8/256GB, чёрный",
+  "description": "Смартфон Samsung F7FE Black выполнен в складном форм-факторе Flip с корпусом из металла и закаленного стекла. Конструкция обеспечивает компактность в сложенном состоянии и раскрывается в полноразмерный экран. Защита от влаги и пыли соответствует стандарту IP48.\n• Камера 50 МП с технологией ProVisual\nОсновная двойная камера фиксирует детализированные изображения с точной цветопередачей, включая оттенки кожи и текстуры. Ночной режим автоматически активируется при слабом освещении, снижая шум и повышая резкость. Функция FlexMode позволяет снимать без рук под любым углом, Dual Preview выводит изображение на внешний экран для контроля композиции.\n• Внешний экран с персонализацией\nПанель Now Bar на 3,4-дюймовом Super AMOLED-дисплее предоставляет быстрый доступ к уведомлениям, управлению музыкой и сводке «Мой день» (погода, активность). One UI 8 позволяет настраивать виджеты, обои и мультиоконные компоновки без раскрытия смартфона.\n• Производительность Exynos 2400\nДесятиядерный процессор (до 3,21 ГГц) в сочетании с оперативной памятью LPDDR5X обеспечивает плавную работу Android 16 и приложений. Архитектура включает энергоэффективные ядра Cortex-A520, оптимизирующие расход батареи.\n• Защита данных Knox Vault\nПерсональная информация обрабатывается локально благодаря модулю Personal Data Engine. Knox Matrix создаёт единую экосистему безопасности для всех подключённых устройств, контролируя доступ к конфиденциальным данным.\nУстройство оснащено 6,7-дюймовым складным Dynamic AMOLED 2X-экраном разрешением 2640х1080 пикселей с частотой обновления 120 Гц, аккумулятором 4000 мА*ч с поддержкой беспроводной зарядки 15 Вт и быстрой зарядки 25 Вт. Беспроводные коммуникации представлены модулям Wi-Fi 6E, Bluetooth 5.4, NFC. Модель поддерживает подключение к мобильным сетям стандартов вплоть до 5G. Объём встроенной памяти - 256 Гб.",
+  "short_description": "Смартфон Samsung F7FE Black выполнен в складном форм-факторе Flip с корпусом из металла и закаленного стекла. Конструкция обеспечивает компактность в сложенном состоянии и раскрывается в полноразмерный экран. Защита от влаги и пыли соответствует стандарту IP48.",
+  "regular_price": "94990",
+  "sale_price": "76990",
+  "sku": "smartfon-samsung-galaxy-flip7-fe-5g-8-256gb-chyernyy",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Смартфоны > Samsung > Galaxy"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_yt0hj9rf3xscrpt0dlwjvys3p5ap4ccf.jpg",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_66ohfinedisbai333tnoat9rwzmomh0h.jpg",
+    "photos/tr_PROPERTY_15/003_ymwd7pwlhmdbcpaokqauqf60gz2vrtc9.jpg",
+    "photos/tr_PROPERTY_15/004_0861cmextvbw5ywqv3tqkbq72be2ktnn.jpg",
+    "photos/tr_PROPERTY_15/005_aghocqj9lo2idjk2m356s0zgxux84mjr.jpg",
+    "photos/tr_PROPERTY_15/006_8iksydof1gdq1xy7d67xyfi9c9glgsam.jpg"
+  ],
+  "attributes": [
+    {
+      "name": "Серия",
+      "options": [
+        "Samsung Galaxy Flip7 FE"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Память",
+      "options": [
+        "128"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "Белый"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Процессор",
+      "options": [
+        "10 ядер"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Диагональ",
+      "options": [
+        "6,7 дюйма"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Разрешение",
+      "options": [
+        "2640 х 1080 пикселей"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Частота основного экрана",
+      "options": [
+        "120 Гц"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Тип основного экрана",
+      "options": [
+        "Dynamic AMOLED 2X"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Разрешение основного экрана",
+      "options": [
+        "2640 × 1080 пикселей (FHD+)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Разрешение камеры",
+      "options": [
+        "50 MП + 120 MП + 10,0 MП"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Диафрагма",
+      "options": [
+        "F1.8, F2.2"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Замедленное движение",
+      "options": [
+        "240 кадров в секунду (1080p)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Зум",
+      "options": [
+        "10-кратным цифровым зумом (x)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Функции камеры",
+      "options": [
+        "Автофокус"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Разрешение фронтальной камеры",
+      "options": [
+        "12,0 MП"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Диафрагма фронтальной камеры",
+      "options": [
+        "F2.2"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Сотовая и беспроводная сеть",
+      "options": [
+        "Функция NFC/ Smart Switch/ Wi-Fi Direct / Bluetooth v5.4"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    },
+    {
+      "name": "Системы геолокации",
+      "options": [
+        "GPS, ГЛОНАСС, Beidou, Galileo, QZSS"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 18
+    },
+    {
+      "name": "Разъём",
+      "options": [
+        "USB Type-C"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 19
+    },
+    {
+      "name": "SIM-карта",
+      "options": [
+        "Две SIM-карты"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 20
+    },
+    {
+      "name": "Воспроизведение видео",
+      "options": [
+        "До 24 часов"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 21
+    },
+    {
+      "name": "Емкость аккумулятора",
+      "options": [
+        "4000 мАч"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 22
+    },
+    {
+      "name": "Материал",
+      "options": [
+        "Металл и стекло"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 23
+    },
+    {
+      "name": "Высота",
+      "options": [
+        "165,1 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 24
+    },
+    {
+      "name": "Ширина",
+      "options": [
+        "71,9 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 25
+    },
+    {
+      "name": "Толщина",
+      "options": [
+        "6,9 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 26
+    },
+    {
+      "name": "Вес",
+      "options": [
+        "187 г"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 27
+    },
+    {
+      "name": "Поддержка S Pen",
+      "options": [
+        "Да"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 28
+    },
+    {
+      "name": "Тип разблокировки",
+      "options": [
+        "Распознание лица / Отпечаток пальца"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 29
+    },
+    {
+      "name": "Кнопка Action",
+      "options": [
+        "Да"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 30
+    },
+    {
+      "name": "Датчики",
+      "options": [
+        "G-сенсор (акселерометр) / гироскоп / датчик освещенности, барометр / датчик Холла / датчик отпечатков пальцев / геомагнитный датчик / датчик присутствия"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 31
+    },
+    {
+      "name": "Защита от воды",
+      "options": [
+        "Влагозащита по стандарту IP48"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 32
+    },
+    {
+      "name": "Доп. возможности",
+      "options": [
+        "Cистема камер Quad Tele / процессор камеры ProVisual / поддержка стeреозвука / поддержка Galaxy Wearables / поддержка Samsung DeX / поддержка SmartThings / поддержка стриминг звука для слуховых аппаратов (ASHA) / функция Super HDR / функция «Синхронный перевод» / функция «Vision Booster» / искусственный интеллект Galaxy AI"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 33
+    },
+    {
+      "name": "Страна производителя",
+      "options": [
+        "Вьетнам"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 34
+    },
+    {
+      "name": "Гарантия, мес",
+      "options": [
+        "12"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 35
+    },
+    {
+      "name": "Срок службы, мес",
+      "options": [
+        "12"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 36
+    },
+    {
+      "name": "В комплекте",
+      "options": [
+        "S/ Flip7 FE / USB - C кабель"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 37
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 3189
+    },
+    {
+      "key": "product_key",
+      "value": "3189_Смартфон Samsung Galaxy Flip7 FE 5G 8_256GB_ чёрный"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "3189_Смартфон Samsung Galaxy Flip7 FE 5G 8_256GB_ чёрный\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "3189_Смартфон Samsung Galaxy Flip7 FE 5G 8_256GB_ чёрный\\raw\\page.html"
+    },
+    {
+      "key": "property_31_id",
+      "value": 113
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": "187 г",
+  "length": null,
+  "width": "71,9 мм",
+  "height": "165,1 мм",
+  "mapping_source": "mapping.php"
+}

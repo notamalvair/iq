@@ -1,0 +1,309 @@
+{
+  "name": "Pixel 8 Pro 12/128 Obsidian",
+  "description": "Pixel от компании Google стало ещё быстрее с процессором Google Tensor G2, служащим для обработки множества различных задач одновременно, и чипом безопасности Titan M2, отвечающим за сохранность всех ваших данных. При этом общий дизайн смартфона получил соответствующее обновление, а система камер, расположенных на тыльной стороне устройства, вышла на новый уровень.\n6.7-дюймовый QHD+ экран смартфона обеспечивает яркую и чёткую картинку, позволяя разглядеть на фотографиях и видео даже самые неприметные детали. Каждое движение, каждая анимация отдаёт плавностью, ведь максимальная частота дисплея варьируется от 10 до 120 Гц - в зависимости от того, какое приложение запущено и отдаётся ли приоритет энергоэффективности или производительности. Экран Pixel стал на 25% ярче, что особенно заметно при использовании смартфона вне дома: общайтесь, читайте и узнавайте последние новости даже при ярком солнечном свете.\nPixelPixel 7 спроектирован с заботой об окружающей среде: смартфон на 100% выполнен из переработанного алюминия. Устройство защищено от ударов и царапин с помощью стекла Corning Gorilla Glass Victus, а также обладает устойчивостью к влаге, соответствуя установленному стандарту IP68.\nЯдро любого смартфона - это его процессор, и важно, чтобы он отличался как высокой производительностью, так и энергоэффективностью. Tensor G2, разработанный компанией Google, полностью отвечает этим двум критериям. Pixel способен переводить с одного языка на другой в реальном времени, стирая языковые барьеры между собеседниками из любых стран. А с системой фильтрации шумов вы будете четче слышать звонящих вам людей: смартфон самостоятельно уберет фоновые помехи и усилит голос собеседника, позволяя воспринимать его без усилий даже при нахождении в шумном помещении.\nС адаптивной батареей Pixel 7 Pro проработает свыше 24 часа без необходимости обращения к розетке: в простое смартфон сам снизит энергопотребление, увеличив таким образом общее время работы. И даже больше: в режиме Extreme Battery Saver время активности Пиксель продлится до 72 часов.\nОт мельчайших снежинок до завораживающих раскинувшихся пейзажей - с Pixel 7 Pro вы запечатлеете любой момент жизни с максимумом деталями. Pixel оборудован системой из трех камер, расположенных на тыльной стороне смартфона: ультраширокая камера 12 МП с углом обзора 125.8, камера 50 МП с сенсором, захватывающим теперь больше света, чем раньше, а также телефотокамера 48 МП с возможностью увеличения изображения до 5-10 раз.",
+  "short_description": "Pixel от компании Google стало ещё быстрее с процессором Google Tensor G2, служащим для обработки множества различных задач одновременно, и чипом безопасности Titan M2, отвечающим за сохранность всех ваших данных. При этом общий дизайн смартфона получил соответствующее обновление, а система камер, расположенных на тыльной стороне устройства, вышла на новый уровень.",
+  "regular_price": "61990",
+  "sale_price": "48990",
+  "sku": "pixel-8-pro-12-128-obsidian",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Смартфоны > Google Pixel"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_optimize _92_.webp",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_optimize _94_.webp",
+    "photos/tr_PROPERTY_15/003_optimize _93_.webp"
+  ],
+  "attributes": [
+    {
+      "name": "Серия",
+      "options": [
+        "Pixel 8 Pro"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Память",
+      "options": [
+        "128 ГБ"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "Obsidian"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Процессор",
+      "options": [
+        "Google Tensor G3"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Диагональ",
+      "options": [
+        "6.7\""
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Разрешение",
+      "options": [
+        "2992 × 1344"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Плотность пикселей на дюйм",
+      "options": [
+        "512"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Тип дисплея",
+      "options": [
+        "Super Actua LTPO OLED"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Разрешение камеры",
+      "options": [
+        "50 Мп + 10,5 Мп + 48 Мп"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Тип объектива",
+      "options": [
+        "Основной / Сверхширокоугольный / Телефото"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Диафрагма",
+      "options": [
+        "тройная основная камера (50 МП (широкоугольная, 1/1.31\", OIS, f/1.68, лазерный автофокус), 48 МП (телефото, 5x оптический зум, OIS, f/2.8), 48 МП (ультраширокая, автофокус, макро, f/2.0)), фронтальная камера 10,5 МП."
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Стабилизация изображения",
+      "options": [
+        "реализована оптическая стабилизация изображения (OIS)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Функции камеры",
+      "options": [
+        "оснащён тройной системой камер"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Стандарт связи",
+      "options": [
+        "2G, 3G, 4G LTE, 5G"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Беспроводные интерфейсы",
+      "options": [
+        "Bluetooth, NFC, Wi-Fi, USB Type-C"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Стандарт Wi-Fi",
+      "options": [
+        "802.11ax"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Поддержка NFC",
+      "options": [
+        "Есть"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    },
+    {
+      "name": "Емкость аккумулятора",
+      "options": [
+        "5050 мА⋅ч"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 18
+    },
+    {
+      "name": "Зарядка",
+      "options": [
+        "От сети / От компьютера"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 19
+    },
+    {
+      "name": "Воспроизведение видео",
+      "options": [
+        "До 20 часов"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 20
+    },
+    {
+      "name": "Функции зарядки",
+      "options": [
+        "беспроводная зарядка, быстрая зарядка"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 21
+    },
+    {
+      "name": "Аккумулятор",
+      "options": [
+        "несъёмный"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 22
+    },
+    {
+      "name": "Материал",
+      "options": [
+        "металл"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 23
+    },
+    {
+      "name": "Высота",
+      "options": [
+        "147 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 24
+    },
+    {
+      "name": "Ширина",
+      "options": [
+        "70 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 25
+    },
+    {
+      "name": "Толщина",
+      "options": [
+        "7,6 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 26
+    },
+    {
+      "name": "Вес",
+      "options": [
+        "0.39 с учётом коробки"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 27
+    },
+    {
+      "name": "Датчики",
+      "options": [
+        "акселерометр, барометр, гироскоп, датчик освещённости, датчик приближения, компас"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 28
+    },
+    {
+      "name": "В комплекте",
+      "options": [
+        "USB кабель; Инструкция; Ключ-скрепка;"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 29
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 3233
+    },
+    {
+      "key": "product_key",
+      "value": "3233_Pixel 8 Pro 12_128 Obsidian"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "3233_Pixel 8 Pro 12_128 Obsidian\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "3233_Pixel 8 Pro 12_128 Obsidian\\raw\\page.html"
+    },
+    {
+      "key": "property_31_id",
+      "value": 1420
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": "0.39 с учётом коробки",
+  "length": null,
+  "width": "70 мм",
+  "height": "147 мм",
+  "mapping_source": "mapping.php"
+}

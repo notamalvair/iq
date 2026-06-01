@@ -1,0 +1,413 @@
+{
+  "product_id": 4168,
+  "name": "OnePlus 15 12/256 Violet",
+  "code": "oneplus-15-12-256-violet",
+  "active": true,
+  "sort": 500,
+  "product_key": "4168_OnePlus 15 12_256 Violet",
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4168&WF=Y&find_section_section=320&lang=ru&type=catalog",
+    "fetched_at": "2026-04-02T11:18:14.278175+00:00",
+    "raw_html_path": "raw/page.html",
+    "product_dir": "bitrix_export_output\\4168_OnePlus 15 12_256 Violet"
+  },
+  "document": {
+    "title": "Каталог: Элемент: OnePlus 15 12/256 Violet - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: OnePlus 15 12/256 Violet - Редактирование"
+  },
+  "sections": {
+    "section_ids": [
+      320
+    ],
+    "primary_section_id": 0,
+    "find_section_section": 320
+  },
+  "content": {
+    "preview_text": "",
+    "preview_text_type": "text",
+    "detail_text": "",
+    "detail_text_type": "text",
+    "marketing_html": "OnePlus 15 12/256 Violet — флагманский смартфон с современными техническими решениями и сбалансированным набором характеристик. Модель оснащена крупным OLED‑экраном с высокой частотой обновления, что обеспечивает плавное отображение интерфейса и мультимедийного контента. <br>\r\n PhoneArena<br>\r\n <br>\r\n Смартфон построен на базе процессора Snapdragon 8 Elite Gen 5 с графическим ускорителем Adreno 840 и комплектуется 12 ГБ оперативной памяти и 256 ГБ встроенного хранилища. Такая конфигурация обеспечивает стабильную работу системы и высокую скорость отклика при повседневных задачах и запуске приложений. <br>\r\n PhoneArena<br>\r\n <br>\r\n Тройная камера позволяет делать фото высокого разрешения в различных условиях освещения, а фронтальная камера подходит для видеосвязи и селфи. Мощный аккумулятор обеспечивает продолжительное время работы без подзарядки и поддерживает как проводную, так и беспроводную зарядку. <br>\r\n PhoneArena<br>\r\n <br>\r\nЦветовое исполнение Violet отличается эстетичным оформлением корпуса, что придаёт устройству современный вид",
+    "marketing_text": "OnePlus 15 12/256 Violet — флагманский смартфон с современными техническими решениями и сбалансированным набором характеристик. Модель оснащена крупным OLED‑экраном с высокой частотой обновления, что обеспечивает плавное отображение интерфейса и мультимедийного контента.\nPhoneArena\nСмартфон построен на базе процессора Snapdragon 8 Elite Gen 5 с графическим ускорителем Adreno 840 и комплектуется 12 ГБ оперативной памяти и 256 ГБ встроенного хранилища. Такая конфигурация обеспечивает стабильную работу системы и высокую скорость отклика при повседневных задачах и запуске приложений.\nPhoneArena\nТройная камера позволяет делать фото высокого разрешения в различных условиях освещения, а фронтальная камера подходит для видеосвязи и селфи. Мощный аккумулятор обеспечивает продолжительное время работы без подзарядки и поддерживает как проводную, так и беспроводную зарядку.\nPhoneArena\nЦветовое исполнение Violet отличается эстетичным оформлением корпуса, что придаёт устройству современный вид",
+    "specs_html": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tOnePlus 15\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tViolet\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t12 ГБ RAM / 256 ГБ встроенной\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Операционная система</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid 16 с оболочкой OxygenOS 16\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t6.78″ LTPO AMOLED, 2772×1272, 165 Гц, HDR10+\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tQualcomm Snapdragon 8 Elite Gen 5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Графика</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAdreno 840\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Основная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t50 Мп (основной) + 50 Мп (широкоугольная) + 50 Мп (телефото)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Фронтальная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t32 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Видео</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tЗапись до 8K / 4K UHD\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t5G, Wi‑Fi 7, Bluetooth 6, NFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСтереодинамики\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аккумулятор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t7300 мА·ч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Зарядка</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t120 W проводная, 50 W беспроводная\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Защита корпуса</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tIP66/68/69/69K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Габариты</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t161.4 × 76.7 × 8.1 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Вес</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈211 г\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "specs_text": "Модель\nOnePlus 15\nЦвет\nViolet\nПамять\n12 ГБ RAM / 256 ГБ встроенной\nОперационная система\nAndroid 16 с оболочкой OxygenOS 16\nЭкран\n6.78″ LTPO AMOLED, 2772×1272, 165 Гц, HDR10+\nПроцессор\nQualcomm Snapdragon 8 Elite Gen 5\nГрафика\nAdreno 840\nОсновная камера\n50 Мп (основной) + 50 Мп (широкоугольная) + 50 Мп (телефото)\nФронтальная камера\n32 Мп\nВидео\nЗапись до 8K / 4K UHD\nСвязь\n5G, Wi‑Fi 7, Bluetooth 6, NFC\nАудио\nСтереодинамики\nАккумулятор\n7300 мА·ч\nЗарядка\n120 W проводная, 50 W беспроводная\nЗащита корпуса\nIP66/68/69/69K\nГабариты\n161.4 × 76.7 × 8.1 мм\nВес\n≈211 г",
+    "spec_rows": [
+      {
+        "section": "",
+        "name": "Модель",
+        "value": "OnePlus 15"
+      },
+      {
+        "section": "",
+        "name": "Цвет",
+        "value": "Violet"
+      },
+      {
+        "section": "",
+        "name": "Память",
+        "value": "12 ГБ RAM / 256 ГБ встроенной"
+      },
+      {
+        "section": "",
+        "name": "Операционная система",
+        "value": "Android 16 с оболочкой OxygenOS 16"
+      },
+      {
+        "section": "",
+        "name": "Экран",
+        "value": "6.78″ LTPO AMOLED, 2772×1272, 165 Гц, HDR10+"
+      },
+      {
+        "section": "",
+        "name": "Процессор",
+        "value": "Qualcomm Snapdragon 8 Elite Gen 5"
+      },
+      {
+        "section": "",
+        "name": "Графика",
+        "value": "Adreno 840"
+      },
+      {
+        "section": "",
+        "name": "Основная камера",
+        "value": "50 Мп (основной) + 50 Мп (широкоугольная) + 50 Мп (телефото)"
+      },
+      {
+        "section": "",
+        "name": "Фронтальная камера",
+        "value": "32 Мп"
+      },
+      {
+        "section": "",
+        "name": "Видео",
+        "value": "Запись до 8K / 4K UHD"
+      },
+      {
+        "section": "",
+        "name": "Связь",
+        "value": "5G, Wi‑Fi 7, Bluetooth 6, NFC"
+      },
+      {
+        "section": "",
+        "name": "Аудио",
+        "value": "Стереодинамики"
+      },
+      {
+        "section": "",
+        "name": "Аккумулятор",
+        "value": "7300 мА·ч"
+      },
+      {
+        "section": "",
+        "name": "Зарядка",
+        "value": "120 W проводная, 50 W беспроводная"
+      },
+      {
+        "section": "",
+        "name": "Защита корпуса",
+        "value": "IP66/68/69/69K"
+      },
+      {
+        "section": "",
+        "name": "Габариты",
+        "value": "161.4 × 76.7 × 8.1 мм"
+      },
+      {
+        "section": "",
+        "name": "Вес",
+        "value": "≈211 г"
+      }
+    ]
+  },
+  "seo": {
+    "meta_title": "OnePlus 15 12/256GB Violet купить в Альметьевске | Магазин RBS",
+    "meta_keywords": null,
+    "meta_description": "Купить OnePlus 15 12/256 ГБ в фиолетовом цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+    "page_title": "OnePlus 15 12/256 ГБ Violet (Фиолетовый)",
+    "tags": ""
+  },
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/7ca/fx80y7wgxkx11d9plsphqzsizdlhmjyv.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/7ca/fx80y7wgxkx11d9plsphqzsizdlhmjyv.jpg",
+      "name": "127111.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_127111.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/d12/mgrdk119sfgno1zx51tusb9nap42zljd.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/d12/mgrdk119sfgno1zx51tusb9nap42zljd.jpg",
+      "name": "a_127111_363363.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_a_127111_363363.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/b22/1e3pg9cpxv1ffs87sp2a9adjmwto3nfs.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/b22/1e3pg9cpxv1ffs87sp2a9adjmwto3nfs.jpg",
+      "name": "a_127111_363362.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_a_127111_363362.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/6e0/st446f97ptirm8z6538jvxhdbqxjew05.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/6e0/st446f97ptirm8z6538jvxhdbqxjew05.jpg",
+      "name": "a_127111_363361.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_a_127111_363361.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/525/f78q0nbtfo2bmi4uvx9t7y69zbv62f0s.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/525/f78q0nbtfo2bmi4uvx9t7y69zbv62f0s.jpg",
+      "name": "a_127111_363357.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/005_a_127111_363357.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/932/mbiqkjymca2s07rwc1tad98hgs0fnvsl.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/932/mbiqkjymca2s07rwc1tad98hgs0fnvsl.jpg",
+      "name": "a_127111_363356.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/006_a_127111_363356.jpg"
+    }
+  ],
+  "photo_file_ids": [
+    10537,
+    10538,
+    10539,
+    10540,
+    10541,
+    10542
+  ],
+  "pricing": {
+    "offers": [
+      {
+        "row_key": "8700598",
+        "city_id": 2350,
+        "price": 74990,
+        "old_price": 79990,
+        "discount": 5000
+      },
+      {
+        "row_key": "8700599",
+        "city_id": 1372,
+        "price": 74990,
+        "old_price": 79990,
+        "discount": 5000
+      },
+      {
+        "row_key": "8700600",
+        "city_id": 3182,
+        "price": 74990,
+        "old_price": 79990,
+        "discount": 5000
+      },
+      {
+        "row_key": "8700601",
+        "city_id": 2752,
+        "price": 74990,
+        "old_price": 79990,
+        "discount": 5000
+      },
+      {
+        "row_key": "8700602",
+        "city_id": 3054,
+        "price": 74990,
+        "old_price": 79990,
+        "discount": 5000
+      },
+      {
+        "row_key": "8700603",
+        "city_id": 2314,
+        "price": 74990,
+        "old_price": 79990,
+        "discount": 5000
+      },
+      {
+        "row_key": "8700604",
+        "city_id": 2345,
+        "price": 74990,
+        "old_price": 84990,
+        "discount": 10000
+      }
+    ],
+    "min_price": 74990,
+    "max_price": 74990,
+    "cities": [
+      1372,
+      2314,
+      2345,
+      2350,
+      2752,
+      3054,
+      3182
+    ]
+  },
+  "relations": {
+    "property_30_ids": [],
+    "property_32_ids": [],
+    "property_29_id": null,
+    "property_31_id": null
+  },
+  "flags": {
+    "property_18": [
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "properties": {
+    "html": {
+      "20": {
+        "type": "html",
+        "text": "OnePlus 15 12/256 Violet — флагманский смартфон с современными техническими решениями и сбалансированным набором характеристик. Модель оснащена крупным OLED‑экраном с высокой частотой обновления, что обеспечивает плавное отображение интерфейса и мультимедийного контента. <br>\r\n PhoneArena<br>\r\n <br>\r\n Смартфон построен на базе процессора Snapdragon 8 Elite Gen 5 с графическим ускорителем Adreno 840 и комплектуется 12 ГБ оперативной памяти и 256 ГБ встроенного хранилища. Такая конфигурация обеспечивает стабильную работу системы и высокую скорость отклика при повседневных задачах и запуске приложений. <br>\r\n PhoneArena<br>\r\n <br>\r\n Тройная камера позволяет делать фото высокого разрешения в различных условиях освещения, а фронтальная камера подходит для видеосвязи и селфи. Мощный аккумулятор обеспечивает продолжительное время работы без подзарядки и поддерживает как проводную, так и беспроводную зарядку. <br>\r\n PhoneArena<br>\r\n <br>\r\nЦветовое исполнение Violet отличается эстетичным оформлением корпуса, что придаёт устройству современный вид",
+        "clean_text": "OnePlus 15 12/256 Violet — флагманский смартфон с современными техническими решениями и сбалансированным набором характеристик. Модель оснащена крупным OLED‑экраном с высокой частотой обновления, что обеспечивает плавное отображение интерфейса и мультимедийного контента.\nPhoneArena\nСмартфон построен на базе процессора Snapdragon 8 Elite Gen 5 с графическим ускорителем Adreno 840 и комплектуется 12 ГБ оперативной памяти и 256 ГБ встроенного хранилища. Такая конфигурация обеспечивает стабильную работу системы и высокую скорость отклика при повседневных задачах и запуске приложений.\nPhoneArena\nТройная камера позволяет делать фото высокого разрешения в различных условиях освещения, а фронтальная камера подходит для видеосвязи и селфи. Мощный аккумулятор обеспечивает продолжительное время работы без подзарядки и поддерживает как проводную, так и беспроводную зарядку.\nPhoneArena\nЦветовое исполнение Violet отличается эстетичным оформлением корпуса, что придаёт устройству современный вид"
+      },
+      "21": {
+        "type": "html",
+        "text": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tOnePlus 15\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tViolet\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t12 ГБ RAM / 256 ГБ встроенной\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Операционная система</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid 16 с оболочкой OxygenOS 16\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t6.78″ LTPO AMOLED, 2772×1272, 165 Гц, HDR10+\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tQualcomm Snapdragon 8 Elite Gen 5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Графика</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAdreno 840\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Основная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t50 Мп (основной) + 50 Мп (широкоугольная) + 50 Мп (телефото)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Фронтальная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t32 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Видео</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tЗапись до 8K / 4K UHD\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t5G, Wi‑Fi 7, Bluetooth 6, NFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСтереодинамики\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аккумулятор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t7300 мА·ч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Зарядка</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t120 W проводная, 50 W беспроводная\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Защита корпуса</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tIP66/68/69/69K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Габариты</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t161.4 × 76.7 × 8.1 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Вес</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈211 г\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+        "clean_text": "Модель\nOnePlus 15\nЦвет\nViolet\nПамять\n12 ГБ RAM / 256 ГБ встроенной\nОперационная система\nAndroid 16 с оболочкой OxygenOS 16\nЭкран\n6.78″ LTPO AMOLED, 2772×1272, 165 Гц, HDR10+\nПроцессор\nQualcomm Snapdragon 8 Elite Gen 5\nГрафика\nAdreno 840\nОсновная камера\n50 Мп (основной) + 50 Мп (широкоугольная) + 50 Мп (телефото)\nФронтальная камера\n32 Мп\nВидео\nЗапись до 8K / 4K UHD\nСвязь\n5G, Wi‑Fi 7, Bluetooth 6, NFC\nАудио\nСтереодинамики\nАккумулятор\n7300 мА·ч\nЗарядка\n120 W проводная, 50 W беспроводная\nЗащита корпуса\nIP66/68/69/69K\nГабариты\n161.4 × 76.7 × 8.1 мм\nВес\n≈211 г"
+      }
+    },
+    "generic": {
+      "16": [
+        "OnePlus 15 12/256 Violet"
+      ]
+    },
+    "raw_field_count": 115
+  },
+  "system_fields": {
+    "autosave_id": "2ee273634d074c83df804b63531c50205",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "OnePlus 15 12/256GB Violet купить в Альметьевске | Магазин RBS",
+      "OnePlus 15 12/256GB Violet купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить OnePlus 15 12/256 ГБ в фиолетовом цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить OnePlus 15 12/256 ГБ в фиолетовом цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "OnePlus 15 12/256 ГБ Violet (Фиолетовый)",
+      "OnePlus 15 12/256 ГБ Violet (Фиолетовый)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "OnePlus 15 Violet 12/256GB | RBS Альметьевск",
+      "OnePlus 15 Violet 12/256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "oneplus-15-violet-12-256gb-#ELEMENT_ID#",
+      "oneplus-15-violet-12-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "OnePlus 15 Violet 12/256GB | RBS Альметьевск",
+      "OnePlus 15 Violet 12/256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "oneplus-15-violet-12-256gb-#ELEMENT_ID#",
+      "oneplus-15-violet-12-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "ck_TAGS": false,
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "TMP_ID": "0"
+  },
+  "summary": {
+    "photo_count": 6,
+    "price_count": 7,
+    "generic_property_count": 1,
+    "spec_row_count": 17
+  }
+}

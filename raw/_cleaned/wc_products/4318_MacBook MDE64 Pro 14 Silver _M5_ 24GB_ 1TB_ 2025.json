@@ -1,0 +1,185 @@
+{
+  "name": "MacBook MDE64 Pro 14 Silver (M5, 24GB, 1TB) 2025",
+  "description": "Новый MacBook Pro 14″ 2025 в элегантном цвете Space Black создан для профессионалов, творческих специалистов и тех, кто требует максимальной стабильности и мощности от своего ноутбука. Оснащённый передовым процессором Apple M5, этот ноутбук сочетает в себе высокий уровень производительности, энергоэффективность и возможность быстрого выполнения ресурсоёмких задач - от обработки видео и 3D-графики до сложных рабочих проектов.\nБлагодаря 24 ГБ оперативной памяти вы получаете отличный запас для многозадачности и работы с крупными файлами, а 1 ТБ SSD-накопителя обеспечивает быстрый доступ к данным и достаточно места для проектов, медиа и приложений. Большой Liquid Retina XDR-дисплей с насыщенными цветами и высокой яркостью делает работу с визуальным контентом ещё более комфортной и точной.\nПродуманная конструкция корпуса, богатый набор портов и длительное время автономной работы (до 24 ч) делают этот MacBook Pro универсальным инструментом как для офисной, так и для творческой работы вне зависимости от места. Цвет Space Black подчёркивает премиальный характер устройства и придаёт ему профессиональный, сдержанный стиль.",
+  "short_description": "Новый MacBook Pro 14″ 2025 в элегантном цвете Space Black создан для профессионалов, творческих специалистов и тех, кто требует максимальной стабильности и мощности от своего ноутбука. Оснащённый передовым процессором Apple M5, этот ноутбук сочетает в себе высокий уровень производительности, энергоэффективность и возможность быстрого выполнения ресурсоёмких задач - от обработки видео и 3D-графики до сложных рабочих проектов.",
+  "regular_price": "178990",
+  "sale_price": null,
+  "sku": "macbook-mde64-pro-14-silver-m5-24gb-1tb-2025",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Ноутбуки > Apple > MacBook"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_1x50s9duc7t2o6rnrijft135a4e0hagw.webp",
+  "gallery": [],
+  "attributes": [
+    {
+      "name": "Модель",
+      "options": [
+        "MacBook Pro 14″ (2025)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "Space Black"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Процессор",
+      "options": [
+        "Apple M5 (10-core CPU, 10-core GPU)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Оперативная память",
+      "options": [
+        "24 ГБ Unified Memory"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Встроенная память",
+      "options": [
+        "1 ТБ SSD"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Экран",
+      "options": [
+        "14.2″ Liquid Retina XDR, высокая яркость и широкий цветовой охват"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Графика",
+      "options": [
+        "Интегрированная графика Apple с Neural Accelerators"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Клавиатура",
+      "options": [
+        "Magic Keyboard с подсветкой и Touch ID"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Аудио",
+      "options": [
+        "Шестидинамичная система с поддержкой пространственного звука"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Камера",
+      "options": [
+        "12 MP Center Stage камера"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Связь",
+      "options": [
+        "Wi-Fi, Bluetooth"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Порты",
+      "options": [
+        "3× Thunderbolt 4 (USB-C), HDMI, SDXC, MagSafe 3, аудио-разъём"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Питание",
+      "options": [
+        "Аккумулятор с до 24 ч автономной работы, зарядка MagSafe 3"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "ОС",
+      "options": [
+        "macOS Tahoe"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Материал корпуса",
+      "options": [
+        "Алюминий"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Комплектация",
+      "options": [
+        "MacBook Pro, адаптер питания, кабель MagSafe 3, документация"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 4318
+    },
+    {
+      "key": "product_key",
+      "value": "4318_MacBook MDE64 Pro 14 Silver _M5_ 24GB_ 1TB_ 2025"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "4318_MacBook MDE64 Pro 14 Silver _M5_ 24GB_ 1TB_ 2025\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "4318_MacBook MDE64 Pro 14 Silver _M5_ 24GB_ 1TB_ 2025\\raw\\page.html"
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": null,
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

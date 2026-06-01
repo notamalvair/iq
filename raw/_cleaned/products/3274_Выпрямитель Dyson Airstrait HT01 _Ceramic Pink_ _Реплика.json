@@ -1,0 +1,234 @@
+{
+  "product_id": 3274,
+  "product_key": "3274_Выпрямитель Dyson Airstrait HT01 _Ceramic Pink_ _Реплика",
+  "name": "Выпрямитель Dyson Airstrait HT01 (Ceramic Pink) (Реплика)",
+  "code": "vypryamitel-dyson-airstrait-ht01-ceramic-pink",
+  "active": true,
+  "sort": 500,
+  "description": "Технология выпрямителей Dyson имеет гибкие пластины, защищающие от повреждения волос.\nСенсорный дисплей и интуитивно понятное управление.\nУдобный кожаный кейс для хранения выпрямителя.\nПомогает создавать изгибы и волны, а также гладкие прямые стили волос.\n• Три уровня нагрева\nТемпература устанавливается в трех вариантах (80°C, 110°C и 140°C), что дает возможность подобрать оптимальный в зависимости от типа волос.\n• Полезная возможность\nМожно обновить ранее сделанную укладку или довести ее до совершенства после сушки феном, используя режим Boost для достижения максимального эффекта.\n• Пауза в работе\nЕсли прибор более 3 секунд не двигается, он приостанавливает воздушный поток. Для его возобновления нужно лишь подвигать выпрямитель\nВ комплекте силиконовый коврик.\nГарантия 1 месяц.",
+  "specifications_text": "Заводские данные\nЦвет: Бирюзовый\nВысота, мм: 60\nДлина, мм: 330\nШирина, мм: 41\nКонструкция\nТип питания: От сети\nКорпус: Насадки\nГарантия, мес: 12",
+  "specifications": [
+    {
+      "section": "Заводские данные",
+      "name": "Цвет",
+      "value": "Бирюзовый"
+    },
+    {
+      "section": "Заводские данные",
+      "name": "Высота, мм",
+      "value": "60"
+    },
+    {
+      "section": "Заводские данные",
+      "name": "Длина, мм",
+      "value": "330"
+    },
+    {
+      "section": "Заводские данные",
+      "name": "Ширина, мм",
+      "value": "41"
+    },
+    {
+      "section": "Конструкция",
+      "name": "Тип питания",
+      "value": "От сети"
+    },
+    {
+      "section": "Конструкция",
+      "name": "Корпус",
+      "value": "Насадки"
+    },
+    {
+      "section": "Конструкция",
+      "name": "Гарантия, мес",
+      "value": "12"
+    }
+  ],
+  "category_path": [
+    "Красота и уход",
+    "Выпрямители",
+    "Dyson"
+  ],
+  "categories": [
+    "Красота и уход > Выпрямители > Dyson"
+  ],
+  "prices": [
+    {
+      "city_id": null,
+      "price": 35990,
+      "old_price": 45990
+    },
+    {
+      "city_id": "2350",
+      "price": 25990,
+      "old_price": 38990
+    },
+    {
+      "city_id": "1372",
+      "price": 25990,
+      "old_price": 38990
+    },
+    {
+      "city_id": "3182",
+      "price": 25990,
+      "old_price": 38990
+    },
+    {
+      "city_id": "2752",
+      "price": 25990,
+      "old_price": 38990
+    },
+    {
+      "city_id": "3054",
+      "price": 25990,
+      "old_price": 38990
+    },
+    {
+      "city_id": "2314",
+      "price": 25990,
+      "old_price": 38990
+    },
+    {
+      "city_id": "2345",
+      "price": 36990,
+      "old_price": 46990
+    },
+    {
+      "city_id": "3319",
+      "price": 31990,
+      "old_price": 45990
+    },
+    {
+      "city_id": "2344",
+      "price": 31990,
+      "old_price": 45990
+    },
+    {
+      "city_id": "2347",
+      "price": 21990,
+      "old_price": 45990
+    },
+    {
+      "city_id": "2349",
+      "price": 31990,
+      "old_price": 45990
+    }
+  ],
+  "relations": {
+    "property_29_id": null,
+    "property_31_id": null,
+    "property_30_ids": [],
+    "property_32_ids": []
+  },
+  "photos": [
+    "photos/tr_PROPERTY_15/001_203-1536x1536.webp"
+  ],
+  "source": {
+    "product_json_path": "3274_Выпрямитель Dyson Airstrait HT01 _Ceramic Pink_ _Реплика\\etl\\product.json",
+    "page_html_path": "3274_Выпрямитель Dyson Airstrait HT01 _Ceramic Pink_ _Реплика\\raw\\page.html"
+  },
+  "woocommerce": {
+    "name": "Выпрямитель Dyson Airstrait HT01 (Ceramic Pink) (Реплика)",
+    "description": "Технология выпрямителей Dyson имеет гибкие пластины, защищающие от повреждения волос.\nСенсорный дисплей и интуитивно понятное управление.\nУдобный кожаный кейс для хранения выпрямителя.\nПомогает создавать изгибы и волны, а также гладкие прямые стили волос.\n• Три уровня нагрева\nТемпература устанавливается в трех вариантах (80°C, 110°C и 140°C), что дает возможность подобрать оптимальный в зависимости от типа волос.\n• Полезная возможность\nМожно обновить ранее сделанную укладку или довести ее до совершенства после сушки феном, используя режим Boost для достижения максимального эффекта.\n• Пауза в работе\nЕсли прибор более 3 секунд не двигается, он приостанавливает воздушный поток. Для его возобновления нужно лишь подвигать выпрямитель\nВ комплекте силиконовый коврик.\nГарантия 1 месяц.",
+    "short_description": "Технология выпрямителей Dyson имеет гибкие пластины, защищающие от повреждения волос.",
+    "regular_price": "45990",
+    "sale_price": "35990",
+    "sku": "vypryamitel-dyson-airstrait-ht01-ceramic-pink",
+    "stock_quantity": null,
+    "categories": [
+      "Красота и уход > Выпрямители > Dyson"
+    ],
+    "image": "photos/tr_PROPERTY_15/001_203-1536x1536.webp",
+    "gallery": [],
+    "attributes": [
+      {
+        "name": "Цвет",
+        "options": [
+          "Бирюзовый"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 1
+      },
+      {
+        "name": "Высота, мм",
+        "options": [
+          "60"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 2
+      },
+      {
+        "name": "Длина, мм",
+        "options": [
+          "330"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 3
+      },
+      {
+        "name": "Ширина, мм",
+        "options": [
+          "41"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 4
+      },
+      {
+        "name": "Тип питания",
+        "options": [
+          "От сети"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 5
+      },
+      {
+        "name": "Корпус",
+        "options": [
+          "Насадки"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 6
+      },
+      {
+        "name": "Гарантия, мес",
+        "options": [
+          "12"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 7
+      }
+    ],
+    "meta": [
+      {
+        "key": "source_product_id",
+        "value": 3274
+      },
+      {
+        "key": "product_key",
+        "value": "3274_Выпрямитель Dyson Airstrait HT01 _Ceramic Pink_ _Реплика"
+      },
+      {
+        "key": "source_product_json_path",
+        "value": "3274_Выпрямитель Dyson Airstrait HT01 _Ceramic Pink_ _Реплика\\etl\\product.json"
+      },
+      {
+        "key": "source_page_html_path",
+        "value": "3274_Выпрямитель Dyson Airstrait HT01 _Ceramic Pink_ _Реплика\\raw\\page.html"
+      }
+    ],
+    "tags": [],
+    "status": "publish",
+    "weight": null,
+    "length": "330",
+    "width": "41",
+    "height": "60",
+    "mapping_source": "mapping.php"
+  }
+}

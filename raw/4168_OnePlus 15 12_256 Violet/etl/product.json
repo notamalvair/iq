@@ -1,0 +1,454 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4168&WF=Y&find_section_section=320&lang=ru&type=catalog",
+    "product_id": "4168",
+    "fetched_at": "2026-04-02T11:18:14.278175+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: OnePlus 15 12/256 Violet - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: OnePlus 15 12/256 Violet - Редактирование",
+    "product_dir": "bitrix_export_output\\4168_OnePlus 15 12_256 Violet"
+  },
+  "stats": {
+    "field_count": 115,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 6
+  },
+  "fields": {
+    "autosave_id": "2ee273634d074c83df804b63531c50205",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "OnePlus 15 12/256 Violet",
+    "CODE": "oneplus-15-12-256-violet",
+    "SORT": "500",
+    "PROP[15][7657725]": "10537",
+    "PROP[15][7657726]": "10538",
+    "PROP[15][7657727]": "10539",
+    "PROP[15][7657728]": "10540",
+    "PROP[15][7657729]": "10541",
+    "PROP[15][7657730]": "10542",
+    "PROP[19][n0]": "",
+    "PROP[16][4168:16]": "OnePlus 15 12/256 Violet",
+    "PROP[20][4168:20][VALUE]": "",
+    "PROP_20__4168_20__VALUE__TYPE_": "html",
+    "PROP_20__4168_20__VALUE__TEXT_": "OnePlus 15 12/256 Violet — флагманский смартфон с современными техническими решениями и сбалансированным набором характеристик. Модель оснащена крупным OLED‑экраном с высокой частотой обновления, что обеспечивает плавное отображение интерфейса и мультимедийного контента. <br>\r\n PhoneArena<br>\r\n <br>\r\n Смартфон построен на базе процессора Snapdragon 8 Elite Gen 5 с графическим ускорителем Adreno 840 и комплектуется 12 ГБ оперативной памяти и 256 ГБ встроенного хранилища. Такая конфигурация обеспечивает стабильную работу системы и высокую скорость отклика при повседневных задачах и запуске приложений. <br>\r\n PhoneArena<br>\r\n <br>\r\n Тройная камера позволяет делать фото высокого разрешения в различных условиях освещения, а фронтальная камера подходит для видеосвязи и селфи. Мощный аккумулятор обеспечивает продолжительное время работы без подзарядки и поддерживает как проводную, так и беспроводную зарядку. <br>\r\n PhoneArena<br>\r\n <br>\r\nЦветовое исполнение Violet отличается эстетичным оформлением корпуса, что придаёт устройству современный вид",
+    "PROP[21][4168:21][VALUE]": "",
+    "PROP_21__4168_21__VALUE__TYPE_": "html",
+    "PROP_21__4168_21__VALUE__TEXT_": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tOnePlus 15\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tViolet\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t12 ГБ RAM / 256 ГБ встроенной\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Операционная система</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid 16 с оболочкой OxygenOS 16\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t6.78″ LTPO AMOLED, 2772×1272, 165 Гц, HDR10+\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tQualcomm Snapdragon 8 Elite Gen 5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Графика</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAdreno 840\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Основная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t50 Мп (основной) + 50 Мп (широкоугольная) + 50 Мп (телефото)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Фронтальная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t32 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Видео</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tЗапись до 8K / 4K UHD\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t5G, Wi‑Fi 7, Bluetooth 6, NFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСтереодинамики\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аккумулятор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t7300 мА·ч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Зарядка</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t120 W проводная, 50 W беспроводная\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Защита корпуса</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tIP66/68/69/69K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Габариты</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t161.4 × 76.7 × 8.1 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Вес</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈211 г\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8700598][VALUE][price]": "74990",
+    "PROP[78][8700598][VALUE][city]": "2350",
+    "PROP[78][8700598][VALUE][old_price]": "79990",
+    "PROP[78][8700599][VALUE][price]": "74990",
+    "PROP[78][8700599][VALUE][city]": "1372",
+    "PROP[78][8700599][VALUE][old_price]": "79990",
+    "PROP[78][8700600][VALUE][price]": "74990",
+    "PROP[78][8700600][VALUE][city]": "3182",
+    "PROP[78][8700600][VALUE][old_price]": "79990",
+    "PROP[78][8700601][VALUE][price]": "74990",
+    "PROP[78][8700601][VALUE][city]": "2752",
+    "PROP[78][8700601][VALUE][old_price]": "79990",
+    "PROP[78][8700602][VALUE][price]": "74990",
+    "PROP[78][8700602][VALUE][city]": "3054",
+    "PROP[78][8700602][VALUE][old_price]": "79990",
+    "PROP[78][8700603][VALUE][price]": "74990",
+    "PROP[78][8700603][VALUE][city]": "2314",
+    "PROP[78][8700603][VALUE][old_price]": "79990",
+    "PROP[78][8700604][VALUE][price]": "74990",
+    "PROP[78][8700604][VALUE][city]": "2345",
+    "PROP[78][8700604][VALUE][old_price]": "84990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "OnePlus 15 12/256GB Violet купить в Альметьевске | Магазин RBS",
+      "OnePlus 15 12/256GB Violet купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить OnePlus 15 12/256 ГБ в фиолетовом цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить OnePlus 15 12/256 ГБ в фиолетовом цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "OnePlus 15 12/256 ГБ Violet (Фиолетовый)",
+      "OnePlus 15 12/256 ГБ Violet (Фиолетовый)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "OnePlus 15 Violet 12/256GB | RBS Альметьевск",
+      "OnePlus 15 Violet 12/256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "oneplus-15-violet-12-256gb-#ELEMENT_ID#",
+      "oneplus-15-violet-12-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "OnePlus 15 Violet 12/256GB | RBS Альметьевск",
+      "OnePlus 15 Violet 12/256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "oneplus-15-violet-12-256gb-#ELEMENT_ID#",
+      "oneplus-15-violet-12-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "320",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "320",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "4168",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__4168_20__VALUE__TEXT_": {
+      "raw_html": "OnePlus 15 12/256 Violet — флагманский смартфон с современными техническими решениями и сбалансированным набором характеристик. Модель оснащена крупным OLED‑экраном с высокой частотой обновления, что обеспечивает плавное отображение интерфейса и мультимедийного контента. <br>\r\n PhoneArena<br>\r\n <br>\r\n Смартфон построен на базе процессора Snapdragon 8 Elite Gen 5 с графическим ускорителем Adreno 840 и комплектуется 12 ГБ оперативной памяти и 256 ГБ встроенного хранилища. Такая конфигурация обеспечивает стабильную работу системы и высокую скорость отклика при повседневных задачах и запуске приложений. <br>\r\n PhoneArena<br>\r\n <br>\r\n Тройная камера позволяет делать фото высокого разрешения в различных условиях освещения, а фронтальная камера подходит для видеосвязи и селфи. Мощный аккумулятор обеспечивает продолжительное время работы без подзарядки и поддерживает как проводную, так и беспроводную зарядку. <br>\r\n PhoneArena<br>\r\n <br>\r\nЦветовое исполнение Violet отличается эстетичным оформлением корпуса, что придаёт устройству современный вид",
+      "clean_text": "OnePlus 15 12/256 Violet — флагманский смартфон с современными техническими решениями и сбалансированным набором характеристик. Модель оснащена крупным OLED‑экраном с высокой частотой обновления, что обеспечивает плавное отображение интерфейса и мультимедийного контента.\nPhoneArena\nСмартфон построен на базе процессора Snapdragon 8 Elite Gen 5 с графическим ускорителем Adreno 840 и комплектуется 12 ГБ оперативной памяти и 256 ГБ встроенного хранилища. Такая конфигурация обеспечивает стабильную работу системы и высокую скорость отклика при повседневных задачах и запуске приложений.\nPhoneArena\nТройная камера позволяет делать фото высокого разрешения в различных условиях освещения, а фронтальная камера подходит для видеосвязи и селфи. Мощный аккумулятор обеспечивает продолжительное время работы без подзарядки и поддерживает как проводную, так и беспроводную зарядку.\nPhoneArena\nЦветовое исполнение Violet отличается эстетичным оформлением корпуса, что придаёт устройству современный вид"
+    },
+    "PROP_21__4168_21__VALUE__TEXT_": {
+      "raw_html": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tOnePlus 15\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tViolet\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t12 ГБ RAM / 256 ГБ встроенной\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Операционная система</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid 16 с оболочкой OxygenOS 16\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t6.78″ LTPO AMOLED, 2772×1272, 165 Гц, HDR10+\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tQualcomm Snapdragon 8 Elite Gen 5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Графика</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAdreno 840\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Основная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t50 Мп (основной) + 50 Мп (широкоугольная) + 50 Мп (телефото)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Фронтальная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t32 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Видео</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tЗапись до 8K / 4K UHD\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t5G, Wi‑Fi 7, Bluetooth 6, NFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСтереодинамики\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аккумулятор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t7300 мА·ч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Зарядка</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t120 W проводная, 50 W беспроводная\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Защита корпуса</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tIP66/68/69/69K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Габариты</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t161.4 × 76.7 × 8.1 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Вес</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈211 г\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Модель\nOnePlus 15\nЦвет\nViolet\nПамять\n12 ГБ RAM / 256 ГБ встроенной\nОперационная система\nAndroid 16 с оболочкой OxygenOS 16\nЭкран\n6.78″ LTPO AMOLED, 2772×1272, 165 Гц, HDR10+\nПроцессор\nQualcomm Snapdragon 8 Elite Gen 5\nГрафика\nAdreno 840\nОсновная камера\n50 Мп (основной) + 50 Мп (широкоугольная) + 50 Мп (телефото)\nФронтальная камера\n32 Мп\nВидео\nЗапись до 8K / 4K UHD\nСвязь\n5G, Wi‑Fi 7, Bluetooth 6, NFC\nАудио\nСтереодинамики\nАккумулятор\n7300 мА·ч\nЗарядка\n120 W проводная, 50 W беспроводная\nЗащита корпуса\nIP66/68/69/69K\nГабариты\n161.4 × 76.7 × 8.1 мм\nВес\n≈211 г"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10537",
+          "name": "127111.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "44483",
+          "width": "624",
+          "height": "800",
+          "input_name": "PROP[15][7657725]",
+          "real_url": "https://rbs-store.ru/upload/iblock/7ca/fx80y7wgxkx11d9plsphqzsizdlhmjyv.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/7ca/200_200_1/fx80y7wgxkx11d9plsphqzsizdlhmjyv.jpg"
+        },
+        {
+          "file_id": "10538",
+          "name": "a_127111_363363.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "29622",
+          "width": "389",
+          "height": "800",
+          "input_name": "PROP[15][7657726]",
+          "real_url": "https://rbs-store.ru/upload/iblock/d12/mgrdk119sfgno1zx51tusb9nap42zljd.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/d12/200_200_1/mgrdk119sfgno1zx51tusb9nap42zljd.jpg"
+        },
+        {
+          "file_id": "10539",
+          "name": "a_127111_363362.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "20128",
+          "width": "391",
+          "height": "800",
+          "input_name": "PROP[15][7657727]",
+          "real_url": "https://rbs-store.ru/upload/iblock/b22/1e3pg9cpxv1ffs87sp2a9adjmwto3nfs.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/b22/200_200_1/1e3pg9cpxv1ffs87sp2a9adjmwto3nfs.jpg"
+        },
+        {
+          "file_id": "10540",
+          "name": "a_127111_363361.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "25255",
+          "width": "305",
+          "height": "800",
+          "input_name": "PROP[15][7657728]",
+          "real_url": "https://rbs-store.ru/upload/iblock/6e0/st446f97ptirm8z6538jvxhdbqxjew05.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/6e0/200_200_1/st446f97ptirm8z6538jvxhdbqxjew05.jpg"
+        },
+        {
+          "file_id": "10541",
+          "name": "a_127111_363357.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "25817",
+          "width": "800",
+          "height": "666",
+          "input_name": "PROP[15][7657729]",
+          "real_url": "https://rbs-store.ru/upload/iblock/525/f78q0nbtfo2bmi4uvx9t7y69zbv62f0s.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/525/200_200_1/f78q0nbtfo2bmi4uvx9t7y69zbv62f0s.jpg"
+        },
+        {
+          "file_id": "10542",
+          "name": "a_127111_363356.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "11865",
+          "width": "506",
+          "height": "800",
+          "input_name": "PROP[15][7657730]",
+          "real_url": "https://rbs-store.ru/upload/iblock/932/mbiqkjymca2s07rwc1tad98hgs0fnvsl.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/932/200_200_1/mbiqkjymca2s07rwc1tad98hgs0fnvsl.jpg"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10537",
+          "name": "127111.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "44483",
+          "width": "624",
+          "height": "800",
+          "input_name": "PROP[15][7657725]",
+          "real_url": "https://rbs-store.ru/upload/iblock/7ca/fx80y7wgxkx11d9plsphqzsizdlhmjyv.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/7ca/200_200_1/fx80y7wgxkx11d9plsphqzsizdlhmjyv.jpg",
+          "local_path": "photos/tr_PROPERTY_15/001_127111.jpg"
+        },
+        {
+          "file_id": "10538",
+          "name": "a_127111_363363.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "29622",
+          "width": "389",
+          "height": "800",
+          "input_name": "PROP[15][7657726]",
+          "real_url": "https://rbs-store.ru/upload/iblock/d12/mgrdk119sfgno1zx51tusb9nap42zljd.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/d12/200_200_1/mgrdk119sfgno1zx51tusb9nap42zljd.jpg",
+          "local_path": "photos/tr_PROPERTY_15/002_a_127111_363363.jpg"
+        },
+        {
+          "file_id": "10539",
+          "name": "a_127111_363362.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "20128",
+          "width": "391",
+          "height": "800",
+          "input_name": "PROP[15][7657727]",
+          "real_url": "https://rbs-store.ru/upload/iblock/b22/1e3pg9cpxv1ffs87sp2a9adjmwto3nfs.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/b22/200_200_1/1e3pg9cpxv1ffs87sp2a9adjmwto3nfs.jpg",
+          "local_path": "photos/tr_PROPERTY_15/003_a_127111_363362.jpg"
+        },
+        {
+          "file_id": "10540",
+          "name": "a_127111_363361.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "25255",
+          "width": "305",
+          "height": "800",
+          "input_name": "PROP[15][7657728]",
+          "real_url": "https://rbs-store.ru/upload/iblock/6e0/st446f97ptirm8z6538jvxhdbqxjew05.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/6e0/200_200_1/st446f97ptirm8z6538jvxhdbqxjew05.jpg",
+          "local_path": "photos/tr_PROPERTY_15/004_a_127111_363361.jpg"
+        },
+        {
+          "file_id": "10541",
+          "name": "a_127111_363357.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "25817",
+          "width": "800",
+          "height": "666",
+          "input_name": "PROP[15][7657729]",
+          "real_url": "https://rbs-store.ru/upload/iblock/525/f78q0nbtfo2bmi4uvx9t7y69zbv62f0s.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/525/200_200_1/f78q0nbtfo2bmi4uvx9t7y69zbv62f0s.jpg",
+          "local_path": "photos/tr_PROPERTY_15/005_a_127111_363357.jpg"
+        },
+        {
+          "file_id": "10542",
+          "name": "a_127111_363356.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "11865",
+          "width": "506",
+          "height": "800",
+          "input_name": "PROP[15][7657730]",
+          "real_url": "https://rbs-store.ru/upload/iblock/932/mbiqkjymca2s07rwc1tad98hgs0fnvsl.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/932/200_200_1/mbiqkjymca2s07rwc1tad98hgs0fnvsl.jpg",
+          "local_path": "photos/tr_PROPERTY_15/006_a_127111_363356.jpg"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/7ca/fx80y7wgxkx11d9plsphqzsizdlhmjyv.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/7ca/fx80y7wgxkx11d9plsphqzsizdlhmjyv.jpg",
+      "name": "127111.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_127111.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/d12/mgrdk119sfgno1zx51tusb9nap42zljd.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/d12/mgrdk119sfgno1zx51tusb9nap42zljd.jpg",
+      "name": "a_127111_363363.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_a_127111_363363.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/b22/1e3pg9cpxv1ffs87sp2a9adjmwto3nfs.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/b22/1e3pg9cpxv1ffs87sp2a9adjmwto3nfs.jpg",
+      "name": "a_127111_363362.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_a_127111_363362.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/6e0/st446f97ptirm8z6538jvxhdbqxjew05.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/6e0/st446f97ptirm8z6538jvxhdbqxjew05.jpg",
+      "name": "a_127111_363361.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_a_127111_363361.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/525/f78q0nbtfo2bmi4uvx9t7y69zbv62f0s.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/525/f78q0nbtfo2bmi4uvx9t7y69zbv62f0s.jpg",
+      "name": "a_127111_363357.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/005_a_127111_363357.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/932/mbiqkjymca2s07rwc1tad98hgs0fnvsl.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/932/mbiqkjymca2s07rwc1tad98hgs0fnvsl.jpg",
+      "name": "a_127111_363356.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/006_a_127111_363356.jpg"
+    }
+  ],
+  "page_photo_candidates": []
+}

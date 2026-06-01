@@ -1,0 +1,361 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=3352&WF=Y&find_section_section=327&lang=ru&type=catalog",
+    "product_id": "3352",
+    "fetched_at": "2026-04-02T11:13:32.202150+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Яндекс Алиса Мини с часами - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Яндекс Алиса Мини с часами - Редактирование",
+    "product_dir": "bitrix_export_output\\3352_Яндекс Алиса Мини с часами"
+  },
+  "stats": {
+    "field_count": 124,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 3
+  },
+  "fields": {
+    "autosave_id": "203ffb8af23a797f730e5aa874cdbb9ad",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Яндекс Алиса Мини с часами",
+    "CODE": "alisa-mini-s-chasami",
+    "SORT": "500",
+    "PROP[15][6238253]": "10316",
+    "PROP[15][6238254]": "10317",
+    "PROP[15][6238255]": "10318",
+    "PROP[19][n0]": "",
+    "PROP[16][3352:16]": "Яндекс Алиса Мини с часами",
+    "PROP[20][3352:20][VALUE]": "",
+    "PROP_20__3352_20__VALUE__TYPE_": "html",
+    "PROP_20__3352_20__VALUE__TEXT_": "Умная колонка Новая Яндекс.Станция Мини YNDX-00020B синего цвета оснащена LED-дисплеем на передней стороне. Он показывает время, таймер и погоду. Акустическая система выходной мощностью 10 Вт воспроизводит четкий звук с пространственным эффектом. Чувствительная матрица с 4 микрофонами точно распознает голос даже в шумной обстановке.<br>\r\nДля беспроводного подключения к Интернету в колонке Новая Яндекс.Станция Мини YNDX-00020B реализован интерфейс Wi-Fi. Голосовой ассистент Алиса с нейросетью YandexGPT удерживает контекст из разговора, задает вопросы, объясняет сложное простыми словами, вызывает такси, ставит будильник, рассказывает новости и погоду. Функции просмотра кино и сериалов, прослушивания музыки, аудиокниг, подкастов доступны при активной подписке семейства Плюс. Колонка интегрируется в систему умного дома по технологии Bluetooth 5.0 без необходимости подключения к Интернету. В режиме радионяни передаются звуки из комнаты ребенка. Две колонки Яндекс объединяются в стереопару.",
+    "PROP[21][3352:21][VALUE]": "",
+    "PROP_21__3352_21__VALUE__TYPE_": "html",
+    "PROP_21__3352_21__VALUE__TEXT_": "станция мини 3\r\n<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Модель\r\n\t</td>\r\n\t<td>\r\n\t\t Станция Мини 3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Дата выхода\r\n\t</td>\r\n\t<td>\r\n\t\t 12 ноября 2024 года\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвета\r\n\t</td>\r\n\t<td>\r\n\t\t Сдержанные классические цвета\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес и габариты\r\n\t</td>\r\n\t<td>\r\n\t\t Компактный формат, плавные линии\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Тип экрана\r\n\t</td>\r\n\t<td>\r\n\t\t LED-дисплей\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Отображаемая информация\r\n\t</td>\r\n\t<td>\r\n\t\t Время, температура, анимированные эмоции Алисы\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Анимации\r\n\t</td>\r\n\t<td>\r\n\t\t Часы, температура, анимированные глазки\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Улучшенное визуальное взаимодействие\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Звук\r\n\t</td>\r\n\t<td>\r\n\t\t Динамик\r\n\t</td>\r\n\t<td>\r\n\t\t 12 Вт (новый динамик увеличенного диаметра)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Материал диффузора\r\n\t</td>\r\n\t<td>\r\n\t\t Специально разработанный бумажный конус\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Качество звука\r\n\t</td>\r\n\t<td>\r\n\t\t Громкое, чистое и насыщенное звучание\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Подавление шумов\r\n\t</td>\r\n\t<td>\r\n\t\t Гашение посторонних шумов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Акустический объем\r\n\t</td>\r\n\t<td>\r\n\t\t Увеличен по сравнению с предыдущей моделью\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Управление\r\n\t</td>\r\n\t<td>\r\n\t\t Панель управления\r\n\t</td>\r\n\t<td>\r\n\t\t Сенсорные кнопки на верхней панели\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Способ управления\r\n\t</td>\r\n\t<td>\r\n\t\t Касания (громкость, воспроизведение) и свайпы (переключение треков)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Небольшая выпуклость для комфортного управления\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Умный дом\r\n\t</td>\r\n\t<td>\r\n\t\t Хаб\r\n\t</td>\r\n\t<td>\r\n\t\t Поддержка Matter over Wi-Fi\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Совместимость\r\n\t</td>\r\n\t<td>\r\n\t\t Управление устройствами умного дома\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Команды\r\n\t</td>\r\n\t<td>\r\n\t\t Выполнение двух команд одновременно\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Интеграция\r\n\t</td>\r\n\t<td>\r\n\t\t Приложение «Дом с Алисой»\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Алиса\r\n\t</td>\r\n\t<td>\r\n\t\t Платформа\r\n\t</td>\r\n\t<td>\r\n\t\t YandexGPT\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Новые возможности\r\n\t</td>\r\n\t<td>\r\n\t\t Понимание двух команд одновременно\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Напоминания и будильники\r\n\t</td>\r\n\t<td>\r\n\t\t Отображение и управление в приложении\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Многозадачность\r\n\t</td>\r\n\t<td>\r\n\t\t Не требует ожидания выполнения первой команды\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Дизайн\r\n\t</td>\r\n\t<td>\r\n\t\t Материалы\r\n\t</td>\r\n\t<td>\r\n\t\t Акустическая ткань, приятная на ощупь\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стиль\r\n\t</td>\r\n\t<td>\r\n\t\t Продолжает стиль второго поколения устройств\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ощущение\r\n\t</td>\r\n\t<td>\r\n\t\t Комфорт при использовании\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Цена\r\n\t</td>\r\n\t<td>\r\n\t\t 9990 рублей\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Доступность\r\n\t</td>\r\n\t<td>\r\n\t\t Яндекс Маркет, М.Видео, Эльдорадо, DNS, Ozon, Ситилинк\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Полностью обновленная начинка и дизайн\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8700315][VALUE][price]": "10990",
+    "PROP[78][8700315][VALUE][city]": "2350",
+    "PROP[78][8700315][VALUE][old_price]": "10990",
+    "PROP[78][8700316][VALUE][price]": "10990",
+    "PROP[78][8700316][VALUE][city]": "1372",
+    "PROP[78][8700316][VALUE][old_price]": "10990",
+    "PROP[78][8700317][VALUE][price]": "10990",
+    "PROP[78][8700317][VALUE][city]": "3182",
+    "PROP[78][8700317][VALUE][old_price]": "10990",
+    "PROP[78][8700318][VALUE][price]": "10990",
+    "PROP[78][8700318][VALUE][city]": "2752",
+    "PROP[78][8700318][VALUE][old_price]": "10990",
+    "PROP[78][8700319][VALUE][price]": "10990",
+    "PROP[78][8700319][VALUE][city]": "3054",
+    "PROP[78][8700319][VALUE][old_price]": "10990",
+    "PROP[78][8700320][VALUE][price]": "10990",
+    "PROP[78][8700320][VALUE][city]": "2345",
+    "PROP[78][8700320][VALUE][old_price]": "20990",
+    "PROP[78][8700321][VALUE][price]": "7990",
+    "PROP[78][8700321][VALUE][city]": "3319",
+    "PROP[78][8700321][VALUE][old_price]": "9990",
+    "PROP[78][8700322][VALUE][price]": "10990",
+    "PROP[78][8700322][VALUE][city]": "2314",
+    "PROP[78][8700322][VALUE][old_price]": "10990",
+    "PROP[78][8700323][VALUE][price]": "7990",
+    "PROP[78][8700323][VALUE][city]": "2344",
+    "PROP[78][8700323][VALUE][old_price]": "9990",
+    "PROP[78][8700324][VALUE][price]": "7990",
+    "PROP[78][8700324][VALUE][city]": "2347",
+    "PROP[78][8700324][VALUE][old_price]": "9990",
+    "PROP[78][8700325][VALUE][price]": "7990",
+    "PROP[78][8700325][VALUE][city]": "2349",
+    "PROP[78][8700325][VALUE][old_price]": "9990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Яндекс Станция Мини с часами купить в Альметьевске | Магазин RBS",
+      "Яндекс Станция Мини с часами купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить умную колонку Яндекс Станция Мини с часами в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить умную колонку Яндекс Станция Мини с часами в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Яндекс Станция Мини с часами",
+      "Яндекс Станция Мини с часами"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Яндекс Станция Мини с часами | RBS Альметьевск",
+      "Яндекс Станция Мини с часами | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "yandex-station-mini-with-clock-#ELEMENT_ID#",
+      "yandex-station-mini-with-clock-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Яндекс Станция Мини с часами | RBS Альметьевск",
+      "Яндекс Станция Мини с часами | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "yandex-station-mini-with-clock-#ELEMENT_ID#",
+      "yandex-station-mini-with-clock-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "327",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "327",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "3352",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__3352_20__VALUE__TEXT_": {
+      "raw_html": "Умная колонка Новая Яндекс.Станция Мини YNDX-00020B синего цвета оснащена LED-дисплеем на передней стороне. Он показывает время, таймер и погоду. Акустическая система выходной мощностью 10 Вт воспроизводит четкий звук с пространственным эффектом. Чувствительная матрица с 4 микрофонами точно распознает голос даже в шумной обстановке.<br>\r\nДля беспроводного подключения к Интернету в колонке Новая Яндекс.Станция Мини YNDX-00020B реализован интерфейс Wi-Fi. Голосовой ассистент Алиса с нейросетью YandexGPT удерживает контекст из разговора, задает вопросы, объясняет сложное простыми словами, вызывает такси, ставит будильник, рассказывает новости и погоду. Функции просмотра кино и сериалов, прослушивания музыки, аудиокниг, подкастов доступны при активной подписке семейства Плюс. Колонка интегрируется в систему умного дома по технологии Bluetooth 5.0 без необходимости подключения к Интернету. В режиме радионяни передаются звуки из комнаты ребенка. Две колонки Яндекс объединяются в стереопару.",
+      "clean_text": "Умная колонка Новая Яндекс.Станция Мини YNDX-00020B синего цвета оснащена LED-дисплеем на передней стороне. Он показывает время, таймер и погоду. Акустическая система выходной мощностью 10 Вт воспроизводит четкий звук с пространственным эффектом. Чувствительная матрица с 4 микрофонами точно распознает голос даже в шумной обстановке.\nДля беспроводного подключения к Интернету в колонке Новая Яндекс.Станция Мини YNDX-00020B реализован интерфейс Wi-Fi. Голосовой ассистент Алиса с нейросетью YandexGPT удерживает контекст из разговора, задает вопросы, объясняет сложное простыми словами, вызывает такси, ставит будильник, рассказывает новости и погоду. Функции просмотра кино и сериалов, прослушивания музыки, аудиокниг, подкастов доступны при активной подписке семейства Плюс. Колонка интегрируется в систему умного дома по технологии Bluetooth 5.0 без необходимости подключения к Интернету. В режиме радионяни передаются звуки из комнаты ребенка. Две колонки Яндекс объединяются в стереопару."
+    },
+    "PROP_21__3352_21__VALUE__TEXT_": {
+      "raw_html": "станция мини 3\r\n<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Модель\r\n\t</td>\r\n\t<td>\r\n\t\t Станция Мини 3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Дата выхода\r\n\t</td>\r\n\t<td>\r\n\t\t 12 ноября 2024 года\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвета\r\n\t</td>\r\n\t<td>\r\n\t\t Сдержанные классические цвета\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес и габариты\r\n\t</td>\r\n\t<td>\r\n\t\t Компактный формат, плавные линии\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Тип экрана\r\n\t</td>\r\n\t<td>\r\n\t\t LED-дисплей\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Отображаемая информация\r\n\t</td>\r\n\t<td>\r\n\t\t Время, температура, анимированные эмоции Алисы\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Анимации\r\n\t</td>\r\n\t<td>\r\n\t\t Часы, температура, анимированные глазки\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Улучшенное визуальное взаимодействие\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Звук\r\n\t</td>\r\n\t<td>\r\n\t\t Динамик\r\n\t</td>\r\n\t<td>\r\n\t\t 12 Вт (новый динамик увеличенного диаметра)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Материал диффузора\r\n\t</td>\r\n\t<td>\r\n\t\t Специально разработанный бумажный конус\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Качество звука\r\n\t</td>\r\n\t<td>\r\n\t\t Громкое, чистое и насыщенное звучание\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Подавление шумов\r\n\t</td>\r\n\t<td>\r\n\t\t Гашение посторонних шумов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Акустический объем\r\n\t</td>\r\n\t<td>\r\n\t\t Увеличен по сравнению с предыдущей моделью\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Управление\r\n\t</td>\r\n\t<td>\r\n\t\t Панель управления\r\n\t</td>\r\n\t<td>\r\n\t\t Сенсорные кнопки на верхней панели\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Способ управления\r\n\t</td>\r\n\t<td>\r\n\t\t Касания (громкость, воспроизведение) и свайпы (переключение треков)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Небольшая выпуклость для комфортного управления\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Умный дом\r\n\t</td>\r\n\t<td>\r\n\t\t Хаб\r\n\t</td>\r\n\t<td>\r\n\t\t Поддержка Matter over Wi-Fi\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Совместимость\r\n\t</td>\r\n\t<td>\r\n\t\t Управление устройствами умного дома\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Команды\r\n\t</td>\r\n\t<td>\r\n\t\t Выполнение двух команд одновременно\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Интеграция\r\n\t</td>\r\n\t<td>\r\n\t\t Приложение «Дом с Алисой»\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Алиса\r\n\t</td>\r\n\t<td>\r\n\t\t Платформа\r\n\t</td>\r\n\t<td>\r\n\t\t YandexGPT\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Новые возможности\r\n\t</td>\r\n\t<td>\r\n\t\t Понимание двух команд одновременно\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Напоминания и будильники\r\n\t</td>\r\n\t<td>\r\n\t\t Отображение и управление в приложении\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Многозадачность\r\n\t</td>\r\n\t<td>\r\n\t\t Не требует ожидания выполнения первой команды\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Дизайн\r\n\t</td>\r\n\t<td>\r\n\t\t Материалы\r\n\t</td>\r\n\t<td>\r\n\t\t Акустическая ткань, приятная на ощупь\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стиль\r\n\t</td>\r\n\t<td>\r\n\t\t Продолжает стиль второго поколения устройств\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ощущение\r\n\t</td>\r\n\t<td>\r\n\t\t Комфорт при использовании\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Цена\r\n\t</td>\r\n\t<td>\r\n\t\t 9990 рублей\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Доступность\r\n\t</td>\r\n\t<td>\r\n\t\t Яндекс Маркет, М.Видео, Эльдорадо, DNS, Ozon, Ситилинк\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Полностью обновленная начинка и дизайн\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "станция мини 3\nОсновные характеристики\nМодель\nСтанция Мини 3\nДата выхода\n12 ноября 2024 года\nЦвета\nСдержанные классические цвета\nВес и габариты\nКомпактный формат, плавные линии\nДисплей\nТип экрана\nLED-дисплей\nОтображаемая информация\nВремя, температура, анимированные эмоции Алисы\nАнимации\nЧасы, температура, анимированные глазки\nОсобенности\nУлучшенное визуальное взаимодействие\nЗвук\nДинамик\n12 Вт (новый динамик увеличенного диаметра)\nМатериал диффузора\nСпециально разработанный бумажный конус\nКачество звука\nГромкое, чистое и насыщенное звучание\nПодавление шумов\nГашение посторонних шумов\nАкустический объем\nУвеличен по сравнению с предыдущей моделью\nУправление\nПанель управления\nСенсорные кнопки на верхней панели\nСпособ управления\nКасания (громкость, воспроизведение) и свайпы (переключение треков)\nОсобенности\nНебольшая выпуклость для комфортного управления\nУмный дом\nХаб\nПоддержка Matter over Wi-Fi\nСовместимость\nУправление устройствами умного дома\nКоманды\nВыполнение двух команд одновременно\nИнтеграция\nПриложение «Дом с Алисой»\nАлиса\nПлатформа\nYandexGPT\nНовые возможности\nПонимание двух команд одновременно\nНапоминания и будильники\nОтображение и управление в приложении\nМногозадачность\nНе требует ожидания выполнения первой команды\nДизайн\nМатериалы\nАкустическая ткань, приятная на ощупь\nСтиль\nПродолжает стиль второго поколения устройств\nОщущение\nКомфорт при использовании\nДополнительно\nЦена\n9990 рублей\nДоступность\nЯндекс Маркет, М.Видео, Эльдорадо, DNS, Ozon, Ситилинк\nОсобенности\nПолностью обновленная начинка и дизайн"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10316",
+          "name": "9840adab12c576c1cceff4178b14dc61b0b8cf376e897280bfc9e48c8acf329f.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "487424",
+          "width": "2000",
+          "height": "2000",
+          "input_name": "PROP[15][6238253]",
+          "real_url": "https://rbs-store.ru/upload/iblock/bfe/342m3phmxsml4cmiqcerueafrra1d9ef.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/bfe/200_200_1/342m3phmxsml4cmiqcerueafrra1d9ef.webp"
+        },
+        {
+          "file_id": "10317",
+          "name": "aacbe4ac0f084aa231e057670c7ed7e94de47636467b8c7d1c2d1334573a4452.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "218490",
+          "width": "2000",
+          "height": "2000",
+          "input_name": "PROP[15][6238254]",
+          "real_url": "https://rbs-store.ru/upload/iblock/cde/y9m73097pzdkw8bmglk39lpnpgi1wlxj.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/cde/200_200_1/y9m73097pzdkw8bmglk39lpnpgi1wlxj.webp"
+        },
+        {
+          "file_id": "10318",
+          "name": "32f2654c376f0980a9a6757b4c2e793952d3754c13ac24fb5719165931d6a892.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "672494",
+          "width": "2000",
+          "height": "2000",
+          "input_name": "PROP[15][6238255]",
+          "real_url": "https://rbs-store.ru/upload/iblock/9e2/2eurcs2pnf0bj3d6n5g431l2b1a280k5.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/9e2/200_200_1/2eurcs2pnf0bj3d6n5g431l2b1a280k5.webp"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10316",
+          "name": "9840adab12c576c1cceff4178b14dc61b0b8cf376e897280bfc9e48c8acf329f.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "487424",
+          "width": "2000",
+          "height": "2000",
+          "input_name": "PROP[15][6238253]",
+          "real_url": "https://rbs-store.ru/upload/iblock/bfe/342m3phmxsml4cmiqcerueafrra1d9ef.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/bfe/200_200_1/342m3phmxsml4cmiqcerueafrra1d9ef.webp",
+          "local_path": "photos/tr_PROPERTY_15/001_9840adab12c576c1cceff4178b14dc61b0b8cf376e897280bfc9e48c8acf329f.jpg.webp"
+        },
+        {
+          "file_id": "10317",
+          "name": "aacbe4ac0f084aa231e057670c7ed7e94de47636467b8c7d1c2d1334573a4452.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "218490",
+          "width": "2000",
+          "height": "2000",
+          "input_name": "PROP[15][6238254]",
+          "real_url": "https://rbs-store.ru/upload/iblock/cde/y9m73097pzdkw8bmglk39lpnpgi1wlxj.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/cde/200_200_1/y9m73097pzdkw8bmglk39lpnpgi1wlxj.webp",
+          "local_path": "photos/tr_PROPERTY_15/002_aacbe4ac0f084aa231e057670c7ed7e94de47636467b8c7d1c2d1334573a4452.jpg.webp"
+        },
+        {
+          "file_id": "10318",
+          "name": "32f2654c376f0980a9a6757b4c2e793952d3754c13ac24fb5719165931d6a892.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "672494",
+          "width": "2000",
+          "height": "2000",
+          "input_name": "PROP[15][6238255]",
+          "real_url": "https://rbs-store.ru/upload/iblock/9e2/2eurcs2pnf0bj3d6n5g431l2b1a280k5.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/9e2/200_200_1/2eurcs2pnf0bj3d6n5g431l2b1a280k5.webp",
+          "local_path": "photos/tr_PROPERTY_15/003_32f2654c376f0980a9a6757b4c2e793952d3754c13ac24fb5719165931d6a892.jpg.webp"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/bfe/342m3phmxsml4cmiqcerueafrra1d9ef.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/bfe/342m3phmxsml4cmiqcerueafrra1d9ef.webp",
+      "name": "9840adab12c576c1cceff4178b14dc61b0b8cf376e897280bfc9e48c8acf329f.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_9840adab12c576c1cceff4178b14dc61b0b8cf376e897280bfc9e48c8acf329f.jpg.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/cde/y9m73097pzdkw8bmglk39lpnpgi1wlxj.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/cde/y9m73097pzdkw8bmglk39lpnpgi1wlxj.webp",
+      "name": "aacbe4ac0f084aa231e057670c7ed7e94de47636467b8c7d1c2d1334573a4452.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_aacbe4ac0f084aa231e057670c7ed7e94de47636467b8c7d1c2d1334573a4452.jpg.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/9e2/2eurcs2pnf0bj3d6n5g431l2b1a280k5.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/9e2/2eurcs2pnf0bj3d6n5g431l2b1a280k5.webp",
+      "name": "32f2654c376f0980a9a6757b4c2e793952d3754c13ac24fb5719165931d6a892.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_32f2654c376f0980a9a6757b4c2e793952d3754c13ac24fb5719165931d6a892.jpg.webp"
+    }
+  ],
+  "page_photo_candidates": []
+}

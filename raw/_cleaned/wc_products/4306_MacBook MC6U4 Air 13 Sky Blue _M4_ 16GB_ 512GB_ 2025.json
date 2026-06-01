@@ -1,0 +1,204 @@
+{
+  "name": "MacBook MC6U4 Air 13 Sky Blue (M4, 16GB, 512GB) 2025",
+  "description": "MacBook Air 13″ 2025 года в цвете Sky Blue - это сочетание современного дизайна, высокой производительности и максимальной мобильности. Обновлённый процессор Apple M4 обеспечивает быструю и стабильную работу системы, комфортную многозадачность и эффективную работу с профессиональными приложениями.\nКонфигурация с 16 ГБ оперативной памяти и 512 ГБ SSD отлично подойдёт для хранения больших объёмов данных, работы с фото, видео и проектами. 13-дюймовый дисплей Retina с высокой чёткостью и естественной цветопередачей делает работу за ноутбуком удобной и приятной даже при длительном использовании.\nТонкий алюминиевый корпус, малый вес и длительное время автономной работы делают MacBook Air идеальным решением для учёбы, бизнеса и путешествий. Цвет Sky Blue подчёркивает свежий и современный стиль устройства, выгодно выделяя его среди классических вариантов.",
+  "short_description": "MacBook Air 13″ 2025 года в цвете Sky Blue - это сочетание современного дизайна, высокой производительности и максимальной мобильности. Обновлённый процессор Apple M4 обеспечивает быструю и стабильную работу системы, комфортную многозадачность и эффективную работу с профессиональными приложениями.",
+  "regular_price": "118990",
+  "sale_price": null,
+  "sku": "macbook-mc6u4-air-13-sky-blue-m4-16gb-512gb-2025",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Ноутбуки > Apple > MacBook"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_32232_big.jpeg",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_32233_big.jpeg",
+    "photos/tr_PROPERTY_15/003_32237_big.jpeg",
+    "photos/tr_PROPERTY_15/004_32236_big.jpeg",
+    "photos/tr_PROPERTY_15/005_32235_big.jpeg",
+    "photos/tr_PROPERTY_15/006_32234_big.jpeg"
+  ],
+  "attributes": [
+    {
+      "name": "Модель",
+      "options": [
+        "MacBook Air 13″ (2025)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "Sky Blue"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Процессор",
+      "options": [
+        "Apple M4"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Оперативная память",
+      "options": [
+        "16 ГБ"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Встроенная память",
+      "options": [
+        "512 ГБ SSD"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Экран",
+      "options": [
+        "13.6″ Retina, IPS, высокое разрешение"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Графика",
+      "options": [
+        "Встроенная графика Apple"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Клавиатура",
+      "options": [
+        "Magic Keyboard с подсветкой"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Трекпад",
+      "options": [
+        "Force Touch"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Аудио",
+      "options": [
+        "Стереодинамики, поддержка пространственного звука"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Камера",
+      "options": [
+        "HD-камера для видеозвонков"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Связь",
+      "options": [
+        "Wi-Fi, Bluetooth"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Порты",
+      "options": [
+        "USB-C / Thunderbolt, аудиоразъём 3.5 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Питание",
+      "options": [
+        "Встроенный аккумулятор, зарядка USB-C"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Операционная система",
+      "options": [
+        "macOS"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Материал корпуса",
+      "options": [
+        "Алюминий"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Комплектация",
+      "options": [
+        "MacBook Air, адаптер питания, USB-C кабель, документация"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 4306
+    },
+    {
+      "key": "product_key",
+      "value": "4306_MacBook MC6U4 Air 13 Sky Blue _M4_ 16GB_ 512GB_ 2025"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "4306_MacBook MC6U4 Air 13 Sky Blue _M4_ 16GB_ 512GB_ 2025\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "4306_MacBook MC6U4 Air 13 Sky Blue _M4_ 16GB_ 512GB_ 2025\\raw\\page.html"
+    },
+    {
+      "key": "property_29_id",
+      "value": 46
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": null,
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

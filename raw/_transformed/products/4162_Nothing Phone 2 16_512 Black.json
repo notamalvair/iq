@@ -1,0 +1,398 @@
+{
+  "product_id": 4162,
+  "name": "Nothing Phone 2 16/512 Black",
+  "code": "nothing-phone-2-16-512-black",
+  "active": true,
+  "sort": 500,
+  "product_key": "4162_Nothing Phone 2 16_512 Black",
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4162&WF=Y&find_section_section=325&lang=ru&type=catalog",
+    "fetched_at": "2026-04-02T11:17:24.142928+00:00",
+    "raw_html_path": "raw/page.html",
+    "product_dir": "bitrix_export_output\\4162_Nothing Phone 2 16_512 Black"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Nothing Phone 2 16/512 Black - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Nothing Phone 2 16/512 Black - Редактирование"
+  },
+  "sections": {
+    "section_ids": [
+      325
+    ],
+    "primary_section_id": 0,
+    "find_section_section": 325
+  },
+  "content": {
+    "preview_text": "",
+    "preview_text_type": "text",
+    "detail_text": "",
+    "detail_text_type": "text",
+    "marketing_html": "<p>\r\n\t Nothing Phone 2 16/512 Black — смартфон с современным аппаратным оснащением и минималистичным дизайном. Устройство оснащено крупным OLED-дисплеем с высокой чёткостью изображения и плавной частотой обновления, что обеспечивает комфортную работу с интерфейсом и мультимедийным контентом.\r\n</p>\r\n<p>\r\n\t Модель построена на производительном процессоре Snapdragon 8+ Gen 1, который в сочетании с 16 ГБ оперативной памяти обеспечивает стабильную работу системы и быстрый отклик при выполнении повседневных и ресурсоёмких задач. Объём встроенного накопителя 512 ГБ позволяет хранить приложения, фотографии и видеоматериалы без необходимости использования внешних носителей.\r\n</p>\r\n<p>\r\n\t Основная камера с двумя сенсорами по 50 Мп предназначена для съёмки фото и видео в различных условиях освещения. Фронтальная камера подходит для видеосвязи и автопортретов. Смартфон поддерживает современные стандарты беспроводной связи, включая 5G, и оснащён аккумулятором, рассчитанным на полный день активного использования.\r\n</p>\r\n<p>\r\n\t Nothing Phone 2 работает под управлением Android с фирменной оболочкой Nothing OS и ориентирован на пользователей, которым важны производительность, объём памяти и лаконичный внешний вид устройства.\r\n</p>",
+    "marketing_text": "Nothing Phone 2 16/512 Black — смартфон с современным аппаратным оснащением и минималистичным дизайном. Устройство оснащено крупным OLED-дисплеем с высокой чёткостью изображения и плавной частотой обновления, что обеспечивает комфортную работу с интерфейсом и мультимедийным контентом.\nМодель построена на производительном процессоре Snapdragon 8+ Gen 1, который в сочетании с 16 ГБ оперативной памяти обеспечивает стабильную работу системы и быстрый отклик при выполнении повседневных и ресурсоёмких задач. Объём встроенного накопителя 512 ГБ позволяет хранить приложения, фотографии и видеоматериалы без необходимости использования внешних носителей.\nОсновная камера с двумя сенсорами по 50 Мп предназначена для съёмки фото и видео в различных условиях освещения. Фронтальная камера подходит для видеосвязи и автопортретов. Смартфон поддерживает современные стандарты беспроводной связи, включая 5G, и оснащён аккумулятором, рассчитанным на полный день активного использования.\nNothing Phone 2 работает под управлением Android с фирменной оболочкой Nothing OS и ориентирован на пользователей, которым важны производительность, объём памяти и лаконичный внешний вид устройства.",
+    "specs_html": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tNothing Phone 2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tBlack\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t16 GB RAM + 512 GB встроенной памяти\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Операционная система</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid 13 с Nothing OS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t6.7\" OLED, 2412 × 1080, 120 Гц, яркий адаптивный дисплей\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tQualcomm Snapdragon 8+ Gen 1\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Графика</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAdreno 730\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Основная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t50 Мп (основная) + 50 Мп (широкоугольная), 4K видео\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Фронтальная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t32 Мп для селфи и видеосвязи\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t5G, LTE, Wi-Fi, Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСтереодинамики\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Батарея</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t4700 мА·ч, быстрая и беспроводная зарядка\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Защита</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tIP54 (брызгозащита)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Датчики и функции</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tОптический сканер отпечатка, GPS, NFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Размеры</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t162.1 × 76.4 × 8.6 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Вес</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈201 г\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "specs_text": "Модель\nNothing Phone 2\nЦвет\nBlack\nПамять\n16 GB RAM + 512 GB встроенной памяти\nОперационная система\nAndroid 13 с Nothing OS\nЭкран\n6.7\" OLED, 2412 × 1080, 120 Гц, яркий адаптивный дисплей\nПроцессор\nQualcomm Snapdragon 8+ Gen 1\nГрафика\nAdreno 730\nОсновная камера\n50 Мп (основная) + 50 Мп (широкоугольная), 4K видео\nФронтальная камера\n32 Мп для селфи и видеосвязи\nСвязь\n5G, LTE, Wi-Fi, Bluetooth\nАудио\nСтереодинамики\nБатарея\n4700 мА·ч, быстрая и беспроводная зарядка\nЗащита\nIP54 (брызгозащита)\nДатчики и функции\nОптический сканер отпечатка, GPS, NFC\nРазмеры\n162.1 × 76.4 × 8.6 мм\nВес\n≈201 г",
+    "spec_rows": [
+      {
+        "section": "",
+        "name": "Модель",
+        "value": "Nothing Phone 2"
+      },
+      {
+        "section": "",
+        "name": "Цвет",
+        "value": "Black"
+      },
+      {
+        "section": "",
+        "name": "Память",
+        "value": "16 GB RAM + 512 GB встроенной памяти"
+      },
+      {
+        "section": "",
+        "name": "Операционная система",
+        "value": "Android 13 с Nothing OS"
+      },
+      {
+        "section": "",
+        "name": "Экран",
+        "value": "6.7\" OLED, 2412 × 1080, 120 Гц, яркий адаптивный дисплей"
+      },
+      {
+        "section": "",
+        "name": "Процессор",
+        "value": "Qualcomm Snapdragon 8+ Gen 1"
+      },
+      {
+        "section": "",
+        "name": "Графика",
+        "value": "Adreno 730"
+      },
+      {
+        "section": "",
+        "name": "Основная камера",
+        "value": "50 Мп (основная) + 50 Мп (широкоугольная), 4K видео"
+      },
+      {
+        "section": "",
+        "name": "Фронтальная камера",
+        "value": "32 Мп для селфи и видеосвязи"
+      },
+      {
+        "section": "",
+        "name": "Связь",
+        "value": "5G, LTE, Wi-Fi, Bluetooth"
+      },
+      {
+        "section": "",
+        "name": "Аудио",
+        "value": "Стереодинамики"
+      },
+      {
+        "section": "",
+        "name": "Батарея",
+        "value": "4700 мА·ч, быстрая и беспроводная зарядка"
+      },
+      {
+        "section": "",
+        "name": "Защита",
+        "value": "IP54 (брызгозащита)"
+      },
+      {
+        "section": "",
+        "name": "Датчики и функции",
+        "value": "Оптический сканер отпечатка, GPS, NFC"
+      },
+      {
+        "section": "",
+        "name": "Размеры",
+        "value": "162.1 × 76.4 × 8.6 мм"
+      },
+      {
+        "section": "",
+        "name": "Вес",
+        "value": "≈201 г"
+      }
+    ]
+  },
+  "seo": {
+    "meta_title": "Nothing Phone 2 16/512GB Black купить в Альметьевске | Магазин RBS",
+    "meta_keywords": null,
+    "meta_description": "Купить Nothing Phone 2 16/512 ГБ в черном цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+    "page_title": "Nothing Phone 2 16/512 ГБ Black (Черный)",
+    "tags": ""
+  },
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/3a8/0uhi3dlewr2jt33ekdbd2fsr3e3g2o8g.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/3a8/0uhi3dlewr2jt33ekdbd2fsr3e3g2o8g.webp",
+      "name": "10779.970.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_10779.970.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/b97/22twnlvnfh9ebbpe0pb1z03wqxskk3wx.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/b97/22twnlvnfh9ebbpe0pb1z03wqxskk3wx.webp",
+      "name": "20045.970.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_20045.970.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/197/og2deae2s1lm1nwdatsc5hkgeerw296k.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/197/og2deae2s1lm1nwdatsc5hkgeerw296k.webp",
+      "name": "20047.970.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_20047.970.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/b10/4ea2agfre1d4ptmibbfhzcfum470zcma.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/b10/4ea2agfre1d4ptmibbfhzcfum470zcma.webp",
+      "name": "20046.970.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_20046.970.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/e19/m5t6jzo06ndks2jeqde26l4yn1gv1sbu.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/e19/m5t6jzo06ndks2jeqde26l4yn1gv1sbu.webp",
+      "name": "20044.970.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/005_20044.970.webp"
+    }
+  ],
+  "photo_file_ids": [
+    10518,
+    10519,
+    10520,
+    10521,
+    10522
+  ],
+  "pricing": {
+    "offers": [
+      {
+        "row_key": "8700563",
+        "city_id": 2350,
+        "price": 59990,
+        "old_price": 69990,
+        "discount": 10000
+      },
+      {
+        "row_key": "8700564",
+        "city_id": 1372,
+        "price": 59990,
+        "old_price": 69990,
+        "discount": 10000
+      },
+      {
+        "row_key": "8700565",
+        "city_id": 3182,
+        "price": 59990,
+        "old_price": 69990,
+        "discount": 10000
+      },
+      {
+        "row_key": "8700566",
+        "city_id": 2752,
+        "price": 59990,
+        "old_price": 69990,
+        "discount": 10000
+      },
+      {
+        "row_key": "8700567",
+        "city_id": 3054,
+        "price": 59990,
+        "old_price": 69990,
+        "discount": 10000
+      },
+      {
+        "row_key": "8700568",
+        "city_id": 2314,
+        "price": 59990,
+        "old_price": 69990,
+        "discount": 10000
+      },
+      {
+        "row_key": "8700569",
+        "city_id": 2345,
+        "price": 59990,
+        "old_price": 69990,
+        "discount": 10000
+      }
+    ],
+    "min_price": 59990,
+    "max_price": 59990,
+    "cities": [
+      1372,
+      2314,
+      2345,
+      2350,
+      2752,
+      3054,
+      3182
+    ]
+  },
+  "relations": {
+    "property_30_ids": [],
+    "property_32_ids": [],
+    "property_29_id": null,
+    "property_31_id": null
+  },
+  "flags": {
+    "property_18": [
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "properties": {
+    "html": {
+      "20": {
+        "type": "html",
+        "text": "<p>\r\n\t Nothing Phone 2 16/512 Black — смартфон с современным аппаратным оснащением и минималистичным дизайном. Устройство оснащено крупным OLED-дисплеем с высокой чёткостью изображения и плавной частотой обновления, что обеспечивает комфортную работу с интерфейсом и мультимедийным контентом.\r\n</p>\r\n<p>\r\n\t Модель построена на производительном процессоре Snapdragon 8+ Gen 1, который в сочетании с 16 ГБ оперативной памяти обеспечивает стабильную работу системы и быстрый отклик при выполнении повседневных и ресурсоёмких задач. Объём встроенного накопителя 512 ГБ позволяет хранить приложения, фотографии и видеоматериалы без необходимости использования внешних носителей.\r\n</p>\r\n<p>\r\n\t Основная камера с двумя сенсорами по 50 Мп предназначена для съёмки фото и видео в различных условиях освещения. Фронтальная камера подходит для видеосвязи и автопортретов. Смартфон поддерживает современные стандарты беспроводной связи, включая 5G, и оснащён аккумулятором, рассчитанным на полный день активного использования.\r\n</p>\r\n<p>\r\n\t Nothing Phone 2 работает под управлением Android с фирменной оболочкой Nothing OS и ориентирован на пользователей, которым важны производительность, объём памяти и лаконичный внешний вид устройства.\r\n</p>",
+        "clean_text": "Nothing Phone 2 16/512 Black — смартфон с современным аппаратным оснащением и минималистичным дизайном. Устройство оснащено крупным OLED-дисплеем с высокой чёткостью изображения и плавной частотой обновления, что обеспечивает комфортную работу с интерфейсом и мультимедийным контентом.\nМодель построена на производительном процессоре Snapdragon 8+ Gen 1, который в сочетании с 16 ГБ оперативной памяти обеспечивает стабильную работу системы и быстрый отклик при выполнении повседневных и ресурсоёмких задач. Объём встроенного накопителя 512 ГБ позволяет хранить приложения, фотографии и видеоматериалы без необходимости использования внешних носителей.\nОсновная камера с двумя сенсорами по 50 Мп предназначена для съёмки фото и видео в различных условиях освещения. Фронтальная камера подходит для видеосвязи и автопортретов. Смартфон поддерживает современные стандарты беспроводной связи, включая 5G, и оснащён аккумулятором, рассчитанным на полный день активного использования.\nNothing Phone 2 работает под управлением Android с фирменной оболочкой Nothing OS и ориентирован на пользователей, которым важны производительность, объём памяти и лаконичный внешний вид устройства."
+      },
+      "21": {
+        "type": "html",
+        "text": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tNothing Phone 2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tBlack\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t16 GB RAM + 512 GB встроенной памяти\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Операционная система</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid 13 с Nothing OS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t6.7\" OLED, 2412 × 1080, 120 Гц, яркий адаптивный дисплей\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tQualcomm Snapdragon 8+ Gen 1\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Графика</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAdreno 730\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Основная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t50 Мп (основная) + 50 Мп (широкоугольная), 4K видео\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Фронтальная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t32 Мп для селфи и видеосвязи\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t5G, LTE, Wi-Fi, Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСтереодинамики\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Батарея</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t4700 мА·ч, быстрая и беспроводная зарядка\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Защита</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tIP54 (брызгозащита)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Датчики и функции</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tОптический сканер отпечатка, GPS, NFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Размеры</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t162.1 × 76.4 × 8.6 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Вес</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈201 г\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+        "clean_text": "Модель\nNothing Phone 2\nЦвет\nBlack\nПамять\n16 GB RAM + 512 GB встроенной памяти\nОперационная система\nAndroid 13 с Nothing OS\nЭкран\n6.7\" OLED, 2412 × 1080, 120 Гц, яркий адаптивный дисплей\nПроцессор\nQualcomm Snapdragon 8+ Gen 1\nГрафика\nAdreno 730\nОсновная камера\n50 Мп (основная) + 50 Мп (широкоугольная), 4K видео\nФронтальная камера\n32 Мп для селфи и видеосвязи\nСвязь\n5G, LTE, Wi-Fi, Bluetooth\nАудио\nСтереодинамики\nБатарея\n4700 мА·ч, быстрая и беспроводная зарядка\nЗащита\nIP54 (брызгозащита)\nДатчики и функции\nОптический сканер отпечатка, GPS, NFC\nРазмеры\n162.1 × 76.4 × 8.6 мм\nВес\n≈201 г"
+      }
+    },
+    "generic": {
+      "16": [
+        "Nothing Phone 2 16/512 Black"
+      ]
+    },
+    "raw_field_count": 114
+  },
+  "system_fields": {
+    "autosave_id": "2839aac5cb037066c4421867c7e6165eb",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Nothing Phone 2 16/512GB Black купить в Альметьевске | Магазин RBS",
+      "Nothing Phone 2 16/512GB Black купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Nothing Phone 2 16/512 ГБ в черном цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Nothing Phone 2 16/512 ГБ в черном цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Nothing Phone 2 16/512 ГБ Black (Черный)",
+      "Nothing Phone 2 16/512 ГБ Black (Черный)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Nothing Phone 2 Black 16/512GB | RBS Альметьевск",
+      "Nothing Phone 2 Black 16/512GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "nothing-phone-2-black-16-512gb-#ELEMENT_ID#",
+      "nothing-phone-2-black-16-512gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Nothing Phone 2 Black 16/512GB | RBS Альметьевск",
+      "Nothing Phone 2 Black 16/512GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "nothing-phone-2-black-16-512gb-#ELEMENT_ID#",
+      "nothing-phone-2-black-16-512gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "ck_TAGS": false,
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "TMP_ID": "0"
+  },
+  "summary": {
+    "photo_count": 5,
+    "price_count": 7,
+    "generic_property_count": 1,
+    "spec_row_count": 16
+  }
+}

@@ -1,0 +1,357 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=3353&WF=Y&find_section_section=328&lang=ru&type=catalog",
+    "product_id": "3353",
+    "fetched_at": "2026-04-02T11:13:40.083877+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Яндекс Станция Стрит - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Яндекс Станция Стрит - Редактирование",
+    "product_dir": "bitrix_export_output\\3353_Яндекс Станция Стрит"
+  },
+  "stats": {
+    "field_count": 124,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 3
+  },
+  "fields": {
+    "autosave_id": "2b2938511b5e39298a8a300286195cec4",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Яндекс Станция Стрит",
+    "CODE": "yandeks-stantsiya-strit",
+    "SORT": "500",
+    "PROP[15][6238259]": "10319",
+    "PROP[15][6238260]": "10320",
+    "PROP[15][6238261]": "10321",
+    "PROP[19][n0]": "",
+    "PROP[16][3353:16]": "Яндекс Станция Стрит",
+    "PROP[20][3353:20][VALUE]": "",
+    "PROP_20__3353_20__VALUE__TYPE_": "html",
+    "PROP_20__3353_20__VALUE__TEXT_": "Яндекс Станция Стрит - первая портативная станция с Алисой, которую можно использовать за пределами дома. Все привычные функции Алисы доступны при подключении к смартфону в режиме модема, а голосовое управление музыкой будет доступно и без интернета. Станцию Стрит с Алисой можно брать с собой куда угодно - на пикник, в путешествие или на тренировку. Если колонку подключить к мобильной точке доступа Wi-Fi, она не только включит любимые треки, но и найдёт информацию в интернете, поставит таймер и поможет с другими бытовыми задачами, а ещё поддержит диалог на разные темы.",
+    "PROP[21][3353:21][VALUE]": "",
+    "PROP_21__3353_21__VALUE__TYPE_": "html",
+    "PROP_21__3353_21__VALUE__TEXT_": "<br>\r\n<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Модель\r\n\t</td>\r\n\t<td>\r\n\t\t Яндекс Станция Стрит\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Дата выхода\r\n\t</td>\r\n\t<td>\r\n\t\t 20 мая 2025 года\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвета\r\n\t</td>\r\n\t<td>\r\n\t\t Черный, зеленый, оранжевый, фиолетовый, серый\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t 700 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Индикация\r\n\t</td>\r\n\t<td>\r\n\t\t Светодиодная индикация уровня заряда\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Отображение информации\r\n\t</td>\r\n\t<td>\r\n\t\t Уровень заряда, уведомления, режимы работы\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цветовая сигнализация\r\n\t</td>\r\n\t<td>\r\n\t\t Пульсирующий зеленый - звонок/уведомление, мигающий зеленый - будильник/таймер\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"6\">\r\n\t\t Звук\r\n\t</td>\r\n\t<td>\r\n\t\t Акустическая система\r\n\t</td>\r\n\t<td>\r\n\t\t 2 динамика: низкочастотный (44×80 мм, 20 Вт) и высокочастотный (24 мм, 10 Вт)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Суммарная мощность\r\n\t</td>\r\n\t<td>\r\n\t\t 30 Вт\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частотный диапазон\r\n\t</td>\r\n\t<td>\r\n\t\t 80-20 000 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Пассивные излучатели\r\n\t</td>\r\n\t<td>\r\n\t\t 2 шт. для усиления басов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Режимы звучания\r\n\t</td>\r\n\t<td>\r\n\t\t Автоматическое переключение между \"Помещение\" и \"Улица\", ручная настройка\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стереопара\r\n\t</td>\r\n\t<td>\r\n\t\t Объединение двух колонок в стереосистему\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Микрофоны\r\n\t</td>\r\n\t<td>\r\n\t\t Количество\r\n\t</td>\r\n\t<td>\r\n\t\t 3 микрофона\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции\r\n\t</td>\r\n\t<td>\r\n\t\t Распознавание голоса, анализ акустики пространства\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Управление\r\n\t</td>\r\n\t<td>\r\n\t\t Кнопка отключения микрофонов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi\r\n\t</td>\r\n\t<td>\r\n\t\t 802.11a/b/g/n/ac (2,4 и 5 ГГц)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Bluetooth\r\n\t</td>\r\n\t<td>\r\n\t\t 5.0 BLE\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Поддержка USB Power Delivery для быстрой зарядки\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Multi-Wi-Fi\r\n\t</td>\r\n\t<td>\r\n\t\t Запоминание нескольких сетей, автоматическое переключение\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Аккумулятор\r\n\t</td>\r\n\t<td>\r\n\t\t Li-ion, 3300 мАч, 7,2 В\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Время работы\r\n\t</td>\r\n\t<td>\r\n\t\t До 12 часов непрерывного воспроизведения музыки\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Быстрая зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t 30 минут зарядки = 4 часа работы, полная зарядка за 2,5 часа\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Рекомендуемый адаптер\r\n\t</td>\r\n\t<td>\r\n\t\t 12 В / 36 Вт (приобретается отдельно)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t Степень защиты\r\n\t</td>\r\n\t<td>\r\n\t\t IP67 (полная защита от пыли, погружение в воду до 1 м на 30 мин)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Устойчивость к влаге\r\n\t</td>\r\n\t<td>\r\n\t\t Работа под дождем, оповещение о попадании влаги в разъем\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Устойчивость к температурам\r\n\t</td>\r\n\t<td>\r\n\t\t Предупреждение о перегреве или переохлаждении\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Материал корпуса\r\n\t</td>\r\n\t<td>\r\n\t\t Пластик, специальная ткань устойчивая к выгоранию\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ремешок\r\n\t</td>\r\n\t<td>\r\n\t\t Съемный ремешок с карабином в комплекте\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Алиса\r\n\t</td>\r\n\t<td>\r\n\t\t Голосовое управление\r\n\t</td>\r\n\t<td>\r\n\t\t Распознавание команд даже в шумной обстановке\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Работа без интернета\r\n\t</td>\r\n\t<td>\r\n\t\t Базовые команды управления музыкой по Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Мультизадачность\r\n\t</td>\r\n\t<td>\r\n\t\t Выполнение двух команд одновременно\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Языки\r\n\t</td>\r\n\t<td>\r\n\t\t Русский, казахский; английский с опцией \"Алиса Про\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Умный дом\r\n\t</td>\r\n\t<td>\r\n\t\t Управление\r\n\t</td>\r\n\t<td>\r\n\t\t Голосовое управление устройствами умного дома\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Интеграция\r\n\t</td>\r\n\t<td>\r\n\t\t Приложение \"Дом с Алисой\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Сценарии\r\n\t</td>\r\n\t<td>\r\n\t\t Создание и выполнение сценариев умного дома\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Портативность\r\n\t</td>\r\n\t<td>\r\n\t\t Встроенный аккумулятор, возможность использования на улице\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Геолокация\r\n\t</td>\r\n\t<td>\r\n\t\t Работа в любой стране мира\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Автоопределение окружения\r\n\t</td>\r\n\t<td>\r\n\t\t Автоматическая адаптация звука под условия помещения/улицы\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Эквалайзер\r\n\t</td>\r\n\t<td>\r\n\t\t Дополнительные настройки звука в приложении\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t Основная\r\n\t</td>\r\n\t<td>\r\n\t\t Колонка, кабель USB Type-C, ремешок с карабином, документация\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Отсутствует в комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t Блок питания (приобретается отдельно)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Рекомендуемый адаптер\r\n\t</td>\r\n\t<td>\r\n\t\t 12 В / 36 Вт с поддержкой USB Power Delivery\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Гарантия\r\n\t</td>\r\n\t<td>\r\n\t\t Гарантийный срок\r\n\t</td>\r\n\t<td>\r\n\t\t 1 год\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Срок службы\r\n\t</td>\r\n\t<td>\r\n\t\t 2 года\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8704717][VALUE][price]": "14990",
+    "PROP[78][8704717][VALUE][city]": "2350",
+    "PROP[78][8704717][VALUE][old_price]": "14990",
+    "PROP[78][8704718][VALUE][price]": "14990",
+    "PROP[78][8704718][VALUE][city]": "1372",
+    "PROP[78][8704718][VALUE][old_price]": "14990",
+    "PROP[78][8704719][VALUE][price]": "14990",
+    "PROP[78][8704719][VALUE][city]": "3182",
+    "PROP[78][8704719][VALUE][old_price]": "14990",
+    "PROP[78][8704720][VALUE][price]": "14990",
+    "PROP[78][8704720][VALUE][city]": "2752",
+    "PROP[78][8704720][VALUE][old_price]": "14990",
+    "PROP[78][8704721][VALUE][price]": "14990",
+    "PROP[78][8704721][VALUE][city]": "3054",
+    "PROP[78][8704721][VALUE][old_price]": "14990",
+    "PROP[78][8704722][VALUE][price]": "14990",
+    "PROP[78][8704722][VALUE][city]": "2345",
+    "PROP[78][8704722][VALUE][old_price]": "24990",
+    "PROP[78][8704723][VALUE][price]": "11990",
+    "PROP[78][8704723][VALUE][city]": "3319",
+    "PROP[78][8704723][VALUE][old_price]": "14990",
+    "PROP[78][8704724][VALUE][price]": "14990",
+    "PROP[78][8704724][VALUE][city]": "2314",
+    "PROP[78][8704724][VALUE][old_price]": "14990",
+    "PROP[78][8704725][VALUE][price]": "11990",
+    "PROP[78][8704725][VALUE][city]": "2344",
+    "PROP[78][8704725][VALUE][old_price]": "14990",
+    "PROP[78][8704726][VALUE][price]": "11990",
+    "PROP[78][8704726][VALUE][city]": "2347",
+    "PROP[78][8704726][VALUE][old_price]": "14990",
+    "PROP[78][8704727][VALUE][price]": "11990",
+    "PROP[78][8704727][VALUE][city]": "2349",
+    "PROP[78][8704727][VALUE][old_price]": "14990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Яндекс Станция Стрит купить в Альметьевске | Магазин RBS",
+      "Яндекс Станция Стрит купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить портативную умную колонку Яндекс Станция Стрит в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить портативную умную колонку Яндекс Станция Стрит в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Яндекс Станция Стрит",
+      "Яндекс Станция Стрит"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Яндекс Станция Стрит | RBS Альметьевск",
+      "Яндекс Станция Стрит | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "yandex-station-street-#ELEMENT_ID#",
+      "yandex-station-street-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Яндекс Станция Стрит | RBS Альметьевск",
+      "Яндекс Станция Стрит | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "yandex-station-street-#ELEMENT_ID#",
+      "yandex-station-street-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "328",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "328",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "3353",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_21__3353_21__VALUE__TEXT_": {
+      "raw_html": "<br>\r\n<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Модель\r\n\t</td>\r\n\t<td>\r\n\t\t Яндекс Станция Стрит\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Дата выхода\r\n\t</td>\r\n\t<td>\r\n\t\t 20 мая 2025 года\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвета\r\n\t</td>\r\n\t<td>\r\n\t\t Черный, зеленый, оранжевый, фиолетовый, серый\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t 700 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Индикация\r\n\t</td>\r\n\t<td>\r\n\t\t Светодиодная индикация уровня заряда\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Отображение информации\r\n\t</td>\r\n\t<td>\r\n\t\t Уровень заряда, уведомления, режимы работы\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цветовая сигнализация\r\n\t</td>\r\n\t<td>\r\n\t\t Пульсирующий зеленый - звонок/уведомление, мигающий зеленый - будильник/таймер\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"6\">\r\n\t\t Звук\r\n\t</td>\r\n\t<td>\r\n\t\t Акустическая система\r\n\t</td>\r\n\t<td>\r\n\t\t 2 динамика: низкочастотный (44×80 мм, 20 Вт) и высокочастотный (24 мм, 10 Вт)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Суммарная мощность\r\n\t</td>\r\n\t<td>\r\n\t\t 30 Вт\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частотный диапазон\r\n\t</td>\r\n\t<td>\r\n\t\t 80-20 000 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Пассивные излучатели\r\n\t</td>\r\n\t<td>\r\n\t\t 2 шт. для усиления басов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Режимы звучания\r\n\t</td>\r\n\t<td>\r\n\t\t Автоматическое переключение между \"Помещение\" и \"Улица\", ручная настройка\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стереопара\r\n\t</td>\r\n\t<td>\r\n\t\t Объединение двух колонок в стереосистему\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Микрофоны\r\n\t</td>\r\n\t<td>\r\n\t\t Количество\r\n\t</td>\r\n\t<td>\r\n\t\t 3 микрофона\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции\r\n\t</td>\r\n\t<td>\r\n\t\t Распознавание голоса, анализ акустики пространства\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Управление\r\n\t</td>\r\n\t<td>\r\n\t\t Кнопка отключения микрофонов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi\r\n\t</td>\r\n\t<td>\r\n\t\t 802.11a/b/g/n/ac (2,4 и 5 ГГц)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Bluetooth\r\n\t</td>\r\n\t<td>\r\n\t\t 5.0 BLE\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Поддержка USB Power Delivery для быстрой зарядки\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Multi-Wi-Fi\r\n\t</td>\r\n\t<td>\r\n\t\t Запоминание нескольких сетей, автоматическое переключение\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Аккумулятор\r\n\t</td>\r\n\t<td>\r\n\t\t Li-ion, 3300 мАч, 7,2 В\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Время работы\r\n\t</td>\r\n\t<td>\r\n\t\t До 12 часов непрерывного воспроизведения музыки\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Быстрая зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t 30 минут зарядки = 4 часа работы, полная зарядка за 2,5 часа\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Рекомендуемый адаптер\r\n\t</td>\r\n\t<td>\r\n\t\t 12 В / 36 Вт (приобретается отдельно)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t Степень защиты\r\n\t</td>\r\n\t<td>\r\n\t\t IP67 (полная защита от пыли, погружение в воду до 1 м на 30 мин)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Устойчивость к влаге\r\n\t</td>\r\n\t<td>\r\n\t\t Работа под дождем, оповещение о попадании влаги в разъем\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Устойчивость к температурам\r\n\t</td>\r\n\t<td>\r\n\t\t Предупреждение о перегреве или переохлаждении\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Материал корпуса\r\n\t</td>\r\n\t<td>\r\n\t\t Пластик, специальная ткань устойчивая к выгоранию\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ремешок\r\n\t</td>\r\n\t<td>\r\n\t\t Съемный ремешок с карабином в комплекте\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Алиса\r\n\t</td>\r\n\t<td>\r\n\t\t Голосовое управление\r\n\t</td>\r\n\t<td>\r\n\t\t Распознавание команд даже в шумной обстановке\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Работа без интернета\r\n\t</td>\r\n\t<td>\r\n\t\t Базовые команды управления музыкой по Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Мультизадачность\r\n\t</td>\r\n\t<td>\r\n\t\t Выполнение двух команд одновременно\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Языки\r\n\t</td>\r\n\t<td>\r\n\t\t Русский, казахский; английский с опцией \"Алиса Про\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Умный дом\r\n\t</td>\r\n\t<td>\r\n\t\t Управление\r\n\t</td>\r\n\t<td>\r\n\t\t Голосовое управление устройствами умного дома\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Интеграция\r\n\t</td>\r\n\t<td>\r\n\t\t Приложение \"Дом с Алисой\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Сценарии\r\n\t</td>\r\n\t<td>\r\n\t\t Создание и выполнение сценариев умного дома\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Портативность\r\n\t</td>\r\n\t<td>\r\n\t\t Встроенный аккумулятор, возможность использования на улице\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Геолокация\r\n\t</td>\r\n\t<td>\r\n\t\t Работа в любой стране мира\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Автоопределение окружения\r\n\t</td>\r\n\t<td>\r\n\t\t Автоматическая адаптация звука под условия помещения/улицы\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Эквалайзер\r\n\t</td>\r\n\t<td>\r\n\t\t Дополнительные настройки звука в приложении\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t Основная\r\n\t</td>\r\n\t<td>\r\n\t\t Колонка, кабель USB Type-C, ремешок с карабином, документация\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Отсутствует в комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t Блок питания (приобретается отдельно)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Рекомендуемый адаптер\r\n\t</td>\r\n\t<td>\r\n\t\t 12 В / 36 Вт с поддержкой USB Power Delivery\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Гарантия\r\n\t</td>\r\n\t<td>\r\n\t\t Гарантийный срок\r\n\t</td>\r\n\t<td>\r\n\t\t 1 год\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Срок службы\r\n\t</td>\r\n\t<td>\r\n\t\t 2 года\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nМодель\nЯндекс Станция Стрит\nДата выхода\n20 мая 2025 года\nЦвета\nЧерный, зеленый, оранжевый, фиолетовый, серый\nВес\n700 г\nДисплей\nИндикация\nСветодиодная индикация уровня заряда\nОтображение информации\nУровень заряда, уведомления, режимы работы\nЦветовая сигнализация\nПульсирующий зеленый - звонок/уведомление, мигающий зеленый - будильник/таймер\nЗвук\nАкустическая система\n2 динамика: низкочастотный (44×80 мм, 20 Вт) и высокочастотный (24 мм, 10 Вт)\nСуммарная мощность\n30 Вт\nЧастотный диапазон\n80-20 000 Гц\nПассивные излучатели\n2 шт. для усиления басов\nРежимы звучания\nАвтоматическое переключение между \"Помещение\" и \"Улица\", ручная настройка\nСтереопара\nОбъединение двух колонок в стереосистему\nМикрофоны\nКоличество\n3 микрофона\nФункции\nРаспознавание голоса, анализ акустики пространства\nУправление\nКнопка отключения микрофонов\nПодключение\nWi-Fi\n802.11a/b/g/n/ac (2,4 и 5 ГГц)\nBluetooth\n5.0 BLE\nДополнительно\nПоддержка USB Power Delivery для быстрой зарядки\nMulti-Wi-Fi\nЗапоминание нескольких сетей, автоматическое переключение\nПитание\nАккумулятор\nLi-ion, 3300 мАч, 7,2 В\nВремя работы\nДо 12 часов непрерывного воспроизведения музыки\nБыстрая зарядка\n30 минут зарядки = 4 часа работы, полная зарядка за 2,5 часа\nРекомендуемый адаптер\n12 В / 36 Вт (приобретается отдельно)\nЗащита\nСтепень защиты\nIP67 (полная защита от пыли, погружение в воду до 1 м на 30 мин)\nУстойчивость к влаге\nРабота под дождем, оповещение о попадании влаги в разъем\nУстойчивость к температурам\nПредупреждение о перегреве или переохлаждении\nМатериал корпуса\nПластик, специальная ткань устойчивая к выгоранию\nРемешок\nСъемный ремешок с карабином в комплекте\nАлиса\nГолосовое управление\nРаспознавание команд даже в шумной обстановке\nРабота без интернета\nБазовые команды управления музыкой по Bluetooth\nМультизадачность\nВыполнение двух команд одновременно\nЯзыки\nРусский, казахский; английский с опцией \"Алиса Про\"\nУмный дом\nУправление\nГолосовое управление устройствами умного дома\nИнтеграция\nПриложение \"Дом с Алисой\"\nСценарии\nСоздание и выполнение сценариев умного дома\nОсобенности\nПортативность\nВстроенный аккумулятор, возможность использования на улице\nГеолокация\nРабота в любой стране мира\nАвтоопределение окружения\nАвтоматическая адаптация звука под условия помещения/улицы\nЭквалайзер\nДополнительные настройки звука в приложении\nКомплектация\nОсновная\nКолонка, кабель USB Type-C, ремешок с карабином, документация\nОтсутствует в комплекте\nБлок питания (приобретается отдельно)\nРекомендуемый адаптер\n12 В / 36 Вт с поддержкой USB Power Delivery\nГарантия\nГарантийный срок\n1 год\nСрок службы\n2 года"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10319",
+          "name": "faeb5fb0083ea83f60d1d5827607de3219eddbbbcf9bd7d4b2b752f84df1bde3.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "90614",
+          "width": "854",
+          "height": "641",
+          "input_name": "PROP[15][6238259]",
+          "real_url": "https://rbs-store.ru/upload/iblock/285/p2jr1144mkl7zxuzwn0lau0gte3evz5h.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/285/200_200_1/p2jr1144mkl7zxuzwn0lau0gte3evz5h.webp"
+        },
+        {
+          "file_id": "10320",
+          "name": "85311dbdce6aca5a272d37f90f3ebb4973924af5f25a81efe8ca01016056d21b.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "159798",
+          "width": "1999",
+          "height": "2000",
+          "input_name": "PROP[15][6238260]",
+          "real_url": "https://rbs-store.ru/upload/iblock/2a5/ic7t03ln66jtsqqm9z0qjjunul98egq8.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/2a5/200_200_1/ic7t03ln66jtsqqm9z0qjjunul98egq8.webp"
+        },
+        {
+          "file_id": "10321",
+          "name": "31aed34db13eb00a2a52a81ee4270d3e00e6b323368ffe28514f639254965442.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "180284",
+          "width": "2000",
+          "height": "2000",
+          "input_name": "PROP[15][6238261]",
+          "real_url": "https://rbs-store.ru/upload/iblock/0b5/qz5eermags31izuphiuyxiebsulvgbeq.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/0b5/200_200_1/qz5eermags31izuphiuyxiebsulvgbeq.webp"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10319",
+          "name": "faeb5fb0083ea83f60d1d5827607de3219eddbbbcf9bd7d4b2b752f84df1bde3.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "90614",
+          "width": "854",
+          "height": "641",
+          "input_name": "PROP[15][6238259]",
+          "real_url": "https://rbs-store.ru/upload/iblock/285/p2jr1144mkl7zxuzwn0lau0gte3evz5h.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/285/200_200_1/p2jr1144mkl7zxuzwn0lau0gte3evz5h.webp",
+          "local_path": "photos/tr_PROPERTY_15/001_faeb5fb0083ea83f60d1d5827607de3219eddbbbcf9bd7d4b2b752f84df1bde3.jpg.webp"
+        },
+        {
+          "file_id": "10320",
+          "name": "85311dbdce6aca5a272d37f90f3ebb4973924af5f25a81efe8ca01016056d21b.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "159798",
+          "width": "1999",
+          "height": "2000",
+          "input_name": "PROP[15][6238260]",
+          "real_url": "https://rbs-store.ru/upload/iblock/2a5/ic7t03ln66jtsqqm9z0qjjunul98egq8.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/2a5/200_200_1/ic7t03ln66jtsqqm9z0qjjunul98egq8.webp",
+          "local_path": "photos/tr_PROPERTY_15/002_85311dbdce6aca5a272d37f90f3ebb4973924af5f25a81efe8ca01016056d21b.jpg.webp"
+        },
+        {
+          "file_id": "10321",
+          "name": "31aed34db13eb00a2a52a81ee4270d3e00e6b323368ffe28514f639254965442.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "180284",
+          "width": "2000",
+          "height": "2000",
+          "input_name": "PROP[15][6238261]",
+          "real_url": "https://rbs-store.ru/upload/iblock/0b5/qz5eermags31izuphiuyxiebsulvgbeq.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/0b5/200_200_1/qz5eermags31izuphiuyxiebsulvgbeq.webp",
+          "local_path": "photos/tr_PROPERTY_15/003_31aed34db13eb00a2a52a81ee4270d3e00e6b323368ffe28514f639254965442.jpg.webp"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/285/p2jr1144mkl7zxuzwn0lau0gte3evz5h.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/285/p2jr1144mkl7zxuzwn0lau0gte3evz5h.webp",
+      "name": "faeb5fb0083ea83f60d1d5827607de3219eddbbbcf9bd7d4b2b752f84df1bde3.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_faeb5fb0083ea83f60d1d5827607de3219eddbbbcf9bd7d4b2b752f84df1bde3.jpg.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/2a5/ic7t03ln66jtsqqm9z0qjjunul98egq8.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/2a5/ic7t03ln66jtsqqm9z0qjjunul98egq8.webp",
+      "name": "85311dbdce6aca5a272d37f90f3ebb4973924af5f25a81efe8ca01016056d21b.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_85311dbdce6aca5a272d37f90f3ebb4973924af5f25a81efe8ca01016056d21b.jpg.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/0b5/qz5eermags31izuphiuyxiebsulvgbeq.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/0b5/qz5eermags31izuphiuyxiebsulvgbeq.webp",
+      "name": "31aed34db13eb00a2a52a81ee4270d3e00e6b323368ffe28514f639254965442.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_31aed34db13eb00a2a52a81ee4270d3e00e6b323368ffe28514f639254965442.jpg.webp"
+    }
+  ],
+  "page_photo_candidates": []
+}

@@ -1,0 +1,342 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=3571&WF=Y&find_section_section=313&lang=ru&type=catalog",
+    "product_id": "3571",
+    "fetched_at": "2026-04-02T11:15:35.650125+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Apple Watch Series 11 GPS + Cellular 42mm Slate Titanium Case with Black Sport Band - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Apple Watch Series 11 GPS + Cellular 42mm Slate Titanium Case with Black Sport Band - Редактирование",
+    "product_dir": "bitrix_export_output\\3571_Apple Watch Series 11 GPS _ Cellular 42mm Slate Titanium Case with Black Sport Band"
+  },
+  "stats": {
+    "field_count": 109,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 3
+  },
+  "fields": {
+    "autosave_id": "219353a3f668e8431c708c863d2a5e659",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Apple Watch Series 11 GPS + Cellular 42mm Slate Titanium Case with Black Sport Band",
+    "CODE": "apple-watch-series-11-gps-cellular-42mm-slate-titanium-case-with-black-sport-band",
+    "SORT": "500",
+    "PROP[15][7462622]": "10417",
+    "PROP[15][7462623]": "10418",
+    "PROP[15][7462624]": "10419",
+    "PROP[19][n0]": "",
+    "PROP[16][3571:16]": "Apple Watch Series 11 GPS + Cellular 42mm Slate Titanium Case with Black Sport Band",
+    "PROP[20][3571:20][VALUE]": "",
+    "PROP_20__3571_20__VALUE__TYPE_": "text",
+    "PROP_20__3571_20__VALUE__TEXT_": "Apple Watch Series 11 GPS + Cellular 42mm Slate Titanium — мощь, стиль и независимость от iPhone\r\n\r\nApple Watch Series 11 GPS + Cellular в корпусе из титана цвета Slate — это сочетание премиальных материалов, высокой производительности и полной автономности.\r\nМодель с поддержкой сотовой связи позволяет оставаться на связи даже без iPhone: отвечайте на звонки, сообщения и уведомления прямо с запястья.\r\n • Титановый корпус Slate — лёгкий, прочный и устойчивый к повреждениям.\r\n • Новый процессор Apple S11 обеспечивает мгновенную реакцию и энергоэффективность.\r\n • Модель с модулем Cellular — звонки, сообщения и интернет без телефона.\r\n • Дисплей Retina LTPO OLED яркостью до 2000 нит — чёткое изображение при любом освещении.\r\n • Полный набор датчиков здоровья: пульс, ЭКГ, SpO₂, сон, температура тела.\r\n • Водонепроницаемость WR50 и защита от пыли IP6X.\r\n • Автономность до 36 часов, поддержка быстрой и беспроводной зарядки.\r\n\r\nApple Watch Series 11 GPS + Cellular — это умные часы премиум-класса для тех, кто ценит стиль, функциональность и свободу от ограничений.",
+    "PROP[21][3571:21][VALUE]": "",
+    "PROP_21__3571_21__VALUE__TYPE_": "html",
+    "PROP_21__3571_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t Watch Series 11\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет корпуса\r\n\t</td>\r\n\t<td>\r\n\t\t Slate Titanium (титан Slate)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Циферблат\r\n\t</td>\r\n\t<td>\r\n\t\t 42 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес (титан)\r\n\t</td>\r\n\t<td>\r\n\t\t 32,5 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Общие\r\n\t</td>\r\n\t<td>\r\n\t\t Датчики\r\n\t</td>\r\n\t<td>\r\n\t\t Электрический и оптический датчики сердечного ритма 4 поколения / ЭКГ / SpO₂ / Температура / Компас / Высотомер / Акселерометр / Гироскоп / Датчик освещённости\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Уведомления\r\n\t</td>\r\n\t<td>\r\n\t\t Звонки / Сообщения / Почта / Приложения / Уведомления о здоровье\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Модель процессора\r\n\t</td>\r\n\t<td>\r\n\t\t Apple S11 SiP\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Модуль связи\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi (802.11n) / Bluetooth 5.3 / GPS / Cellular (eSIM)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t Всегда включённый OLED LTPO Retina\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Сенсорный дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Яркость\r\n\t</td>\r\n\t<td>\r\n\t\t до 2000 нит\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 396×484 пикселей\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стекло\r\n\t</td>\r\n\t<td>\r\n\t\t Сапфировое\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Тип аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\t Li-Ion\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Время автономной работы\r\n\t</td>\r\n\t<td>\r\n\t\t До 36 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Поддержка беспроводной зарядки\r\n\t</td>\r\n\t<td>\r\n\t\t Да, магнитная зарядка USB-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Материал ремешка\r\n\t</td>\r\n\t<td>\r\n\t\t Black Sport Band (чёрный спортивный силикон)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t Водонепроницаемость до 50 м, защита от пыли (IP6X)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t Apple Watch, ремешок, кабель USB-C с магнитным креплением, коробка\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия\r\n\t</td>\r\n\t<td>\r\n\t\t 12 месяцев\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8700748][VALUE][price]": "75990",
+    "PROP[78][8700748][VALUE][city]": "2350",
+    "PROP[78][8700748][VALUE][old_price]": "99990",
+    "PROP[78][8700749][VALUE][price]": "75990",
+    "PROP[78][8700749][VALUE][city]": "1372",
+    "PROP[78][8700749][VALUE][old_price]": "99990",
+    "PROP[78][8700750][VALUE][price]": "75990",
+    "PROP[78][8700750][VALUE][city]": "3182",
+    "PROP[78][8700750][VALUE][old_price]": "99990",
+    "PROP[78][8700751][VALUE][price]": "75990",
+    "PROP[78][8700751][VALUE][city]": "2752",
+    "PROP[78][8700751][VALUE][old_price]": "99990",
+    "PROP[78][8700752][VALUE][price]": "75990",
+    "PROP[78][8700752][VALUE][city]": "3054",
+    "PROP[78][8700752][VALUE][old_price]": "99990",
+    "PROP[78][8700753][VALUE][price]": "75990",
+    "PROP[78][8700753][VALUE][city]": "2314",
+    "PROP[78][8700753][VALUE][old_price]": "99990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Apple Watch Series 11 GPS Cellular 42mm Slate Titanium (Сланцевый титан) Black Sport Band купить в Альметьевске | Магазин RBS",
+      "Apple Watch Series 11 GPS Cellular 42mm Slate Titanium (Сланцевый титан) Black Sport Band купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Apple Watch Series 11 (GPS + Cellular) 42 мм в корпусе «Сланцевый титан» (Slate Titanium) с черным спортивным ремешком в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Apple Watch Series 11 (GPS + Cellular) 42 мм в корпусе «Сланцевый титан» (Slate Titanium) с черным спортивным ремешком в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Apple Watch Series 11 (GPS + Cellular) 42 мм «Сланцевый титан» (Slate Titanium) с черным спортивным ремешком",
+      "Apple Watch Series 11 (GPS + Cellular) 42 мм «Сланцевый титан» (Slate Titanium) с черным спортивным ремешком"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple Watch Series 11 42mm GPS Cellular Slate Titanium Black Sport Band | RBS Альметьевск",
+      "Apple Watch Series 11 42mm GPS Cellular Slate Titanium Black Sport Band | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-watch-series-11-42mm-gps-cellular-slate-titanium-black-band-#ELEMENT_ID#",
+      "apple-watch-series-11-42mm-gps-cellular-slate-titanium-black-band-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple Watch Series 11 42mm GPS Cellular Slate Titanium Black Sport Band | RBS Альметьевск",
+      "Apple Watch Series 11 42mm GPS Cellular Slate Titanium Black Sport Band | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-watch-series-11-42mm-gps-cellular-slate-titanium-black-band-#ELEMENT_ID#",
+      "apple-watch-series-11-42mm-gps-cellular-slate-titanium-black-band-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "313",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "313",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "3571",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_21__3571_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t Watch Series 11\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет корпуса\r\n\t</td>\r\n\t<td>\r\n\t\t Slate Titanium (титан Slate)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Циферблат\r\n\t</td>\r\n\t<td>\r\n\t\t 42 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес (титан)\r\n\t</td>\r\n\t<td>\r\n\t\t 32,5 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Общие\r\n\t</td>\r\n\t<td>\r\n\t\t Датчики\r\n\t</td>\r\n\t<td>\r\n\t\t Электрический и оптический датчики сердечного ритма 4 поколения / ЭКГ / SpO₂ / Температура / Компас / Высотомер / Акселерометр / Гироскоп / Датчик освещённости\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Уведомления\r\n\t</td>\r\n\t<td>\r\n\t\t Звонки / Сообщения / Почта / Приложения / Уведомления о здоровье\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Модель процессора\r\n\t</td>\r\n\t<td>\r\n\t\t Apple S11 SiP\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Модуль связи\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi (802.11n) / Bluetooth 5.3 / GPS / Cellular (eSIM)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t Всегда включённый OLED LTPO Retina\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Сенсорный дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Яркость\r\n\t</td>\r\n\t<td>\r\n\t\t до 2000 нит\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 396×484 пикселей\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стекло\r\n\t</td>\r\n\t<td>\r\n\t\t Сапфировое\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Тип аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\t Li-Ion\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Время автономной работы\r\n\t</td>\r\n\t<td>\r\n\t\t До 36 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Поддержка беспроводной зарядки\r\n\t</td>\r\n\t<td>\r\n\t\t Да, магнитная зарядка USB-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Материал ремешка\r\n\t</td>\r\n\t<td>\r\n\t\t Black Sport Band (чёрный спортивный силикон)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t Водонепроницаемость до 50 м, защита от пыли (IP6X)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t Apple Watch, ремешок, кабель USB-C с магнитным креплением, коробка\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия\r\n\t</td>\r\n\t<td>\r\n\t\t 12 месяцев\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nСерия\nWatch Series 11\nЦвет корпуса\nSlate Titanium (титан Slate)\nЦиферблат\n42 мм\nВес (титан)\n32,5 г\nОбщие\nДатчики\nЭлектрический и оптический датчики сердечного ритма 4 поколения / ЭКГ / SpO₂ / Температура / Компас / Высотомер / Акселерометр / Гироскоп / Датчик освещённости\nУведомления\nЗвонки / Сообщения / Почта / Приложения / Уведомления о здоровье\nПроцессор\nМодель процессора\nApple S11 SiP\nСвязь\nМодуль связи\nWi-Fi (802.11n) / Bluetooth 5.3 / GPS / Cellular (eSIM)\nДисплей\nТип дисплея\nВсегда включённый OLED LTPO Retina\nСенсорный дисплей\nДа\nЯркость\nдо 2000 нит\nРазрешение\n396×484 пикселей\nСтекло\nСапфировое\nПитание\nТип аккумулятора\nLi-Ion\nВремя автономной работы\nДо 36 часов\nПоддержка беспроводной зарядки\nДа, магнитная зарядка USB-C\nДополнительно\nМатериал ремешка\nBlack Sport Band (чёрный спортивный силикон)\nЗащита\nВодонепроницаемость до 50 м, защита от пыли (IP6X)\nКомплектация\nВ комплекте\nApple Watch, ремешок, кабель USB-C с магнитным креплением, коробка\nЗаводские данные\nСтрана производителя\nКитай\nГарантия\n12 месяцев"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10417",
+          "name": "optimize (1).webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "44796",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7462622]",
+          "real_url": "https://rbs-store.ru/upload/iblock/076/mq89imk6t71bxboh6jm3eto533mxsdil.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/076/200_200_1/mq89imk6t71bxboh6jm3eto533mxsdil.webp"
+        },
+        {
+          "file_id": "10418",
+          "name": "optimize (2).webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "39600",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7462623]",
+          "real_url": "https://rbs-store.ru/upload/iblock/866/thzg037vv23dh022ma6yhg72exq9dbfd.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/866/200_200_1/thzg037vv23dh022ma6yhg72exq9dbfd.webp"
+        },
+        {
+          "file_id": "10419",
+          "name": "optimize (3).webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "6656",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7462624]",
+          "real_url": "https://rbs-store.ru/upload/iblock/8bd/0o1e25d7t8dg0lytailhd0lam01b5w53.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/8bd/200_200_1/0o1e25d7t8dg0lytailhd0lam01b5w53.webp"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10417",
+          "name": "optimize (1).webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "44796",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7462622]",
+          "real_url": "https://rbs-store.ru/upload/iblock/076/mq89imk6t71bxboh6jm3eto533mxsdil.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/076/200_200_1/mq89imk6t71bxboh6jm3eto533mxsdil.webp",
+          "local_path": "photos/tr_PROPERTY_15/001_optimize _1_.webp"
+        },
+        {
+          "file_id": "10418",
+          "name": "optimize (2).webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "39600",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7462623]",
+          "real_url": "https://rbs-store.ru/upload/iblock/866/thzg037vv23dh022ma6yhg72exq9dbfd.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/866/200_200_1/thzg037vv23dh022ma6yhg72exq9dbfd.webp",
+          "local_path": "photos/tr_PROPERTY_15/002_optimize _2_.webp"
+        },
+        {
+          "file_id": "10419",
+          "name": "optimize (3).webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "6656",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7462624]",
+          "real_url": "https://rbs-store.ru/upload/iblock/8bd/0o1e25d7t8dg0lytailhd0lam01b5w53.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/8bd/200_200_1/0o1e25d7t8dg0lytailhd0lam01b5w53.webp",
+          "local_path": "photos/tr_PROPERTY_15/003_optimize _3_.webp"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/076/mq89imk6t71bxboh6jm3eto533mxsdil.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/076/mq89imk6t71bxboh6jm3eto533mxsdil.webp",
+      "name": "optimize (1).webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_optimize _1_.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/866/thzg037vv23dh022ma6yhg72exq9dbfd.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/866/thzg037vv23dh022ma6yhg72exq9dbfd.webp",
+      "name": "optimize (2).webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_optimize _2_.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/8bd/0o1e25d7t8dg0lytailhd0lam01b5w53.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/8bd/0o1e25d7t8dg0lytailhd0lam01b5w53.webp",
+      "name": "optimize (3).webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_optimize _3_.webp"
+    }
+  ],
+  "page_photo_candidates": []
+}

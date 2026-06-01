@@ -1,0 +1,204 @@
+{
+  "product_id": 3652,
+  "product_key": "3652_Выпрямитель Dyson Airstrait HT01 _Nickel_Copper_ _Оригинал",
+  "name": "Выпрямитель Dyson Airstrait HT01 (Nickel/Copper) (Оригинал)",
+  "code": "vypryamitel-dyson-airstrait-ht01-nickel-copper-original",
+  "active": true,
+  "sort": 500,
+  "description": "Технология выпрямителей Dyson имеет гибкие пластины, защищающие от повреждения волос.\nСенсорный дисплей и интуитивно понятное управление.\nУдобный кожаный кейс для хранения выпрямителя.\nПомогает создавать изгибы и волны, а также гладкие прямые стили волос.\n• Три уровня нагрева Температура устанавливается в трех вариантах (80°C, 110°C и 140°C), что дает возможность подобрать оптимальный в зависимости от типа волос. • Полезная возможность Можно обновить ранее сделанную укладку или довести ее до совершенства после сушки феном, используя режим Boost для достижения максимального эффекта. • Пауза в работе Если прибор более 3 секунд не двигается, он приостанавливает воздушный поток. Для его возобновления нужно лишь подвигать выпрямитель\nВ комплекте силиконовый коврик.",
+  "specifications_text": "Заводские данные\nЦвет: Бирюзовый\nВысота, мм: 60\nДлина, мм: 330\nШирина, мм: 41\nКонструкция\nТип питания: От сети\nКорпус: Насадки\nГарантия, мес: 12",
+  "specifications": [
+    {
+      "section": "Заводские данные",
+      "name": "Цвет",
+      "value": "Бирюзовый"
+    },
+    {
+      "section": "Заводские данные",
+      "name": "Высота, мм",
+      "value": "60"
+    },
+    {
+      "section": "Заводские данные",
+      "name": "Длина, мм",
+      "value": "330"
+    },
+    {
+      "section": "Заводские данные",
+      "name": "Ширина, мм",
+      "value": "41"
+    },
+    {
+      "section": "Конструкция",
+      "name": "Тип питания",
+      "value": "От сети"
+    },
+    {
+      "section": "Конструкция",
+      "name": "Корпус",
+      "value": "Насадки"
+    },
+    {
+      "section": "Конструкция",
+      "name": "Гарантия, мес",
+      "value": "12"
+    }
+  ],
+  "category_path": [
+    "Красота и уход",
+    "Выпрямители",
+    "Dyson"
+  ],
+  "categories": [
+    "Красота и уход > Выпрямители > Dyson"
+  ],
+  "prices": [
+    {
+      "city_id": "2350",
+      "price": 178990,
+      "old_price": null
+    },
+    {
+      "city_id": "1372",
+      "price": 178990,
+      "old_price": null
+    },
+    {
+      "city_id": "3182",
+      "price": 178990,
+      "old_price": null
+    },
+    {
+      "city_id": "2752",
+      "price": 178990,
+      "old_price": null
+    },
+    {
+      "city_id": "3054",
+      "price": 178990,
+      "old_price": null
+    },
+    {
+      "city_id": "2314",
+      "price": 178990,
+      "old_price": null
+    }
+  ],
+  "relations": {
+    "property_29_id": null,
+    "property_31_id": null,
+    "property_30_ids": [],
+    "property_32_ids": []
+  },
+  "photos": [
+    "photos/tr_PROPERTY_15/001_wwmsajyx2igcwxed1fcub5igge8zhgvl.webp"
+  ],
+  "source": {
+    "product_json_path": "3652_Выпрямитель Dyson Airstrait HT01 _Nickel_Copper_ _Оригинал\\etl\\product.json",
+    "page_html_path": "3652_Выпрямитель Dyson Airstrait HT01 _Nickel_Copper_ _Оригинал\\raw\\page.html"
+  },
+  "woocommerce": {
+    "name": "Выпрямитель Dyson Airstrait HT01 (Nickel/Copper) (Оригинал)",
+    "description": "Технология выпрямителей Dyson имеет гибкие пластины, защищающие от повреждения волос.\nСенсорный дисплей и интуитивно понятное управление.\nУдобный кожаный кейс для хранения выпрямителя.\nПомогает создавать изгибы и волны, а также гладкие прямые стили волос.\n• Три уровня нагрева Температура устанавливается в трех вариантах (80°C, 110°C и 140°C), что дает возможность подобрать оптимальный в зависимости от типа волос. • Полезная возможность Можно обновить ранее сделанную укладку или довести ее до совершенства после сушки феном, используя режим Boost для достижения максимального эффекта. • Пауза в работе Если прибор более 3 секунд не двигается, он приостанавливает воздушный поток. Для его возобновления нужно лишь подвигать выпрямитель\nВ комплекте силиконовый коврик.",
+    "short_description": "Технология выпрямителей Dyson имеет гибкие пластины, защищающие от повреждения волос.",
+    "regular_price": "178990",
+    "sale_price": null,
+    "sku": "vypryamitel-dyson-airstrait-ht01-nickel-copper-original",
+    "stock_quantity": null,
+    "categories": [
+      "Красота и уход > Выпрямители > Dyson"
+    ],
+    "image": "photos/tr_PROPERTY_15/001_wwmsajyx2igcwxed1fcub5igge8zhgvl.webp",
+    "gallery": [],
+    "attributes": [
+      {
+        "name": "Цвет",
+        "options": [
+          "Бирюзовый"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 1
+      },
+      {
+        "name": "Высота, мм",
+        "options": [
+          "60"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 2
+      },
+      {
+        "name": "Длина, мм",
+        "options": [
+          "330"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 3
+      },
+      {
+        "name": "Ширина, мм",
+        "options": [
+          "41"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 4
+      },
+      {
+        "name": "Тип питания",
+        "options": [
+          "От сети"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 5
+      },
+      {
+        "name": "Корпус",
+        "options": [
+          "Насадки"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 6
+      },
+      {
+        "name": "Гарантия, мес",
+        "options": [
+          "12"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 7
+      }
+    ],
+    "meta": [
+      {
+        "key": "source_product_id",
+        "value": 3652
+      },
+      {
+        "key": "product_key",
+        "value": "3652_Выпрямитель Dyson Airstrait HT01 _Nickel_Copper_ _Оригинал"
+      },
+      {
+        "key": "source_product_json_path",
+        "value": "3652_Выпрямитель Dyson Airstrait HT01 _Nickel_Copper_ _Оригинал\\etl\\product.json"
+      },
+      {
+        "key": "source_page_html_path",
+        "value": "3652_Выпрямитель Dyson Airstrait HT01 _Nickel_Copper_ _Оригинал\\raw\\page.html"
+      }
+    ],
+    "tags": [],
+    "status": "publish",
+    "weight": null,
+    "length": "330",
+    "width": "41",
+    "height": "60",
+    "mapping_source": "mapping.php"
+  }
+}

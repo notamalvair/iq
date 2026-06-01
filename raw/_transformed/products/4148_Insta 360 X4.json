@@ -1,0 +1,373 @@
+{
+  "product_id": 4148,
+  "name": "Insta 360 X4",
+  "code": "insta-360-x4",
+  "active": true,
+  "sort": 500,
+  "product_key": "4148_Insta 360 X4",
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4148&WF=Y&find_section_section=271&lang=ru&type=catalog",
+    "fetched_at": "2026-04-02T11:16:55.973246+00:00",
+    "raw_html_path": "raw/page.html",
+    "product_dir": "bitrix_export_output\\4148_Insta 360 X4"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Insta 360 X4 - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Insta 360 X4 - Редактирование"
+  },
+  "sections": {
+    "section_ids": [
+      271
+    ],
+    "primary_section_id": 0,
+    "find_section_section": 271
+  },
+  "content": {
+    "preview_text": "",
+    "preview_text_type": "text",
+    "detail_text": "",
+    "detail_text_type": "text",
+    "marketing_html": "<h3>Экшн-камера Insta 360 X4 — полный контроль над каждым моментом</h3>\r\n<p>\r\n\t Insta 360 X4 — это современная 360° экшн-камера для тех, кто хочет снимать по-настоящему захватывающий контент без ограничений по ракурсам. Камера записывает видео в сверхвысоком разрешении, позволяя выбрать лучший кадр уже после съемки. Идеальное решение для путешествий, спорта, блогинга и активного образа жизни.\r\n</p>\r\n<p>\r\n\t Благодаря двум мощным объективам Insta360 X4 фиксирует всё вокруг, а интеллектуальные алгоритмы стабилизации обеспечивают плавную картинку даже при движении. Камера автоматически устраняет дрожание и сохраняет горизонт, создавая профессиональный результат без использования стабилизаторов.\r\n</p>\r\n<p>\r\n\t Устройство отличается прочным корпусом и защитой от воды, что делает его надежным спутником в любых условиях — от городских прогулок до экстремальных приключений. Обновлённый аккумулятор обеспечивает увеличенное время работы, а интуитивное управление позволяет быстро начать съемку в любой ситуации.\r\n</p>\r\n<p>\r\n\t С помощью фирменного приложения вы сможете легко редактировать видео, менять ракурсы, добавлять эффекты и сразу делиться готовым контентом в социальных сетях. Insta360 X4 открывает новые возможности для креатива и позволяет сосредоточиться на моменте, а не на настройках.\r\n</p>\r\n<p>\r\n\t Insta 360 X4 — когда один кадр заменяет десятки камер.\r\n</p>",
+    "marketing_text": "Экшн-камера Insta 360 X4 — полный контроль над каждым моментом\nInsta 360 X4 — это современная 360° экшн-камера для тех, кто хочет снимать по-настоящему захватывающий контент без ограничений по ракурсам. Камера записывает видео в сверхвысоком разрешении, позволяя выбрать лучший кадр уже после съемки. Идеальное решение для путешествий, спорта, блогинга и активного образа жизни.\nБлагодаря двум мощным объективам Insta360 X4 фиксирует всё вокруг, а интеллектуальные алгоритмы стабилизации обеспечивают плавную картинку даже при движении. Камера автоматически устраняет дрожание и сохраняет горизонт, создавая профессиональный результат без использования стабилизаторов.\nУстройство отличается прочным корпусом и защитой от воды, что делает его надежным спутником в любых условиях — от городских прогулок до экстремальных приключений. Обновлённый аккумулятор обеспечивает увеличенное время работы, а интуитивное управление позволяет быстро начать съемку в любой ситуации.\nС помощью фирменного приложения вы сможете легко редактировать видео, менять ракурсы, добавлять эффекты и сразу делиться готовым контентом в социальных сетях. Insta360 X4 открывает новые возможности для креатива и позволяет сосредоточиться на моменте, а не на настройках.\nInsta 360 X4 — когда один кадр заменяет десятки камер.",
+    "specs_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\tОсновные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\tМодель\r\n\t</td>\r\n\t<td>\r\n\t\tInsta360 X4\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТип\r\n\t</td>\r\n\t<td>\r\n\t\t360° экшн-камера\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМаксимальное разрешение видео\r\n\t</td>\r\n\t<td>\r\n\t\t8K (360°)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМатрица\r\n\t</td>\r\n\t<td>\r\n\t\t2 × 1/2\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tВидео\r\n\t</td>\r\n\t<td>\r\n\t\tФорматы записи\r\n\t</td>\r\n\t<td>\r\n\t\t8K 360°, 5.7K до 60 fps, 4K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСтабилизация\r\n\t</td>\r\n\t<td>\r\n\t\tFlowState\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tHDR\r\n\t</td>\r\n\t<td>\r\n\t\tПоддерживается\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tФото\r\n\t</td>\r\n\t<td>\r\n\t\tРазрешение фото\r\n\t</td>\r\n\t<td>\r\n\t\tдо 72 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tФормат\r\n\t</td>\r\n\t<td>\r\n\t\t360° фото\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tДисплей\r\n\t</td>\r\n\t<td>\r\n\t\tТип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\tСенсорный\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазмер дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t2.5\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМатериал стекла\r\n\t</td>\r\n\t<td>\r\n\t\tЗакалённое стекло\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tСвязь\r\n\t</td>\r\n\t<td>\r\n\t\tБеспроводные интерфейсы\r\n\t</td>\r\n\t<td>\r\n\t\tWi-Fi\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "specs_text": "Основные характеристики\nМодель\nInsta360 X4\nТип\n360° экшн-камера\nМаксимальное разрешение видео\n8K (360°)\nМатрица\n2 × 1/2\"\nВидео\nФорматы записи\n8K 360°, 5.7K до 60 fps, 4K\nСтабилизация\nFlowState\nHDR\nПоддерживается\nФото\nРазрешение фото\nдо 72 МП\nФормат\n360° фото\nДисплей\nТип дисплея\nСенсорный\nРазмер дисплея\n2.5\"\nМатериал стекла\nЗакалённое стекло\nСвязь\nБеспроводные интерфейсы\nWi-Fi",
+    "spec_rows": [
+      {
+        "section": "Основные характеристики",
+        "name": "Модель",
+        "value": "Insta360 X4"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "Тип",
+        "value": "360° экшн-камера"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "Максимальное разрешение видео",
+        "value": "8K (360°)"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "Матрица",
+        "value": "2 × 1/2\""
+      },
+      {
+        "section": "Видео",
+        "name": "Форматы записи",
+        "value": "8K 360°, 5.7K до 60 fps, 4K"
+      },
+      {
+        "section": "Видео",
+        "name": "Стабилизация",
+        "value": "FlowState"
+      },
+      {
+        "section": "Видео",
+        "name": "HDR",
+        "value": "Поддерживается"
+      },
+      {
+        "section": "Фото",
+        "name": "Разрешение фото",
+        "value": "до 72 МП"
+      },
+      {
+        "section": "Фото",
+        "name": "Формат",
+        "value": "360° фото"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Тип дисплея",
+        "value": "Сенсорный"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Размер дисплея",
+        "value": "2.5\""
+      },
+      {
+        "section": "Дисплей",
+        "name": "Материал стекла",
+        "value": "Закалённое стекло"
+      },
+      {
+        "section": "Связь",
+        "name": "Беспроводные интерфейсы",
+        "value": "Wi-Fi"
+      }
+    ]
+  },
+  "seo": {
+    "meta_title": "Экшн-камера Insta360 X4 купить в Альметьевске | Магазин RBS",
+    "meta_keywords": null,
+    "meta_description": "Купить экшн-камеру Insta360 X4 для съемки 360° в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+    "page_title": "Insta360 X4",
+    "tags": ""
+  },
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/64e/jkhouo5v0jto6l4j8jtvluh7e76etnr1.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/64e/jkhouo5v0jto6l4j8jtvluh7e76etnr1.jpg",
+      "name": "3ab89ac1394f40f49c403b942f92342d.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_3ab89ac1394f40f49c403b942f92342d.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/588/98epz4mg6uw353newgywjk3v8k9m6wuy.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/588/98epz4mg6uw353newgywjk3v8k9m6wuy.jpg",
+      "name": "e433fe9ad18a4df59d9ea9b154cace86.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_e433fe9ad18a4df59d9ea9b154cace86.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/b92/hrwqmjmm67xoe0t7b4f0k5cy9pw40kfg.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/b92/hrwqmjmm67xoe0t7b4f0k5cy9pw40kfg.jpg",
+      "name": "80b3904cc6904f028bceefad677f35b2.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_80b3904cc6904f028bceefad677f35b2.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/fa8/lt7lmn97oo89yi5e26581oalfhafuugq.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/fa8/lt7lmn97oo89yi5e26581oalfhafuugq.jpg",
+      "name": "12272c7680ab4772be9692750b44f48a.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_12272c7680ab4772be9692750b44f48a.jpg"
+    }
+  ],
+  "photo_file_ids": [
+    10483,
+    10484,
+    10485,
+    10486
+  ],
+  "pricing": {
+    "offers": [
+      {
+        "row_key": "8700549",
+        "city_id": 2350,
+        "price": 40990,
+        "old_price": 43990,
+        "discount": 3000
+      },
+      {
+        "row_key": "8700550",
+        "city_id": 1372,
+        "price": 40990,
+        "old_price": 43990,
+        "discount": 3000
+      },
+      {
+        "row_key": "8700551",
+        "city_id": 3182,
+        "price": 40990,
+        "old_price": 43990,
+        "discount": 3000
+      },
+      {
+        "row_key": "8700552",
+        "city_id": 2752,
+        "price": 40990,
+        "old_price": 43990,
+        "discount": 3000
+      },
+      {
+        "row_key": "8700553",
+        "city_id": 3054,
+        "price": 40990,
+        "old_price": 43990,
+        "discount": 3000
+      },
+      {
+        "row_key": "8700554",
+        "city_id": 2314,
+        "price": 40990,
+        "old_price": 43990,
+        "discount": 3000
+      },
+      {
+        "row_key": "8700555",
+        "city_id": 2345,
+        "price": 40990,
+        "old_price": 50990,
+        "discount": 10000
+      }
+    ],
+    "min_price": 40990,
+    "max_price": 40990,
+    "cities": [
+      1372,
+      2314,
+      2345,
+      2350,
+      2752,
+      3054,
+      3182
+    ]
+  },
+  "relations": {
+    "property_30_ids": [],
+    "property_32_ids": [],
+    "property_29_id": null,
+    "property_31_id": null
+  },
+  "flags": {
+    "property_18": [
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "properties": {
+    "html": {
+      "20": {
+        "type": "html",
+        "text": "<h3>Экшн-камера Insta 360 X4 — полный контроль над каждым моментом</h3>\r\n<p>\r\n\t Insta 360 X4 — это современная 360° экшн-камера для тех, кто хочет снимать по-настоящему захватывающий контент без ограничений по ракурсам. Камера записывает видео в сверхвысоком разрешении, позволяя выбрать лучший кадр уже после съемки. Идеальное решение для путешествий, спорта, блогинга и активного образа жизни.\r\n</p>\r\n<p>\r\n\t Благодаря двум мощным объективам Insta360 X4 фиксирует всё вокруг, а интеллектуальные алгоритмы стабилизации обеспечивают плавную картинку даже при движении. Камера автоматически устраняет дрожание и сохраняет горизонт, создавая профессиональный результат без использования стабилизаторов.\r\n</p>\r\n<p>\r\n\t Устройство отличается прочным корпусом и защитой от воды, что делает его надежным спутником в любых условиях — от городских прогулок до экстремальных приключений. Обновлённый аккумулятор обеспечивает увеличенное время работы, а интуитивное управление позволяет быстро начать съемку в любой ситуации.\r\n</p>\r\n<p>\r\n\t С помощью фирменного приложения вы сможете легко редактировать видео, менять ракурсы, добавлять эффекты и сразу делиться готовым контентом в социальных сетях. Insta360 X4 открывает новые возможности для креатива и позволяет сосредоточиться на моменте, а не на настройках.\r\n</p>\r\n<p>\r\n\t Insta 360 X4 — когда один кадр заменяет десятки камер.\r\n</p>",
+        "clean_text": "Экшн-камера Insta 360 X4 — полный контроль над каждым моментом\nInsta 360 X4 — это современная 360° экшн-камера для тех, кто хочет снимать по-настоящему захватывающий контент без ограничений по ракурсам. Камера записывает видео в сверхвысоком разрешении, позволяя выбрать лучший кадр уже после съемки. Идеальное решение для путешествий, спорта, блогинга и активного образа жизни.\nБлагодаря двум мощным объективам Insta360 X4 фиксирует всё вокруг, а интеллектуальные алгоритмы стабилизации обеспечивают плавную картинку даже при движении. Камера автоматически устраняет дрожание и сохраняет горизонт, создавая профессиональный результат без использования стабилизаторов.\nУстройство отличается прочным корпусом и защитой от воды, что делает его надежным спутником в любых условиях — от городских прогулок до экстремальных приключений. Обновлённый аккумулятор обеспечивает увеличенное время работы, а интуитивное управление позволяет быстро начать съемку в любой ситуации.\nС помощью фирменного приложения вы сможете легко редактировать видео, менять ракурсы, добавлять эффекты и сразу делиться готовым контентом в социальных сетях. Insta360 X4 открывает новые возможности для креатива и позволяет сосредоточиться на моменте, а не на настройках.\nInsta 360 X4 — когда один кадр заменяет десятки камер."
+      },
+      "21": {
+        "type": "html",
+        "text": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\tОсновные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\tМодель\r\n\t</td>\r\n\t<td>\r\n\t\tInsta360 X4\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТип\r\n\t</td>\r\n\t<td>\r\n\t\t360° экшн-камера\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМаксимальное разрешение видео\r\n\t</td>\r\n\t<td>\r\n\t\t8K (360°)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМатрица\r\n\t</td>\r\n\t<td>\r\n\t\t2 × 1/2\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tВидео\r\n\t</td>\r\n\t<td>\r\n\t\tФорматы записи\r\n\t</td>\r\n\t<td>\r\n\t\t8K 360°, 5.7K до 60 fps, 4K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСтабилизация\r\n\t</td>\r\n\t<td>\r\n\t\tFlowState\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tHDR\r\n\t</td>\r\n\t<td>\r\n\t\tПоддерживается\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tФото\r\n\t</td>\r\n\t<td>\r\n\t\tРазрешение фото\r\n\t</td>\r\n\t<td>\r\n\t\tдо 72 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tФормат\r\n\t</td>\r\n\t<td>\r\n\t\t360° фото\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tДисплей\r\n\t</td>\r\n\t<td>\r\n\t\tТип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\tСенсорный\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазмер дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t2.5\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМатериал стекла\r\n\t</td>\r\n\t<td>\r\n\t\tЗакалённое стекло\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tСвязь\r\n\t</td>\r\n\t<td>\r\n\t\tБеспроводные интерфейсы\r\n\t</td>\r\n\t<td>\r\n\t\tWi-Fi\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+        "clean_text": "Основные характеристики\nМодель\nInsta360 X4\nТип\n360° экшн-камера\nМаксимальное разрешение видео\n8K (360°)\nМатрица\n2 × 1/2\"\nВидео\nФорматы записи\n8K 360°, 5.7K до 60 fps, 4K\nСтабилизация\nFlowState\nHDR\nПоддерживается\nФото\nРазрешение фото\nдо 72 МП\nФормат\n360° фото\nДисплей\nТип дисплея\nСенсорный\nРазмер дисплея\n2.5\"\nМатериал стекла\nЗакалённое стекло\nСвязь\nБеспроводные интерфейсы\nWi-Fi"
+      }
+    },
+    "generic": {
+      "16": [
+        "Insta 360 X4"
+      ]
+    },
+    "raw_field_count": 113
+  },
+  "system_fields": {
+    "autosave_id": "2ed22727b32b9a7ae47beee0366a23baa",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Экшн-камера Insta360 X4 купить в Альметьевске | Магазин RBS",
+      "Экшн-камера Insta360 X4 купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить экшн-камеру Insta360 X4 для съемки 360° в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить экшн-камеру Insta360 X4 для съемки 360° в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Insta360 X4",
+      "Insta360 X4"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Insta360 X4 | RBS Альметьевск",
+      "Insta360 X4 | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "insta360-x4-#ELEMENT_ID#",
+      "insta360-x4-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Insta360 X4 | RBS Альметьевск",
+      "Insta360 X4 | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "insta360-x4-#ELEMENT_ID#",
+      "insta360-x4-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "ck_TAGS": false,
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "TMP_ID": "0"
+  },
+  "summary": {
+    "photo_count": 4,
+    "price_count": 7,
+    "generic_property_count": 1,
+    "spec_row_count": 13
+  }
+}

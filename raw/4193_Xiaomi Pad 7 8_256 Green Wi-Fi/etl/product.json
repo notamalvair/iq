@@ -1,0 +1,314 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4193&WF=Y&find_section_section=334&lang=ru&type=catalog",
+    "product_id": "4193",
+    "fetched_at": "2026-04-02T11:20:11.064695+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Xiaomi Pad 7 8/256 Green Wi-Fi - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Xiaomi Pad 7 8/256 Green Wi-Fi - Редактирование",
+    "product_dir": "bitrix_export_output\\4193_Xiaomi Pad 7 8_256 Green Wi-Fi"
+  },
+  "stats": {
+    "field_count": 111,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 2
+  },
+  "fields": {
+    "autosave_id": "226583347e095cfea6b6cf8f32da24c1a",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Xiaomi Pad 7 8/256 Green Wi-Fi",
+    "CODE": "xiaomi-pad-7-8-256-green-wi-fi",
+    "SORT": "500",
+    "PROP[15][7658120]": "10589",
+    "PROP[15][7658121]": "10590",
+    "PROP[19][n0]": "",
+    "PROP[16][4193:16]": "Xiaomi Pad 7 8/256 Green Wi-Fi",
+    "PROP[20][4193:20][VALUE]": "",
+    "PROP_20__4193_20__VALUE__TYPE_": "html",
+    "PROP_20__4193_20__VALUE__TEXT_": "Xiaomi Pad 7 с 8 ГБ оперативной памяти и 256 ГБ встроенного хранилища — это сбалансированный планшет для повседневных задач, мультимедиа и работы с приложениями. Модель оснащена 11,2-дюймовым IPS-экраном с разрешением 3200×2136 px и адаптивной частотой обновления до 144 Гц — изображение выглядит чётким, а прокрутка интерфейса плавной.<br>\r\n <br>\r\n За быстродействие отвечает Qualcomm Snapdragon 7+ Gen 3 с графическим ускорителем Adreno 732, что обеспечивает достаточную производительность для большинства приложений, веб-браузинга и видеоконтента.<br>\r\n <br>\r\n Планшет оснащён 13 Мп основной камерой и 8 Мп фронтальной, что подходит для фото и видеосвязи, включая запись видео в 4K.<br>\r\n <br>\r\n Модель поддерживает современные стандарты беспроводной связи: Wi-Fi 6E и Bluetooth 5.4, а звук воспроизводят четыре стереодинамика.<br>\r\n <br>\r\nАвтономность обеспечивает аккумулятор ёмкостью 8850 мА·ч с поддержкой 45 Вт быстрой зарядки, что позволяет планшету работать в течение длительного времени без подзарядки.",
+    "PROP[21][4193:21][VALUE]": "",
+    "PROP_21__4193_21__VALUE__TYPE_": "html",
+    "PROP_21__4193_21__VALUE__TEXT_": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tXiaomi Pad 7\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tGreen\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t8 ГБ RAM / 256 ГБ встроенной памяти\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Операционная система</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid 15 с HyperOS 2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t11.2″ IPS, 3200×2136, 144 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tQualcomm Snapdragon 7+ Gen 3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Графика</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAdreno 732\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Основная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t13 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Фронтальная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t8 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Видео</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tЗапись до 4K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWi-Fi 6E, Bluetooth 5.4\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t4 стереодинамика\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аккумулятор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t8850 мА·ч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Зарядка</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t45 W быстрая зарядка\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Защита корпуса</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tНет специализированной защиты\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Габариты</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈251.2 × 173.4 × 6.2 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Вес</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈500 г\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8700717][VALUE][price]": "35990",
+    "PROP[78][8700717][VALUE][city]": "2350",
+    "PROP[78][8700717][VALUE][old_price]": "35990",
+    "PROP[78][8700718][VALUE][price]": "35990",
+    "PROP[78][8700718][VALUE][city]": "1372",
+    "PROP[78][8700718][VALUE][old_price]": "35990",
+    "PROP[78][8700719][VALUE][price]": "35990",
+    "PROP[78][8700719][VALUE][city]": "2752",
+    "PROP[78][8700719][VALUE][old_price]": "35990",
+    "PROP[78][8700720][VALUE][price]": "35990",
+    "PROP[78][8700720][VALUE][city]": "3054",
+    "PROP[78][8700720][VALUE][old_price]": "35990",
+    "PROP[78][8700721][VALUE][price]": "35990",
+    "PROP[78][8700721][VALUE][city]": "3182",
+    "PROP[78][8700721][VALUE][old_price]": "35990",
+    "PROP[78][8700722][VALUE][price]": "35990",
+    "PROP[78][8700722][VALUE][city]": "2314",
+    "PROP[78][8700722][VALUE][old_price]": "35990",
+    "PROP[78][8700723][VALUE][price]": "35990",
+    "PROP[78][8700723][VALUE][city]": "2345",
+    "PROP[78][8700723][VALUE][old_price]": "45990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Xiaomi Pad 7 8/256GB Green Wi-Fi купить в Альметьевске | Магазин RBS",
+      "Xiaomi Pad 7 8/256GB Green Wi-Fi купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Xiaomi Pad 7 8/256 ГБ в зеленом цвете (Wi-Fi) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Xiaomi Pad 7 8/256 ГБ в зеленом цвете (Wi-Fi) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Xiaomi Pad 7 8/256 ГБ Green Wi-Fi (Зеленый)",
+      "Xiaomi Pad 7 8/256 ГБ Green Wi-Fi (Зеленый)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Xiaomi Pad 7 Green 8/256GB Wi-Fi | RBS Альметьевск",
+      "Xiaomi Pad 7 Green 8/256GB Wi-Fi | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "xiaomi-pad-7-green-8-256gb-wifi-#ELEMENT_ID#",
+      "xiaomi-pad-7-green-8-256gb-wifi-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Xiaomi Pad 7 Green 8/256GB Wi-Fi | RBS Альметьевск",
+      "Xiaomi Pad 7 Green 8/256GB Wi-Fi | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "xiaomi-pad-7-green-8-256gb-wifi-#ELEMENT_ID#",
+      "xiaomi-pad-7-green-8-256gb-wifi-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "334",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "334",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "4193",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__4193_20__VALUE__TEXT_": {
+      "raw_html": "Xiaomi Pad 7 с 8 ГБ оперативной памяти и 256 ГБ встроенного хранилища — это сбалансированный планшет для повседневных задач, мультимедиа и работы с приложениями. Модель оснащена 11,2-дюймовым IPS-экраном с разрешением 3200×2136 px и адаптивной частотой обновления до 144 Гц — изображение выглядит чётким, а прокрутка интерфейса плавной.<br>\r\n <br>\r\n За быстродействие отвечает Qualcomm Snapdragon 7+ Gen 3 с графическим ускорителем Adreno 732, что обеспечивает достаточную производительность для большинства приложений, веб-браузинга и видеоконтента.<br>\r\n <br>\r\n Планшет оснащён 13 Мп основной камерой и 8 Мп фронтальной, что подходит для фото и видеосвязи, включая запись видео в 4K.<br>\r\n <br>\r\n Модель поддерживает современные стандарты беспроводной связи: Wi-Fi 6E и Bluetooth 5.4, а звук воспроизводят четыре стереодинамика.<br>\r\n <br>\r\nАвтономность обеспечивает аккумулятор ёмкостью 8850 мА·ч с поддержкой 45 Вт быстрой зарядки, что позволяет планшету работать в течение длительного времени без подзарядки.",
+      "clean_text": "Xiaomi Pad 7 с 8 ГБ оперативной памяти и 256 ГБ встроенного хранилища — это сбалансированный планшет для повседневных задач, мультимедиа и работы с приложениями. Модель оснащена 11,2-дюймовым IPS-экраном с разрешением 3200×2136 px и адаптивной частотой обновления до 144 Гц — изображение выглядит чётким, а прокрутка интерфейса плавной.\nЗа быстродействие отвечает Qualcomm Snapdragon 7+ Gen 3 с графическим ускорителем Adreno 732, что обеспечивает достаточную производительность для большинства приложений, веб-браузинга и видеоконтента.\nПланшет оснащён 13 Мп основной камерой и 8 Мп фронтальной, что подходит для фото и видеосвязи, включая запись видео в 4K.\nМодель поддерживает современные стандарты беспроводной связи: Wi-Fi 6E и Bluetooth 5.4, а звук воспроизводят четыре стереодинамика.\nАвтономность обеспечивает аккумулятор ёмкостью 8850 мА·ч с поддержкой 45 Вт быстрой зарядки, что позволяет планшету работать в течение длительного времени без подзарядки."
+    },
+    "PROP_21__4193_21__VALUE__TEXT_": {
+      "raw_html": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tXiaomi Pad 7\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tGreen\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t8 ГБ RAM / 256 ГБ встроенной памяти\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Операционная система</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid 15 с HyperOS 2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t11.2″ IPS, 3200×2136, 144 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tQualcomm Snapdragon 7+ Gen 3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Графика</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAdreno 732\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Основная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t13 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Фронтальная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t8 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Видео</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tЗапись до 4K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWi-Fi 6E, Bluetooth 5.4\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t4 стереодинамика\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аккумулятор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t8850 мА·ч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Зарядка</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t45 W быстрая зарядка\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Защита корпуса</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tНет специализированной защиты\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Габариты</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈251.2 × 173.4 × 6.2 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Вес</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈500 г\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Модель\nXiaomi Pad 7\nЦвет\nGreen\nПамять\n8 ГБ RAM / 256 ГБ встроенной памяти\nОперационная система\nAndroid 15 с HyperOS 2\nЭкран\n11.2″ IPS, 3200×2136, 144 Гц\nПроцессор\nQualcomm Snapdragon 7+ Gen 3\nГрафика\nAdreno 732\nОсновная камера\n13 Мп\nФронтальная камера\n8 Мп\nВидео\nЗапись до 4K\nСвязь\nWi-Fi 6E, Bluetooth 5.4\nАудио\n4 стереодинамика\nАккумулятор\n8850 мА·ч\nЗарядка\n45 W быстрая зарядка\nЗащита корпуса\nНет специализированной защиты\nГабариты\n≈251.2 × 173.4 × 6.2 мм\nВес\n≈500 г"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10589",
+          "name": "8f28183f04d04df6935dd91e552d38f706ba98749ac4c19157913bdeb4c9149d.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "163212",
+          "width": "2000",
+          "height": "1479",
+          "input_name": "PROP[15][7658120]",
+          "real_url": "https://rbs-store.ru/upload/iblock/64a/h1mel85oztdxb8l3kjyvl9naaetzqams.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/64a/200_200_1/h1mel85oztdxb8l3kjyvl9naaetzqams.webp"
+        },
+        {
+          "file_id": "10590",
+          "name": "fdd16151c7b5d9fc9ed7fd5d2192d944d8817116b10686c05dec7f24b2084a61.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "81180",
+          "width": "2000",
+          "height": "2000",
+          "input_name": "PROP[15][7658121]",
+          "real_url": "https://rbs-store.ru/upload/iblock/8e6/ggbkm6f0mj63fl0hv2650j9934fek7qn.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/8e6/200_200_1/ggbkm6f0mj63fl0hv2650j9934fek7qn.webp"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10589",
+          "name": "8f28183f04d04df6935dd91e552d38f706ba98749ac4c19157913bdeb4c9149d.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "163212",
+          "width": "2000",
+          "height": "1479",
+          "input_name": "PROP[15][7658120]",
+          "real_url": "https://rbs-store.ru/upload/iblock/64a/h1mel85oztdxb8l3kjyvl9naaetzqams.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/64a/200_200_1/h1mel85oztdxb8l3kjyvl9naaetzqams.webp",
+          "local_path": "photos/tr_PROPERTY_15/001_8f28183f04d04df6935dd91e552d38f706ba98749ac4c19157913bdeb4c9149d.jpg.webp"
+        },
+        {
+          "file_id": "10590",
+          "name": "fdd16151c7b5d9fc9ed7fd5d2192d944d8817116b10686c05dec7f24b2084a61.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "81180",
+          "width": "2000",
+          "height": "2000",
+          "input_name": "PROP[15][7658121]",
+          "real_url": "https://rbs-store.ru/upload/iblock/8e6/ggbkm6f0mj63fl0hv2650j9934fek7qn.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/8e6/200_200_1/ggbkm6f0mj63fl0hv2650j9934fek7qn.webp",
+          "local_path": "photos/tr_PROPERTY_15/002_fdd16151c7b5d9fc9ed7fd5d2192d944d8817116b10686c05dec7f24b2084a61.jpg.webp"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/64a/h1mel85oztdxb8l3kjyvl9naaetzqams.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/64a/h1mel85oztdxb8l3kjyvl9naaetzqams.webp",
+      "name": "8f28183f04d04df6935dd91e552d38f706ba98749ac4c19157913bdeb4c9149d.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_8f28183f04d04df6935dd91e552d38f706ba98749ac4c19157913bdeb4c9149d.jpg.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/8e6/ggbkm6f0mj63fl0hv2650j9934fek7qn.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/8e6/ggbkm6f0mj63fl0hv2650j9934fek7qn.webp",
+      "name": "fdd16151c7b5d9fc9ed7fd5d2192d944d8817116b10686c05dec7f24b2084a61.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_fdd16151c7b5d9fc9ed7fd5d2192d944d8817116b10686c05dec7f24b2084a61.jpg.webp"
+    }
+  ],
+  "page_photo_candidates": []
+}

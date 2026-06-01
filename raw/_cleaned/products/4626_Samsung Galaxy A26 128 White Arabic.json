@@ -1,0 +1,406 @@
+{
+  "product_id": 4626,
+  "product_key": "4626_Samsung Galaxy A26 128 White Arabic",
+  "name": "Samsung Galaxy A26 128 White Arabic",
+  "code": "samsung-galaxy-a26-128-white-arabic",
+  "active": true,
+  "sort": 500,
+  "description": "Стильный смартфон в элегантном белом цвете, который сочетает современный внешний вид и практичность на каждый день. Samsung A26 отлично подойдёт для работы, общения и развлечений, обеспечивая стабильную и комфортную работу без лишних переплат.\nБелый корпус выглядит аккуратно и свежо, подчёркивая минималистичный дизайн устройства. Большой дисплей с чётким изображением делает просмотр контента, соцсетей и видео максимально удобным.\nКонфигурация 6 ГБ оперативной памяти и 128 ГБ встроенного хранилища позволяет быстро переключаться между приложениями и хранить всё необходимое без ограничений. Ёмкий аккумулятор обеспечивает длительную автономную работу, а камера позволяет делать качественные снимки в повседневной жизни.",
+  "specifications_text": "Основные характеристики\nМодель: Samsung Galaxy A26\nЦвет: White\nПамять: 6 ГБ ОЗУ / 128 ГБ ПЗУ\nВерсия: Arabic\nДисплей\nДиагональ: 6.5\"\nТип дисплея: PLS LCD\nРазрешение: Full HD+\nЧастота обновления: 90 Гц\nПроцессор\nЧипсет: Exynos\nЯдер: 8\nЧастота: до 2.4 ГГц\nКамера\nОсновная: 50 МП\nДополнительно: Широкоугольная, макро\nФронтальная: 13 МП\nСвязь\nСеть: 4G LTE\nИнтерфейсы: Wi-Fi, Bluetooth\nАккумулятор\nЁмкость: 5000 мАч\nБыстрая зарядка: Да\nКорпус\nМатериал: Пластик\nВес: ~200 г\nДополнительно\nОсобенности: Сканер отпечатка пальца, Face Unlock",
+  "specifications": [
+    {
+      "section": "Основные характеристики",
+      "name": "Модель",
+      "value": "Samsung Galaxy A26"
+    },
+    {
+      "section": "Основные характеристики",
+      "name": "Цвет",
+      "value": "White"
+    },
+    {
+      "section": "Основные характеристики",
+      "name": "Память",
+      "value": "6 ГБ ОЗУ / 128 ГБ ПЗУ"
+    },
+    {
+      "section": "Основные характеристики",
+      "name": "Версия",
+      "value": "Arabic"
+    },
+    {
+      "section": "Дисплей",
+      "name": "Диагональ",
+      "value": "6.5\""
+    },
+    {
+      "section": "Дисплей",
+      "name": "Тип дисплея",
+      "value": "PLS LCD"
+    },
+    {
+      "section": "Дисплей",
+      "name": "Разрешение",
+      "value": "Full HD+"
+    },
+    {
+      "section": "Дисплей",
+      "name": "Частота обновления",
+      "value": "90 Гц"
+    },
+    {
+      "section": "Процессор",
+      "name": "Чипсет",
+      "value": "Exynos"
+    },
+    {
+      "section": "Процессор",
+      "name": "Ядер",
+      "value": "8"
+    },
+    {
+      "section": "Процессор",
+      "name": "Частота",
+      "value": "до 2.4 ГГц"
+    },
+    {
+      "section": "Камера",
+      "name": "Основная",
+      "value": "50 МП"
+    },
+    {
+      "section": "Камера",
+      "name": "Дополнительно",
+      "value": "Широкоугольная, макро"
+    },
+    {
+      "section": "Камера",
+      "name": "Фронтальная",
+      "value": "13 МП"
+    },
+    {
+      "section": "Связь",
+      "name": "Сеть",
+      "value": "4G LTE"
+    },
+    {
+      "section": "Связь",
+      "name": "Интерфейсы",
+      "value": "Wi-Fi, Bluetooth"
+    },
+    {
+      "section": "Аккумулятор",
+      "name": "Ёмкость",
+      "value": "5000 мАч"
+    },
+    {
+      "section": "Аккумулятор",
+      "name": "Быстрая зарядка",
+      "value": "Да"
+    },
+    {
+      "section": "Корпус",
+      "name": "Материал",
+      "value": "Пластик"
+    },
+    {
+      "section": "Корпус",
+      "name": "Вес",
+      "value": "~200 г"
+    },
+    {
+      "section": "Дополнительно",
+      "name": "Особенности",
+      "value": "Сканер отпечатка пальца, Face Unlock"
+    }
+  ],
+  "category_path": [
+    "Электроника",
+    "Смартфоны",
+    "Samsung",
+    "Galaxy"
+  ],
+  "categories": [
+    "Электроника > Смартфоны > Samsung > Galaxy"
+  ],
+  "prices": [
+    {
+      "city_id": "2350",
+      "price": 18990,
+      "old_price": 18990
+    },
+    {
+      "city_id": "1372",
+      "price": 18990,
+      "old_price": 18990
+    },
+    {
+      "city_id": "3182",
+      "price": 18990,
+      "old_price": 18990
+    },
+    {
+      "city_id": "2752",
+      "price": 18990,
+      "old_price": 18990
+    },
+    {
+      "city_id": "3054",
+      "price": 18990,
+      "old_price": 18990
+    },
+    {
+      "city_id": "2314",
+      "price": 18990,
+      "old_price": 18990
+    }
+  ],
+  "relations": {
+    "property_29_id": null,
+    "property_31_id": null,
+    "property_30_ids": [],
+    "property_32_ids": []
+  },
+  "photos": [
+    "photos/tr_PROPERTY_15/001_4b898539d6c5d59f074182fdcd9e2f0824d0ebb75fd081cd7cd26f69d2a95341.jpg.webp",
+    "photos/tr_PROPERTY_15/002_fdd8dc605d1b1b94c4cf2ac298c93d12d1bdb672bb68bac21ff9b1535da3d77d.jpg.webp",
+    "photos/tr_PROPERTY_15/003_fd09482c52c90a0ab178a986d9e0e8d6500dbc67ecab03ae401e5640b5547838.jpg.webp"
+  ],
+  "source": {
+    "product_json_path": "4626_Samsung Galaxy A26 128 White Arabic\\etl\\product.json",
+    "page_html_path": "4626_Samsung Galaxy A26 128 White Arabic\\raw\\page.html"
+  },
+  "woocommerce": {
+    "name": "Samsung Galaxy A26 128 White Arabic",
+    "description": "Стильный смартфон в элегантном белом цвете, который сочетает современный внешний вид и практичность на каждый день. Samsung A26 отлично подойдёт для работы, общения и развлечений, обеспечивая стабильную и комфортную работу без лишних переплат.\nБелый корпус выглядит аккуратно и свежо, подчёркивая минималистичный дизайн устройства. Большой дисплей с чётким изображением делает просмотр контента, соцсетей и видео максимально удобным.\nКонфигурация 6 ГБ оперативной памяти и 128 ГБ встроенного хранилища позволяет быстро переключаться между приложениями и хранить всё необходимое без ограничений. Ёмкий аккумулятор обеспечивает длительную автономную работу, а камера позволяет делать качественные снимки в повседневной жизни.",
+    "short_description": "Стильный смартфон в элегантном белом цвете, который сочетает современный внешний вид и практичность на каждый день. Samsung A26 отлично подойдёт для работы, общения и развлечений, обеспечивая стабильную и комфортную работу без лишних переплат.",
+    "regular_price": "18990",
+    "sale_price": null,
+    "sku": "samsung-galaxy-a26-128-white-arabic",
+    "stock_quantity": null,
+    "categories": [
+      "Электроника > Смартфоны > Samsung > Galaxy"
+    ],
+    "image": "photos/tr_PROPERTY_15/001_4b898539d6c5d59f074182fdcd9e2f0824d0ebb75fd081cd7cd26f69d2a95341.jpg.webp",
+    "gallery": [
+      "photos/tr_PROPERTY_15/002_fdd8dc605d1b1b94c4cf2ac298c93d12d1bdb672bb68bac21ff9b1535da3d77d.jpg.webp",
+      "photos/tr_PROPERTY_15/003_fd09482c52c90a0ab178a986d9e0e8d6500dbc67ecab03ae401e5640b5547838.jpg.webp"
+    ],
+    "attributes": [
+      {
+        "name": "Модель",
+        "options": [
+          "Samsung Galaxy A26"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 1
+      },
+      {
+        "name": "Цвет",
+        "options": [
+          "White"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 2
+      },
+      {
+        "name": "Память",
+        "options": [
+          "6 ГБ ОЗУ / 128 ГБ ПЗУ"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 3
+      },
+      {
+        "name": "Версия",
+        "options": [
+          "Arabic"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 4
+      },
+      {
+        "name": "Диагональ",
+        "options": [
+          "6.5\""
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 5
+      },
+      {
+        "name": "Тип дисплея",
+        "options": [
+          "PLS LCD"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 6
+      },
+      {
+        "name": "Разрешение",
+        "options": [
+          "Full HD+"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 7
+      },
+      {
+        "name": "Частота обновления",
+        "options": [
+          "90 Гц"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 8
+      },
+      {
+        "name": "Чипсет",
+        "options": [
+          "Exynos"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 9
+      },
+      {
+        "name": "Ядер",
+        "options": [
+          "8"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 10
+      },
+      {
+        "name": "Частота",
+        "options": [
+          "до 2.4 ГГц"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 11
+      },
+      {
+        "name": "Основная",
+        "options": [
+          "50 МП"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 12
+      },
+      {
+        "name": "Дополнительно",
+        "options": [
+          "Широкоугольная, макро"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 13
+      },
+      {
+        "name": "Фронтальная",
+        "options": [
+          "13 МП"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 14
+      },
+      {
+        "name": "Сеть",
+        "options": [
+          "4G LTE"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 15
+      },
+      {
+        "name": "Интерфейсы",
+        "options": [
+          "Wi-Fi, Bluetooth"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 16
+      },
+      {
+        "name": "Ёмкость",
+        "options": [
+          "5000 мАч"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 17
+      },
+      {
+        "name": "Быстрая зарядка",
+        "options": [
+          "Да"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 18
+      },
+      {
+        "name": "Материал",
+        "options": [
+          "Пластик"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 19
+      },
+      {
+        "name": "Вес",
+        "options": [
+          "~200 г"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 20
+      },
+      {
+        "name": "Особенности",
+        "options": [
+          "Сканер отпечатка пальца, Face Unlock"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 21
+      }
+    ],
+    "meta": [
+      {
+        "key": "source_product_id",
+        "value": 4626
+      },
+      {
+        "key": "product_key",
+        "value": "4626_Samsung Galaxy A26 128 White Arabic"
+      },
+      {
+        "key": "source_product_json_path",
+        "value": "4626_Samsung Galaxy A26 128 White Arabic\\etl\\product.json"
+      },
+      {
+        "key": "source_page_html_path",
+        "value": "4626_Samsung Galaxy A26 128 White Arabic\\raw\\page.html"
+      }
+    ],
+    "tags": [],
+    "status": "publish",
+    "weight": "~200 г",
+    "length": null,
+    "width": null,
+    "height": null,
+    "mapping_source": "mapping.php"
+  }
+}

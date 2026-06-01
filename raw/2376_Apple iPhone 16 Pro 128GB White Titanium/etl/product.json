@@ -1,0 +1,313 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=2376&WF=Y&find_section_section=223&lang=ru&type=catalog",
+    "product_id": "2376",
+    "fetched_at": "2026-04-02T09:44:48.021103+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Apple iPhone 16 Pro 128GB White Titanium - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Apple iPhone 16 Pro 128GB White Titanium - Редактирование",
+    "product_dir": "bitrix_export_output\\2376_Apple iPhone 16 Pro 128GB White Titanium"
+  },
+  "stats": {
+    "field_count": 144,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 1
+  },
+  "fields": {
+    "autosave_id": "286e885782795d8c4607373557b98b520",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Apple iPhone 16 Pro 128GB White Titanium",
+    "CODE": "apple-iphone-16-pro-128gb-white-titanium",
+    "SORT": "34",
+    "PROP[15][3816599]": "7891",
+    "PROP[19][n0]": "",
+    "PROP[16][2376:16]": "Apple iPhone 16 Pro 128GB White Titanium",
+    "PROP[20][2376:20][VALUE]": "",
+    "PROP_20__2376_20__VALUE__TYPE_": "html",
+    "PROP_20__2376_20__VALUE__TEXT_": "<p>\r\n\t iPhone 16 Pro — это смартфон премиум-класса, созданный для тех, кто ценит технологии, стиль и производительность. Оснащённый OLED-дисплеем, мощным процессором A18 Pro и двойной 48-мегапиксельной камерой, этот оригинальный iPhone 16 Pro предлагает максимальные возможности для съёмки, работы и развлечений.\r\n</p>\r\n<p>\r\n\t Технологии и преимущества\r\n</p>\r\n<ul>\r\n\t<li>Apple Intelligence: персональный ИИ для упрощения задач, написания текстов и защиты данных.</li>\r\n\t<li>Сенсорная кнопка камеры: быстрый доступ к съёмке, настройка фокуса, экспозиции и зума свайпами.</li>\r\n\t<li>Камера модели: двойной 48 Мп сенсор, съёмка в 4K 120 fps, Dolby Vision и ProRAW.</li>\r\n\t<li>OLED-дисплей: яркий, контрастный экран с точной цветопередачей.</li>\r\n\t<li>Процессор A18 Pro: производительность уровня игровых консолей и быстрая работа Neural Engine.</li>\r\n\t<li>Увеличенная батарея: до 30% дольше автономная работа без подзарядки.</li>\r\n\t<li>5G: высокая скорость интернета и стабильная связь в любой точке.</li>\r\n</ul>\r\n<p>\r\n\t Комплектация\r\n</p>\r\n<ul>\r\n\t<li>Смартфон iPhone 16 Pro.</li>\r\n\t<li>Кабель USB‑C.</li>\r\n\t<li>Документация.</li>\r\n\t<li></li>\r\n</ul>",
+    "PROP[21][2376:21][VALUE]": "",
+    "PROP_21__2376_21__VALUE__TYPE_": "html",
+    "PROP_21__2376_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t iPhone 16 Pro\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 128 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t «White Titanium»\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t A18 Pro\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"7\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t 6,3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 2622x1206\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Яркость\r\n\t</td>\r\n\t<td>\r\n\t\t 2000 кд/м²\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Контрастность\r\n\t</td>\r\n\t<td>\r\n\t\t 2000000:1\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Плотность пикселей на дюйм\r\n\t</td>\r\n\t<td>\r\n\t\t 460 пикс/дюйм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t OLED\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Технологии дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t ProMotion с адаптивной частотой обновления до 120 Гц / True Tone\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"8\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение камеры\r\n\t</td>\r\n\t<td>\r\n\t\t 48 Мп + 48 Мп + 12 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип объектива\r\n\t</td>\r\n\t<td>\r\n\t\t Fusion / Сверхширокоугольный / телеобъективная\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Диафрагма\r\n\t</td>\r\n\t<td>\r\n\t\t Fusion: 48 МП ƒ/1.78, сверхширокоугольная:48 МП ƒ/2.2, Телеобъектив : 12 МП ƒ/2.8\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стабилизация изображения\r\n\t</td>\r\n\t<td>\r\n\t\t Оптическая стабилизация изображения сдвигом матрицы 2-го поколения\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зум (фото)\r\n\t</td>\r\n\t<td>\r\n\t\t варианты оптического увеличения 5x, 1x, 2x, 5x\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита объектива\r\n\t</td>\r\n\t<td>\r\n\t\t Сапфировое стекло\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Технологии камеры\r\n\t</td>\r\n\t<td>\r\n\t\t LIDAR\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции камеры\r\n\t</td>\r\n\t<td>\r\n\t\t Вспышка True Tone / Портреты нового поколения с регулировкой фокуса и глубины / Функция Smart HDR 5 / Панорамная съёмка/ 48-мегапиксельная макросъемка\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Запись видео\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение видео\r\n\t</td>\r\n\t<td>\r\n\t\t HDR‑видео в стандарте 4К Dolby Vision до 120 кадров/с\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение замедленного видео\r\n\t</td>\r\n\t<td>\r\n\t\t HD-видео 1080р c частотой 240 кадров/с или 4K Dolby Vision 120 кадров/с\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зум (видео)\r\n\t</td>\r\n\t<td>\r\n\t\t Цифровой 9х / Оптический 2x (на уменьшение) / Оптический 3x (на увеличение)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции видео\r\n\t</td>\r\n\t<td>\r\n\t\t Функция QuickTake / Форматы видео: HEVC, H.264 и ProRes / Режим «Киноэффект» (4K Dolby Vision при 30 кадрах в секунду)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Фронтальная камера\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t 12 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Диафрагма фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t ƒ/1.9\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение видео фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t HDR‑видео в стандарте 4К Dolby Vision с частотой до 60 кадров/с\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t Вспышка Retina Flash / Функция Smart HDR 5 / Технология Photonic Engine\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Связь и подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Сотовая и беспроводная сеть\r\n\t</td>\r\n\t<td>\r\n\t\t 5G (sub‑6 GHz) / Gigabit Class LTE / Wi‑Fi 6 (802.11ax)/WLAN\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Навигация\r\n\t</td>\r\n\t<td>\r\n\t\t GPS / ГЛОНАСС / Galileo / QZSS / BeiDou / NavIC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разъём\r\n\t</td>\r\n\t<td>\r\n\t\t USB Type-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t SIM-карта\r\n\t</td>\r\n\t<td>\r\n\t\t dual-SIM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Тип аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\t Li-Ion\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t От сети / От компьютера / Беспроводная\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Время работы\r\n\t</td>\r\n\t<td>\r\n\t\t Воспроизведение видео\r\n\t</td>\r\n\t<td>\r\n\t\t До 27 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Просмотр видео в режиме стриминга\r\n\t</td>\r\n\t<td>\r\n\t\t До 22 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Воспроизведение аудио\r\n\t</td>\r\n\t<td>\r\n\t\t До 85 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал\r\n\t</td>\r\n\t<td>\r\n\t\t Титан\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Высота\r\n\t</td>\r\n\t<td>\r\n\t\t 149,6 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ширина\r\n\t</td>\r\n\t<td>\r\n\t\t 71,5 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Толщина\r\n\t</td>\r\n\t<td>\r\n\t\t 8,25 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t 199 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"6\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Поддержка MagSafe\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип разблокировки\r\n\t</td>\r\n\t<td>\r\n\t\t Face ID\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Кнопка Action\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Датчики\r\n\t</td>\r\n\t<td>\r\n\t\t Трёхосевой гироскоп / Акселерометр / Барометр / Датчик приближения\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита от воды\r\n\t</td>\r\n\t<td>\r\n\t\t До 30 минут при погружении до 6 метров\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Доп. возможности\r\n\t</td>\r\n\t<td>\r\n\t\t Apple Pay / Siri / Экстренный вызов SOS через спутник\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Срок службы, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t Кабель USB-С (1 м)\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][2376:29]": "44",
+    "PROP[31][2376:31]": "1417",
+    "PROP[32][3816603]": "2373",
+    "PROP[32][3816604]": "2374",
+    "PROP[32][3816605]": "2375",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][3816769]": "2380",
+    "PROP[30][3816770]": "2384",
+    "PROP[30][3816771]": "2388",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8713178][VALUE][price]": "77990",
+    "PROP[78][8713178][VALUE][city]": "1372",
+    "PROP[78][8713178][VALUE][old_price]": "109990",
+    "PROP[78][8713179][VALUE][price]": "92,990",
+    "PROP[78][8713179][VALUE][city]": "2316",
+    "PROP[78][8713179][VALUE][old_price]": "98,990",
+    "PROP[78][8713180][VALUE][price]": "89990",
+    "PROP[78][8713180][VALUE][city]": "2315",
+    "PROP[78][8713180][VALUE][old_price]": "99990",
+    "PROP[78][8713181][VALUE][price]": "77990",
+    "PROP[78][8713181][VALUE][city]": "2314",
+    "PROP[78][8713181][VALUE][old_price]": "109990",
+    "PROP[78][8713182][VALUE][price]": "79990",
+    "PROP[78][8713182][VALUE][city]": "2344",
+    "PROP[78][8713182][VALUE][old_price]": "98990",
+    "PROP[78][8713183][VALUE][price]": "79990",
+    "PROP[78][8713183][VALUE][city]": "2347",
+    "PROP[78][8713183][VALUE][old_price]": "98990",
+    "PROP[78][8713184][VALUE][price]": "91990",
+    "PROP[78][8713184][VALUE][city]": "2346",
+    "PROP[78][8713184][VALUE][old_price]": "100990",
+    "PROP[78][8713185][VALUE][price]": "77990",
+    "PROP[78][8713185][VALUE][city]": "2752",
+    "PROP[78][8713185][VALUE][old_price]": "109990",
+    "PROP[78][8713186][VALUE][price]": "98990",
+    "PROP[78][8713186][VALUE][city]": "2349",
+    "PROP[78][8713186][VALUE][old_price]": "108990",
+    "PROP[78][8713187][VALUE][price]": "77990",
+    "PROP[78][8713187][VALUE][city]": "3054",
+    "PROP[78][8713187][VALUE][old_price]": "109990",
+    "PROP[78][8713188][VALUE][price]": "77990",
+    "PROP[78][8713188][VALUE][city]": "3182",
+    "PROP[78][8713188][VALUE][old_price]": "109990",
+    "PROP[78][8713189][VALUE][price]": "82990",
+    "PROP[78][8713189][VALUE][city]": "3012",
+    "PROP[78][8713189][VALUE][old_price]": "92990",
+    "PROP[78][8713190][VALUE][price]": "82990",
+    "PROP[78][8713190][VALUE][city]": "3108",
+    "PROP[78][8713190][VALUE][old_price]": "92990",
+    "PROP[78][8713191][VALUE][price]": "77990",
+    "PROP[78][8713191][VALUE][city]": "2350",
+    "PROP[78][8713191][VALUE][old_price]": "109990",
+    "PROP[78][8713192][VALUE][price]": "86990",
+    "PROP[78][8713192][VALUE][city]": "3319",
+    "PROP[78][8713192][VALUE][old_price]": "98990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Apple iPhone 16 Pro 128GB White Titanium купить в Альметьевске | Магазин RBS",
+      "Apple iPhone 16 Pro 128GB White Titanium купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Apple iPhone 16 Pro 128 ГБ в цвете White Titanium (белый титан) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Apple iPhone 16 Pro 128 ГБ в цвете White Titanium (белый титан) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Apple iPhone 16 Pro 128 ГБ White Titanium (Белый титан)",
+      "Apple iPhone 16 Pro 128 ГБ White Titanium (Белый титан)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple iPhone 16 Pro White Titanium 128GB | RBS Альметьевск",
+      "Apple iPhone 16 Pro White Titanium 128GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-iphone-16-pro-white-titanium-128gb-#ELEMENT_ID#",
+      "apple-iphone-16-pro-white-titanium-128gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple iPhone 16 Pro White Titanium 128GB | RBS Альметьевск",
+      "Apple iPhone 16 Pro White Titanium 128GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-iphone-16-pro-white-titanium-128gb-#ELEMENT_ID#",
+      "apple-iphone-16-pro-white-titanium-128gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "223",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "223",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "2376",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PROP[68][2376:68][VALUE]": "97990",
+    "PROP[68][2376:68][DESCRIPTION]": "",
+    "PROP[17][2376:17][VALUE]": "92990",
+    "PROP[17][2376:17][DESCRIPTION]": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__2376_20__VALUE__TEXT_": {
+      "raw_html": "<p>\r\n\t iPhone 16 Pro — это смартфон премиум-класса, созданный для тех, кто ценит технологии, стиль и производительность. Оснащённый OLED-дисплеем, мощным процессором A18 Pro и двойной 48-мегапиксельной камерой, этот оригинальный iPhone 16 Pro предлагает максимальные возможности для съёмки, работы и развлечений.\r\n</p>\r\n<p>\r\n\t Технологии и преимущества\r\n</p>\r\n<ul>\r\n\t<li>Apple Intelligence: персональный ИИ для упрощения задач, написания текстов и защиты данных.</li>\r\n\t<li>Сенсорная кнопка камеры: быстрый доступ к съёмке, настройка фокуса, экспозиции и зума свайпами.</li>\r\n\t<li>Камера модели: двойной 48 Мп сенсор, съёмка в 4K 120 fps, Dolby Vision и ProRAW.</li>\r\n\t<li>OLED-дисплей: яркий, контрастный экран с точной цветопередачей.</li>\r\n\t<li>Процессор A18 Pro: производительность уровня игровых консолей и быстрая работа Neural Engine.</li>\r\n\t<li>Увеличенная батарея: до 30% дольше автономная работа без подзарядки.</li>\r\n\t<li>5G: высокая скорость интернета и стабильная связь в любой точке.</li>\r\n</ul>\r\n<p>\r\n\t Комплектация\r\n</p>\r\n<ul>\r\n\t<li>Смартфон iPhone 16 Pro.</li>\r\n\t<li>Кабель USB‑C.</li>\r\n\t<li>Документация.</li>\r\n\t<li></li>\r\n</ul>",
+      "clean_text": "iPhone 16 Pro — это смартфон премиум-класса, созданный для тех, кто ценит технологии, стиль и производительность. Оснащённый OLED-дисплеем, мощным процессором A18 Pro и двойной 48-мегапиксельной камерой, этот оригинальный iPhone 16 Pro предлагает максимальные возможности для съёмки, работы и развлечений.\nТехнологии и преимущества\nApple Intelligence: персональный ИИ для упрощения задач, написания текстов и защиты данных.\nСенсорная кнопка камеры: быстрый доступ к съёмке, настройка фокуса, экспозиции и зума свайпами.\nКамера модели: двойной 48 Мп сенсор, съёмка в 4K 120 fps, Dolby Vision и ProRAW.\nOLED-дисплей: яркий, контрастный экран с точной цветопередачей.\nПроцессор A18 Pro: производительность уровня игровых консолей и быстрая работа Neural Engine.\nУвеличенная батарея: до 30% дольше автономная работа без подзарядки.\n5G: высокая скорость интернета и стабильная связь в любой точке.\nКомплектация\nСмартфон iPhone 16 Pro.\nКабель USB‑C.\nДокументация."
+    },
+    "PROP_21__2376_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t iPhone 16 Pro\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 128 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t «White Titanium»\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t A18 Pro\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"7\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t 6,3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 2622x1206\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Яркость\r\n\t</td>\r\n\t<td>\r\n\t\t 2000 кд/м²\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Контрастность\r\n\t</td>\r\n\t<td>\r\n\t\t 2000000:1\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Плотность пикселей на дюйм\r\n\t</td>\r\n\t<td>\r\n\t\t 460 пикс/дюйм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t OLED\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Технологии дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t ProMotion с адаптивной частотой обновления до 120 Гц / True Tone\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"8\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение камеры\r\n\t</td>\r\n\t<td>\r\n\t\t 48 Мп + 48 Мп + 12 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип объектива\r\n\t</td>\r\n\t<td>\r\n\t\t Fusion / Сверхширокоугольный / телеобъективная\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Диафрагма\r\n\t</td>\r\n\t<td>\r\n\t\t Fusion: 48 МП ƒ/1.78, сверхширокоугольная:48 МП ƒ/2.2, Телеобъектив : 12 МП ƒ/2.8\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стабилизация изображения\r\n\t</td>\r\n\t<td>\r\n\t\t Оптическая стабилизация изображения сдвигом матрицы 2-го поколения\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зум (фото)\r\n\t</td>\r\n\t<td>\r\n\t\t варианты оптического увеличения 5x, 1x, 2x, 5x\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита объектива\r\n\t</td>\r\n\t<td>\r\n\t\t Сапфировое стекло\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Технологии камеры\r\n\t</td>\r\n\t<td>\r\n\t\t LIDAR\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции камеры\r\n\t</td>\r\n\t<td>\r\n\t\t Вспышка True Tone / Портреты нового поколения с регулировкой фокуса и глубины / Функция Smart HDR 5 / Панорамная съёмка/ 48-мегапиксельная макросъемка\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Запись видео\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение видео\r\n\t</td>\r\n\t<td>\r\n\t\t HDR‑видео в стандарте 4К Dolby Vision до 120 кадров/с\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение замедленного видео\r\n\t</td>\r\n\t<td>\r\n\t\t HD-видео 1080р c частотой 240 кадров/с или 4K Dolby Vision 120 кадров/с\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зум (видео)\r\n\t</td>\r\n\t<td>\r\n\t\t Цифровой 9х / Оптический 2x (на уменьшение) / Оптический 3x (на увеличение)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции видео\r\n\t</td>\r\n\t<td>\r\n\t\t Функция QuickTake / Форматы видео: HEVC, H.264 и ProRes / Режим «Киноэффект» (4K Dolby Vision при 30 кадрах в секунду)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Фронтальная камера\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t 12 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Диафрагма фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t ƒ/1.9\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение видео фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t HDR‑видео в стандарте 4К Dolby Vision с частотой до 60 кадров/с\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t Вспышка Retina Flash / Функция Smart HDR 5 / Технология Photonic Engine\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Связь и подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Сотовая и беспроводная сеть\r\n\t</td>\r\n\t<td>\r\n\t\t 5G (sub‑6 GHz) / Gigabit Class LTE / Wi‑Fi 6 (802.11ax)/WLAN\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Навигация\r\n\t</td>\r\n\t<td>\r\n\t\t GPS / ГЛОНАСС / Galileo / QZSS / BeiDou / NavIC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разъём\r\n\t</td>\r\n\t<td>\r\n\t\t USB Type-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t SIM-карта\r\n\t</td>\r\n\t<td>\r\n\t\t dual-SIM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Тип аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\t Li-Ion\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t От сети / От компьютера / Беспроводная\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Время работы\r\n\t</td>\r\n\t<td>\r\n\t\t Воспроизведение видео\r\n\t</td>\r\n\t<td>\r\n\t\t До 27 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Просмотр видео в режиме стриминга\r\n\t</td>\r\n\t<td>\r\n\t\t До 22 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Воспроизведение аудио\r\n\t</td>\r\n\t<td>\r\n\t\t До 85 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал\r\n\t</td>\r\n\t<td>\r\n\t\t Титан\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Высота\r\n\t</td>\r\n\t<td>\r\n\t\t 149,6 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ширина\r\n\t</td>\r\n\t<td>\r\n\t\t 71,5 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Толщина\r\n\t</td>\r\n\t<td>\r\n\t\t 8,25 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t 199 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"6\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Поддержка MagSafe\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип разблокировки\r\n\t</td>\r\n\t<td>\r\n\t\t Face ID\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Кнопка Action\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Датчики\r\n\t</td>\r\n\t<td>\r\n\t\t Трёхосевой гироскоп / Акселерометр / Барометр / Датчик приближения\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита от воды\r\n\t</td>\r\n\t<td>\r\n\t\t До 30 минут при погружении до 6 метров\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Доп. возможности\r\n\t</td>\r\n\t<td>\r\n\t\t Apple Pay / Siri / Экстренный вызов SOS через спутник\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Срок службы, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t Кабель USB-С (1 м)\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nСерия\niPhone 16 Pro\nПамять\n128 ГБ\nЦвет\n«White Titanium»\nПроцессор\nПроцессор\nA18 Pro\nДисплей\nДиагональ\n6,3\nРазрешение\n2622x1206\nЯркость\n2000 кд/м²\nКонтрастность\n2000000:1\nПлотность пикселей на дюйм\n460 пикс/дюйм\nТип дисплея\nOLED\nТехнологии дисплея\nProMotion с адаптивной частотой обновления до 120 Гц / True Tone\nКамера\nРазрешение камеры\n48 Мп + 48 Мп + 12 Мп\nТип объектива\nFusion / Сверхширокоугольный / телеобъективная\nДиафрагма\nFusion: 48 МП ƒ/1.78, сверхширокоугольная:48 МП ƒ/2.2, Телеобъектив : 12 МП ƒ/2.8\nСтабилизация изображения\nОптическая стабилизация изображения сдвигом матрицы 2-го поколения\nЗум (фото)\nварианты оптического увеличения 5x, 1x, 2x, 5x\nЗащита объектива\nСапфировое стекло\nТехнологии камеры\nLIDAR\nФункции камеры\nВспышка True Tone / Портреты нового поколения с регулировкой фокуса и глубины / Функция Smart HDR 5 / Панорамная съёмка/ 48-мегапиксельная макросъемка\nЗапись видео\nРазрешение видео\nHDR‑видео в стандарте 4К Dolby Vision до 120 кадров/с\nРазрешение замедленного видео\nHD-видео 1080р c частотой 240 кадров/с или 4K Dolby Vision 120 кадров/с\nЗум (видео)\nЦифровой 9х / Оптический 2x (на уменьшение) / Оптический 3x (на увеличение)\nФункции видео\nФункция QuickTake / Форматы видео: HEVC, H.264 и ProRes / Режим «Киноэффект» (4K Dolby Vision при 30 кадрах в секунду)\nФронтальная камера\nРазрешение фронтальной камеры\n12 Мп\nДиафрагма фронтальной камеры\nƒ/1.9\nРазрешение видео фронтальной камеры\nHDR‑видео в стандарте 4К Dolby Vision с частотой до 60 кадров/с\nФункции фронтальной камеры\nВспышка Retina Flash / Функция Smart HDR 5 / Технология Photonic Engine\nСвязь и подключение\nСотовая и беспроводная сеть\n5G (sub‑6 GHz) / Gigabit Class LTE / Wi‑Fi 6 (802.11ax)/WLAN\nНавигация\nGPS / ГЛОНАСС / Galileo / QZSS / BeiDou / NavIC\nРазъём\nUSB Type-C\nSIM-карта\ndual-SIM\nПитание\nТип аккумулятора\nLi-Ion\nЗарядка\nОт сети / От компьютера / Беспроводная\nВремя работы\nВоспроизведение видео\nДо 27 часов\nПросмотр видео в режиме стриминга\nДо 22 часов\nВоспроизведение аудио\nДо 85 часов\nКорпус\nМатериал\nТитан\nВысота\n149,6 мм\nШирина\n71,5 мм\nТолщина\n8,25 мм\nВес\n199 г\nДополнительно\nПоддержка MagSafe\nДа\nТип разблокировки\nFace ID\nКнопка Action\nДа\nДатчики\nТрёхосевой гироскоп / Акселерометр / Барометр / Датчик приближения\nЗащита от воды\nДо 30 минут при погружении до 6 метров\nДоп. возможности\nApple Pay / Siri / Экстренный вызов SOS через спутник\nЗаводские данные\nСтрана производителя\nКитай\nГарантия, мес\n12\nСрок службы, мес\n12\nКомплектация\nВ комплекте\nКабель USB-С (1 м)"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "7891",
+          "name": "7126067353.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "208442",
+          "width": "1291",
+          "height": "1600",
+          "input_name": "PROP[15][3816599]",
+          "real_url": "https://rbs-store.ru/upload/iblock/2d3/eizy71rcyei0bwdjcbad0bc1lhrdvw0u.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/2d3/200_200_1/eizy71rcyei0bwdjcbad0bc1lhrdvw0u.jpg"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "7891",
+          "name": "7126067353.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "208442",
+          "width": "1291",
+          "height": "1600",
+          "input_name": "PROP[15][3816599]",
+          "real_url": "https://rbs-store.ru/upload/iblock/2d3/eizy71rcyei0bwdjcbad0bc1lhrdvw0u.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/2d3/200_200_1/eizy71rcyei0bwdjcbad0bc1lhrdvw0u.jpg",
+          "local_path": "photos/tr_PROPERTY_15/001_7126067353.jpg"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/2d3/eizy71rcyei0bwdjcbad0bc1lhrdvw0u.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/2d3/eizy71rcyei0bwdjcbad0bc1lhrdvw0u.jpg",
+      "name": "7126067353.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_7126067353.jpg"
+    }
+  ],
+  "page_photo_candidates": []
+}

@@ -1,0 +1,395 @@
+{
+  "product_id": 4658,
+  "name": "iPhone 17E 256GB Black",
+  "code": "iphone-17e-256gb-black-",
+  "active": true,
+  "sort": 500,
+  "product_key": "4658_iPhone 17E 256GB Black",
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4658&WF=Y&find_section_section=360&lang=ru&type=catalog",
+    "fetched_at": "2026-04-02T11:28:25.405789+00:00",
+    "raw_html_path": "raw/page.html",
+    "product_dir": "bitrix_export_output\\4658_iPhone 17E 256GB Black"
+  },
+  "document": {
+    "title": "Каталог: Элемент: iPhone 17E 256GB Black  - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: iPhone 17E 256GB Black  - Редактирование"
+  },
+  "sections": {
+    "section_ids": [
+      360
+    ],
+    "primary_section_id": 0,
+    "find_section_section": 360
+  },
+  "content": {
+    "preview_text": "",
+    "preview_text_type": "text",
+    "detail_text": "",
+    "detail_text_type": "text",
+    "marketing_html": "iPhone 17E — это идеальный баланс мощности, стиля и цены. Модель создана для тех, кто хочет получить максимум от смартфона без переплаты за лишние функции.<br>\r\n <br>\r\n Современный дизайн, лёгкий корпус и яркий дисплей делают его удобным на каждый день — от работы до развлечений. Благодаря оптимизированному процессору и системе iOS, смартфон работает быстро, плавно и стабильно даже при высокой нагрузке.<br>\r\n <br>\r\n Камера уверенно справляется с любыми задачами — от чётких дневных снимков до видео в высоком качестве. А встроенная память на 256 ГБ позволяет хранить всё: фото, видео, приложения — без постоянной нехватки места.<br>\r\n <br>\r\n Поддержка eSIM делает использование ещё удобнее: никаких физических SIM-карт, быстрая активация и возможность легко переключаться между тарифами.<br>\r\n <br>\r\niPhone 17E — это выбор тех, кто ценит практичность, скорость и надёжность в одном устройстве",
+    "marketing_text": "iPhone 17E — это идеальный баланс мощности, стиля и цены. Модель создана для тех, кто хочет получить максимум от смартфона без переплаты за лишние функции.\nСовременный дизайн, лёгкий корпус и яркий дисплей делают его удобным на каждый день — от работы до развлечений. Благодаря оптимизированному процессору и системе iOS, смартфон работает быстро, плавно и стабильно даже при высокой нагрузке.\nКамера уверенно справляется с любыми задачами — от чётких дневных снимков до видео в высоком качестве. А встроенная память на 256 ГБ позволяет хранить всё: фото, видео, приложения — без постоянной нехватки места.\nПоддержка eSIM делает использование ещё удобнее: никаких физических SIM-карт, быстрая активация и возможность легко переключаться между тарифами.\niPhone 17E — это выбор тех, кто ценит практичность, скорость и надёжность в одном устройстве",
+    "specs_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Модель\r\n\t</td>\r\n\t<td>\r\n\t\t iPhone 17E\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Black / White / Blue (в зависимости от поставки)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 256 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t SIM\r\n\t</td>\r\n\t<td>\r\n\t\t eSIM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t ~6.1\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t OLED\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t ~2532 × 1170\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота обновления\r\n\t</td>\r\n\t<td>\r\n\t\t до 60 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Чипсет\r\n\t</td>\r\n\t<td>\r\n\t\t Apple A-серии (новое поколение)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ядер\r\n\t</td>\r\n\t<td>\r\n\t\t 6\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Производительность\r\n\t</td>\r\n\t<td>\r\n\t\t Высокая, оптимизированная под iOS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Основная\r\n\t</td>\r\n\t<td>\r\n\t\t 48 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Фронтальная\r\n\t</td>\r\n\t<td>\r\n\t\t 12 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Видео\r\n\t</td>\r\n\t<td>\r\n\t\t 4K / Full HD\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Сеть\r\n\t</td>\r\n\t<td>\r\n\t\t 5G / 4G LTE\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Интерфейсы\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi, Bluetooth, NFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Аккумулятор\r\n\t</td>\r\n\t<td>\r\n\t\t Время работы\r\n\t</td>\r\n\t<td>\r\n\t\t До 20 часов воспроизведения видео\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t Быстрая и беспроводная\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал\r\n\t</td>\r\n\t<td>\r\n\t\t Алюминий + стекло\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t Защита от влаги и пыли (IP67/IP68)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Face ID, eSIM, iOS, стереодинамики\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "specs_text": "Основные характеристики\nМодель\niPhone 17E\nЦвет\nBlack / White / Blue (в зависимости от поставки)\nПамять\n256 ГБ\nSIM\neSIM\nДисплей\nДиагональ\n~6.1\"\nТип дисплея\nOLED\nРазрешение\n~2532 × 1170\nЧастота обновления\nдо 60 Гц\nПроцессор\nЧипсет\nApple A-серии (новое поколение)\nЯдер\n6\nПроизводительность\nВысокая, оптимизированная под iOS\nКамера\nОсновная\n48 МП\nФронтальная\n12 МП\nВидео\n4K / Full HD\nСвязь\nСеть\n5G / 4G LTE\nИнтерфейсы\nWi-Fi, Bluetooth, NFC\nАккумулятор\nВремя работы\nДо 20 часов воспроизведения видео\nЗарядка\nБыстрая и беспроводная\nКорпус\nМатериал\nАлюминий + стекло\nЗащита\nЗащита от влаги и пыли (IP67/IP68)\nДополнительно\nОсобенности\nFace ID, eSIM, iOS, стереодинамики",
+    "spec_rows": [
+      {
+        "section": "Основные характеристики",
+        "name": "Модель",
+        "value": "iPhone 17E"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "Цвет",
+        "value": "Black / White / Blue (в зависимости от поставки)"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "Память",
+        "value": "256 ГБ"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "SIM",
+        "value": "eSIM"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Диагональ",
+        "value": "~6.1\""
+      },
+      {
+        "section": "Дисплей",
+        "name": "Тип дисплея",
+        "value": "OLED"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Разрешение",
+        "value": "~2532 × 1170"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Частота обновления",
+        "value": "до 60 Гц"
+      },
+      {
+        "section": "Процессор",
+        "name": "Чипсет",
+        "value": "Apple A-серии (новое поколение)"
+      },
+      {
+        "section": "Процессор",
+        "name": "Ядер",
+        "value": "6"
+      },
+      {
+        "section": "Процессор",
+        "name": "Производительность",
+        "value": "Высокая, оптимизированная под iOS"
+      },
+      {
+        "section": "Камера",
+        "name": "Основная",
+        "value": "48 МП"
+      },
+      {
+        "section": "Камера",
+        "name": "Фронтальная",
+        "value": "12 МП"
+      },
+      {
+        "section": "Камера",
+        "name": "Видео",
+        "value": "4K / Full HD"
+      },
+      {
+        "section": "Связь",
+        "name": "Сеть",
+        "value": "5G / 4G LTE"
+      },
+      {
+        "section": "Связь",
+        "name": "Интерфейсы",
+        "value": "Wi-Fi, Bluetooth, NFC"
+      },
+      {
+        "section": "Аккумулятор",
+        "name": "Время работы",
+        "value": "До 20 часов воспроизведения видео"
+      },
+      {
+        "section": "Аккумулятор",
+        "name": "Зарядка",
+        "value": "Быстрая и беспроводная"
+      },
+      {
+        "section": "Корпус",
+        "name": "Материал",
+        "value": "Алюминий + стекло"
+      },
+      {
+        "section": "Корпус",
+        "name": "Защита",
+        "value": "Защита от влаги и пыли (IP67/IP68)"
+      },
+      {
+        "section": "Дополнительно",
+        "name": "Особенности",
+        "value": "Face ID, eSIM, iOS, стереодинамики"
+      }
+    ]
+  },
+  "seo": {
+    "meta_title": "Apple iPhone 17e 256GB Black купить в Альметьевске | Магазин RBS",
+    "meta_keywords": null,
+    "meta_description": "Купить Apple iPhone 17e 256 ГБ в черном цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+    "page_title": "Apple iPhone 17e 256 ГБ Black (Черный)",
+    "tags": ""
+  },
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/983/p8tsuqc1ynlm5b9c75fq912ocw9aqonb.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/983/p8tsuqc1ynlm5b9c75fq912ocw9aqonb.jpeg",
+      "name": "srs6n1sxmqbgudhkyqbdrbi22dsuj11q.jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_srs6n1sxmqbgudhkyqbdrbi22dsuj11q.jpeg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/d58/yfvjcgg729ufeta3xs53tfx8wmikq3il.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/d58/yfvjcgg729ufeta3xs53tfx8wmikq3il.jpeg",
+      "name": "85orqcn02mo86gbahnfgzpi3k0cia9c7.jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_85orqcn02mo86gbahnfgzpi3k0cia9c7.jpeg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/0af/wlqojf2qlkhi1bvsez9n3depea9wg0ck.jpeg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/0af/wlqojf2qlkhi1bvsez9n3depea9wg0ck.jpeg",
+      "name": "l75db0zs7gqeafvnwy8pva2v54fk0a2k.jpeg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_l75db0zs7gqeafvnwy8pva2v54fk0a2k.jpeg"
+    }
+  ],
+  "photo_file_ids": [
+    10811,
+    10812,
+    10813
+  ],
+  "pricing": {
+    "offers": [
+      {
+        "row_key": "8733702",
+        "city_id": 2350,
+        "price": 62990,
+        "old_price": 79990,
+        "discount": 17000
+      },
+      {
+        "row_key": "8733703",
+        "city_id": 1372,
+        "price": 62990,
+        "old_price": 79990,
+        "discount": 17000
+      },
+      {
+        "row_key": "8733704",
+        "city_id": 3182,
+        "price": 62990,
+        "old_price": 79990,
+        "discount": 17000
+      },
+      {
+        "row_key": "8733705",
+        "city_id": 2752,
+        "price": 62990,
+        "old_price": 79990,
+        "discount": 17000
+      },
+      {
+        "row_key": "8733706",
+        "city_id": 3054,
+        "price": 62990,
+        "old_price": 79990,
+        "discount": 17000
+      },
+      {
+        "row_key": "8733707",
+        "city_id": 2314,
+        "price": 62990,
+        "old_price": 79990,
+        "discount": 17000
+      }
+    ],
+    "min_price": 62990,
+    "max_price": 62990,
+    "cities": [
+      1372,
+      2314,
+      2350,
+      2752,
+      3054,
+      3182
+    ]
+  },
+  "relations": {
+    "property_30_ids": [],
+    "property_32_ids": [],
+    "property_29_id": null,
+    "property_31_id": null
+  },
+  "flags": {
+    "property_18": [
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "properties": {
+    "html": {
+      "20": {
+        "type": "html",
+        "text": "iPhone 17E — это идеальный баланс мощности, стиля и цены. Модель создана для тех, кто хочет получить максимум от смартфона без переплаты за лишние функции.<br>\r\n <br>\r\n Современный дизайн, лёгкий корпус и яркий дисплей делают его удобным на каждый день — от работы до развлечений. Благодаря оптимизированному процессору и системе iOS, смартфон работает быстро, плавно и стабильно даже при высокой нагрузке.<br>\r\n <br>\r\n Камера уверенно справляется с любыми задачами — от чётких дневных снимков до видео в высоком качестве. А встроенная память на 256 ГБ позволяет хранить всё: фото, видео, приложения — без постоянной нехватки места.<br>\r\n <br>\r\n Поддержка eSIM делает использование ещё удобнее: никаких физических SIM-карт, быстрая активация и возможность легко переключаться между тарифами.<br>\r\n <br>\r\niPhone 17E — это выбор тех, кто ценит практичность, скорость и надёжность в одном устройстве",
+        "clean_text": "iPhone 17E — это идеальный баланс мощности, стиля и цены. Модель создана для тех, кто хочет получить максимум от смартфона без переплаты за лишние функции.\nСовременный дизайн, лёгкий корпус и яркий дисплей делают его удобным на каждый день — от работы до развлечений. Благодаря оптимизированному процессору и системе iOS, смартфон работает быстро, плавно и стабильно даже при высокой нагрузке.\nКамера уверенно справляется с любыми задачами — от чётких дневных снимков до видео в высоком качестве. А встроенная память на 256 ГБ позволяет хранить всё: фото, видео, приложения — без постоянной нехватки места.\nПоддержка eSIM делает использование ещё удобнее: никаких физических SIM-карт, быстрая активация и возможность легко переключаться между тарифами.\niPhone 17E — это выбор тех, кто ценит практичность, скорость и надёжность в одном устройстве"
+      },
+      "21": {
+        "type": "html",
+        "text": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Модель\r\n\t</td>\r\n\t<td>\r\n\t\t iPhone 17E\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Black / White / Blue (в зависимости от поставки)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 256 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t SIM\r\n\t</td>\r\n\t<td>\r\n\t\t eSIM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t ~6.1\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t OLED\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t ~2532 × 1170\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота обновления\r\n\t</td>\r\n\t<td>\r\n\t\t до 60 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Чипсет\r\n\t</td>\r\n\t<td>\r\n\t\t Apple A-серии (новое поколение)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ядер\r\n\t</td>\r\n\t<td>\r\n\t\t 6\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Производительность\r\n\t</td>\r\n\t<td>\r\n\t\t Высокая, оптимизированная под iOS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Основная\r\n\t</td>\r\n\t<td>\r\n\t\t 48 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Фронтальная\r\n\t</td>\r\n\t<td>\r\n\t\t 12 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Видео\r\n\t</td>\r\n\t<td>\r\n\t\t 4K / Full HD\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Сеть\r\n\t</td>\r\n\t<td>\r\n\t\t 5G / 4G LTE\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Интерфейсы\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi, Bluetooth, NFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Аккумулятор\r\n\t</td>\r\n\t<td>\r\n\t\t Время работы\r\n\t</td>\r\n\t<td>\r\n\t\t До 20 часов воспроизведения видео\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t Быстрая и беспроводная\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал\r\n\t</td>\r\n\t<td>\r\n\t\t Алюминий + стекло\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t Защита от влаги и пыли (IP67/IP68)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Face ID, eSIM, iOS, стереодинамики\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+        "clean_text": "Основные характеристики\nМодель\niPhone 17E\nЦвет\nBlack / White / Blue (в зависимости от поставки)\nПамять\n256 ГБ\nSIM\neSIM\nДисплей\nДиагональ\n~6.1\"\nТип дисплея\nOLED\nРазрешение\n~2532 × 1170\nЧастота обновления\nдо 60 Гц\nПроцессор\nЧипсет\nApple A-серии (новое поколение)\nЯдер\n6\nПроизводительность\nВысокая, оптимизированная под iOS\nКамера\nОсновная\n48 МП\nФронтальная\n12 МП\nВидео\n4K / Full HD\nСвязь\nСеть\n5G / 4G LTE\nИнтерфейсы\nWi-Fi, Bluetooth, NFC\nАккумулятор\nВремя работы\nДо 20 часов воспроизведения видео\nЗарядка\nБыстрая и беспроводная\nКорпус\nМатериал\nАлюминий + стекло\nЗащита\nЗащита от влаги и пыли (IP67/IP68)\nДополнительно\nОсобенности\nFace ID, eSIM, iOS, стереодинамики"
+      }
+    },
+    "generic": {
+      "16": [
+        "iPhone 17E 256GB Black"
+      ]
+    },
+    "raw_field_count": 109
+  },
+  "system_fields": {
+    "autosave_id": "2e6475a615ea45595b1d13bd1c9935d81",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Apple iPhone 17e 256GB Black купить в Альметьевске | Магазин RBS",
+      "Apple iPhone 17e 256GB Black купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Apple iPhone 17e 256 ГБ в черном цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Apple iPhone 17e 256 ГБ в черном цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Apple iPhone 17e 256 ГБ Black (Черный)",
+      "Apple iPhone 17e 256 ГБ Black (Черный)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple iPhone 17e Black 256GB | RBS Альметьевск",
+      "Apple iPhone 17e Black 256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-iphone-17e-black-256gb-#ELEMENT_ID#",
+      "apple-iphone-17e-black-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple iPhone 17e Black 256GB | RBS Альметьевск",
+      "Apple iPhone 17e Black 256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-iphone-17e-black-256gb-#ELEMENT_ID#",
+      "apple-iphone-17e-black-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "ck_TAGS": false,
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "TMP_ID": "0"
+  },
+  "summary": {
+    "photo_count": 3,
+    "price_count": 6,
+    "generic_property_count": 1,
+    "spec_row_count": 21
+  }
+}

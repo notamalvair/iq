@@ -1,0 +1,272 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4591&WF=Y&find_section_section=355&lang=ru&type=catalog",
+    "product_id": "4591",
+    "fetched_at": "2026-04-02T11:26:35.266476+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Samsung S26 Plus 12/512 Blue - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Samsung S26 Plus 12/512 Blue - Редактирование",
+    "product_dir": "bitrix_export_output\\4591_Samsung S26 Plus 12_512 Blue"
+  },
+  "stats": {
+    "field_count": 107,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 1
+  },
+  "fields": {
+    "autosave_id": "21308e12d50b2ad6af91f5910a719d957",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Samsung S26 Plus 12/512 Blue",
+    "CODE": "samsung-s26-plus-12-512-blue",
+    "SORT": "500",
+    "PROP[15][8709564]": "10770",
+    "PROP[19][n0]": "",
+    "PROP[16][4591:16]": "Samsung S26 Plus 12/512 Blue",
+    "PROP[20][4591:20][VALUE]": "",
+    "PROP_20__4591_20__VALUE__TYPE_": "html",
+    "PROP_20__4591_20__VALUE__TEXT_": "Samsung Galaxy S26 Plus 12 GB / 512GB Blue — флагманский смартфон Samsung с большим 6.7″ дисплеем Dynamic AMOLED 2X и частотой обновления 120 Гц, обеспечивающим плавное изображение и яркие цвета. Смартфон оснащён мощным процессором нового поколения, поддержкой 5G-связи и тройной камерой для качественной фото- и видеосъёмки. Аккумулятор ёмкостью 4900 mAh поддерживает быструю проводную и беспроводную зарядку. Устройство защищено от воды и пыли по стандарту IP68 и работает на базе Android 16 с интерфейсом One UI 8.5.",
+    "PROP[21][4591:21][VALUE]": "",
+    "PROP_21__4591_21__VALUE__TYPE_": "html",
+    "PROP_21__4591_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tОсновные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\tМодель\r\n\t</td>\r\n\t<td>\r\n\t\tSamsung Galaxy S26 Plus (2026)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет\r\n\t</td>\r\n\t<td>\r\n\t\tBlue (синий)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПамять\r\n\t</td>\r\n\t<td>\r\n\t\t12 GB RAM / 512GB ROM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tЭкран\r\n\t</td>\r\n\t<td>\r\n\t\tТип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\tDynamic AMOLED 2X, 120 Hz\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазмер и параметры\r\n\t</td>\r\n\t<td>\r\n\t\t6.7″, QHD+ 3120 × 1440\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tПроизводительность\r\n\t</td>\r\n\t<td>\r\n\t\tПроцессор\r\n\t</td>\r\n\t<td>\r\n\t\tSnapdragon 8 Elite Gen 5 / Exynos 2600 (в зависимости от региона)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tОперационная система\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid 16 / One UI 8.5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСвязь\r\n\t</td>\r\n\t<td>\r\n\t\t5G / Wi-Fi 7 / Bluetooth 5.4 / NFC / GPS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\tКамера\r\n\t</td>\r\n\t<td>\r\n\t\tОсновная камера\r\n\t</td>\r\n\t<td>\r\n\t\t50 MP (широк.) + 12 MP (ультраширок.) + 10 MP (телефото, 3× зум)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tФронтальная камера\r\n\t</td>\r\n\t<td>\r\n\t\t12 MP\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tОсобенности\r\n\t</td>\r\n\t<td>\r\n\t\tOIS, автофокус, ночной режим\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВидео\r\n\t</td>\r\n\t<td>\r\n\t\tЗапись до 8K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tБатарея\r\n\t</td>\r\n\t<td>\r\n\t\tЕмкость\r\n\t</td>\r\n\t<td>\r\n\t\t4900 mAh\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЗарядка\r\n\t</td>\r\n\t<td>\r\n\t\tБыстрая проводная 45W / беспроводная / реверсивная\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tКорпус\r\n\t</td>\r\n\t<td>\r\n\t\tРазмеры\r\n\t</td>\r\n\t<td>\r\n\t\t158.4 × 75.8 × 7.3 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t≈190 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tДополнительно\r\n\t</td>\r\n\t<td>\r\n\t\tЗащита\r\n\t</td>\r\n\t<td>\r\n\t\tIP68 (влаго- и пылезащита)\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8733618][VALUE][price]": "92990",
+    "PROP[78][8733618][VALUE][city]": "2350",
+    "PROP[78][8733618][VALUE][old_price]": "99990",
+    "PROP[78][8733619][VALUE][price]": "92990",
+    "PROP[78][8733619][VALUE][city]": "1372",
+    "PROP[78][8733619][VALUE][old_price]": "99990",
+    "PROP[78][8733620][VALUE][price]": "92990",
+    "PROP[78][8733620][VALUE][city]": "3182",
+    "PROP[78][8733620][VALUE][old_price]": "99990",
+    "PROP[78][8733621][VALUE][price]": "92990",
+    "PROP[78][8733621][VALUE][city]": "2752",
+    "PROP[78][8733621][VALUE][old_price]": "99990",
+    "PROP[78][8733622][VALUE][price]": "92990",
+    "PROP[78][8733622][VALUE][city]": "3054",
+    "PROP[78][8733622][VALUE][old_price]": "99990",
+    "PROP[78][8733623][VALUE][price]": "92990",
+    "PROP[78][8733623][VALUE][city]": "2314",
+    "PROP[78][8733623][VALUE][old_price]": "99990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Samsung Galaxy S26+ 5G 12/512GB Blue купить в Альметьевске | Магазин RBS",
+      "Samsung Galaxy S26+ 5G 12/512GB Blue купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Samsung Galaxy S26+ 5G 12/512 ГБ в синем цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Samsung Galaxy S26+ 5G 12/512 ГБ в синем цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Samsung Galaxy S26+ 5G 12/512 ГБ Blue (Синий)",
+      "Samsung Galaxy S26+ 5G 12/512 ГБ Blue (Синий)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Samsung Galaxy S26+ 5G Blue 12/512GB | RBS Альметьевск",
+      "Samsung Galaxy S26+ 5G Blue 12/512GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "samsung-galaxy-s26-plus-5g-blue-12-512gb-#ELEMENT_ID#",
+      "samsung-galaxy-s26-plus-5g-blue-12-512gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Samsung Galaxy S26+ 5G Blue 12/512GB | RBS Альметьевск",
+      "Samsung Galaxy S26+ 5G Blue 12/512GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "samsung-galaxy-s26-plus-5g-blue-12-512gb-#ELEMENT_ID#",
+      "samsung-galaxy-s26-plus-5g-blue-12-512gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "355",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "355",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "4591",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_21__4591_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tОсновные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\tМодель\r\n\t</td>\r\n\t<td>\r\n\t\tSamsung Galaxy S26 Plus (2026)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет\r\n\t</td>\r\n\t<td>\r\n\t\tBlue (синий)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПамять\r\n\t</td>\r\n\t<td>\r\n\t\t12 GB RAM / 512GB ROM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tЭкран\r\n\t</td>\r\n\t<td>\r\n\t\tТип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\tDynamic AMOLED 2X, 120 Hz\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазмер и параметры\r\n\t</td>\r\n\t<td>\r\n\t\t6.7″, QHD+ 3120 × 1440\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tПроизводительность\r\n\t</td>\r\n\t<td>\r\n\t\tПроцессор\r\n\t</td>\r\n\t<td>\r\n\t\tSnapdragon 8 Elite Gen 5 / Exynos 2600 (в зависимости от региона)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tОперационная система\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid 16 / One UI 8.5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСвязь\r\n\t</td>\r\n\t<td>\r\n\t\t5G / Wi-Fi 7 / Bluetooth 5.4 / NFC / GPS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\tКамера\r\n\t</td>\r\n\t<td>\r\n\t\tОсновная камера\r\n\t</td>\r\n\t<td>\r\n\t\t50 MP (широк.) + 12 MP (ультраширок.) + 10 MP (телефото, 3× зум)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tФронтальная камера\r\n\t</td>\r\n\t<td>\r\n\t\t12 MP\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tОсобенности\r\n\t</td>\r\n\t<td>\r\n\t\tOIS, автофокус, ночной режим\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВидео\r\n\t</td>\r\n\t<td>\r\n\t\tЗапись до 8K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tБатарея\r\n\t</td>\r\n\t<td>\r\n\t\tЕмкость\r\n\t</td>\r\n\t<td>\r\n\t\t4900 mAh\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЗарядка\r\n\t</td>\r\n\t<td>\r\n\t\tБыстрая проводная 45W / беспроводная / реверсивная\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tКорпус\r\n\t</td>\r\n\t<td>\r\n\t\tРазмеры\r\n\t</td>\r\n\t<td>\r\n\t\t158.4 × 75.8 × 7.3 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t≈190 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tДополнительно\r\n\t</td>\r\n\t<td>\r\n\t\tЗащита\r\n\t</td>\r\n\t<td>\r\n\t\tIP68 (влаго- и пылезащита)\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nМодель\nSamsung Galaxy S26 Plus (2026)\nЦвет\nBlue (синий)\nПамять\n12 GB RAM / 512GB ROM\nЭкран\nТип дисплея\nDynamic AMOLED 2X, 120 Hz\nРазмер и параметры\n6.7″, QHD+ 3120 × 1440\nПроизводительность\nПроцессор\nSnapdragon 8 Elite Gen 5 / Exynos 2600 (в зависимости от региона)\nОперационная система\nAndroid 16 / One UI 8.5\nСвязь\n5G / Wi-Fi 7 / Bluetooth 5.4 / NFC / GPS\nКамера\nОсновная камера\n50 MP (широк.) + 12 MP (ультраширок.) + 10 MP (телефото, 3× зум)\nФронтальная камера\n12 MP\nОсобенности\nOIS, автофокус, ночной режим\nВидео\nЗапись до 8K\nБатарея\nЕмкость\n4900 mAh\nЗарядка\nБыстрая проводная 45W / беспроводная / реверсивная\nКорпус\nРазмеры\n158.4 × 75.8 × 7.3 мм\nВес\n≈190 г\nДополнительно\nЗащита\nIP68 (влаго- и пылезащита)"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10770",
+          "name": "21935_big.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "31693",
+          "width": "600",
+          "height": "600",
+          "input_name": "PROP[15][8709564]",
+          "real_url": "https://rbs-store.ru/upload/iblock/99d/ioe49g5qovmubij9u5sg6xusjbc1sqvt.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/99d/200_200_1/ioe49g5qovmubij9u5sg6xusjbc1sqvt.jpg"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10770",
+          "name": "21935_big.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "31693",
+          "width": "600",
+          "height": "600",
+          "input_name": "PROP[15][8709564]",
+          "real_url": "https://rbs-store.ru/upload/iblock/99d/ioe49g5qovmubij9u5sg6xusjbc1sqvt.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/99d/200_200_1/ioe49g5qovmubij9u5sg6xusjbc1sqvt.jpg",
+          "local_path": "photos/tr_PROPERTY_15/001_21935_big.jpg"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/99d/ioe49g5qovmubij9u5sg6xusjbc1sqvt.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/99d/ioe49g5qovmubij9u5sg6xusjbc1sqvt.jpg",
+      "name": "21935_big.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_21935_big.jpg"
+    }
+  ],
+  "page_photo_candidates": []
+}

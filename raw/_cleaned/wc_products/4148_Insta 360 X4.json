@@ -1,0 +1,162 @@
+{
+  "name": "Insta 360 X4",
+  "description": "Экшн-камера Insta 360 X4 - полный контроль над каждым моментом\nInsta 360 X4 - это современная 360° экшн-камера для тех, кто хочет снимать по-настоящему захватывающий контент без ограничений по ракурсам. Камера записывает видео в сверхвысоком разрешении, позволяя выбрать лучший кадр уже после съемки. Идеальное решение для путешествий, спорта, блогинга и активного образа жизни.\nБлагодаря двум мощным объективам Insta360 X4 фиксирует всё вокруг, а интеллектуальные алгоритмы стабилизации обеспечивают плавную картинку даже при движении. Камера автоматически устраняет дрожание и сохраняет горизонт, создавая профессиональный результат без использования стабилизаторов.\nУстройство отличается прочным корпусом и защитой от воды, что делает его надежным спутником в любых условиях - от городских прогулок до экстремальных приключений. Обновлённый аккумулятор обеспечивает увеличенное время работы, а интуитивное управление позволяет быстро начать съемку в любой ситуации.\nС помощью фирменного приложения вы сможете легко редактировать видео, менять ракурсы, добавлять эффекты и сразу делиться готовым контентом в социальных сетях. Insta360 X4 открывает новые возможности для креатива и позволяет сосредоточиться на моменте, а не на настройках.\nInsta 360 X4 - когда один кадр заменяет десятки камер.",
+  "short_description": "Экшн-камера Insta 360 X4 - полный контроль над каждым моментом",
+  "regular_price": "43990",
+  "sale_price": "40990",
+  "sku": "insta-360-x4",
+  "stock_quantity": null,
+  "categories": [
+    "Фото и видео > Экшн-камеры > Insta360"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_3ab89ac1394f40f49c403b942f92342d.jpg",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_e433fe9ad18a4df59d9ea9b154cace86.jpg",
+    "photos/tr_PROPERTY_15/003_80b3904cc6904f028bceefad677f35b2.jpg",
+    "photos/tr_PROPERTY_15/004_12272c7680ab4772be9692750b44f48a.jpg"
+  ],
+  "attributes": [
+    {
+      "name": "Модель",
+      "options": [
+        "Insta360 X4"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Тип",
+      "options": [
+        "360° экшн-камера"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Максимальное разрешение видео",
+      "options": [
+        "8K (360°)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Матрица",
+      "options": [
+        "2 × 1/2\""
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Форматы записи",
+      "options": [
+        "8K 360°, 5.7K до 60 fps, 4K"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Стабилизация",
+      "options": [
+        "FlowState"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "HDR",
+      "options": [
+        "Поддерживается"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Разрешение фото",
+      "options": [
+        "до 72 МП"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Формат",
+      "options": [
+        "360° фото"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Тип дисплея",
+      "options": [
+        "Сенсорный"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Размер дисплея",
+      "options": [
+        "2.5\""
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Материал стекла",
+      "options": [
+        "Закалённое стекло"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Беспроводные интерфейсы",
+      "options": [
+        "Wi-Fi"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 4148
+    },
+    {
+      "key": "product_key",
+      "value": "4148_Insta 360 X4"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "4148_Insta 360 X4\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "4148_Insta 360 X4\\raw\\page.html"
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": null,
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

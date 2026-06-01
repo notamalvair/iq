@@ -1,0 +1,313 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=2427&WF=Y&find_section_section=235&lang=ru&type=catalog",
+    "product_id": "2427",
+    "fetched_at": "2026-04-02T09:47:46.395462+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Apple iPhone 14 128GB Starlight - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Apple iPhone 14 128GB Starlight - Редактирование",
+    "product_dir": "bitrix_export_output\\2427_Apple iPhone 14 128GB Starlight"
+  },
+  "stats": {
+    "field_count": 144,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 1
+  },
+  "fields": {
+    "autosave_id": "2833a05dbe8766a2c40d555649d933aee",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Apple iPhone 14 128GB Starlight",
+    "CODE": "apple-iphone-14-128gb-starlight",
+    "SORT": "153",
+    "PROP[15][3817568]": "7933",
+    "PROP[19][n0]": "",
+    "PROP[16][2427:16]": "Apple iPhone 14 128GB Starlight",
+    "PROP[20][2427:20][VALUE]": "",
+    "PROP_20__2427_20__VALUE__TYPE_": "html",
+    "PROP_20__2427_20__VALUE__TEXT_": "<p>\r\n\t Супертонкий и легкий смартфон новой линейки Apple iPhone 14 обладает высоким разрешением OLED-экрана, ёмкой памятью и длительным сроком автономности, при этом имеет влагостойкий корпус. Улучшенные камеры позволяют снимать фото и видео высокого качества даже при низком освещении. Функция экстренной помощи со связью через спутник придет на помощь в случаях, когда доступ в интернет невозможен. Мощный процессор открывает новые возможности для игр и развлечений.\r\n</p>\r\n<p>\r\n\t Дизайн смартфона Apple iPhone 14&nbsp;обновлен с закругленными углами корпуса, что придает ему узнаваемость и элегантный стиль. Он очень тонкий, менее 8 мм, и легкий, весом всего 172 г, лежит удобно в руке и не скользит, что позволяет удобно использовать устройство одной рукой. Корпус выполнен из алюминия аэрокосмического класса и имеет степень влагозащиты IP68, что позволяет погружаться в воду на глубину до 6 метров на полчаса, защищая от случайных падений в воду.\r\n</p>\r\n<p>\r\n\t Экран Super Retina XDR&nbsp;является премиальным, с диагональю 6,1 дюйма и разрешением 2532х1170 точек. Высокая яркость и контрастность обеспечивают отличную видимость изображения в любых условиях, а поддержка технологии HDR гарантирует реалистичную передачу цветов при просмотре контента. Олеофобное покрытие экрана снижает количество отпечатков пальцев, что делает его всегда чистым и аккуратным.\r\n</p>\r\n<p>\r\n\t Новые камеры и улучшенная обработка изображений&nbsp;открывают множество возможностей для создания фотографий и видео. Среди них портретный режим с шестью различными эффектами, широкий захват цветов, ночная съемка. В смартфоне установлены две камеры, основная и широкоугольная, каждая по 12 Мп. Предусмотрен двукратный оптический зум, а также цифровой зум до 5 раз.\r\n</p>\r\n<p>\r\n\t Работа смартфона плавная и бесперебойная благодаря использованию процессора A15 Bionic, такого же, как во флагманской версии iPhone 13 Pro. Дополнительный графический процессор обеспечивает безупречную работу в играх и графических приложениях. Улучшенный внутренний дизайн смартфона также обеспечивает эффективное теплоотведение и предотвращает перегрев, позволяя наслаждаться развлечениями без ограничений.\r\n</p>\r\n<p>\r\n\t Емкости аккумулятора&nbsp;достаточно для до 20 часов просмотра видео и до 80 часов прослушивания аудио. Поддерживаются два типа беспроводной зарядки: Qi до 7,5 Вт и MagSafe до 15 Вт, что облегчает зарядку устройства.\r\n</p>",
+    "PROP[21][2427:21][VALUE]": "",
+    "PROP_21__2427_21__VALUE__TYPE_": "html",
+    "PROP_21__2427_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t iPhone 14\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 128 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t «Сияющая звезда»\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t A15 Bionic\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"7\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t 6,1\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 2532x1170\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Яркость\r\n\t</td>\r\n\t<td>\r\n\t\t 1200 кд/м²\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Контрастность\r\n\t</td>\r\n\t<td>\r\n\t\t 2000000:1\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Плотность пикселей на дюйм\r\n\t</td>\r\n\t<td>\r\n\t\t 460 пикс/дюйм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t OLED\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Технологии дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t True Tone\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"8\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение камеры\r\n\t</td>\r\n\t<td>\r\n\t\t 12 Мп + 12 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип объектива\r\n\t</td>\r\n\t<td>\r\n\t\t Основной / Сверхширокоугольный\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Диафрагма\r\n\t</td>\r\n\t<td>\r\n\t\t Основная: ƒ/1.5, сверхшироко­угольная: ƒ/2.4\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стабилизация изображения\r\n\t</td>\r\n\t<td>\r\n\t\t Оптическая стабилизация изображения сдвигом матрицы\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зум (фото)\r\n\t</td>\r\n\t<td>\r\n\t\t Оптический 2x / Цифровой 5х\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Количество линз\r\n\t</td>\r\n\t<td>\r\n\t\t Пятилинзовый / Семилинзовый\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита объектива\r\n\t</td>\r\n\t<td>\r\n\t\t Сапфировое стекло\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции камеры\r\n\t</td>\r\n\t<td>\r\n\t\t Вспышка True Tone / Режим «Портрет» / Функция Smart HDR 4 / Панорамная съёмка\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Запись видео\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение видео\r\n\t</td>\r\n\t<td>\r\n\t\t ProRes видео до 4K с частотой 30 кадров/с / 4K с частотой 24, 25, 30 или 60 кадров/с\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение замедленного видео\r\n\t</td>\r\n\t<td>\r\n\t\t HD-видео 1080р c частотой 120 кадров/с или 240 кадров/с\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зум (видео)\r\n\t</td>\r\n\t<td>\r\n\t\t Цифровой 3х / Оптический 2x (на уменьшение)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции видео\r\n\t</td>\r\n\t<td>\r\n\t\t Режим «Таймлапс» со стабилизацией изображения / Функция QuickTake\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Фронтальная камера\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t 12 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Диафрагма фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t ƒ/1.9\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение видео фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t HDR‑видео в стандарте Dolby Vision с частотой до 30 кадров/с\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t Вспышка Retina Flash / Функция Smart HDR 4 / Технология Photonic Engine\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Связь и подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Сотовая и беспроводная сеть\r\n\t</td>\r\n\t<td>\r\n\t\t 5G (sub‑6 GHz) / Gigabit Class LTE / Wi‑Fi 6 (802.11ax)/WLAN / Bluetooth 5.3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Навигация\r\n\t</td>\r\n\t<td>\r\n\t\t GPS / ГЛОНАСС / Galileo / QZSS / BeiDou\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разъём\r\n\t</td>\r\n\t<td>\r\n\t\t USB Type-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t SIM-карта\r\n\t</td>\r\n\t<td>\r\n\t\t dual-SIM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Тип аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\t Li-Ion\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t От сети / От компьютера / Беспроводная\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Время работы\r\n\t</td>\r\n\t<td>\r\n\t\t Воспроизведение видео\r\n\t</td>\r\n\t<td>\r\n\t\t До 20 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Просмотр видео в режиме стриминга\r\n\t</td>\r\n\t<td>\r\n\t\t До 16 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Воспроизведение аудио\r\n\t</td>\r\n\t<td>\r\n\t\t До 80 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал\r\n\t</td>\r\n\t<td>\r\n\t\t Алюминий\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Высота\r\n\t</td>\r\n\t<td>\r\n\t\t 146,7 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ширина\r\n\t</td>\r\n\t<td>\r\n\t\t 71,5 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Толщина\r\n\t</td>\r\n\t<td>\r\n\t\t 7,8 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t 172 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"6\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Поддержка MagSafe\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип разблокировки\r\n\t</td>\r\n\t<td>\r\n\t\t Face ID\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Кнопка Action\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Датчики\r\n\t</td>\r\n\t<td>\r\n\t\t Трёхосевой гироскоп / Акселерометр / Барометр / Датчик приближения\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита от воды\r\n\t</td>\r\n\t<td>\r\n\t\t До 30 минут при погружении до 6 метров\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Доп. возможности\r\n\t</td>\r\n\t<td>\r\n\t\t Apple Pay / Siri / Экстренный вызов SOS через спутник\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Срок службы, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t Кабель Lightning / USB-C\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][2427:29]": "44",
+    "PROP[31][2427:31]": "1428",
+    "PROP[32][3817570]": "2426",
+    "PROP[32][3817571]": "2424",
+    "PROP[32][3817572]": "2425",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8723830][VALUE][price]": "44990",
+    "PROP[78][8723830][VALUE][city]": "1372",
+    "PROP[78][8723830][VALUE][old_price]": "57990",
+    "PROP[78][8723831][VALUE][price]": "55,990",
+    "PROP[78][8723831][VALUE][city]": "2316",
+    "PROP[78][8723831][VALUE][old_price]": "61,990",
+    "PROP[78][8723832][VALUE][price]": "47990",
+    "PROP[78][8723832][VALUE][city]": "2315",
+    "PROP[78][8723832][VALUE][old_price]": "54990",
+    "PROP[78][8723833][VALUE][price]": "44990",
+    "PROP[78][8723833][VALUE][city]": "2314",
+    "PROP[78][8723833][VALUE][old_price]": "57990",
+    "PROP[78][8723834][VALUE][price]": "46990",
+    "PROP[78][8723834][VALUE][city]": "2345",
+    "PROP[78][8723834][VALUE][old_price]": "56990",
+    "PROP[78][8723835][VALUE][price]": "44990",
+    "PROP[78][8723835][VALUE][city]": "2347",
+    "PROP[78][8723835][VALUE][old_price]": "57990",
+    "PROP[78][8723836][VALUE][price]": "52990",
+    "PROP[78][8723836][VALUE][city]": "2346",
+    "PROP[78][8723836][VALUE][old_price]": "57990",
+    "PROP[78][8723837][VALUE][price]": "44990",
+    "PROP[78][8723837][VALUE][city]": "2752",
+    "PROP[78][8723837][VALUE][old_price]": "57990",
+    "PROP[78][8723838][VALUE][price]": "54990",
+    "PROP[78][8723838][VALUE][city]": "2349",
+    "PROP[78][8723838][VALUE][old_price]": "57990",
+    "PROP[78][8723839][VALUE][price]": "44990",
+    "PROP[78][8723839][VALUE][city]": "2344",
+    "PROP[78][8723839][VALUE][old_price]": "57990",
+    "PROP[78][8723840][VALUE][price]": "44990",
+    "PROP[78][8723840][VALUE][city]": "3054",
+    "PROP[78][8723840][VALUE][old_price]": "57990",
+    "PROP[78][8723841][VALUE][price]": "44990",
+    "PROP[78][8723841][VALUE][city]": "3182",
+    "PROP[78][8723841][VALUE][old_price]": "57990",
+    "PROP[78][8723842][VALUE][price]": "47990",
+    "PROP[78][8723842][VALUE][city]": "3012",
+    "PROP[78][8723842][VALUE][old_price]": "54990",
+    "PROP[78][8723843][VALUE][price]": "47990",
+    "PROP[78][8723843][VALUE][city]": "3108",
+    "PROP[78][8723843][VALUE][old_price]": "54990",
+    "PROP[78][8723844][VALUE][price]": "44990",
+    "PROP[78][8723844][VALUE][city]": "2350",
+    "PROP[78][8723844][VALUE][old_price]": "57990",
+    "PROP[78][8723845][VALUE][price]": "50990",
+    "PROP[78][8723845][VALUE][city]": "3319",
+    "PROP[78][8723845][VALUE][old_price]": "57990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Apple iPhone 14 128GB Starlight купить в Альметьевске | Магазин RBS",
+      "Apple iPhone 14 128GB Starlight купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Apple iPhone 14 128 ГБ в цвете Starlight (звездный свет) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Apple iPhone 14 128 ГБ в цвете Starlight (звездный свет) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Apple iPhone 14 128 ГБ Starlight (Звездный свет)",
+      "Apple iPhone 14 128 ГБ Starlight (Звездный свет)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple iPhone 14 Starlight 128GB | RBS Альметьевск",
+      "Apple iPhone 14 Starlight 128GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-iphone-14-starlight-128gb-#ELEMENT_ID#",
+      "apple-iphone-14-starlight-128gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple iPhone 14 Starlight 128GB | RBS Альметьевск",
+      "Apple iPhone 14 Starlight 128GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-iphone-14-starlight-128gb-#ELEMENT_ID#",
+      "apple-iphone-14-starlight-128gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "235",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "235",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "2427",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PROP[68][2427:68][VALUE]": "60990",
+    "PROP[68][2427:68][DESCRIPTION]": "",
+    "PROP[17][2427:17][VALUE]": "55990",
+    "PROP[17][2427:17][DESCRIPTION]": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__2427_20__VALUE__TEXT_": {
+      "raw_html": "<p>\r\n\t Супертонкий и легкий смартфон новой линейки Apple iPhone 14 обладает высоким разрешением OLED-экрана, ёмкой памятью и длительным сроком автономности, при этом имеет влагостойкий корпус. Улучшенные камеры позволяют снимать фото и видео высокого качества даже при низком освещении. Функция экстренной помощи со связью через спутник придет на помощь в случаях, когда доступ в интернет невозможен. Мощный процессор открывает новые возможности для игр и развлечений.\r\n</p>\r\n<p>\r\n\t Дизайн смартфона Apple iPhone 14&nbsp;обновлен с закругленными углами корпуса, что придает ему узнаваемость и элегантный стиль. Он очень тонкий, менее 8 мм, и легкий, весом всего 172 г, лежит удобно в руке и не скользит, что позволяет удобно использовать устройство одной рукой. Корпус выполнен из алюминия аэрокосмического класса и имеет степень влагозащиты IP68, что позволяет погружаться в воду на глубину до 6 метров на полчаса, защищая от случайных падений в воду.\r\n</p>\r\n<p>\r\n\t Экран Super Retina XDR&nbsp;является премиальным, с диагональю 6,1 дюйма и разрешением 2532х1170 точек. Высокая яркость и контрастность обеспечивают отличную видимость изображения в любых условиях, а поддержка технологии HDR гарантирует реалистичную передачу цветов при просмотре контента. Олеофобное покрытие экрана снижает количество отпечатков пальцев, что делает его всегда чистым и аккуратным.\r\n</p>\r\n<p>\r\n\t Новые камеры и улучшенная обработка изображений&nbsp;открывают множество возможностей для создания фотографий и видео. Среди них портретный режим с шестью различными эффектами, широкий захват цветов, ночная съемка. В смартфоне установлены две камеры, основная и широкоугольная, каждая по 12 Мп. Предусмотрен двукратный оптический зум, а также цифровой зум до 5 раз.\r\n</p>\r\n<p>\r\n\t Работа смартфона плавная и бесперебойная благодаря использованию процессора A15 Bionic, такого же, как во флагманской версии iPhone 13 Pro. Дополнительный графический процессор обеспечивает безупречную работу в играх и графических приложениях. Улучшенный внутренний дизайн смартфона также обеспечивает эффективное теплоотведение и предотвращает перегрев, позволяя наслаждаться развлечениями без ограничений.\r\n</p>\r\n<p>\r\n\t Емкости аккумулятора&nbsp;достаточно для до 20 часов просмотра видео и до 80 часов прослушивания аудио. Поддерживаются два типа беспроводной зарядки: Qi до 7,5 Вт и MagSafe до 15 Вт, что облегчает зарядку устройства.\r\n</p>",
+      "clean_text": "Супертонкий и легкий смартфон новой линейки Apple iPhone 14 обладает высоким разрешением OLED-экрана, ёмкой памятью и длительным сроком автономности, при этом имеет влагостойкий корпус. Улучшенные камеры позволяют снимать фото и видео высокого качества даже при низком освещении. Функция экстренной помощи со связью через спутник придет на помощь в случаях, когда доступ в интернет невозможен. Мощный процессор открывает новые возможности для игр и развлечений.\nДизайн смартфона Apple iPhone 14 обновлен с закругленными углами корпуса, что придает ему узнаваемость и элегантный стиль. Он очень тонкий, менее 8 мм, и легкий, весом всего 172 г, лежит удобно в руке и не скользит, что позволяет удобно использовать устройство одной рукой. Корпус выполнен из алюминия аэрокосмического класса и имеет степень влагозащиты IP68, что позволяет погружаться в воду на глубину до 6 метров на полчаса, защищая от случайных падений в воду.\nЭкран Super Retina XDR является премиальным, с диагональю 6,1 дюйма и разрешением 2532х1170 точек. Высокая яркость и контрастность обеспечивают отличную видимость изображения в любых условиях, а поддержка технологии HDR гарантирует реалистичную передачу цветов при просмотре контента. Олеофобное покрытие экрана снижает количество отпечатков пальцев, что делает его всегда чистым и аккуратным.\nНовые камеры и улучшенная обработка изображений открывают множество возможностей для создания фотографий и видео. Среди них портретный режим с шестью различными эффектами, широкий захват цветов, ночная съемка. В смартфоне установлены две камеры, основная и широкоугольная, каждая по 12 Мп. Предусмотрен двукратный оптический зум, а также цифровой зум до 5 раз.\nРабота смартфона плавная и бесперебойная благодаря использованию процессора A15 Bionic, такого же, как во флагманской версии iPhone 13 Pro. Дополнительный графический процессор обеспечивает безупречную работу в играх и графических приложениях. Улучшенный внутренний дизайн смартфона также обеспечивает эффективное теплоотведение и предотвращает перегрев, позволяя наслаждаться развлечениями без ограничений.\nЕмкости аккумулятора достаточно для до 20 часов просмотра видео и до 80 часов прослушивания аудио. Поддерживаются два типа беспроводной зарядки: Qi до 7,5 Вт и MagSafe до 15 Вт, что облегчает зарядку устройства."
+    },
+    "PROP_21__2427_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t iPhone 14\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 128 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t «Сияющая звезда»\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t A15 Bionic\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"7\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t 6,1\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 2532x1170\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Яркость\r\n\t</td>\r\n\t<td>\r\n\t\t 1200 кд/м²\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Контрастность\r\n\t</td>\r\n\t<td>\r\n\t\t 2000000:1\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Плотность пикселей на дюйм\r\n\t</td>\r\n\t<td>\r\n\t\t 460 пикс/дюйм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t OLED\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Технологии дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t True Tone\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"8\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение камеры\r\n\t</td>\r\n\t<td>\r\n\t\t 12 Мп + 12 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип объектива\r\n\t</td>\r\n\t<td>\r\n\t\t Основной / Сверхширокоугольный\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Диафрагма\r\n\t</td>\r\n\t<td>\r\n\t\t Основная: ƒ/1.5, сверхшироко­угольная: ƒ/2.4\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стабилизация изображения\r\n\t</td>\r\n\t<td>\r\n\t\t Оптическая стабилизация изображения сдвигом матрицы\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зум (фото)\r\n\t</td>\r\n\t<td>\r\n\t\t Оптический 2x / Цифровой 5х\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Количество линз\r\n\t</td>\r\n\t<td>\r\n\t\t Пятилинзовый / Семилинзовый\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита объектива\r\n\t</td>\r\n\t<td>\r\n\t\t Сапфировое стекло\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции камеры\r\n\t</td>\r\n\t<td>\r\n\t\t Вспышка True Tone / Режим «Портрет» / Функция Smart HDR 4 / Панорамная съёмка\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Запись видео\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение видео\r\n\t</td>\r\n\t<td>\r\n\t\t ProRes видео до 4K с частотой 30 кадров/с / 4K с частотой 24, 25, 30 или 60 кадров/с\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение замедленного видео\r\n\t</td>\r\n\t<td>\r\n\t\t HD-видео 1080р c частотой 120 кадров/с или 240 кадров/с\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зум (видео)\r\n\t</td>\r\n\t<td>\r\n\t\t Цифровой 3х / Оптический 2x (на уменьшение)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции видео\r\n\t</td>\r\n\t<td>\r\n\t\t Режим «Таймлапс» со стабилизацией изображения / Функция QuickTake\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Фронтальная камера\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t 12 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Диафрагма фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t ƒ/1.9\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение видео фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t HDR‑видео в стандарте Dolby Vision с частотой до 30 кадров/с\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t Вспышка Retina Flash / Функция Smart HDR 4 / Технология Photonic Engine\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Связь и подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Сотовая и беспроводная сеть\r\n\t</td>\r\n\t<td>\r\n\t\t 5G (sub‑6 GHz) / Gigabit Class LTE / Wi‑Fi 6 (802.11ax)/WLAN / Bluetooth 5.3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Навигация\r\n\t</td>\r\n\t<td>\r\n\t\t GPS / ГЛОНАСС / Galileo / QZSS / BeiDou\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разъём\r\n\t</td>\r\n\t<td>\r\n\t\t USB Type-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t SIM-карта\r\n\t</td>\r\n\t<td>\r\n\t\t dual-SIM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Тип аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\t Li-Ion\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t От сети / От компьютера / Беспроводная\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Время работы\r\n\t</td>\r\n\t<td>\r\n\t\t Воспроизведение видео\r\n\t</td>\r\n\t<td>\r\n\t\t До 20 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Просмотр видео в режиме стриминга\r\n\t</td>\r\n\t<td>\r\n\t\t До 16 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Воспроизведение аудио\r\n\t</td>\r\n\t<td>\r\n\t\t До 80 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал\r\n\t</td>\r\n\t<td>\r\n\t\t Алюминий\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Высота\r\n\t</td>\r\n\t<td>\r\n\t\t 146,7 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ширина\r\n\t</td>\r\n\t<td>\r\n\t\t 71,5 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Толщина\r\n\t</td>\r\n\t<td>\r\n\t\t 7,8 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t 172 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"6\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Поддержка MagSafe\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип разблокировки\r\n\t</td>\r\n\t<td>\r\n\t\t Face ID\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Кнопка Action\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Датчики\r\n\t</td>\r\n\t<td>\r\n\t\t Трёхосевой гироскоп / Акселерометр / Барометр / Датчик приближения\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита от воды\r\n\t</td>\r\n\t<td>\r\n\t\t До 30 минут при погружении до 6 метров\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Доп. возможности\r\n\t</td>\r\n\t<td>\r\n\t\t Apple Pay / Siri / Экстренный вызов SOS через спутник\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Срок службы, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t Кабель Lightning / USB-C\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nСерия\niPhone 14\nПамять\n128 ГБ\nЦвет\n«Сияющая звезда»\nПроцессор\nПроцессор\nA15 Bionic\nДисплей\nДиагональ\n6,1\nРазрешение\n2532x1170\nЯркость\n1200 кд/м²\nКонтрастность\n2000000:1\nПлотность пикселей на дюйм\n460 пикс/дюйм\nТип дисплея\nOLED\nТехнологии дисплея\nTrue Tone\nКамера\nРазрешение камеры\n12 Мп + 12 Мп\nТип объектива\nОсновной / Сверхширокоугольный\nДиафрагма\nОсновная: ƒ/1.5, сверхшироко­угольная: ƒ/2.4\nСтабилизация изображения\nОптическая стабилизация изображения сдвигом матрицы\nЗум (фото)\nОптический 2x / Цифровой 5х\nКоличество линз\nПятилинзовый / Семилинзовый\nЗащита объектива\nСапфировое стекло\nФункции камеры\nВспышка True Tone / Режим «Портрет» / Функция Smart HDR 4 / Панорамная съёмка\nЗапись видео\nРазрешение видео\nProRes видео до 4K с частотой 30 кадров/с / 4K с частотой 24, 25, 30 или 60 кадров/с\nРазрешение замедленного видео\nHD-видео 1080р c частотой 120 кадров/с или 240 кадров/с\nЗум (видео)\nЦифровой 3х / Оптический 2x (на уменьшение)\nФункции видео\nРежим «Таймлапс» со стабилизацией изображения / Функция QuickTake\nФронтальная камера\nРазрешение фронтальной камеры\n12 Мп\nДиафрагма фронтальной камеры\nƒ/1.9\nРазрешение видео фронтальной камеры\nHDR‑видео в стандарте Dolby Vision с частотой до 30 кадров/с\nФункции фронтальной камеры\nВспышка Retina Flash / Функция Smart HDR 4 / Технология Photonic Engine\nСвязь и подключение\nСотовая и беспроводная сеть\n5G (sub‑6 GHz) / Gigabit Class LTE / Wi‑Fi 6 (802.11ax)/WLAN / Bluetooth 5.3\nНавигация\nGPS / ГЛОНАСС / Galileo / QZSS / BeiDou\nРазъём\nUSB Type-C\nSIM-карта\ndual-SIM\nПитание\nТип аккумулятора\nLi-Ion\nЗарядка\nОт сети / От компьютера / Беспроводная\nВремя работы\nВоспроизведение видео\nДо 20 часов\nПросмотр видео в режиме стриминга\nДо 16 часов\nВоспроизведение аудио\nДо 80 часов\nКорпус\nМатериал\nАлюминий\nВысота\n146,7 мм\nШирина\n71,5 мм\nТолщина\n7,8 мм\nВес\n172 г\nДополнительно\nПоддержка MagSafe\nДа\nТип разблокировки\nFace ID\nКнопка Action\nДа\nДатчики\nТрёхосевой гироскоп / Акселерометр / Барометр / Датчик приближения\nЗащита от воды\nДо 30 минут при погружении до 6 метров\nДоп. возможности\nApple Pay / Siri / Экстренный вызов SOS через спутник\nЗаводские данные\nСтрана производителя\nКитай\nГарантия, мес\n12\nСрок службы, мес\n12\nКомплектация\nВ комплекте\nКабель Lightning / USB-C"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "7933",
+          "name": "52713_big.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "26626",
+          "width": "337",
+          "height": "445",
+          "input_name": "PROP[15][3817568]",
+          "real_url": "https://rbs-store.ru/upload/iblock/da9/124cga5uyixa9yafyof6j0p0d67hjk8c.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/da9/200_200_1/124cga5uyixa9yafyof6j0p0d67hjk8c.jpg"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "7933",
+          "name": "52713_big.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "26626",
+          "width": "337",
+          "height": "445",
+          "input_name": "PROP[15][3817568]",
+          "real_url": "https://rbs-store.ru/upload/iblock/da9/124cga5uyixa9yafyof6j0p0d67hjk8c.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/da9/200_200_1/124cga5uyixa9yafyof6j0p0d67hjk8c.jpg",
+          "local_path": "photos/tr_PROPERTY_15/001_52713_big.jpg"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/da9/124cga5uyixa9yafyof6j0p0d67hjk8c.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/da9/124cga5uyixa9yafyof6j0p0d67hjk8c.jpg",
+      "name": "52713_big.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_52713_big.jpg"
+    }
+  ],
+  "page_photo_candidates": []
+}

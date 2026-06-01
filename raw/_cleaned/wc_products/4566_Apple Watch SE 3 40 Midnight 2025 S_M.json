@@ -1,0 +1,305 @@
+{
+  "name": "Apple Watch SE 3 40 Midnight 2025 S/M",
+  "description": "Apple Watch SE (3rd generation) 40 мм Midnight S/M, 2025\nСмарт-часы Apple с корпусом 40 мм в цвете Midnight. Retina-дисплей, уведомления, звонки и сообщения через iPhone. Отслеживание активности, шагов, калорий и пульса. Ремешок S/M для малого и среднего запястья. Водозащита для повседневного использования.",
+  "short_description": "Apple Watch SE (3rd generation) 40 мм Midnight S/M, 2025",
+  "regular_price": "35990",
+  "sale_price": "27990",
+  "sku": "apple-watch-se-3-40-midnight-2025-s-m",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Смартфоны > Apple > iPhone"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_8a92d7ef0ceb47b5a3eee8747db790fa.jpg",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_dd4153a28d1b4e5689a51346377648ec.jpg",
+    "photos/tr_PROPERTY_15/003_c0572c78f93b4adeafb1e45045338eb1.jpg"
+  ],
+  "attributes": [
+    {
+      "name": "Серия",
+      "options": [
+        "Watch SE 2025"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "Midnight"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Циферблат",
+      "options": [
+        "40 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Размер ремешка",
+      "options": [
+        "S/M (130-180 мм)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Датчики",
+      "options": [
+        "Оптический датчик сердечного ритма (2-го поколения) / Компас / Всегда включённый высотомер / Гироскоп / Акселерометр / Датчик внешней освещённости / Голосовой помощник (Siri) / Обнаружение падения / Экстренные вызовы"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Уведомления",
+      "options": [
+        "Входящие вызовы / Пропущенные вызовы / SMS / Электронная почта / События календаря / О нерегулярном ритме сердца"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Модель процессора",
+      "options": [
+        "S8"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Беспроводная сеть и сотовая связь",
+      "options": [
+        "Wi-Fi 802.11b/g/n (2,4 и 5 ГГц) / Bluetooth 5.3"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Тип дисплея",
+      "options": [
+        "OLED LTPO с технологией Retina"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Сенсорный дисплей",
+      "options": [
+        "Да"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Яркость",
+      "options": [
+        "1000 кд/м²"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Разрешение",
+      "options": [
+        "324×394 пикс"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Стекло",
+      "options": [
+        "Ion-X"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Тип аккумулятора",
+      "options": [
+        "Li-Ion"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Время автономной работы",
+      "options": [
+        "До 18 часов"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Поддержка беспроводной зарядки AirPower",
+      "options": [
+        "Да"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Материал ремешка",
+      "options": [
+        "Нейлон"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    },
+    {
+      "name": "Тип застёжки",
+      "options": [
+        "Pin-and-tuck"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 18
+    },
+    {
+      "name": "Цвет корпуса",
+      "options": [
+        "Midnight"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 19
+    },
+    {
+      "name": "Материал корпуса",
+      "options": [
+        "Алюминий"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 20
+    },
+    {
+      "name": "Материал задней панели",
+      "options": [
+        "Композитный нейлон и сапфирное стекло"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 21
+    },
+    {
+      "name": "Длина",
+      "options": [
+        "40 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 22
+    },
+    {
+      "name": "Ширина",
+      "options": [
+        "34 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 23
+    },
+    {
+      "name": "Толщина",
+      "options": [
+        "10,7 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 24
+    },
+    {
+      "name": "Вес",
+      "options": [
+        "26,4 г"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 25
+    },
+    {
+      "name": "Защита",
+      "options": [
+        "Водонепроницаемость до 50 м"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 26
+    },
+    {
+      "name": "В комплекте",
+      "options": [
+        "Кабель для зарядки с магнитным креплением"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 27
+    },
+    {
+      "name": "Страна производителя",
+      "options": [
+        "Китай"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 28
+    },
+    {
+      "name": "Срок службы",
+      "options": [
+        "12 мес"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 29
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 4566
+    },
+    {
+      "key": "product_key",
+      "value": "4566_Apple Watch SE 3 40 Midnight 2025 S_M"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "4566_Apple Watch SE 3 40 Midnight 2025 S_M\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "4566_Apple Watch SE 3 40 Midnight 2025 S_M\\raw\\page.html"
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": "26,4 г",
+  "length": "40 мм",
+  "width": "34 мм",
+  "height": null,
+  "mapping_source": "mapping.php"
+}

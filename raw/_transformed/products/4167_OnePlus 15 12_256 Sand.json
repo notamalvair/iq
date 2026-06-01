@@ -1,0 +1,383 @@
+{
+  "product_id": 4167,
+  "name": "OnePlus 15 12/256 Sand",
+  "code": "oneplus-15-12-256-sand",
+  "active": true,
+  "sort": 500,
+  "product_key": "4167_OnePlus 15 12_256 Sand",
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4167&WF=Y&find_section_section=320&lang=ru&type=catalog",
+    "fetched_at": "2026-04-02T11:18:00.310618+00:00",
+    "raw_html_path": "raw/page.html",
+    "product_dir": "bitrix_export_output\\4167_OnePlus 15 12_256 Sand"
+  },
+  "document": {
+    "title": "Каталог: Элемент: OnePlus 15 12/256 Sand - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: OnePlus 15 12/256 Sand - Редактирование"
+  },
+  "sections": {
+    "section_ids": [
+      320
+    ],
+    "primary_section_id": 0,
+    "find_section_section": 320
+  },
+  "content": {
+    "preview_text": "",
+    "preview_text_type": "text",
+    "detail_text": "",
+    "detail_text_type": "text",
+    "marketing_html": "<p>\r\n\t OnePlus 15 12/256 Sand — смартфон‑флагман с актуальным набором аппаратных решений и продуманной конструкцией. Устройство оснащено крупным LTPO AMOLED‑экраном с высокой частотой обновления до 165 Гц, что обеспечивает плавное отображение интерфейса и видео на экране высокой чёткости.&nbsp;\r\n</p>\r\n<p>\r\n\t Аппарат построен на базе флагманской платформы Snapdragon 8 Elite Gen 5, которая обеспечивает высокую производительность как в повседневных задачах, так и в ресурсоёмких приложениях. Большой объём оперативной памяти (12 ГБ) и встроенного хранилища (256 ГБ) позволяют хранить значительное количество данных без необходимости внешних карт памяти.&nbsp;\r\n</p>\r\n<p>\r\n\t Смартфон оборудован тройной камерой с тремя 50 Мп сенсорами, что обеспечивает широкий спектр съёмки в различных условиях. Фронтальная камера с высоким разрешением подходит для видеосвязи и селфи. Ёмкий аккумулятор поддерживает быстрое проводное и беспроводное зарядное питание, обеспечивая длительное время работы без подзарядки.&nbsp;\r\n</p>\r\n<p>\r\n\t Цветовое исполнение Sand выполнено с использованием стойкого покрытия и отличается повышенной устойчивостью к царапинам и механическим воздействиям по сравнению с другими вариантами оформления корпуса.&nbsp;\r\n</p>",
+    "marketing_text": "OnePlus 15 12/256 Sand — смартфон‑флагман с актуальным набором аппаратных решений и продуманной конструкцией. Устройство оснащено крупным LTPO AMOLED‑экраном с высокой частотой обновления до 165 Гц, что обеспечивает плавное отображение интерфейса и видео на экране высокой чёткости.\nАппарат построен на базе флагманской платформы Snapdragon 8 Elite Gen 5, которая обеспечивает высокую производительность как в повседневных задачах, так и в ресурсоёмких приложениях. Большой объём оперативной памяти (12 ГБ) и встроенного хранилища (256 ГБ) позволяют хранить значительное количество данных без необходимости внешних карт памяти.\nСмартфон оборудован тройной камерой с тремя 50 Мп сенсорами, что обеспечивает широкий спектр съёмки в различных условиях. Фронтальная камера с высоким разрешением подходит для видеосвязи и селфи. Ёмкий аккумулятор поддерживает быстрое проводное и беспроводное зарядное питание, обеспечивая длительное время работы без подзарядки.\nЦветовое исполнение Sand выполнено с использованием стойкого покрытия и отличается повышенной устойчивостью к царапинам и механическим воздействиям по сравнению с другими вариантами оформления корпуса.",
+    "specs_html": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tOnePlus 15\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tSand\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t12 ГБ RAM / 256 ГБ встроенной памяти\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Операционная система</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid 16 с OxygenOS 16\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t6.78″ LTPO AMOLED, 2772×1272, до 165 Гц, HDR10+\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tQualcomm Snapdragon 8 Elite Gen 5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Графика</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAdreno 840\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Камеры</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t50 Мп основной + 50 Мп широкоугольный + 50 Мп телеобъектив\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Фронтальная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t32 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Видео</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tЗапись до 8K и 4K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t5G, Wi‑Fi 7, Bluetooth 6, NFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСтереодинамики\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Батарея</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t7300 мА·ч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Зарядка</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tПроводная 120 W и беспроводная 50 W\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Защита</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tIP66/68/69/69K (влагозащита и пылезащита)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Габариты</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t161.4 × 76.7 × 8.1 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Вес</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈211 г\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "specs_text": "Модель\nOnePlus 15\nЦвет\nSand\nПамять\n12 ГБ RAM / 256 ГБ встроенной памяти\nОперационная система\nAndroid 16 с OxygenOS 16\nЭкран\n6.78″ LTPO AMOLED, 2772×1272, до 165 Гц, HDR10+\nПроцессор\nQualcomm Snapdragon 8 Elite Gen 5\nГрафика\nAdreno 840\nКамеры\n50 Мп основной + 50 Мп широкоугольный + 50 Мп телеобъектив\nФронтальная камера\n32 Мп\nВидео\nЗапись до 8K и 4K\nСвязь\n5G, Wi‑Fi 7, Bluetooth 6, NFC\nАудио\nСтереодинамики\nБатарея\n7300 мА·ч\nЗарядка\nПроводная 120 W и беспроводная 50 W\nЗащита\nIP66/68/69/69K (влагозащита и пылезащита)\nГабариты\n161.4 × 76.7 × 8.1 мм\nВес\n≈211 г",
+    "spec_rows": [
+      {
+        "section": "",
+        "name": "Модель",
+        "value": "OnePlus 15"
+      },
+      {
+        "section": "",
+        "name": "Цвет",
+        "value": "Sand"
+      },
+      {
+        "section": "",
+        "name": "Память",
+        "value": "12 ГБ RAM / 256 ГБ встроенной памяти"
+      },
+      {
+        "section": "",
+        "name": "Операционная система",
+        "value": "Android 16 с OxygenOS 16"
+      },
+      {
+        "section": "",
+        "name": "Экран",
+        "value": "6.78″ LTPO AMOLED, 2772×1272, до 165 Гц, HDR10+"
+      },
+      {
+        "section": "",
+        "name": "Процессор",
+        "value": "Qualcomm Snapdragon 8 Elite Gen 5"
+      },
+      {
+        "section": "",
+        "name": "Графика",
+        "value": "Adreno 840"
+      },
+      {
+        "section": "",
+        "name": "Камеры",
+        "value": "50 Мп основной + 50 Мп широкоугольный + 50 Мп телеобъектив"
+      },
+      {
+        "section": "",
+        "name": "Фронтальная камера",
+        "value": "32 Мп"
+      },
+      {
+        "section": "",
+        "name": "Видео",
+        "value": "Запись до 8K и 4K"
+      },
+      {
+        "section": "",
+        "name": "Связь",
+        "value": "5G, Wi‑Fi 7, Bluetooth 6, NFC"
+      },
+      {
+        "section": "",
+        "name": "Аудио",
+        "value": "Стереодинамики"
+      },
+      {
+        "section": "",
+        "name": "Батарея",
+        "value": "7300 мА·ч"
+      },
+      {
+        "section": "",
+        "name": "Зарядка",
+        "value": "Проводная 120 W и беспроводная 50 W"
+      },
+      {
+        "section": "",
+        "name": "Защита",
+        "value": "IP66/68/69/69K (влагозащита и пылезащита)"
+      },
+      {
+        "section": "",
+        "name": "Габариты",
+        "value": "161.4 × 76.7 × 8.1 мм"
+      },
+      {
+        "section": "",
+        "name": "Вес",
+        "value": "≈211 г"
+      }
+    ]
+  },
+  "seo": {
+    "meta_title": "OnePlus 15 12/256GB Sand купить в Альметьевске | Магазин RBS",
+    "meta_keywords": null,
+    "meta_description": "Купить OnePlus 15 12/256 ГБ в цвете Sand (песочный) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+    "page_title": "OnePlus 15 12/256 ГБ Sand (Песочный)",
+    "tags": ""
+  },
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/91a/ej0r3d7vyo4ziax04x8952r2w43eh1ii.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/91a/ej0r3d7vyo4ziax04x8952r2w43eh1ii.jpg",
+      "name": "bfaa0b849700421082885ed91c5edaed.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_bfaa0b849700421082885ed91c5edaed.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/0ae/9x184xwsxmmef830366xos2mq8p50imx.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/0ae/9x184xwsxmmef830366xos2mq8p50imx.jpg",
+      "name": "2ef47ab9a82347ceac295e7877dcf213.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_2ef47ab9a82347ceac295e7877dcf213.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/e67/oc3qdmq81u4ug89rijgcq6ze3u0w5ujz.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/e67/oc3qdmq81u4ug89rijgcq6ze3u0w5ujz.jpg",
+      "name": "160d9fd7029b4149a2c5c876d9ceae70.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_160d9fd7029b4149a2c5c876d9ceae70.jpg"
+    }
+  ],
+  "photo_file_ids": [
+    10534,
+    10535,
+    10536
+  ],
+  "pricing": {
+    "offers": [
+      {
+        "row_key": "8700591",
+        "city_id": 2350,
+        "price": 74990,
+        "old_price": 79990,
+        "discount": 5000
+      },
+      {
+        "row_key": "8700592",
+        "city_id": 1372,
+        "price": 74990,
+        "old_price": 79990,
+        "discount": 5000
+      },
+      {
+        "row_key": "8700593",
+        "city_id": 3182,
+        "price": 74990,
+        "old_price": 79990,
+        "discount": 5000
+      },
+      {
+        "row_key": "8700594",
+        "city_id": 2752,
+        "price": 74990,
+        "old_price": 79990,
+        "discount": 5000
+      },
+      {
+        "row_key": "8700595",
+        "city_id": 3054,
+        "price": 74990,
+        "old_price": 79990,
+        "discount": 5000
+      },
+      {
+        "row_key": "8700596",
+        "city_id": 2314,
+        "price": 74990,
+        "old_price": 79990,
+        "discount": 5000
+      },
+      {
+        "row_key": "8700597",
+        "city_id": 2345,
+        "price": 74990,
+        "old_price": 84990,
+        "discount": 10000
+      }
+    ],
+    "min_price": 74990,
+    "max_price": 74990,
+    "cities": [
+      1372,
+      2314,
+      2345,
+      2350,
+      2752,
+      3054,
+      3182
+    ]
+  },
+  "relations": {
+    "property_30_ids": [],
+    "property_32_ids": [],
+    "property_29_id": null,
+    "property_31_id": null
+  },
+  "flags": {
+    "property_18": [
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "properties": {
+    "html": {
+      "20": {
+        "type": "text",
+        "text": "<p>\r\n\t OnePlus 15 12/256 Sand — смартфон‑флагман с актуальным набором аппаратных решений и продуманной конструкцией. Устройство оснащено крупным LTPO AMOLED‑экраном с высокой частотой обновления до 165 Гц, что обеспечивает плавное отображение интерфейса и видео на экране высокой чёткости.&nbsp;\r\n</p>\r\n<p>\r\n\t Аппарат построен на базе флагманской платформы Snapdragon 8 Elite Gen 5, которая обеспечивает высокую производительность как в повседневных задачах, так и в ресурсоёмких приложениях. Большой объём оперативной памяти (12 ГБ) и встроенного хранилища (256 ГБ) позволяют хранить значительное количество данных без необходимости внешних карт памяти.&nbsp;\r\n</p>\r\n<p>\r\n\t Смартфон оборудован тройной камерой с тремя 50 Мп сенсорами, что обеспечивает широкий спектр съёмки в различных условиях. Фронтальная камера с высоким разрешением подходит для видеосвязи и селфи. Ёмкий аккумулятор поддерживает быстрое проводное и беспроводное зарядное питание, обеспечивая длительное время работы без подзарядки.&nbsp;\r\n</p>\r\n<p>\r\n\t Цветовое исполнение Sand выполнено с использованием стойкого покрытия и отличается повышенной устойчивостью к царапинам и механическим воздействиям по сравнению с другими вариантами оформления корпуса.&nbsp;\r\n</p>",
+        "clean_text": "OnePlus 15 12/256 Sand — смартфон‑флагман с актуальным набором аппаратных решений и продуманной конструкцией. Устройство оснащено крупным LTPO AMOLED‑экраном с высокой частотой обновления до 165 Гц, что обеспечивает плавное отображение интерфейса и видео на экране высокой чёткости.\nАппарат построен на базе флагманской платформы Snapdragon 8 Elite Gen 5, которая обеспечивает высокую производительность как в повседневных задачах, так и в ресурсоёмких приложениях. Большой объём оперативной памяти (12 ГБ) и встроенного хранилища (256 ГБ) позволяют хранить значительное количество данных без необходимости внешних карт памяти.\nСмартфон оборудован тройной камерой с тремя 50 Мп сенсорами, что обеспечивает широкий спектр съёмки в различных условиях. Фронтальная камера с высоким разрешением подходит для видеосвязи и селфи. Ёмкий аккумулятор поддерживает быстрое проводное и беспроводное зарядное питание, обеспечивая длительное время работы без подзарядки.\nЦветовое исполнение Sand выполнено с использованием стойкого покрытия и отличается повышенной устойчивостью к царапинам и механическим воздействиям по сравнению с другими вариантами оформления корпуса."
+      },
+      "21": {
+        "type": "html",
+        "text": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tOnePlus 15\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tSand\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t12 ГБ RAM / 256 ГБ встроенной памяти\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Операционная система</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid 16 с OxygenOS 16\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t6.78″ LTPO AMOLED, 2772×1272, до 165 Гц, HDR10+\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tQualcomm Snapdragon 8 Elite Gen 5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Графика</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAdreno 840\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Камеры</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t50 Мп основной + 50 Мп широкоугольный + 50 Мп телеобъектив\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Фронтальная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t32 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Видео</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tЗапись до 8K и 4K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t5G, Wi‑Fi 7, Bluetooth 6, NFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСтереодинамики\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Батарея</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t7300 мА·ч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Зарядка</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tПроводная 120 W и беспроводная 50 W\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Защита</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tIP66/68/69/69K (влагозащита и пылезащита)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Габариты</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t161.4 × 76.7 × 8.1 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Вес</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈211 г\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+        "clean_text": "Модель\nOnePlus 15\nЦвет\nSand\nПамять\n12 ГБ RAM / 256 ГБ встроенной памяти\nОперационная система\nAndroid 16 с OxygenOS 16\nЭкран\n6.78″ LTPO AMOLED, 2772×1272, до 165 Гц, HDR10+\nПроцессор\nQualcomm Snapdragon 8 Elite Gen 5\nГрафика\nAdreno 840\nКамеры\n50 Мп основной + 50 Мп широкоугольный + 50 Мп телеобъектив\nФронтальная камера\n32 Мп\nВидео\nЗапись до 8K и 4K\nСвязь\n5G, Wi‑Fi 7, Bluetooth 6, NFC\nАудио\nСтереодинамики\nБатарея\n7300 мА·ч\nЗарядка\nПроводная 120 W и беспроводная 50 W\nЗащита\nIP66/68/69/69K (влагозащита и пылезащита)\nГабариты\n161.4 × 76.7 × 8.1 мм\nВес\n≈211 г"
+      }
+    },
+    "generic": {
+      "16": [
+        "OnePlus 15 12/256 Sand"
+      ]
+    },
+    "raw_field_count": 112
+  },
+  "system_fields": {
+    "autosave_id": "2b3df24d6df2acbcc709b4b96497b1d3a",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "OnePlus 15 12/256GB Sand купить в Альметьевске | Магазин RBS",
+      "OnePlus 15 12/256GB Sand купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить OnePlus 15 12/256 ГБ в цвете Sand (песочный) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить OnePlus 15 12/256 ГБ в цвете Sand (песочный) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "OnePlus 15 12/256 ГБ Sand (Песочный)",
+      "OnePlus 15 12/256 ГБ Sand (Песочный)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "OnePlus 15 Sand 12/256GB | RBS Альметьевск",
+      "OnePlus 15 Sand 12/256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "oneplus-15-sand-12-256gb-#ELEMENT_ID#",
+      "oneplus-15-sand-12-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "OnePlus 15 Sand 12/256GB | RBS Альметьевск",
+      "OnePlus 15 Sand 12/256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "oneplus-15-sand-12-256gb-#ELEMENT_ID#",
+      "oneplus-15-sand-12-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "ck_TAGS": false,
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "TMP_ID": "0"
+  },
+  "summary": {
+    "photo_count": 3,
+    "price_count": 7,
+    "generic_property_count": 1,
+    "spec_row_count": 17
+  }
+}

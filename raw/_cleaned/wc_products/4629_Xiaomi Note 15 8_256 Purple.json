@@ -1,0 +1,233 @@
+{
+  "name": "Xiaomi Note 15 8/256 Purple",
+  "description": "Стильный и выразительный смартфон с акцентом на дизайн и производительность. Redmi Note 15 в цвете Purple - это выбор для тех, кто хочет выделяться, не жертвуя функциональностью.\nГлубокий фиолетовый оттенок придаёт устройству современный и премиальный внешний вид. Большой AMOLED-дисплей с высокой яркостью и частотой обновления 120 Гц обеспечивает насыщенное и плавное изображение - комфортно для видео, игр и повседневного использования.\nКонфигурация 8 ГБ оперативной памяти и 256 ГБ хранилища позволяет без проблем работать в многозадачном режиме, запускать требовательные приложения и хранить большой объём данных.\nОсновная камера на 108 МП делает детализированные снимки с хорошей резкостью, а фронтальная камера отлично подойдёт для селфи и видеозвонков. Ёмкий аккумулятор более 5500 мАч обеспечивает длительную автономную работу даже при активном использовании.",
+  "short_description": "Стильный и выразительный смартфон с акцентом на дизайн и производительность. Redmi Note 15 в цвете Purple - это выбор для тех, кто хочет выделяться, не жертвуя функциональностью.",
+  "regular_price": "18990",
+  "sale_price": null,
+  "sku": "xiaomi-note-15-8-256-purple",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Смартфоны > Xiaomi"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_a662e75ef917077eb0d47e569d9f9414772b4924ca149453a1b3627ef86ade00.jpg.webp",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_21777159138683f310e082a0ff300c6bc19e3c1d0729c9bcf58b000fcf29cb17.jpg.webp",
+    "photos/tr_PROPERTY_15/003_421e7267427e47a534f43bec13fb753a8dbd9e15676faf5cf497fc26f7373b5f.jpg.webp"
+  ],
+  "attributes": [
+    {
+      "name": "Модель",
+      "options": [
+        "Xiaomi Redmi Note 15"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "Purple"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Память",
+      "options": [
+        "8 ГБ ОЗУ / 256 ГБ ПЗУ"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "SIM",
+      "options": [
+        "Dual SIM"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Диагональ",
+      "options": [
+        "6.77\""
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Тип дисплея",
+      "options": [
+        "AMOLED"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Разрешение",
+      "options": [
+        "2400 × 1080 (FHD+)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Частота обновления",
+      "options": [
+        "120 Гц"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Чипсет",
+      "options": [
+        "Snapdragon / MediaTek (в зависимости от версии)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Ядер",
+      "options": [
+        "8"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Частота",
+      "options": [
+        "до 2.2-2.4 ГГц"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Основная",
+      "options": [
+        "108 МП + 8 МП + 2 МП"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Фронтальная",
+      "options": [
+        "20 МП"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Видео",
+      "options": [
+        "Full HD / 4K (в зависимости от версии)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Сеть",
+      "options": [
+        "4G / 5G"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Интерфейсы",
+      "options": [
+        "Wi-Fi, Bluetooth, NFC"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Ёмкость",
+      "options": [
+        "~5520 мАч"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    },
+    {
+      "name": "Быстрая зарядка",
+      "options": [
+        "45W"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 18
+    },
+    {
+      "name": "Вес",
+      "options": [
+        "~178 г"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 19
+    },
+    {
+      "name": "Защита",
+      "options": [
+        "IP65 (пыле- и влагозащита)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 20
+    },
+    {
+      "name": "Особенности",
+      "options": [
+        "Сканер отпечатка в экране, Face Unlock, стереодинамики"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 21
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 4629
+    },
+    {
+      "key": "product_key",
+      "value": "4629_Xiaomi Note 15 8_256 Purple"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "4629_Xiaomi Note 15 8_256 Purple\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "4629_Xiaomi Note 15 8_256 Purple\\raw\\page.html"
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": "~178 г",
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

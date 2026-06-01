@@ -1,0 +1,367 @@
+{
+  "product_id": 4269,
+  "name": "Sony WH-1000XM5",
+  "code": "sony-wh-1000xm5",
+  "active": true,
+  "sort": 500,
+  "product_key": "4269_Sony WH-1000XM5",
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4269&WF=Y&find_section_section=349&lang=ru&type=catalog",
+    "fetched_at": "2026-04-02T11:20:39.154760+00:00",
+    "raw_html_path": "raw/page.html",
+    "product_dir": "bitrix_export_output\\4269_Sony WH-1000XM5"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Sony WH-1000XM5 - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Sony WH-1000XM5 - Редактирование"
+  },
+  "sections": {
+    "section_ids": [
+      349
+    ],
+    "primary_section_id": 0,
+    "find_section_section": 349
+  },
+  "content": {
+    "preview_text": "",
+    "preview_text_type": "text",
+    "detail_text": "",
+    "detail_text_type": "text",
+    "marketing_html": "Sony WH-1000XM5 — флагманское шумоподавление и премиальный звук<br>\r\n <br>\r\n Sony WH-1000XM5 — это беспроводные полноразмерные наушники премиум-класса, созданные для максимального комфорта и полного погружения в звук. Обновлённая система активного шумоподавления с несколькими микрофонами точно адаптируется к окружающей обстановке и эффективно блокирует внешний шум — от офиса до самолёта.<br>\r\n <br>\r\n Звук отличается высокой детализацией, чистыми высокими частотами и сбалансированным басом. Поддержка фирменных аудиокодеков Sony обеспечивает качественную передачу музыки по Bluetooth без потерь. Улучшенные микрофоны делают голос чётким даже в шумной среде, что особенно удобно для звонков и онлайн-встреч.<br>\r\n <br>\r\nЛёгкая конструкция, мягкие амбушюры и увеличенное время автономной работы делают Sony WH-1000XM5 идеальным выбором для повседневного использования, путешествий и работы.",
+    "marketing_text": "Sony WH-1000XM5 — флагманское шумоподавление и премиальный звук\nSony WH-1000XM5 — это беспроводные полноразмерные наушники премиум-класса, созданные для максимального комфорта и полного погружения в звук. Обновлённая система активного шумоподавления с несколькими микрофонами точно адаптируется к окружающей обстановке и эффективно блокирует внешний шум — от офиса до самолёта.\nЗвук отличается высокой детализацией, чистыми высокими частотами и сбалансированным басом. Поддержка фирменных аудиокодеков Sony обеспечивает качественную передачу музыки по Bluetooth без потерь. Улучшенные микрофоны делают голос чётким даже в шумной среде, что особенно удобно для звонков и онлайн-встреч.\nЛёгкая конструкция, мягкие амбушюры и увеличенное время автономной работы делают Sony WH-1000XM5 идеальным выбором для повседневного использования, путешествий и работы.",
+    "specs_html": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tSony WH-1000XM5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tЧёрный / Белый / Синий\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Тип устройства</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tБеспроводные полноразмерные наушники\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Динамики</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t30 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Шумоподавление</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tАктивное шумоподавление (ANC) с адаптацией к окружению\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Подключение</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tBluetooth 5.2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудиокодеки</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tSBC, AAC, LDAC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Управление</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСенсорная панель, автоматическая пауза при снятии\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Микрофон</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенные микрофоны с системой шумоподавления для звонков\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Время работы</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tДо 30 часов с активным шумоподавлением\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Питание</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенный аккумулятор, зарядка USB-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Комплектация</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tНаушники Sony WH-1000XM5, чехол, USB-C кабель, аудиокабель 3.5 мм, документация\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "specs_text": "Модель\nSony WH-1000XM5\nЦвет\nЧёрный / Белый / Синий\nТип устройства\nБеспроводные полноразмерные наушники\nДинамики\n30 мм\nШумоподавление\nАктивное шумоподавление (ANC) с адаптацией к окружению\nПодключение\nBluetooth 5.2\nАудиокодеки\nSBC, AAC, LDAC\nУправление\nСенсорная панель, автоматическая пауза при снятии\nМикрофон\nВстроенные микрофоны с системой шумоподавления для звонков\nВремя работы\nДо 30 часов с активным шумоподавлением\nПитание\nВстроенный аккумулятор, зарядка USB-C\nКомплектация\nНаушники Sony WH-1000XM5, чехол, USB-C кабель, аудиокабель 3.5 мм, документация",
+    "spec_rows": [
+      {
+        "section": "",
+        "name": "Модель",
+        "value": "Sony WH-1000XM5"
+      },
+      {
+        "section": "",
+        "name": "Цвет",
+        "value": "Чёрный / Белый / Синий"
+      },
+      {
+        "section": "",
+        "name": "Тип устройства",
+        "value": "Беспроводные полноразмерные наушники"
+      },
+      {
+        "section": "",
+        "name": "Динамики",
+        "value": "30 мм"
+      },
+      {
+        "section": "",
+        "name": "Шумоподавление",
+        "value": "Активное шумоподавление (ANC) с адаптацией к окружению"
+      },
+      {
+        "section": "",
+        "name": "Подключение",
+        "value": "Bluetooth 5.2"
+      },
+      {
+        "section": "",
+        "name": "Аудиокодеки",
+        "value": "SBC, AAC, LDAC"
+      },
+      {
+        "section": "",
+        "name": "Управление",
+        "value": "Сенсорная панель, автоматическая пауза при снятии"
+      },
+      {
+        "section": "",
+        "name": "Микрофон",
+        "value": "Встроенные микрофоны с системой шумоподавления для звонков"
+      },
+      {
+        "section": "",
+        "name": "Время работы",
+        "value": "До 30 часов с активным шумоподавлением"
+      },
+      {
+        "section": "",
+        "name": "Питание",
+        "value": "Встроенный аккумулятор, зарядка USB-C"
+      },
+      {
+        "section": "",
+        "name": "Комплектация",
+        "value": "Наушники Sony WH-1000XM5, чехол, USB-C кабель, аудиокабель 3.5 мм, документация"
+      }
+    ]
+  },
+  "seo": {
+    "meta_title": "Sony WH-1000XM5 купить в Альметьевске | Магазин RBS",
+    "meta_keywords": null,
+    "meta_description": "Купить беспроводные наушники Sony WH-1000XM5 с активным шумоподавлением в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+    "page_title": "Sony WH-1000XM5",
+    "tags": ""
+  },
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/163/bus3z4j1wpmpve1pmxtkaqk5mqbovghf.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/163/bus3z4j1wpmpve1pmxtkaqk5mqbovghf.webp",
+      "name": "12124.970.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_12124.970.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/895/pb37bscvp1wbigq4s169cezv50ag024h.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/895/pb37bscvp1wbigq4s169cezv50ag024h.webp",
+      "name": "12119.970.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_12119.970.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/e3f/0wjz2he9dbe5rtpseara7xgrzyswf45y.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/e3f/0wjz2he9dbe5rtpseara7xgrzyswf45y.webp",
+      "name": "12112.970.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_12112.970.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/f6a/g66ynqm0jukjj64u78cfum9763hyh4j8.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/f6a/g66ynqm0jukjj64u78cfum9763hyh4j8.webp",
+      "name": "12123.970.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_12123.970.webp"
+    }
+  ],
+  "photo_file_ids": [
+    10617,
+    10618,
+    10619,
+    10620
+  ],
+  "pricing": {
+    "offers": [
+      {
+        "row_key": "8700767",
+        "city_id": null,
+        "price": 19990,
+        "old_price": null,
+        "discount": null
+      },
+      {
+        "row_key": "8700768",
+        "city_id": 2350,
+        "price": 25990,
+        "old_price": 28990,
+        "discount": 3000
+      },
+      {
+        "row_key": "8700769",
+        "city_id": 1372,
+        "price": 25990,
+        "old_price": 28990,
+        "discount": 3000
+      },
+      {
+        "row_key": "8700770",
+        "city_id": 2752,
+        "price": 25990,
+        "old_price": 28990,
+        "discount": 3000
+      },
+      {
+        "row_key": "8700771",
+        "city_id": 3054,
+        "price": 25990,
+        "old_price": 28990,
+        "discount": 3000
+      },
+      {
+        "row_key": "8700772",
+        "city_id": 3182,
+        "price": 25990,
+        "old_price": 28990,
+        "discount": 3000
+      },
+      {
+        "row_key": "8700773",
+        "city_id": 2314,
+        "price": 25990,
+        "old_price": 28990,
+        "discount": 3000
+      }
+    ],
+    "min_price": 19990,
+    "max_price": 25990,
+    "cities": [
+      1372,
+      2314,
+      2350,
+      2752,
+      3054,
+      3182
+    ]
+  },
+  "relations": {
+    "property_30_ids": [],
+    "property_32_ids": [],
+    "property_29_id": null,
+    "property_31_id": null
+  },
+  "flags": {
+    "property_18": [
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "properties": {
+    "html": {
+      "20": {
+        "type": "html",
+        "text": "Sony WH-1000XM5 — флагманское шумоподавление и премиальный звук<br>\r\n <br>\r\n Sony WH-1000XM5 — это беспроводные полноразмерные наушники премиум-класса, созданные для максимального комфорта и полного погружения в звук. Обновлённая система активного шумоподавления с несколькими микрофонами точно адаптируется к окружающей обстановке и эффективно блокирует внешний шум — от офиса до самолёта.<br>\r\n <br>\r\n Звук отличается высокой детализацией, чистыми высокими частотами и сбалансированным басом. Поддержка фирменных аудиокодеков Sony обеспечивает качественную передачу музыки по Bluetooth без потерь. Улучшенные микрофоны делают голос чётким даже в шумной среде, что особенно удобно для звонков и онлайн-встреч.<br>\r\n <br>\r\nЛёгкая конструкция, мягкие амбушюры и увеличенное время автономной работы делают Sony WH-1000XM5 идеальным выбором для повседневного использования, путешествий и работы.",
+        "clean_text": "Sony WH-1000XM5 — флагманское шумоподавление и премиальный звук\nSony WH-1000XM5 — это беспроводные полноразмерные наушники премиум-класса, созданные для максимального комфорта и полного погружения в звук. Обновлённая система активного шумоподавления с несколькими микрофонами точно адаптируется к окружающей обстановке и эффективно блокирует внешний шум — от офиса до самолёта.\nЗвук отличается высокой детализацией, чистыми высокими частотами и сбалансированным басом. Поддержка фирменных аудиокодеков Sony обеспечивает качественную передачу музыки по Bluetooth без потерь. Улучшенные микрофоны делают голос чётким даже в шумной среде, что особенно удобно для звонков и онлайн-встреч.\nЛёгкая конструкция, мягкие амбушюры и увеличенное время автономной работы делают Sony WH-1000XM5 идеальным выбором для повседневного использования, путешествий и работы."
+      },
+      "21": {
+        "type": "html",
+        "text": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tSony WH-1000XM5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tЧёрный / Белый / Синий\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Тип устройства</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tБеспроводные полноразмерные наушники\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Динамики</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t30 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Шумоподавление</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tАктивное шумоподавление (ANC) с адаптацией к окружению\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Подключение</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tBluetooth 5.2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудиокодеки</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tSBC, AAC, LDAC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Управление</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСенсорная панель, автоматическая пауза при снятии\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Микрофон</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенные микрофоны с системой шумоподавления для звонков\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Время работы</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tДо 30 часов с активным шумоподавлением\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Питание</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенный аккумулятор, зарядка USB-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Комплектация</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tНаушники Sony WH-1000XM5, чехол, USB-C кабель, аудиокабель 3.5 мм, документация\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+        "clean_text": "Модель\nSony WH-1000XM5\nЦвет\nЧёрный / Белый / Синий\nТип устройства\nБеспроводные полноразмерные наушники\nДинамики\n30 мм\nШумоподавление\nАктивное шумоподавление (ANC) с адаптацией к окружению\nПодключение\nBluetooth 5.2\nАудиокодеки\nSBC, AAC, LDAC\nУправление\nСенсорная панель, автоматическая пауза при снятии\nМикрофон\nВстроенные микрофоны с системой шумоподавления для звонков\nВремя работы\nДо 30 часов с активным шумоподавлением\nПитание\nВстроенный аккумулятор, зарядка USB-C\nКомплектация\nНаушники Sony WH-1000XM5, чехол, USB-C кабель, аудиокабель 3.5 мм, документация"
+      }
+    },
+    "generic": {
+      "16": [
+        "Sony WH-1000XM5"
+      ]
+    },
+    "raw_field_count": 113
+  },
+  "system_fields": {
+    "autosave_id": "281262d131514b95202ead4608073f3f2",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Sony WH-1000XM5 купить в Альметьевске | Магазин RBS",
+      "Sony WH-1000XM5 купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить беспроводные наушники Sony WH-1000XM5 с активным шумоподавлением в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить беспроводные наушники Sony WH-1000XM5 с активным шумоподавлением в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Sony WH-1000XM5",
+      "Sony WH-1000XM5"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Sony WH-1000XM5 | RBS Альметьевск",
+      "Sony WH-1000XM5 | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "sony-wh-1000xm5-#ELEMENT_ID#",
+      "sony-wh-1000xm5-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Sony WH-1000XM5 | RBS Альметьевск",
+      "Sony WH-1000XM5 | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "sony-wh-1000xm5-#ELEMENT_ID#",
+      "sony-wh-1000xm5-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "ck_TAGS": false,
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "TMP_ID": "0"
+  },
+  "summary": {
+    "photo_count": 4,
+    "price_count": 7,
+    "generic_property_count": 1,
+    "spec_row_count": 12
+  }
+}

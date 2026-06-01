@@ -1,0 +1,403 @@
+{
+  "product_id": 4176,
+  "name": "Nintendo Switch 2",
+  "code": "nintendo-switch-2",
+  "active": true,
+  "sort": 500,
+  "product_key": "4176_Nintendo Switch 2",
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4176&WF=Y&find_section_section=331&lang=ru&type=catalog",
+    "fetched_at": "2026-04-02T11:19:12.612044+00:00",
+    "raw_html_path": "raw/page.html",
+    "product_dir": "bitrix_export_output\\4176_Nintendo Switch 2"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Nintendo Switch 2 - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Nintendo Switch 2 - Редактирование"
+  },
+  "sections": {
+    "section_ids": [
+      331
+    ],
+    "primary_section_id": 0,
+    "find_section_section": 331
+  },
+  "content": {
+    "preview_text": "",
+    "preview_text_type": "text",
+    "detail_text": "",
+    "detail_text_type": "text",
+    "marketing_html": "Nintendo Switch 2 — игровая консоль следующего поколения от Nintendo, сочетающая портативный и стационарный режимы. Устройство предлагает более крупный и качественный дисплей, улучшенную графику и расширенные игровые возможности по сравнению с предыдущими моделями Switch. Консоль оснащена переработанными контроллерами и обновлённой платформой, что обеспечивает комфортную игру дома и на ходу. \r\nTom's Guide\r\n+1\r\n\r\nNintendo Switch 2 совместима с играми предыдущего поколения, а также поддерживает новые тайтлы с улучшенной производительностью и визуальными эффектами. Поддержка режима 4K при подключении к телевизору позволяет выводить контент высокого разрешения, а встроенные функции сетевого взаимодействия расширяют возможности онлайн‑игры и общения между игроками.",
+    "marketing_text": "Nintendo Switch 2 — игровая консоль следующего поколения от Nintendo, сочетающая портативный и стационарный режимы. Устройство предлагает более крупный и качественный дисплей, улучшенную графику и расширенные игровые возможности по сравнению с предыдущими моделями Switch. Консоль оснащена переработанными контроллерами и обновлённой платформой, что обеспечивает комфортную игру дома и на ходу. \r\nTom's Guide\r\n+1\r\n\r\nNintendo Switch 2 совместима с играми предыдущего поколения, а также поддерживает новые тайтлы с улучшенной производительностью и визуальными эффектами. Поддержка режима 4K при подключении к телевизору позволяет выводить контент высокого разрешения, а встроенные функции сетевого взаимодействия расширяют возможности онлайн‑игры и общения между игроками.",
+    "specs_html": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tNintendo Switch 2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Тип устройства</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tИгровая консоль гибридного типа (портативная + стационарная)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t7.9″ LCD, 1080p, HDR, 120 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Разрешение при подключении к ТВ</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tДо 4K при 60 fps\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСпециальный Nvidia чип (кастом‑решение)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Оперативная память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t12 ГБ LPDDR5X (примерно)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Встроенная память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t256 ГБ UFS 3.1\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Интерфейсы</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t2× USB‑C, 1× HDMI (в док‑станции)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Беспроводные интерфейсы</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWi‑Fi 6, Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Контроллеры</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tJoy‑Con 2 с магнитным креплением и режимом «мыши» (в поддерживаемых играх)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Защита и конструкция</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСъёмные контроллеры, встроенные элементы управления\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Совместимость</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tПоддержка игр Nintendo Switch и новых Switch 2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Функции</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tOnline‑функции, GameChat, GameShare\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "specs_text": "Модель\nNintendo Switch 2\nТип устройства\nИгровая консоль гибридного типа (портативная + стационарная)\nЭкран\n7.9″ LCD, 1080p, HDR, 120 Гц\nРазрешение при подключении к ТВ\nДо 4K при 60 fps\nПроцессор\nСпециальный Nvidia чип (кастом‑решение)\nОперативная память\n12 ГБ LPDDR5X (примерно)\nВстроенная память\n256 ГБ UFS 3.1\nИнтерфейсы\n2× USB‑C, 1× HDMI (в док‑станции)\nБеспроводные интерфейсы\nWi‑Fi 6, Bluetooth\nКонтроллеры\nJoy‑Con 2 с магнитным креплением и режимом «мыши» (в поддерживаемых играх)\nЗащита и конструкция\nСъёмные контроллеры, встроенные элементы управления\nСовместимость\nПоддержка игр Nintendo Switch и новых Switch 2\nФункции\nOnline‑функции, GameChat, GameShare",
+    "spec_rows": [
+      {
+        "section": "",
+        "name": "Модель",
+        "value": "Nintendo Switch 2"
+      },
+      {
+        "section": "",
+        "name": "Тип устройства",
+        "value": "Игровая консоль гибридного типа (портативная + стационарная)"
+      },
+      {
+        "section": "",
+        "name": "Экран",
+        "value": "7.9″ LCD, 1080p, HDR, 120 Гц"
+      },
+      {
+        "section": "",
+        "name": "Разрешение при подключении к ТВ",
+        "value": "До 4K при 60 fps"
+      },
+      {
+        "section": "",
+        "name": "Процессор",
+        "value": "Специальный Nvidia чип (кастом‑решение)"
+      },
+      {
+        "section": "",
+        "name": "Оперативная память",
+        "value": "12 ГБ LPDDR5X (примерно)"
+      },
+      {
+        "section": "",
+        "name": "Встроенная память",
+        "value": "256 ГБ UFS 3.1"
+      },
+      {
+        "section": "",
+        "name": "Интерфейсы",
+        "value": "2× USB‑C, 1× HDMI (в док‑станции)"
+      },
+      {
+        "section": "",
+        "name": "Беспроводные интерфейсы",
+        "value": "Wi‑Fi 6, Bluetooth"
+      },
+      {
+        "section": "",
+        "name": "Контроллеры",
+        "value": "Joy‑Con 2 с магнитным креплением и режимом «мыши» (в поддерживаемых играх)"
+      },
+      {
+        "section": "",
+        "name": "Защита и конструкция",
+        "value": "Съёмные контроллеры, встроенные элементы управления"
+      },
+      {
+        "section": "",
+        "name": "Совместимость",
+        "value": "Поддержка игр Nintendo Switch и новых Switch 2"
+      },
+      {
+        "section": "",
+        "name": "Функции",
+        "value": "Online‑функции, GameChat, GameShare"
+      }
+    ]
+  },
+  "seo": {
+    "meta_title": "Nintendo Switch 2 купить в Альметьевске | Магазин RBS",
+    "meta_keywords": null,
+    "meta_description": "Купить игровую консоль Nintendo Switch 2 в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+    "page_title": "Nintendo Switch 2",
+    "tags": ""
+  },
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/955/vsiydejwetx0palu9092yvy8q7gvl8qv.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/955/vsiydejwetx0palu9092yvy8q7gvl8qv.jpg",
+      "name": "6255c660f6834e9ca6bbe78ef7e7ec9e.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_6255c660f6834e9ca6bbe78ef7e7ec9e.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/c5a/keqtlb14mcaeut2sa1ynggg5gspjj9nk.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/c5a/keqtlb14mcaeut2sa1ynggg5gspjj9nk.jpg",
+      "name": "cbd360af6bcb4d7d8152c3b9b74e9417.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_cbd360af6bcb4d7d8152c3b9b74e9417.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/f52/dn4gssxtq21ogh1sz77294t75sz94o2f.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/f52/dn4gssxtq21ogh1sz77294t75sz94o2f.jpg",
+      "name": "3b2661c5f73a492fa41b18e810bb7fd1.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_3b2661c5f73a492fa41b18e810bb7fd1.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/96c/b9kae01ekncst735ai4m2bp296dd85xq.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/96c/b9kae01ekncst735ai4m2bp296dd85xq.jpg",
+      "name": "57534ede1bee44eeb79c81efa9108fb1.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_57534ede1bee44eeb79c81efa9108fb1.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/42a/62f1h3jhx37vnd9n5gcb18k9sgbxyov9.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/42a/62f1h3jhx37vnd9n5gcb18k9sgbxyov9.jpg",
+      "name": "4746d2b6eb9a4df9a55660a9f6272d76.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/005_4746d2b6eb9a4df9a55660a9f6272d76.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/014/7y37tuxfeqm6x4cp7a1m7lz0c9ox25zx.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/014/7y37tuxfeqm6x4cp7a1m7lz0c9ox25zx.jpg",
+      "name": "ce53d7cbfe6a44aa8acb9678765b2bf1.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/006_ce53d7cbfe6a44aa8acb9678765b2bf1.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/1a4/aultfk7sq2a12ro8u2kae4i3k5wp3003.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/1a4/aultfk7sq2a12ro8u2kae4i3k5wp3003.jpg",
+      "name": "020cce3850234b7ea19f3ff2c7eadde9.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/007_020cce3850234b7ea19f3ff2c7eadde9.jpg"
+    }
+  ],
+  "photo_file_ids": [
+    10564,
+    10565,
+    10566,
+    10567,
+    10568,
+    10569,
+    10570
+  ],
+  "pricing": {
+    "offers": [
+      {
+        "row_key": "8700647",
+        "city_id": 2350,
+        "price": 49990,
+        "old_price": 49990,
+        "discount": 0
+      },
+      {
+        "row_key": "8700648",
+        "city_id": 1372,
+        "price": 49990,
+        "old_price": 49990,
+        "discount": 0
+      },
+      {
+        "row_key": "8700649",
+        "city_id": 3182,
+        "price": 49990,
+        "old_price": 49990,
+        "discount": 0
+      },
+      {
+        "row_key": "8700650",
+        "city_id": 2752,
+        "price": 49990,
+        "old_price": 49990,
+        "discount": 0
+      },
+      {
+        "row_key": "8700651",
+        "city_id": 3054,
+        "price": 49990,
+        "old_price": 49990,
+        "discount": 0
+      },
+      {
+        "row_key": "8700652",
+        "city_id": 2314,
+        "price": 49990,
+        "old_price": 49990,
+        "discount": 0
+      },
+      {
+        "row_key": "8700653",
+        "city_id": 2345,
+        "price": 49990,
+        "old_price": 59990,
+        "discount": 10000
+      }
+    ],
+    "min_price": 49990,
+    "max_price": 49990,
+    "cities": [
+      1372,
+      2314,
+      2345,
+      2350,
+      2752,
+      3054,
+      3182
+    ]
+  },
+  "relations": {
+    "property_30_ids": [],
+    "property_32_ids": [],
+    "property_29_id": null,
+    "property_31_id": null
+  },
+  "flags": {
+    "property_18": [
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "properties": {
+    "html": {
+      "20": {
+        "type": "text",
+        "text": "Nintendo Switch 2 — игровая консоль следующего поколения от Nintendo, сочетающая портативный и стационарный режимы. Устройство предлагает более крупный и качественный дисплей, улучшенную графику и расширенные игровые возможности по сравнению с предыдущими моделями Switch. Консоль оснащена переработанными контроллерами и обновлённой платформой, что обеспечивает комфортную игру дома и на ходу. \r\nTom's Guide\r\n+1\r\n\r\nNintendo Switch 2 совместима с играми предыдущего поколения, а также поддерживает новые тайтлы с улучшенной производительностью и визуальными эффектами. Поддержка режима 4K при подключении к телевизору позволяет выводить контент высокого разрешения, а встроенные функции сетевого взаимодействия расширяют возможности онлайн‑игры и общения между игроками.",
+        "clean_text": "Nintendo Switch 2 — игровая консоль следующего поколения от Nintendo, сочетающая портативный и стационарный режимы. Устройство предлагает более крупный и качественный дисплей, улучшенную графику и расширенные игровые возможности по сравнению с предыдущими моделями Switch. Консоль оснащена переработанными контроллерами и обновлённой платформой, что обеспечивает комфортную игру дома и на ходу. \r\nTom's Guide\r\n+1\r\n\r\nNintendo Switch 2 совместима с играми предыдущего поколения, а также поддерживает новые тайтлы с улучшенной производительностью и визуальными эффектами. Поддержка режима 4K при подключении к телевизору позволяет выводить контент высокого разрешения, а встроенные функции сетевого взаимодействия расширяют возможности онлайн‑игры и общения между игроками."
+      },
+      "21": {
+        "type": "html",
+        "text": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tNintendo Switch 2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Тип устройства</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tИгровая консоль гибридного типа (портативная + стационарная)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t7.9″ LCD, 1080p, HDR, 120 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Разрешение при подключении к ТВ</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tДо 4K при 60 fps\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСпециальный Nvidia чип (кастом‑решение)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Оперативная память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t12 ГБ LPDDR5X (примерно)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Встроенная память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t256 ГБ UFS 3.1\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Интерфейсы</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t2× USB‑C, 1× HDMI (в док‑станции)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Беспроводные интерфейсы</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWi‑Fi 6, Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Контроллеры</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tJoy‑Con 2 с магнитным креплением и режимом «мыши» (в поддерживаемых играх)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Защита и конструкция</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСъёмные контроллеры, встроенные элементы управления\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Совместимость</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tПоддержка игр Nintendo Switch и новых Switch 2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Функции</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tOnline‑функции, GameChat, GameShare\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+        "clean_text": "Модель\nNintendo Switch 2\nТип устройства\nИгровая консоль гибридного типа (портативная + стационарная)\nЭкран\n7.9″ LCD, 1080p, HDR, 120 Гц\nРазрешение при подключении к ТВ\nДо 4K при 60 fps\nПроцессор\nСпециальный Nvidia чип (кастом‑решение)\nОперативная память\n12 ГБ LPDDR5X (примерно)\nВстроенная память\n256 ГБ UFS 3.1\nИнтерфейсы\n2× USB‑C, 1× HDMI (в док‑станции)\nБеспроводные интерфейсы\nWi‑Fi 6, Bluetooth\nКонтроллеры\nJoy‑Con 2 с магнитным креплением и режимом «мыши» (в поддерживаемых играх)\nЗащита и конструкция\nСъёмные контроллеры, встроенные элементы управления\nСовместимость\nПоддержка игр Nintendo Switch и новых Switch 2\nФункции\nOnline‑функции, GameChat, GameShare"
+      }
+    },
+    "generic": {
+      "16": [
+        "Nintendo Switch 2"
+      ]
+    },
+    "raw_field_count": 116
+  },
+  "system_fields": {
+    "autosave_id": "28c7fdb1a1db01d46e27c11f2140f711b",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Nintendo Switch 2 купить в Альметьевске | Магазин RBS",
+      "Nintendo Switch 2 купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить игровую консоль Nintendo Switch 2 в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить игровую консоль Nintendo Switch 2 в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Nintendo Switch 2",
+      "Nintendo Switch 2"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Nintendo Switch 2 | RBS Альметьевск",
+      "Nintendo Switch 2 | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "nintendo-switch-2-#ELEMENT_ID#",
+      "nintendo-switch-2-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Nintendo Switch 2 | RBS Альметьевск",
+      "Nintendo Switch 2 | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "nintendo-switch-2-#ELEMENT_ID#",
+      "nintendo-switch-2-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "ck_TAGS": false,
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "TMP_ID": "0"
+  },
+  "summary": {
+    "photo_count": 7,
+    "price_count": 7,
+    "generic_property_count": 1,
+    "spec_row_count": 13
+  }
+}

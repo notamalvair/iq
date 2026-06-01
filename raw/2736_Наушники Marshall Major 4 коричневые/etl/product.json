@@ -1,0 +1,370 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=2736&WF=Y&find_section_section=270&lang=ru&type=catalog",
+    "product_id": "2736",
+    "fetched_at": "2026-04-02T10:30:14.963234+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Наушники Marshall Major 4 коричневые - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Наушники Marshall Major 4 коричневые - Редактирование",
+    "product_dir": "bitrix_export_output\\2736_Наушники Marshall Major 4 коричневые"
+  },
+  "stats": {
+    "field_count": 133,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 3
+  },
+  "fields": {
+    "autosave_id": "2dcc72d186931c18d9d9e9b9d3eabdcf6",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Наушники Marshall Major 4 коричневые",
+    "CODE": "naushniki-marshall-major-4-korichnevye",
+    "SORT": "492",
+    "PROP[15][3842463]": "9342",
+    "PROP[15][3842464]": "9343",
+    "PROP[15][3842465]": "9344",
+    "PROP[19][n0]": "",
+    "PROP[16][2736:16]": "Наушники Marshall Major 4 коричневые",
+    "PROP[20][2736:20][VALUE]": "",
+    "PROP_20__2736_20__VALUE__TYPE_": "html",
+    "PROP_20__2736_20__VALUE__TEXT_": "<h4>Беспроводная зарядка</h4>\r\n<p>\r\n\t Наушники Major IV&nbsp;предлагают стабильное беспроводное воспроизведение в&nbsp;течение более 80&nbsp;часов и&nbsp;возможность быстрой зарядки&nbsp;— всего 15&nbsp;минут зарядки дают 15&nbsp;часов воспроизведения. Эти наушники созданы для долгой работы.\r\n</p>\r\n<h4>Улучшенный, эргономичный дизайн</h4>\r\n<p>\r\n\t Новый, улучшенный, эргономичный дизайн Major IV&nbsp;— это комфорт при долгом использовании: десятый час воспроизведения будет таким&nbsp;же комфортным, как и&nbsp;первый. Амбушюры Major IV&nbsp;мягче и&nbsp;лучше повторяют форму уха.\r\n</p>\r\n<h4>Превосходный фирменный звук</h4>\r\n<p>\r\n\t Наушники Major IV&nbsp;— это фирменный звук Marshall, которого вы&nbsp;ждете. Динамики с&nbsp;индивидуальной настройкой&nbsp;— это громкие низкие, ровные средние и&nbsp;восхитительные высокие частоты, создающие насыщенный, бесподобный звук, который не&nbsp;захочется выключать.\r\n</p>\r\n<h4>Многонаправленная кнопка управления</h4>\r\n<p>\r\n\t С&nbsp;помощью многофункциональной кнопки управления можно воспроизводить, ставить на&nbsp;паузу, переключать и&nbsp;регулировать громкость на&nbsp;своем устройстве, а&nbsp;также включать и&nbsp;выключать наушники. Кроме того, есть функция управления смартфоном, которая&nbsp;позволяет отвечать, отклонять или завершать звонки несколькими простыми движениями.\r\n</p>\r\n<h4>Легендарный дизайн Marshall</h4>\r\n<p>\r\n\t Наушники Major IV&nbsp;сочетают в&nbsp;себе улучшенные эксплуатационные характеристики и&nbsp;классические элементы легендарного и&nbsp;инновационного дизайна Marshall: многофункциональную кнопку управления, текстурированные виниловые элементы и&nbsp;фирменный шрифт Marshall. С&nbsp;новой складной клипсой наушники Major IV&nbsp;можно сложить еще компактнее, защищая чашки от&nbsp;избыточного износа.\r\n</p>\r\n<h4>Делитесь музыкой</h4>\r\n<p>\r\n\t На&nbsp;наушниках Major IV&nbsp;есть разъем 3,5&nbsp;мм: его можно использовать не&nbsp;только для воспроизведения музыки, когда наушники почти разряжены, к&nbsp;нему также может подключиться ваш друг и&nbsp;слушать музыку вместе с&nbsp;вами. Делитесь музыкой с&nbsp;друзьями быстро и&nbsp;просто.\r\n</p>",
+    "PROP[21][2736:21][VALUE]": "",
+    "PROP_21__2736_21__VALUE__TYPE_": "html",
+    "PROP_21__2736_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Тип наушников\r\n\t</td>\r\n\t<td>\r\n\t\t Полноразмерные\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Диаметр мембраны\r\n\t</td>\r\n\t<td>\r\n\t\t 40мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Акустическое оформление\r\n\t</td>\r\n\t<td>\r\n\t\t Закрытые\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип\r\n\t</td>\r\n\t<td>\r\n\t\t Динамические\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Беспроводное подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Версия Bluetooth\r\n\t</td>\r\n\t<td>\r\n\t\t 5.0\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Время зарядки, ч\r\n\t</td>\r\n\t<td>\r\n\t\t 3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Время работы (воспроизведение), ч\r\n\t</td>\r\n\t<td>\r\n\t\t 80\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Звук\r\n\t</td>\r\n\t<td>\r\n\t\t Диапазон воспроизводимых частот<br>\r\n\t</td>\r\n\t<td>\r\n\t\t 20 - 20000 Гц<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Чувствительность<br>\r\n\t</td>\r\n\t<td>\r\n\t\t 99 дБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Импеданс, Ом<br>\r\n\t</td>\r\n\t<td>\r\n\t\t 32\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Управление<br>\r\n\t</td>\r\n\t<td>\r\n\t\t кнопки\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t Наушники/Аудиокабель 3,5 мм/Кабель для зарядки USB-C/Документация\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      false,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][2736:31]": "2159",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8698322][VALUE][price]": "11990",
+    "PROP[78][8698322][VALUE][city]": "1372",
+    "PROP[78][8698322][VALUE][old_price]": "11990",
+    "PROP[78][8698323][VALUE][price]": "11990",
+    "PROP[78][8698323][VALUE][city]": "2314",
+    "PROP[78][8698323][VALUE][old_price]": "11990",
+    "PROP[78][8698324][VALUE][price]": "9990",
+    "PROP[78][8698324][VALUE][city]": "2315",
+    "PROP[78][8698324][VALUE][old_price]": "14990",
+    "PROP[78][8698325][VALUE][price]": "7990",
+    "PROP[78][8698325][VALUE][city]": "2346",
+    "PROP[78][8698325][VALUE][old_price]": "10990",
+    "PROP[78][8698326][VALUE][price]": "11990",
+    "PROP[78][8698326][VALUE][city]": "2752",
+    "PROP[78][8698326][VALUE][old_price]": "11990",
+    "PROP[78][8698327][VALUE][price]": "9990",
+    "PROP[78][8698327][VALUE][city]": "2349",
+    "PROP[78][8698327][VALUE][old_price]": "14990",
+    "PROP[78][8698328][VALUE][price]": "9990",
+    "PROP[78][8698328][VALUE][city]": "2347",
+    "PROP[78][8698328][VALUE][old_price]": "14990",
+    "PROP[78][8698329][VALUE][price]": "9990",
+    "PROP[78][8698329][VALUE][city]": "2344",
+    "PROP[78][8698329][VALUE][old_price]": "14990",
+    "PROP[78][8698330][VALUE][price]": "11990",
+    "PROP[78][8698330][VALUE][city]": "3054",
+    "PROP[78][8698330][VALUE][old_price]": "11990",
+    "PROP[78][8698331][VALUE][price]": "11990",
+    "PROP[78][8698331][VALUE][city]": "3182",
+    "PROP[78][8698331][VALUE][old_price]": "11990",
+    "PROP[78][8698332][VALUE][price]": "9990",
+    "PROP[78][8698332][VALUE][city]": "3012",
+    "PROP[78][8698332][VALUE][old_price]": "14990",
+    "PROP[78][8698333][VALUE][price]": "9990",
+    "PROP[78][8698333][VALUE][city]": "3108",
+    "PROP[78][8698333][VALUE][old_price]": "14990",
+    "PROP[78][8698334][VALUE][price]": "11990",
+    "PROP[78][8698334][VALUE][city]": "2350",
+    "PROP[78][8698334][VALUE][old_price]": "11990",
+    "PROP[78][8698335][VALUE][price]": "9990",
+    "PROP[78][8698335][VALUE][city]": "3319",
+    "PROP[78][8698335][VALUE][old_price]": "14990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Наушники Marshall Major 4 Brown купить в Альметьевске | Магазин RBS",
+      "Наушники Marshall Major 4 Brown купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить наушники Marshall Major 4 в коричневом цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить наушники Marshall Major 4 в коричневом цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Marshall Major 4 Brown (Коричневый)",
+      "Marshall Major 4 Brown (Коричневый)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Marshall Major 4 Brown | RBS Альметьевск",
+      "Marshall Major 4 Brown | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "marshall-major-4-brown-#ELEMENT_ID#",
+      "marshall-major-4-brown-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Marshall Major 4 Brown | RBS Альметьевск",
+      "Marshall Major 4 Brown | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "marshall-major-4-brown-#ELEMENT_ID#",
+      "marshall-major-4-brown-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "270",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "270",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "2736",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__2736_20__VALUE__TEXT_": {
+      "raw_html": "<h4>Беспроводная зарядка</h4>\r\n<p>\r\n\t Наушники Major IV&nbsp;предлагают стабильное беспроводное воспроизведение в&nbsp;течение более 80&nbsp;часов и&nbsp;возможность быстрой зарядки&nbsp;— всего 15&nbsp;минут зарядки дают 15&nbsp;часов воспроизведения. Эти наушники созданы для долгой работы.\r\n</p>\r\n<h4>Улучшенный, эргономичный дизайн</h4>\r\n<p>\r\n\t Новый, улучшенный, эргономичный дизайн Major IV&nbsp;— это комфорт при долгом использовании: десятый час воспроизведения будет таким&nbsp;же комфортным, как и&nbsp;первый. Амбушюры Major IV&nbsp;мягче и&nbsp;лучше повторяют форму уха.\r\n</p>\r\n<h4>Превосходный фирменный звук</h4>\r\n<p>\r\n\t Наушники Major IV&nbsp;— это фирменный звук Marshall, которого вы&nbsp;ждете. Динамики с&nbsp;индивидуальной настройкой&nbsp;— это громкие низкие, ровные средние и&nbsp;восхитительные высокие частоты, создающие насыщенный, бесподобный звук, который не&nbsp;захочется выключать.\r\n</p>\r\n<h4>Многонаправленная кнопка управления</h4>\r\n<p>\r\n\t С&nbsp;помощью многофункциональной кнопки управления можно воспроизводить, ставить на&nbsp;паузу, переключать и&nbsp;регулировать громкость на&nbsp;своем устройстве, а&nbsp;также включать и&nbsp;выключать наушники. Кроме того, есть функция управления смартфоном, которая&nbsp;позволяет отвечать, отклонять или завершать звонки несколькими простыми движениями.\r\n</p>\r\n<h4>Легендарный дизайн Marshall</h4>\r\n<p>\r\n\t Наушники Major IV&nbsp;сочетают в&nbsp;себе улучшенные эксплуатационные характеристики и&nbsp;классические элементы легендарного и&nbsp;инновационного дизайна Marshall: многофункциональную кнопку управления, текстурированные виниловые элементы и&nbsp;фирменный шрифт Marshall. С&nbsp;новой складной клипсой наушники Major IV&nbsp;можно сложить еще компактнее, защищая чашки от&nbsp;избыточного износа.\r\n</p>\r\n<h4>Делитесь музыкой</h4>\r\n<p>\r\n\t На&nbsp;наушниках Major IV&nbsp;есть разъем 3,5&nbsp;мм: его можно использовать не&nbsp;только для воспроизведения музыки, когда наушники почти разряжены, к&nbsp;нему также может подключиться ваш друг и&nbsp;слушать музыку вместе с&nbsp;вами. Делитесь музыкой с&nbsp;друзьями быстро и&nbsp;просто.\r\n</p>",
+      "clean_text": "Беспроводная зарядка\nНаушники Major IV предлагают стабильное беспроводное воспроизведение в течение более 80 часов и возможность быстрой зарядки — всего 15 минут зарядки дают 15 часов воспроизведения. Эти наушники созданы для долгой работы.\nУлучшенный, эргономичный дизайн\nНовый, улучшенный, эргономичный дизайн Major IV — это комфорт при долгом использовании: десятый час воспроизведения будет таким же комфортным, как и первый. Амбушюры Major IV мягче и лучше повторяют форму уха.\nПревосходный фирменный звук\nНаушники Major IV — это фирменный звук Marshall, которого вы ждете. Динамики с индивидуальной настройкой — это громкие низкие, ровные средние и восхитительные высокие частоты, создающие насыщенный, бесподобный звук, который не захочется выключать.\nМногонаправленная кнопка управления\nС помощью многофункциональной кнопки управления можно воспроизводить, ставить на паузу, переключать и регулировать громкость на своем устройстве, а также включать и выключать наушники. Кроме того, есть функция управления смартфоном, которая позволяет отвечать, отклонять или завершать звонки несколькими простыми движениями.\nЛегендарный дизайн Marshall\nНаушники Major IV сочетают в себе улучшенные эксплуатационные характеристики и классические элементы легендарного и инновационного дизайна Marshall: многофункциональную кнопку управления, текстурированные виниловые элементы и фирменный шрифт Marshall. С новой складной клипсой наушники Major IV можно сложить еще компактнее, защищая чашки от избыточного износа.\nДелитесь музыкой\nНа наушниках Major IV есть разъем 3,5 мм: его можно использовать не только для воспроизведения музыки, когда наушники почти разряжены, к нему также может подключиться ваш друг и слушать музыку вместе с вами. Делитесь музыкой с друзьями быстро и просто."
+    },
+    "PROP_21__2736_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Тип наушников\r\n\t</td>\r\n\t<td>\r\n\t\t Полноразмерные\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Диаметр мембраны\r\n\t</td>\r\n\t<td>\r\n\t\t 40мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Акустическое оформление\r\n\t</td>\r\n\t<td>\r\n\t\t Закрытые\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип\r\n\t</td>\r\n\t<td>\r\n\t\t Динамические\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Беспроводное подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Версия Bluetooth\r\n\t</td>\r\n\t<td>\r\n\t\t 5.0\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Время зарядки, ч\r\n\t</td>\r\n\t<td>\r\n\t\t 3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Время работы (воспроизведение), ч\r\n\t</td>\r\n\t<td>\r\n\t\t 80\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Звук\r\n\t</td>\r\n\t<td>\r\n\t\t Диапазон воспроизводимых частот<br>\r\n\t</td>\r\n\t<td>\r\n\t\t 20 - 20000 Гц<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Чувствительность<br>\r\n\t</td>\r\n\t<td>\r\n\t\t 99 дБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Импеданс, Ом<br>\r\n\t</td>\r\n\t<td>\r\n\t\t 32\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Управление<br>\r\n\t</td>\r\n\t<td>\r\n\t\t кнопки\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t Наушники/Аудиокабель 3,5 мм/Кабель для зарядки USB-C/Документация\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nТип наушников\nПолноразмерные\nДиаметр мембраны\n40мм\nАкустическое оформление\nЗакрытые\nТип\nДинамические\nПодключение\nБеспроводное подключение\nBluetooth\nВерсия Bluetooth\n5.0\nПитание\nВремя зарядки, ч\n3\nВремя работы (воспроизведение), ч\n80\nЗвук\nДиапазон воспроизводимых частот\n20 - 20000 Гц\nЧувствительность\n99 дБ\nДополнительно\nИмпеданс, Ом\n32\nУправление\nкнопки\nВ комплекте\nНаушники/Аудиокабель 3,5 мм/Кабель для зарядки USB-C/Документация\nЗаводские данные\nСтрана производителя\nКитай\nГарантия, мес\n12"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "9342",
+          "name": "Снимок экрана 2025-04-17 в 22.52.17.png",
+          "description": "",
+          "type": "image/png",
+          "size": "594651",
+          "width": "1032",
+          "height": "954",
+          "input_name": "PROP[15][3842463]",
+          "real_url": "https://rbs-store.ru/upload/iblock/3ba/2wiyevuqq8e3ffj9nuug4uj8y6gcesus.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/3ba/200_200_1/2wiyevuqq8e3ffj9nuug4uj8y6gcesus.png"
+        },
+        {
+          "file_id": "9343",
+          "name": "Снимок экрана 2025-04-17 в 22.52.24.png",
+          "description": "",
+          "type": "image/png",
+          "size": "507105",
+          "width": "1032",
+          "height": "954",
+          "input_name": "PROP[15][3842464]",
+          "real_url": "https://rbs-store.ru/upload/iblock/075/ywjmiv6nyw6hf1c2141y78he1rr79gjp.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/075/200_200_1/ywjmiv6nyw6hf1c2141y78he1rr79gjp.png"
+        },
+        {
+          "file_id": "9344",
+          "name": "Снимок экрана 2025-04-17 в 22.52.28.png",
+          "description": "",
+          "type": "image/png",
+          "size": "705860",
+          "width": "1032",
+          "height": "954",
+          "input_name": "PROP[15][3842465]",
+          "real_url": "https://rbs-store.ru/upload/iblock/0b6/xu7aps09fdg780l6qr8hh1dcptduyxgy.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/0b6/200_200_1/xu7aps09fdg780l6qr8hh1dcptduyxgy.png"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "9342",
+          "name": "Снимок экрана 2025-04-17 в 22.52.17.png",
+          "description": "",
+          "type": "image/png",
+          "size": "594651",
+          "width": "1032",
+          "height": "954",
+          "input_name": "PROP[15][3842463]",
+          "real_url": "https://rbs-store.ru/upload/iblock/3ba/2wiyevuqq8e3ffj9nuug4uj8y6gcesus.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/3ba/200_200_1/2wiyevuqq8e3ffj9nuug4uj8y6gcesus.png",
+          "local_path": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-17 в 22.52.17.png"
+        },
+        {
+          "file_id": "9343",
+          "name": "Снимок экрана 2025-04-17 в 22.52.24.png",
+          "description": "",
+          "type": "image/png",
+          "size": "507105",
+          "width": "1032",
+          "height": "954",
+          "input_name": "PROP[15][3842464]",
+          "real_url": "https://rbs-store.ru/upload/iblock/075/ywjmiv6nyw6hf1c2141y78he1rr79gjp.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/075/200_200_1/ywjmiv6nyw6hf1c2141y78he1rr79gjp.png",
+          "local_path": "photos/tr_PROPERTY_15/002_Снимок экрана 2025-04-17 в 22.52.24.png"
+        },
+        {
+          "file_id": "9344",
+          "name": "Снимок экрана 2025-04-17 в 22.52.28.png",
+          "description": "",
+          "type": "image/png",
+          "size": "705860",
+          "width": "1032",
+          "height": "954",
+          "input_name": "PROP[15][3842465]",
+          "real_url": "https://rbs-store.ru/upload/iblock/0b6/xu7aps09fdg780l6qr8hh1dcptduyxgy.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/0b6/200_200_1/xu7aps09fdg780l6qr8hh1dcptduyxgy.png",
+          "local_path": "photos/tr_PROPERTY_15/003_Снимок экрана 2025-04-17 в 22.52.28.png"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/3ba/2wiyevuqq8e3ffj9nuug4uj8y6gcesus.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/3ba/2wiyevuqq8e3ffj9nuug4uj8y6gcesus.png",
+      "name": "Снимок экрана 2025-04-17 в 22.52.17.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-17 в 22.52.17.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/075/ywjmiv6nyw6hf1c2141y78he1rr79gjp.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/075/ywjmiv6nyw6hf1c2141y78he1rr79gjp.png",
+      "name": "Снимок экрана 2025-04-17 в 22.52.24.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_Снимок экрана 2025-04-17 в 22.52.24.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/0b6/xu7aps09fdg780l6qr8hh1dcptduyxgy.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/0b6/xu7aps09fdg780l6qr8hh1dcptduyxgy.png",
+      "name": "Снимок экрана 2025-04-17 в 22.52.28.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_Снимок экрана 2025-04-17 в 22.52.28.png"
+    }
+  ],
+  "page_photo_candidates": []
+}

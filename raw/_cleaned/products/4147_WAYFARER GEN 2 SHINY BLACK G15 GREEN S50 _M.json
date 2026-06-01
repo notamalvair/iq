@@ -1,0 +1,258 @@
+{
+  "product_id": 4147,
+  "product_key": "4147_WAYFARER GEN 2 SHINY BLACK G15 GREEN S50 _M",
+  "name": "WAYFARER GEN 2 SHINY BLACK G15 GREEN S50 [M]",
+  "code": "wayfarer-gen-2-shiny-black-g15-green-s50-m",
+  "active": true,
+  "sort": 500,
+  "description": "WAYFARER GEN 2 SHINY BLACK G15 GREEN S50 [M]\nКультовая форма в современном исполнении. Очки Wayfarer Gen 2 - это обновлённая версия легендарного дизайна, который остаётся актуальным вне времени и трендов.\nГлянцевая чёрная оправа выглядит стильно и универсально, легко сочетается как с повседневной одеждой, так и с более строгими образами. Линзы G-15 зелёного цвета обеспечивают естественную цветопередачу, эффективно снижают яркость солнечного света и повышают визуальный комфорт даже при длительном ношении.\nСредний размер 50 [M] подходит большинству типов лица, обеспечивая удобную посадку без давления и скольжения. Лёгкая, но прочная конструкция делает эти очки практичным выбором для города, путешествий и активного образа жизни.\nПреимущества модели:\n• классический дизайн Wayfarer в обновлённой версии Gen 2\n• глянцевая чёрная оправа - универсальный и стильный вариант\n• зелёные линзы G-15 с комфортной защитой от солнца\n• естественная цветопередача без искажений\n• оптимальный размер для повседневного ношения\nWAYFARER GEN 2 - это выбор тех, кто ценит узнаваемый стиль, комфорт и проверенное качество в каждой детали.",
+  "specifications_text": "Основные характеристики\nМодель: Wayfarer Gen 2\nЦвет оправы: Чёрный глянцевый (Shiny Black)\nЦвет линз: Зелёный (G15 Green)\nРазмер: 50 [M]\nЛинзы\nТип линз: Солнцезащитные\nЗащита от UV: 100% UV400\nОсобенности: Естественная цветопередача, снижение бликов\nОправа\nМатериал оправы: Пластик\nФорма: Wayfarer\nНазначение\nТип: Унисекс",
+  "specifications": [
+    {
+      "section": "Основные характеристики",
+      "name": "Модель",
+      "value": "Wayfarer Gen 2"
+    },
+    {
+      "section": "Основные характеристики",
+      "name": "Цвет оправы",
+      "value": "Чёрный глянцевый (Shiny Black)"
+    },
+    {
+      "section": "Основные характеристики",
+      "name": "Цвет линз",
+      "value": "Зелёный (G15 Green)"
+    },
+    {
+      "section": "Основные характеристики",
+      "name": "Размер",
+      "value": "50 [M]"
+    },
+    {
+      "section": "Линзы",
+      "name": "Тип линз",
+      "value": "Солнцезащитные"
+    },
+    {
+      "section": "Линзы",
+      "name": "Защита от UV",
+      "value": "100% UV400"
+    },
+    {
+      "section": "Линзы",
+      "name": "Особенности",
+      "value": "Естественная цветопередача, снижение бликов"
+    },
+    {
+      "section": "Оправа",
+      "name": "Материал оправы",
+      "value": "Пластик"
+    },
+    {
+      "section": "Оправа",
+      "name": "Форма",
+      "value": "Wayfarer"
+    },
+    {
+      "section": "Назначение",
+      "name": "Тип",
+      "value": "Унисекс"
+    }
+  ],
+  "category_path": [
+    "Электроника",
+    "Носимые устройства",
+    "Умные очки"
+  ],
+  "categories": [
+    "Электроника > Носимые устройства > Умные очки"
+  ],
+  "prices": [
+    {
+      "city_id": "2350",
+      "price": 47990,
+      "old_price": 59990
+    },
+    {
+      "city_id": "1372",
+      "price": 47990,
+      "old_price": 59990
+    },
+    {
+      "city_id": "3182",
+      "price": 47990,
+      "old_price": 59990
+    },
+    {
+      "city_id": "2752",
+      "price": 47990,
+      "old_price": 59990
+    },
+    {
+      "city_id": "3054",
+      "price": 47990,
+      "old_price": 59990
+    },
+    {
+      "city_id": "2314",
+      "price": 47990,
+      "old_price": 59990
+    },
+    {
+      "city_id": "2345",
+      "price": 47990,
+      "old_price": 57990
+    }
+  ],
+  "relations": {
+    "property_29_id": null,
+    "property_31_id": null,
+    "property_30_ids": [],
+    "property_32_ids": []
+  },
+  "photos": [
+    "photos/tr_PROPERTY_15/001_327216bd61ef4196a9ea842315a99a2a.jpg",
+    "photos/tr_PROPERTY_15/002_c68568450a7d401f970a45703f14de5a.jpg",
+    "photos/tr_PROPERTY_15/003_0da8da56188444a782ea8ef993db7656.jpg",
+    "photos/tr_PROPERTY_15/004_ad7dbf9079684a9da5edaf7f5ee74a0a.jpg"
+  ],
+  "source": {
+    "product_json_path": "4147_WAYFARER GEN 2 SHINY BLACK G15 GREEN S50 _M\\etl\\product.json",
+    "page_html_path": "4147_WAYFARER GEN 2 SHINY BLACK G15 GREEN S50 _M\\raw\\page.html"
+  },
+  "woocommerce": {
+    "name": "WAYFARER GEN 2 SHINY BLACK G15 GREEN S50 [M]",
+    "description": "WAYFARER GEN 2 SHINY BLACK G15 GREEN S50 [M]\nКультовая форма в современном исполнении. Очки Wayfarer Gen 2 - это обновлённая версия легендарного дизайна, который остаётся актуальным вне времени и трендов.\nГлянцевая чёрная оправа выглядит стильно и универсально, легко сочетается как с повседневной одеждой, так и с более строгими образами. Линзы G-15 зелёного цвета обеспечивают естественную цветопередачу, эффективно снижают яркость солнечного света и повышают визуальный комфорт даже при длительном ношении.\nСредний размер 50 [M] подходит большинству типов лица, обеспечивая удобную посадку без давления и скольжения. Лёгкая, но прочная конструкция делает эти очки практичным выбором для города, путешествий и активного образа жизни.\nПреимущества модели:\n• классический дизайн Wayfarer в обновлённой версии Gen 2\n• глянцевая чёрная оправа - универсальный и стильный вариант\n• зелёные линзы G-15 с комфортной защитой от солнца\n• естественная цветопередача без искажений\n• оптимальный размер для повседневного ношения\nWAYFARER GEN 2 - это выбор тех, кто ценит узнаваемый стиль, комфорт и проверенное качество в каждой детали.",
+    "short_description": "WAYFARER GEN 2 SHINY BLACK G15 GREEN S50 [M]",
+    "regular_price": "59990",
+    "sale_price": "47990",
+    "sku": "wayfarer-gen-2-shiny-black-g15-green-s50-m",
+    "stock_quantity": null,
+    "categories": [
+      "Электроника > Носимые устройства > Умные очки"
+    ],
+    "image": "photos/tr_PROPERTY_15/001_327216bd61ef4196a9ea842315a99a2a.jpg",
+    "gallery": [
+      "photos/tr_PROPERTY_15/002_c68568450a7d401f970a45703f14de5a.jpg",
+      "photos/tr_PROPERTY_15/003_0da8da56188444a782ea8ef993db7656.jpg",
+      "photos/tr_PROPERTY_15/004_ad7dbf9079684a9da5edaf7f5ee74a0a.jpg"
+    ],
+    "attributes": [
+      {
+        "name": "Модель",
+        "options": [
+          "Wayfarer Gen 2"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 1
+      },
+      {
+        "name": "Цвет оправы",
+        "options": [
+          "Чёрный глянцевый (Shiny Black)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 2
+      },
+      {
+        "name": "Цвет линз",
+        "options": [
+          "Зелёный (G15 Green)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 3
+      },
+      {
+        "name": "Размер",
+        "options": [
+          "50 [M]"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 4
+      },
+      {
+        "name": "Тип линз",
+        "options": [
+          "Солнцезащитные"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 5
+      },
+      {
+        "name": "Защита от UV",
+        "options": [
+          "100% UV400"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 6
+      },
+      {
+        "name": "Особенности",
+        "options": [
+          "Естественная цветопередача, снижение бликов"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 7
+      },
+      {
+        "name": "Материал оправы",
+        "options": [
+          "Пластик"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 8
+      },
+      {
+        "name": "Форма",
+        "options": [
+          "Wayfarer"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 9
+      },
+      {
+        "name": "Тип",
+        "options": [
+          "Унисекс"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 10
+      }
+    ],
+    "meta": [
+      {
+        "key": "source_product_id",
+        "value": 4147
+      },
+      {
+        "key": "product_key",
+        "value": "4147_WAYFARER GEN 2 SHINY BLACK G15 GREEN S50 _M"
+      },
+      {
+        "key": "source_product_json_path",
+        "value": "4147_WAYFARER GEN 2 SHINY BLACK G15 GREEN S50 _M\\etl\\product.json"
+      },
+      {
+        "key": "source_page_html_path",
+        "value": "4147_WAYFARER GEN 2 SHINY BLACK G15 GREEN S50 _M\\raw\\page.html"
+      }
+    ],
+    "tags": [],
+    "status": "publish",
+    "weight": null,
+    "length": null,
+    "width": null,
+    "height": null,
+    "mapping_source": "mapping.php"
+  }
+}

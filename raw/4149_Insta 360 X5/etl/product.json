@@ -1,0 +1,489 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4149&WF=Y&find_section_section=271&lang=ru&type=catalog",
+    "product_id": "4149",
+    "fetched_at": "2026-04-02T11:17:12.069565+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Insta 360 X5 - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Insta 360 X5 - Редактирование",
+    "product_dir": "bitrix_export_output\\4149_Insta 360 X5"
+  },
+  "stats": {
+    "field_count": 116,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 7
+  },
+  "fields": {
+    "autosave_id": "212ae481aee6a5fe23254b8b50b5ca864",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Insta 360 X5",
+    "CODE": "insta-360-x5",
+    "SORT": "500",
+    "PROP[15][7651857]": "10487",
+    "PROP[15][7651858]": "10488",
+    "PROP[15][7651859]": "10489",
+    "PROP[15][7651860]": "10490",
+    "PROP[15][7651861]": "10491",
+    "PROP[15][7651862]": "10492",
+    "PROP[15][7651863]": "10493",
+    "PROP[19][n0]": "",
+    "PROP[16][4149:16]": "Insta 360 X5",
+    "PROP[20][4149:20][VALUE]": "",
+    "PROP_20__4149_20__VALUE__TYPE_": "html",
+    "PROP_20__4149_20__VALUE__TEXT_": "<h3>Экшн-камера Insta360 X5 — новый уровень 360° съёмки</h3>\r\n<p>\r\n\t Insta360 X5 — это флагманская 360-градусная экшн-камера, созданная для максимальной свободы съёмки и профессионального результата в любом формате. Камера фиксирует всё пространство вокруг, позволяя выбирать идеальный ракурс уже после записи и не упускать ни одного момента.\r\n</p>\r\n<p>\r\n\t Модель оснащена усовершенствованной оптической системой и крупными сенсорами, благодаря чему изображение остаётся чётким и детализированным даже при сложном освещении. Видео отличается высокой плавностью и естественной цветопередачей, а интеллектуальная стабилизация эффективно устраняет тряску во время движения, спорта или съёмки с рук.\r\n</p>\r\n<p>\r\n\t Корпус Insta360 X5 разработан с расчётом на активное использование: камера устойчива к влаге, пыли и механическим воздействиям, а обновлённая конструкция объективов повышает надёжность в экстремальных условиях. Встроенный аккумулятор обеспечивает продолжительное время работы, позволяя снимать без постоянных остановок на подзарядку.\r\n</p>\r\n<p>\r\n\t Фирменное приложение открывает широкие возможности для редактирования: смена углов обзора, автоматическое кадрирование, эффекты и быстрый экспорт контента для социальных сетей. Insta360 X5 подойдёт как путешественникам и блогерам, так и профессионалам, которым важно сочетание универсальности, качества и удобства.\r\n</p>\r\n<p>\r\n\t Insta360 X5 — одна камера, бесконечное количество ракурсов.\r\n</p>",
+    "PROP[21][4149:21][VALUE]": "",
+    "PROP_21__4149_21__VALUE__TYPE_": "html",
+    "PROP_21__4149_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\tОсновные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\tМодель\r\n\t</td>\r\n\t<td>\r\n\t\tInsta360 X5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТип\r\n\t</td>\r\n\t<td>\r\n\t\t360° экшн-камера\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМаксимальное разрешение видео\r\n\t</td>\r\n\t<td>\r\n\t\t8K30fps 360°\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСенсор\r\n\t</td>\r\n\t<td>\r\n\t\tDual 1/1.28\" CMOS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tВидео\r\n\t</td>\r\n\t<td>\r\n\t\tРежимы видео\r\n\t</td>\r\n\t<td>\r\n\t\t8K30fps / 5.7K60fps / 4K120fps\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСтабилизация\r\n\t</td>\r\n\t<td>\r\n\t\tFlowState + 360° Horizon Lock\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tInstaFrame Mode\r\n\t</td>\r\n\t<td>\r\n\t\tДа — параллельная запись 360° + плоского видео\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tФото\r\n\t</td>\r\n\t<td>\r\n\t\tФото разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t71.9 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tФорматы фото\r\n\t</td>\r\n\t<td>\r\n\t\tDNG / INSP\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tДисплей\r\n\t</td>\r\n\t<td>\r\n\t\tТип\r\n\t</td>\r\n\t<td>\r\n\t\tСенсорный LCD\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазмер\r\n\t</td>\r\n\t<td>\r\n\t\t2.5\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСенсорное управление\r\n\t</td>\r\n\t<td>\r\n\t\tДа\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tСвязь\r\n\t</td>\r\n\t<td>\r\n\t\tБеспроводные интерфейсы\r\n\t</td>\r\n\t<td>\r\n\t\tWi-Fi, Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tУправление через приложение\r\n\t</td>\r\n\t<td>\r\n\t\tДа\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tАккумулятор\r\n\t</td>\r\n\t<td>\r\n\t\tЕмкость\r\n\t</td>\r\n\t<td>\r\n\t\t2400 мА·ч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВремя записи\r\n\t</td>\r\n\t<td>\r\n\t\tдо ~208 мин (Endurance Mode)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tКорпус\r\n\t</td>\r\n\t<td>\r\n\t\tМатериал\r\n\t</td>\r\n\t<td>\r\n\t\tПрочный пластик с устойчивыми линзами\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВодонепроницаемость\r\n\t</td>\r\n\t<td>\r\n\t\tдо 15 м без кейса\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t≈200 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tКомплектация\r\n\t</td>\r\n\t<td>\r\n\t\tВ комплекте\r\n\t</td>\r\n\t<td>\r\n\t\tКамера, аккумулятор, кабель USB-C, базовые защитные линзы\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8700556][VALUE][price]": "49990",
+    "PROP[78][8700556][VALUE][city]": "2350",
+    "PROP[78][8700556][VALUE][old_price]": "53990",
+    "PROP[78][8700557][VALUE][price]": "49990",
+    "PROP[78][8700557][VALUE][city]": "1372",
+    "PROP[78][8700557][VALUE][old_price]": "53990",
+    "PROP[78][8700558][VALUE][price]": "49990",
+    "PROP[78][8700558][VALUE][city]": "3182",
+    "PROP[78][8700558][VALUE][old_price]": "53990",
+    "PROP[78][8700559][VALUE][price]": "49990",
+    "PROP[78][8700559][VALUE][city]": "2752",
+    "PROP[78][8700559][VALUE][old_price]": "53990",
+    "PROP[78][8700560][VALUE][price]": "49990",
+    "PROP[78][8700560][VALUE][city]": "3054",
+    "PROP[78][8700560][VALUE][old_price]": "53990",
+    "PROP[78][8700561][VALUE][price]": "49990",
+    "PROP[78][8700561][VALUE][city]": "2314",
+    "PROP[78][8700561][VALUE][old_price]": "53990",
+    "PROP[78][8700562][VALUE][price]": "49990",
+    "PROP[78][8700562][VALUE][city]": "2345",
+    "PROP[78][8700562][VALUE][old_price]": "59990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Экшн-камера Insta360 X5 купить в Альметьевске | Магазин RBS",
+      "Экшн-камера Insta360 X5 купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить экшн-камеру Insta360 X5 для съемки 360° в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить экшн-камеру Insta360 X5 для съемки 360° в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Insta360 X5",
+      "Insta360 X5"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Insta360 X5 | RBS Альметьевск",
+      "Insta360 X5 | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "insta360-x5-#ELEMENT_ID#",
+      "insta360-x5-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Insta360 X5 | RBS Альметьевск",
+      "Insta360 X5 | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "insta360-x5-#ELEMENT_ID#",
+      "insta360-x5-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "271",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "271",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "4149",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__4149_20__VALUE__TEXT_": {
+      "raw_html": "<h3>Экшн-камера Insta360 X5 — новый уровень 360° съёмки</h3>\r\n<p>\r\n\t Insta360 X5 — это флагманская 360-градусная экшн-камера, созданная для максимальной свободы съёмки и профессионального результата в любом формате. Камера фиксирует всё пространство вокруг, позволяя выбирать идеальный ракурс уже после записи и не упускать ни одного момента.\r\n</p>\r\n<p>\r\n\t Модель оснащена усовершенствованной оптической системой и крупными сенсорами, благодаря чему изображение остаётся чётким и детализированным даже при сложном освещении. Видео отличается высокой плавностью и естественной цветопередачей, а интеллектуальная стабилизация эффективно устраняет тряску во время движения, спорта или съёмки с рук.\r\n</p>\r\n<p>\r\n\t Корпус Insta360 X5 разработан с расчётом на активное использование: камера устойчива к влаге, пыли и механическим воздействиям, а обновлённая конструкция объективов повышает надёжность в экстремальных условиях. Встроенный аккумулятор обеспечивает продолжительное время работы, позволяя снимать без постоянных остановок на подзарядку.\r\n</p>\r\n<p>\r\n\t Фирменное приложение открывает широкие возможности для редактирования: смена углов обзора, автоматическое кадрирование, эффекты и быстрый экспорт контента для социальных сетей. Insta360 X5 подойдёт как путешественникам и блогерам, так и профессионалам, которым важно сочетание универсальности, качества и удобства.\r\n</p>\r\n<p>\r\n\t Insta360 X5 — одна камера, бесконечное количество ракурсов.\r\n</p>",
+      "clean_text": "Экшн-камера Insta360 X5 — новый уровень 360° съёмки\nInsta360 X5 — это флагманская 360-градусная экшн-камера, созданная для максимальной свободы съёмки и профессионального результата в любом формате. Камера фиксирует всё пространство вокруг, позволяя выбирать идеальный ракурс уже после записи и не упускать ни одного момента.\nМодель оснащена усовершенствованной оптической системой и крупными сенсорами, благодаря чему изображение остаётся чётким и детализированным даже при сложном освещении. Видео отличается высокой плавностью и естественной цветопередачей, а интеллектуальная стабилизация эффективно устраняет тряску во время движения, спорта или съёмки с рук.\nКорпус Insta360 X5 разработан с расчётом на активное использование: камера устойчива к влаге, пыли и механическим воздействиям, а обновлённая конструкция объективов повышает надёжность в экстремальных условиях. Встроенный аккумулятор обеспечивает продолжительное время работы, позволяя снимать без постоянных остановок на подзарядку.\nФирменное приложение открывает широкие возможности для редактирования: смена углов обзора, автоматическое кадрирование, эффекты и быстрый экспорт контента для социальных сетей. Insta360 X5 подойдёт как путешественникам и блогерам, так и профессионалам, которым важно сочетание универсальности, качества и удобства.\nInsta360 X5 — одна камера, бесконечное количество ракурсов."
+    },
+    "PROP_21__4149_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\tОсновные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\tМодель\r\n\t</td>\r\n\t<td>\r\n\t\tInsta360 X5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТип\r\n\t</td>\r\n\t<td>\r\n\t\t360° экшн-камера\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМаксимальное разрешение видео\r\n\t</td>\r\n\t<td>\r\n\t\t8K30fps 360°\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСенсор\r\n\t</td>\r\n\t<td>\r\n\t\tDual 1/1.28\" CMOS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tВидео\r\n\t</td>\r\n\t<td>\r\n\t\tРежимы видео\r\n\t</td>\r\n\t<td>\r\n\t\t8K30fps / 5.7K60fps / 4K120fps\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСтабилизация\r\n\t</td>\r\n\t<td>\r\n\t\tFlowState + 360° Horizon Lock\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tInstaFrame Mode\r\n\t</td>\r\n\t<td>\r\n\t\tДа — параллельная запись 360° + плоского видео\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tФото\r\n\t</td>\r\n\t<td>\r\n\t\tФото разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t71.9 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tФорматы фото\r\n\t</td>\r\n\t<td>\r\n\t\tDNG / INSP\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tДисплей\r\n\t</td>\r\n\t<td>\r\n\t\tТип\r\n\t</td>\r\n\t<td>\r\n\t\tСенсорный LCD\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазмер\r\n\t</td>\r\n\t<td>\r\n\t\t2.5\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСенсорное управление\r\n\t</td>\r\n\t<td>\r\n\t\tДа\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tСвязь\r\n\t</td>\r\n\t<td>\r\n\t\tБеспроводные интерфейсы\r\n\t</td>\r\n\t<td>\r\n\t\tWi-Fi, Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tУправление через приложение\r\n\t</td>\r\n\t<td>\r\n\t\tДа\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tАккумулятор\r\n\t</td>\r\n\t<td>\r\n\t\tЕмкость\r\n\t</td>\r\n\t<td>\r\n\t\t2400 мА·ч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВремя записи\r\n\t</td>\r\n\t<td>\r\n\t\tдо ~208 мин (Endurance Mode)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tКорпус\r\n\t</td>\r\n\t<td>\r\n\t\tМатериал\r\n\t</td>\r\n\t<td>\r\n\t\tПрочный пластик с устойчивыми линзами\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВодонепроницаемость\r\n\t</td>\r\n\t<td>\r\n\t\tдо 15 м без кейса\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t≈200 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tКомплектация\r\n\t</td>\r\n\t<td>\r\n\t\tВ комплекте\r\n\t</td>\r\n\t<td>\r\n\t\tКамера, аккумулятор, кабель USB-C, базовые защитные линзы\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nМодель\nInsta360 X5\nТип\n360° экшн-камера\nМаксимальное разрешение видео\n8K30fps 360°\nСенсор\nDual 1/1.28\" CMOS\nВидео\nРежимы видео\n8K30fps / 5.7K60fps / 4K120fps\nСтабилизация\nFlowState + 360° Horizon Lock\nInstaFrame Mode\nДа — параллельная запись 360° + плоского видео\nФото\nФото разрешение\n71.9 МП\nФорматы фото\nDNG / INSP\nДисплей\nТип\nСенсорный LCD\nРазмер\n2.5\"\nСенсорное управление\nДа\nСвязь\nБеспроводные интерфейсы\nWi-Fi, Bluetooth\nУправление через приложение\nДа\nАккумулятор\nЕмкость\n2400 мА·ч\nВремя записи\nдо ~208 мин (Endurance Mode)\nКорпус\nМатериал\nПрочный пластик с устойчивыми линзами\nВодонепроницаемость\nдо 15 м без кейса\nВес\n≈200 г\nКомплектация\nВ комплекте\nКамера, аккумулятор, кабель USB-C, базовые защитные линзы"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10487",
+          "name": "15ee7beaf2bd4722ac21fb12d05474bf.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "104966",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7651857]",
+          "real_url": "https://rbs-store.ru/upload/iblock/2e7/duo9ldezz6h0vdwl03dtq8gug0n9k5tf.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/2e7/200_200_1/duo9ldezz6h0vdwl03dtq8gug0n9k5tf.jpg"
+        },
+        {
+          "file_id": "10488",
+          "name": "814a14f599ec4e7789973fc6a5be38fe.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "111751",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7651858]",
+          "real_url": "https://rbs-store.ru/upload/iblock/551/bh7h03k14en4sewnikdjnoqsnpf6or1y.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/551/200_200_1/bh7h03k14en4sewnikdjnoqsnpf6or1y.jpg"
+        },
+        {
+          "file_id": "10489",
+          "name": "6b6e1d2191b24ccbb86fa6d53aff1785.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "90860",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7651859]",
+          "real_url": "https://rbs-store.ru/upload/iblock/570/69pu1y9o211sezw0qsptqix7irmjzasf.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/570/200_200_1/69pu1y9o211sezw0qsptqix7irmjzasf.jpg"
+        },
+        {
+          "file_id": "10490",
+          "name": "e8d9f39bc42e4000a5da5390edde35c4.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "95777",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7651860]",
+          "real_url": "https://rbs-store.ru/upload/iblock/5de/8twbikjlgb5sj991d67wmv6fvx6bemjl.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/5de/200_200_1/8twbikjlgb5sj991d67wmv6fvx6bemjl.jpg"
+        },
+        {
+          "file_id": "10491",
+          "name": "6d36fdfe0a6845a5b12361b422ff5d47.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "78911",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7651861]",
+          "real_url": "https://rbs-store.ru/upload/iblock/1bd/b3jkn7n4hdsmvn26y3unuzz6wmb7izux.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/1bd/200_200_1/b3jkn7n4hdsmvn26y3unuzz6wmb7izux.jpg"
+        },
+        {
+          "file_id": "10492",
+          "name": "e21fcc46ca2b44adb91527ebc0f0ac7e.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "107679",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7651862]",
+          "real_url": "https://rbs-store.ru/upload/iblock/fcf/i9t4nku3eklise3fzzyk11n12j0nefjk.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/fcf/200_200_1/i9t4nku3eklise3fzzyk11n12j0nefjk.jpg"
+        },
+        {
+          "file_id": "10493",
+          "name": "b686ac79de1643ba9ff5f77911a280c8.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "131051",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7651863]",
+          "real_url": "https://rbs-store.ru/upload/iblock/b35/vopwaf229nesmbsivvx46xlg5u3tum01.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/b35/200_200_1/vopwaf229nesmbsivvx46xlg5u3tum01.jpg"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10487",
+          "name": "15ee7beaf2bd4722ac21fb12d05474bf.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "104966",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7651857]",
+          "real_url": "https://rbs-store.ru/upload/iblock/2e7/duo9ldezz6h0vdwl03dtq8gug0n9k5tf.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/2e7/200_200_1/duo9ldezz6h0vdwl03dtq8gug0n9k5tf.jpg",
+          "local_path": "photos/tr_PROPERTY_15/001_15ee7beaf2bd4722ac21fb12d05474bf.jpg"
+        },
+        {
+          "file_id": "10488",
+          "name": "814a14f599ec4e7789973fc6a5be38fe.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "111751",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7651858]",
+          "real_url": "https://rbs-store.ru/upload/iblock/551/bh7h03k14en4sewnikdjnoqsnpf6or1y.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/551/200_200_1/bh7h03k14en4sewnikdjnoqsnpf6or1y.jpg",
+          "local_path": "photos/tr_PROPERTY_15/002_814a14f599ec4e7789973fc6a5be38fe.jpg"
+        },
+        {
+          "file_id": "10489",
+          "name": "6b6e1d2191b24ccbb86fa6d53aff1785.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "90860",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7651859]",
+          "real_url": "https://rbs-store.ru/upload/iblock/570/69pu1y9o211sezw0qsptqix7irmjzasf.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/570/200_200_1/69pu1y9o211sezw0qsptqix7irmjzasf.jpg",
+          "local_path": "photos/tr_PROPERTY_15/003_6b6e1d2191b24ccbb86fa6d53aff1785.jpg"
+        },
+        {
+          "file_id": "10490",
+          "name": "e8d9f39bc42e4000a5da5390edde35c4.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "95777",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7651860]",
+          "real_url": "https://rbs-store.ru/upload/iblock/5de/8twbikjlgb5sj991d67wmv6fvx6bemjl.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/5de/200_200_1/8twbikjlgb5sj991d67wmv6fvx6bemjl.jpg",
+          "local_path": "photos/tr_PROPERTY_15/004_e8d9f39bc42e4000a5da5390edde35c4.jpg"
+        },
+        {
+          "file_id": "10491",
+          "name": "6d36fdfe0a6845a5b12361b422ff5d47.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "78911",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7651861]",
+          "real_url": "https://rbs-store.ru/upload/iblock/1bd/b3jkn7n4hdsmvn26y3unuzz6wmb7izux.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/1bd/200_200_1/b3jkn7n4hdsmvn26y3unuzz6wmb7izux.jpg",
+          "local_path": "photos/tr_PROPERTY_15/005_6d36fdfe0a6845a5b12361b422ff5d47.jpg"
+        },
+        {
+          "file_id": "10492",
+          "name": "e21fcc46ca2b44adb91527ebc0f0ac7e.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "107679",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7651862]",
+          "real_url": "https://rbs-store.ru/upload/iblock/fcf/i9t4nku3eklise3fzzyk11n12j0nefjk.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/fcf/200_200_1/i9t4nku3eklise3fzzyk11n12j0nefjk.jpg",
+          "local_path": "photos/tr_PROPERTY_15/006_e21fcc46ca2b44adb91527ebc0f0ac7e.jpg"
+        },
+        {
+          "file_id": "10493",
+          "name": "b686ac79de1643ba9ff5f77911a280c8.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "131051",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7651863]",
+          "real_url": "https://rbs-store.ru/upload/iblock/b35/vopwaf229nesmbsivvx46xlg5u3tum01.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/b35/200_200_1/vopwaf229nesmbsivvx46xlg5u3tum01.jpg",
+          "local_path": "photos/tr_PROPERTY_15/007_b686ac79de1643ba9ff5f77911a280c8.jpg"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/2e7/duo9ldezz6h0vdwl03dtq8gug0n9k5tf.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/2e7/duo9ldezz6h0vdwl03dtq8gug0n9k5tf.jpg",
+      "name": "15ee7beaf2bd4722ac21fb12d05474bf.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_15ee7beaf2bd4722ac21fb12d05474bf.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/551/bh7h03k14en4sewnikdjnoqsnpf6or1y.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/551/bh7h03k14en4sewnikdjnoqsnpf6or1y.jpg",
+      "name": "814a14f599ec4e7789973fc6a5be38fe.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_814a14f599ec4e7789973fc6a5be38fe.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/570/69pu1y9o211sezw0qsptqix7irmjzasf.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/570/69pu1y9o211sezw0qsptqix7irmjzasf.jpg",
+      "name": "6b6e1d2191b24ccbb86fa6d53aff1785.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_6b6e1d2191b24ccbb86fa6d53aff1785.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/5de/8twbikjlgb5sj991d67wmv6fvx6bemjl.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/5de/8twbikjlgb5sj991d67wmv6fvx6bemjl.jpg",
+      "name": "e8d9f39bc42e4000a5da5390edde35c4.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_e8d9f39bc42e4000a5da5390edde35c4.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/1bd/b3jkn7n4hdsmvn26y3unuzz6wmb7izux.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/1bd/b3jkn7n4hdsmvn26y3unuzz6wmb7izux.jpg",
+      "name": "6d36fdfe0a6845a5b12361b422ff5d47.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/005_6d36fdfe0a6845a5b12361b422ff5d47.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/fcf/i9t4nku3eklise3fzzyk11n12j0nefjk.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/fcf/i9t4nku3eklise3fzzyk11n12j0nefjk.jpg",
+      "name": "e21fcc46ca2b44adb91527ebc0f0ac7e.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/006_e21fcc46ca2b44adb91527ebc0f0ac7e.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/b35/vopwaf229nesmbsivvx46xlg5u3tum01.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/b35/vopwaf229nesmbsivvx46xlg5u3tum01.jpg",
+      "name": "b686ac79de1643ba9ff5f77911a280c8.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/007_b686ac79de1643ba9ff5f77911a280c8.jpg"
+    }
+  ],
+  "page_photo_candidates": []
+}

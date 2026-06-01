@@ -1,0 +1,520 @@
+{
+  "name": "Apple iPhone 16e 256GB White",
+  "description": "iPhone 16e от Apple сочетает элегантный дизайн и передовые технологии. Корпус выполнен из прочного авиационного алюминия, что обеспечивает надежность и долговечность устройства. Доступен в классических цветах - черном и белом, подчеркивающих его стильный внешний вид.\n6.1-дюймовый Super Retina XDR дисплей\nЯркий OLED-экран с разрешением 2532 × 1170 пикселей и частотой обновления 60 Гц.\nВысокая контрастность и точная цветопередача для комфортного просмотра контента.\nИдеально подходит для просмотра видео, игр и работы с графикой.\nПроизводительность и автономность\nОснащен процессором Apple A18 и 8 ГБ оперативной памяти для быстрой и стабильной работы.\nДо 26 часов воспроизведения видео благодаря энергоэффективности Apple Silicon.\nПоддержка быстрой зарядки через USB-C и беспроводной зарядки по стандарту Qi.\nНовая система камер\n48-мегапиксельная основная камера Fusion для детализированных и четких фотографий.\nДвукратный оптический зум для качественного приближения без потери качества.\nСъемка видео в формате 4K Dolby Vision с профессиональным качеством изображения и звука.",
+  "short_description": "iPhone 16e от Apple сочетает элегантный дизайн и передовые технологии. Корпус выполнен из прочного авиационного алюминия, что обеспечивает надежность и долговечность устройства. Доступен в классических цветах - черном и белом, подчеркивающих его стильный внешний вид.",
+  "regular_price": "68990",
+  "sale_price": "53990",
+  "sku": "apple-iphone-16e-256gb-white",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Смартфоны > Apple > iPhone"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-02 в 03.02.59.png",
+  "gallery": [],
+  "attributes": [
+    {
+      "name": "Серия",
+      "options": [
+        "iPhone 16e"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Память",
+      "options": [
+        "256 ГБ"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "«White»"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Процессор",
+      "options": [
+        "A18 Bionic"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Диагональ",
+      "options": [
+        "6,1"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Разрешение",
+      "options": [
+        "2532x1170"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Максимальная яркость",
+      "options": [
+        "1200 нит"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Контрастность",
+      "options": [
+        "2000000:1"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Плотность пикселей на дюйм",
+      "options": [
+        "460 пикс/дюйм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Тип дисплея",
+      "options": [
+        "OLED"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Технологии дисплея",
+      "options": [
+        "True Tone"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Разрешение камеры",
+      "options": [
+        "48 Мп"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Тип объектива",
+      "options": [
+        "Fusion"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Диафрагма",
+      "options": [
+        "Fusion:48 МП ƒ/1.6"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Стабилизация изображения",
+      "options": [
+        "Оптическая стабилизация изображения"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Зум (фото)",
+      "options": [
+        "Опции 1x, 2x оптического увеличения"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Количество линз",
+      "options": [
+        "Антибликовое покрытие линз (Fusion)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    },
+    {
+      "name": "Защита объектива",
+      "options": [
+        "Сапфировое стекло"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 18
+    },
+    {
+      "name": "Функции камеры",
+      "options": [
+        "Вспышка True Tone / Режим «Портрет» / Функция Smart HDR 5 / Панорамная съёмка"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 19
+    },
+    {
+      "name": "Разрешение видео",
+      "options": [
+        "Видео в формате 4K Dolby Vision со скоростью 24, 25, 30 или 60 кадров в секунду"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 20
+    },
+    {
+      "name": "Разрешение замедленного видео",
+      "options": [
+        "Замедленное видео со стабилизацией"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 21
+    },
+    {
+      "name": "Зум (видео)",
+      "options": [
+        "Цифровой 9х / Оптический 2x (на уменьшение) / Диапазон оптического зума 6x"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 22
+    },
+    {
+      "name": "Функции видео",
+      "options": [
+        "Замедленное видео со стабилизацией/ Замедленная сьемка в ночном режиме/ Оптическая стабилизация изображения/ Снижение уровня шума от ветра / Аудио микс"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 23
+    },
+    {
+      "name": "Разрешение фронтальной камеры",
+      "options": [
+        "12 Мп"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 24
+    },
+    {
+      "name": "Диафрагма фронтальной камеры",
+      "options": [
+        "ƒ/1.9"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 25
+    },
+    {
+      "name": "Разрешение видео фронтальной камеры",
+      "options": [
+        "Запись видео в формате 4K Dolby Vision со скоростью 24, 25, 30 или 60 кадров в секунду"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 26
+    },
+    {
+      "name": "Функции фронтальной камеры",
+      "options": [
+        "Поддержка замедленного видео / Краткое видео / Стабилизация видео (4К, 1080р и 720р)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 27
+    },
+    {
+      "name": "Сотовая и беспроводная сеть",
+      "options": [
+        "5G (sub-6 GHz) / Gigabit Class LTE / Wi-Fi 7 (802.11ax)/WLAN / Bluetooth 5.3"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 28
+    },
+    {
+      "name": "Навигация",
+      "options": [
+        "GPS / ГЛОНАСС / Galileo / QZSS / BeiDou"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 29
+    },
+    {
+      "name": "Разъём",
+      "options": [
+        "USB Type-C"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 30
+    },
+    {
+      "name": "SIM-карта",
+      "options": [
+        "dual-SIM"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 31
+    },
+    {
+      "name": "Тип аккумулятора",
+      "options": [
+        "Li-Ion"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 32
+    },
+    {
+      "name": "Зарядка",
+      "options": [
+        "От сети / От компьютера / Беспроводная"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 33
+    },
+    {
+      "name": "Воспроизведение видео",
+      "options": [
+        "До 26 часов"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 34
+    },
+    {
+      "name": "Просмотр видео в режиме стриминга",
+      "options": [
+        "До 21 часов"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 35
+    },
+    {
+      "name": "Воспроизведение аудио",
+      "options": [
+        "До 90 часов"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 36
+    },
+    {
+      "name": "Материал",
+      "options": [
+        "Алюминий"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 37
+    },
+    {
+      "name": "Высота",
+      "options": [
+        "146,7 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 38
+    },
+    {
+      "name": "Ширина",
+      "options": [
+        "71,5 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 39
+    },
+    {
+      "name": "Толщина",
+      "options": [
+        "7,8 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 40
+    },
+    {
+      "name": "Вес",
+      "options": [
+        "167 г"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 41
+    },
+    {
+      "name": "Поддержка MagSafe",
+      "options": [
+        "Нет"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 42
+    },
+    {
+      "name": "Тип разблокировки",
+      "options": [
+        "Face ID"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 43
+    },
+    {
+      "name": "Кнопка Action",
+      "options": [
+        "Да"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 44
+    },
+    {
+      "name": "Датчики",
+      "options": [
+        "Трёхосевой гироскоп / Акселерометр / Барометр / Датчик приближения"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 45
+    },
+    {
+      "name": "Защита от воды",
+      "options": [
+        "До 30 минут при погружении до 6 метров"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 46
+    },
+    {
+      "name": "Доп. возможности",
+      "options": [
+        "Apple Pay / Siri / Экстренный вызов SOS через спутник"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 47
+    },
+    {
+      "name": "Страна производителя",
+      "options": [
+        "Китай"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 48
+    },
+    {
+      "name": "Гарантия, мес",
+      "options": [
+        "12"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 49
+    },
+    {
+      "name": "Срок службы, мес",
+      "options": [
+        "12"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 50
+    },
+    {
+      "name": "В комплекте",
+      "options": [
+        "Кабель USB-С (1 м)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 51
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 2447
+    },
+    {
+      "key": "product_key",
+      "value": "2447_Apple iPhone 16e 256GB White"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "2447_Apple iPhone 16e 256GB White\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "2447_Apple iPhone 16e 256GB White\\raw\\page.html"
+    },
+    {
+      "key": "property_29_id",
+      "value": 45
+    },
+    {
+      "key": "property_31_id",
+      "value": 1442
+    },
+    {
+      "key": "property_30_ids",
+      "value": [
+        2445
+      ]
+    },
+    {
+      "key": "property_32_ids",
+      "value": [
+        2446
+      ]
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": "167 г",
+  "length": null,
+  "width": "71,5 мм",
+  "height": "146,7 мм",
+  "mapping_source": "mapping.php"
+}

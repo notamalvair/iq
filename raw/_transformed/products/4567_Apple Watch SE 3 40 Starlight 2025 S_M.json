@@ -1,0 +1,435 @@
+{
+  "product_id": 4567,
+  "name": "Apple Watch SE 3 40 Starlight 2025 S/M",
+  "code": "apple-watch-se-3-40-starlight-2025-s-m",
+  "active": true,
+  "sort": 500,
+  "product_key": "4567_Apple Watch SE 3 40 Starlight 2025 S_M",
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4567&WF=Y&find_section_section=353&lang=ru&type=catalog",
+    "fetched_at": "2026-04-02T11:24:36.631158+00:00",
+    "raw_html_path": "raw/page.html",
+    "product_dir": "bitrix_export_output\\4567_Apple Watch SE 3 40 Starlight 2025 S_M"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Apple Watch SE 3 40 Starlight 2025 S/M - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Apple Watch SE 3 40 Starlight 2025 S/M - Редактирование"
+  },
+  "sections": {
+    "section_ids": [
+      353
+    ],
+    "primary_section_id": 0,
+    "find_section_section": 353
+  },
+  "content": {
+    "preview_text": "",
+    "preview_text_type": "text",
+    "detail_text": "",
+    "detail_text_type": "text",
+    "marketing_html": "Apple Watch SE 3 40 mm Starlight\r\nОписание для сайта (чисто и по делу)\r\nApple Watch SE (3‑е поколение) в корпусе 40 мм цвета Starlight с ремешком S/M. Смарт‑часы с Retina‑дисплеем, мониторингом активности и здоровья, поддержкой уведомлений и быстрым доступом к функциям при подключении к iPhone. Прочные, водонепроницаемые до 50 м и с временем автономной работы до 18 часов.",
+    "marketing_text": "Apple Watch SE 3 40 mm Starlight\r\nОписание для сайта (чисто и по делу)\r\nApple Watch SE (3‑е поколение) в корпусе 40 мм цвета Starlight с ремешком S/M. Смарт‑часы с Retina‑дисплеем, мониторингом активности и здоровья, поддержкой уведомлений и быстрым доступом к функциям при подключении к iPhone. Прочные, водонепроницаемые до 50 м и с временем автономной работы до 18 часов.",
+    "specs_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\tОсновные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\tСерия\r\n\t</td>\r\n\t<td>\r\n\t\tWatch SE 2025\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет\r\n\t</td>\r\n\t<td>\r\n\t\tStarlight\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦиферблат\r\n\t</td>\r\n\t<td>\r\n\t\t40 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазмер ремешка\r\n\t</td>\r\n\t<td>\r\n\t\tS/M (130–180 мм)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tОбщие\r\n\t</td>\r\n\t<td>\r\n\t\tДатчики\r\n\t</td>\r\n\t<td>\r\n\t\tОптический датчик сердечного ритма 2‑го поколения / Температура / Компас / Высотомер / Гироскоп / Акселерометр / Датчик освещённости / Обнаружение падения / Экстренные вызовы / Siri\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tУведомления\r\n\t</td>\r\n\t<td>\r\n\t\tВходящие/пропущенные вызовы / SMS / Почта / Календарь / Уровень заряда iPhone\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tПроцессор\r\n\t</td>\r\n\t<td>\r\n\t\tМодель процессора\r\n\t</td>\r\n\t<td>\r\n\t\tApple S10\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tСвязь\r\n\t</td>\r\n\t<td>\r\n\t\tБеспроводная связь\r\n\t</td>\r\n\t<td>\r\n\t\tWi‑Fi (802.11 b/g/n, 2,4/5 ГГц) / Bluetooth 5.3 / GPS / NFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\tДисплей\r\n\t</td>\r\n\t<td>\r\n\t\tТип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\tOLED LTPO с Always‑On Retina\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСенсорный дисплей\r\n\t</td>\r\n\t<td>\r\n\t\tДа\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЯркость\r\n\t</td>\r\n\t<td>\r\n\t\tДо 1000 кд/м²\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазрешение\r\n\t</td>\r\n\t<td>\r\n\t\t324×394 пикс.\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСтекло\r\n\t</td>\r\n\t<td>\r\n\t\tIon‑X\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tПитание\r\n\t</td>\r\n\t<td>\r\n\t\tТип аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\tLi‑Ion, встроенный\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВремя автономной работы\r\n\t</td>\r\n\t<td>\r\n\t\tДо 18 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tБыстрая зарядка\r\n\t</td>\r\n\t<td>\r\n\t\tДа (до ~80% за ~45 мин)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"9\">\r\n\t\tКорпус\r\n\t</td>\r\n\t<td>\r\n\t\tМатериал ремешка\r\n\t</td>\r\n\t<td>\r\n\t\tСиликон\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТип застёжки\r\n\t</td>\r\n\t<td>\r\n\t\tPin‑and‑tuck\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет корпуса\r\n\t</td>\r\n\t<td>\r\n\t\tStarlight\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМатериал корпуса\r\n\t</td>\r\n\t<td>\r\n\t\tАлюминий\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМатериал задней панели\r\n\t</td>\r\n\t<td>\r\n\t\tКомпозит / сапфирное стекло\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tДлина\r\n\t</td>\r\n\t<td>\r\n\t\t40 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tШирина\r\n\t</td>\r\n\t<td>\r\n\t\t34 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТолщина\r\n\t</td>\r\n\t<td>\r\n\t\t10,7 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t~26,3–26,4 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tДополнительно\r\n\t</td>\r\n\t<td>\r\n\t\tЗащита\r\n\t</td>\r\n\t<td>\r\n\t\tВодонепроницаемость до 50 м\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tКомплектация\r\n\t</td>\r\n\t<td>\r\n\t\tВ комплекте\r\n\t</td>\r\n\t<td>\r\n\t\tМагнитный кабель для зарядки\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tЗаводские данные\r\n\t</td>\r\n\t<td>\r\n\t\tСтрана производителя\r\n\t</td>\r\n\t<td>\r\n\t\tКитай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСрок службы\r\n\t</td>\r\n\t<td>\r\n\t\t12 мес\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "specs_text": "Основные характеристики\nСерия\nWatch SE 2025\nЦвет\nStarlight\nЦиферблат\n40 мм\nРазмер ремешка\nS/M (130–180 мм)\nОбщие\nДатчики\nОптический датчик сердечного ритма 2‑го поколения / Температура / Компас / Высотомер / Гироскоп / Акселерометр / Датчик освещённости / Обнаружение падения / Экстренные вызовы / Siri\nУведомления\nВходящие/пропущенные вызовы / SMS / Почта / Календарь / Уровень заряда iPhone\nПроцессор\nМодель процессора\nApple S10\nСвязь\nБеспроводная связь\nWi‑Fi (802.11 b/g/n, 2,4/5 ГГц) / Bluetooth 5.3 / GPS / NFC\nДисплей\nТип дисплея\nOLED LTPO с Always‑On Retina\nСенсорный дисплей\nДа\nЯркость\nДо 1000 кд/м²\nРазрешение\n324×394 пикс.\nСтекло\nIon‑X\nПитание\nТип аккумулятора\nLi‑Ion, встроенный\nВремя автономной работы\nДо 18 часов\nБыстрая зарядка\nДа (до ~80% за ~45 мин)\nКорпус\nМатериал ремешка\nСиликон\nТип застёжки\nPin‑and‑tuck\nЦвет корпуса\nStarlight\nМатериал корпуса\nАлюминий\nМатериал задней панели\nКомпозит / сапфирное стекло\nДлина\n40 мм\nШирина\n34 мм\nТолщина\n10,7 мм\nВес\n~26,3–26,4 г\nДополнительно\nЗащита\nВодонепроницаемость до 50 м\nКомплектация\nВ комплекте\nМагнитный кабель для зарядки\nЗаводские данные\nСтрана производителя\nКитай\nСрок службы\n12 мес",
+    "spec_rows": [
+      {
+        "section": "Основные характеристики",
+        "name": "Серия",
+        "value": "Watch SE 2025"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "Цвет",
+        "value": "Starlight"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "Циферблат",
+        "value": "40 мм"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "Размер ремешка",
+        "value": "S/M (130–180 мм)"
+      },
+      {
+        "section": "Общие",
+        "name": "Датчики",
+        "value": "Оптический датчик сердечного ритма 2‑го поколения / Температура / Компас / Высотомер / Гироскоп / Акселерометр / Датчик освещённости / Обнаружение падения / Экстренные вызовы / Siri"
+      },
+      {
+        "section": "Общие",
+        "name": "Уведомления",
+        "value": "Входящие/пропущенные вызовы / SMS / Почта / Календарь / Уровень заряда iPhone"
+      },
+      {
+        "section": "Процессор",
+        "name": "Модель процессора",
+        "value": "Apple S10"
+      },
+      {
+        "section": "Связь",
+        "name": "Беспроводная связь",
+        "value": "Wi‑Fi (802.11 b/g/n, 2,4/5 ГГц) / Bluetooth 5.3 / GPS / NFC"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Тип дисплея",
+        "value": "OLED LTPO с Always‑On Retina"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Сенсорный дисплей",
+        "value": "Да"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Яркость",
+        "value": "До 1000 кд/м²"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Разрешение",
+        "value": "324×394 пикс."
+      },
+      {
+        "section": "Дисплей",
+        "name": "Стекло",
+        "value": "Ion‑X"
+      },
+      {
+        "section": "Питание",
+        "name": "Тип аккумулятора",
+        "value": "Li‑Ion, встроенный"
+      },
+      {
+        "section": "Питание",
+        "name": "Время автономной работы",
+        "value": "До 18 часов"
+      },
+      {
+        "section": "Питание",
+        "name": "Быстрая зарядка",
+        "value": "Да (до ~80% за ~45 мин)"
+      },
+      {
+        "section": "Корпус",
+        "name": "Материал ремешка",
+        "value": "Силикон"
+      },
+      {
+        "section": "Корпус",
+        "name": "Тип застёжки",
+        "value": "Pin‑and‑tuck"
+      },
+      {
+        "section": "Корпус",
+        "name": "Цвет корпуса",
+        "value": "Starlight"
+      },
+      {
+        "section": "Корпус",
+        "name": "Материал корпуса",
+        "value": "Алюминий"
+      },
+      {
+        "section": "Корпус",
+        "name": "Материал задней панели",
+        "value": "Композит / сапфирное стекло"
+      },
+      {
+        "section": "Корпус",
+        "name": "Длина",
+        "value": "40 мм"
+      },
+      {
+        "section": "Корпус",
+        "name": "Ширина",
+        "value": "34 мм"
+      },
+      {
+        "section": "Корпус",
+        "name": "Толщина",
+        "value": "10,7 мм"
+      },
+      {
+        "section": "Корпус",
+        "name": "Вес",
+        "value": "~26,3–26,4 г"
+      },
+      {
+        "section": "Дополнительно",
+        "name": "Защита",
+        "value": "Водонепроницаемость до 50 м"
+      },
+      {
+        "section": "Комплектация",
+        "name": "В комплекте",
+        "value": "Магнитный кабель для зарядки"
+      },
+      {
+        "section": "Заводские данные",
+        "name": "Страна производителя",
+        "value": "Китай"
+      },
+      {
+        "section": "Заводские данные",
+        "name": "Срок службы",
+        "value": "12 мес"
+      }
+    ]
+  },
+  "seo": {
+    "meta_title": "Apple Watch SE 3 40mm GPS Starlight (Звездный свет) купить в Альметьевске | Магазин RBS",
+    "meta_keywords": null,
+    "meta_description": "Купить Apple Watch SE 3 (GPS) 40 мм в корпусе «Звездный свет» (Starlight) с ремешком Starlight в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+    "page_title": "Apple Watch SE 3 (GPS) 40 мм «Звездный свет» (Starlight) с ремешком Starlight S/M 2025",
+    "tags": ""
+  },
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/185/i4r81ymn12ptxgnji55nks3d6wa9rz5x.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/185/i4r81ymn12ptxgnji55nks3d6wa9rz5x.jpg",
+      "name": "d577dda10b024427951509d421db8c2c.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_d577dda10b024427951509d421db8c2c.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/45d/vw070g8yt1nx2z5t92nebb2746tpzrkt.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/45d/vw070g8yt1nx2z5t92nebb2746tpzrkt.jpg",
+      "name": "e119e22445f74e3fa58a7bd005b9aaaf.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_e119e22445f74e3fa58a7bd005b9aaaf.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/ce4/k2ks4pe9d62wfo5ms3bowvcjaavxq1mp.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/ce4/k2ks4pe9d62wfo5ms3bowvcjaavxq1mp.jpg",
+      "name": "85c3c20225524df1bc1bb6bc37762450.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_85c3c20225524df1bc1bb6bc37762450.jpg"
+    }
+  ],
+  "photo_file_ids": [
+    10736,
+    10737,
+    10738
+  ],
+  "pricing": {
+    "offers": [
+      {
+        "row_key": "8714108",
+        "city_id": 2350,
+        "price": 27990,
+        "old_price": 35990,
+        "discount": 8000
+      },
+      {
+        "row_key": "8714109",
+        "city_id": 1372,
+        "price": 27990,
+        "old_price": 35990,
+        "discount": 8000
+      },
+      {
+        "row_key": "8714110",
+        "city_id": 3182,
+        "price": 27990,
+        "old_price": 35990,
+        "discount": 8000
+      },
+      {
+        "row_key": "8714111",
+        "city_id": 2752,
+        "price": 27990,
+        "old_price": 35990,
+        "discount": 8000
+      },
+      {
+        "row_key": "8714112",
+        "city_id": 3054,
+        "price": 27990,
+        "old_price": 35990,
+        "discount": 8000
+      },
+      {
+        "row_key": "8714113",
+        "city_id": 2314,
+        "price": 27990,
+        "old_price": 35990,
+        "discount": 8000
+      }
+    ],
+    "min_price": 27990,
+    "max_price": 27990,
+    "cities": [
+      1372,
+      2314,
+      2350,
+      2752,
+      3054,
+      3182
+    ]
+  },
+  "relations": {
+    "property_30_ids": [],
+    "property_32_ids": [],
+    "property_29_id": null,
+    "property_31_id": null
+  },
+  "flags": {
+    "property_18": [
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "properties": {
+    "html": {
+      "20": {
+        "type": "html",
+        "text": "Apple Watch SE 3 40 mm Starlight\r\nОписание для сайта (чисто и по делу)\r\nApple Watch SE (3‑е поколение) в корпусе 40 мм цвета Starlight с ремешком S/M. Смарт‑часы с Retina‑дисплеем, мониторингом активности и здоровья, поддержкой уведомлений и быстрым доступом к функциям при подключении к iPhone. Прочные, водонепроницаемые до 50 м и с временем автономной работы до 18 часов.",
+        "clean_text": "Apple Watch SE 3 40 mm Starlight\r\nОписание для сайта (чисто и по делу)\r\nApple Watch SE (3‑е поколение) в корпусе 40 мм цвета Starlight с ремешком S/M. Смарт‑часы с Retina‑дисплеем, мониторингом активности и здоровья, поддержкой уведомлений и быстрым доступом к функциям при подключении к iPhone. Прочные, водонепроницаемые до 50 м и с временем автономной работы до 18 часов."
+      },
+      "21": {
+        "type": "html",
+        "text": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\tОсновные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\tСерия\r\n\t</td>\r\n\t<td>\r\n\t\tWatch SE 2025\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет\r\n\t</td>\r\n\t<td>\r\n\t\tStarlight\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦиферблат\r\n\t</td>\r\n\t<td>\r\n\t\t40 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазмер ремешка\r\n\t</td>\r\n\t<td>\r\n\t\tS/M (130–180 мм)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tОбщие\r\n\t</td>\r\n\t<td>\r\n\t\tДатчики\r\n\t</td>\r\n\t<td>\r\n\t\tОптический датчик сердечного ритма 2‑го поколения / Температура / Компас / Высотомер / Гироскоп / Акселерометр / Датчик освещённости / Обнаружение падения / Экстренные вызовы / Siri\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tУведомления\r\n\t</td>\r\n\t<td>\r\n\t\tВходящие/пропущенные вызовы / SMS / Почта / Календарь / Уровень заряда iPhone\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tПроцессор\r\n\t</td>\r\n\t<td>\r\n\t\tМодель процессора\r\n\t</td>\r\n\t<td>\r\n\t\tApple S10\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tСвязь\r\n\t</td>\r\n\t<td>\r\n\t\tБеспроводная связь\r\n\t</td>\r\n\t<td>\r\n\t\tWi‑Fi (802.11 b/g/n, 2,4/5 ГГц) / Bluetooth 5.3 / GPS / NFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\tДисплей\r\n\t</td>\r\n\t<td>\r\n\t\tТип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\tOLED LTPO с Always‑On Retina\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСенсорный дисплей\r\n\t</td>\r\n\t<td>\r\n\t\tДа\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЯркость\r\n\t</td>\r\n\t<td>\r\n\t\tДо 1000 кд/м²\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазрешение\r\n\t</td>\r\n\t<td>\r\n\t\t324×394 пикс.\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСтекло\r\n\t</td>\r\n\t<td>\r\n\t\tIon‑X\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tПитание\r\n\t</td>\r\n\t<td>\r\n\t\tТип аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\tLi‑Ion, встроенный\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВремя автономной работы\r\n\t</td>\r\n\t<td>\r\n\t\tДо 18 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tБыстрая зарядка\r\n\t</td>\r\n\t<td>\r\n\t\tДа (до ~80% за ~45 мин)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"9\">\r\n\t\tКорпус\r\n\t</td>\r\n\t<td>\r\n\t\tМатериал ремешка\r\n\t</td>\r\n\t<td>\r\n\t\tСиликон\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТип застёжки\r\n\t</td>\r\n\t<td>\r\n\t\tPin‑and‑tuck\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет корпуса\r\n\t</td>\r\n\t<td>\r\n\t\tStarlight\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМатериал корпуса\r\n\t</td>\r\n\t<td>\r\n\t\tАлюминий\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМатериал задней панели\r\n\t</td>\r\n\t<td>\r\n\t\tКомпозит / сапфирное стекло\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tДлина\r\n\t</td>\r\n\t<td>\r\n\t\t40 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tШирина\r\n\t</td>\r\n\t<td>\r\n\t\t34 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТолщина\r\n\t</td>\r\n\t<td>\r\n\t\t10,7 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t~26,3–26,4 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tДополнительно\r\n\t</td>\r\n\t<td>\r\n\t\tЗащита\r\n\t</td>\r\n\t<td>\r\n\t\tВодонепроницаемость до 50 м\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tКомплектация\r\n\t</td>\r\n\t<td>\r\n\t\tВ комплекте\r\n\t</td>\r\n\t<td>\r\n\t\tМагнитный кабель для зарядки\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tЗаводские данные\r\n\t</td>\r\n\t<td>\r\n\t\tСтрана производителя\r\n\t</td>\r\n\t<td>\r\n\t\tКитай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСрок службы\r\n\t</td>\r\n\t<td>\r\n\t\t12 мес\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+        "clean_text": "Основные характеристики\nСерия\nWatch SE 2025\nЦвет\nStarlight\nЦиферблат\n40 мм\nРазмер ремешка\nS/M (130–180 мм)\nОбщие\nДатчики\nОптический датчик сердечного ритма 2‑го поколения / Температура / Компас / Высотомер / Гироскоп / Акселерометр / Датчик освещённости / Обнаружение падения / Экстренные вызовы / Siri\nУведомления\nВходящие/пропущенные вызовы / SMS / Почта / Календарь / Уровень заряда iPhone\nПроцессор\nМодель процессора\nApple S10\nСвязь\nБеспроводная связь\nWi‑Fi (802.11 b/g/n, 2,4/5 ГГц) / Bluetooth 5.3 / GPS / NFC\nДисплей\nТип дисплея\nOLED LTPO с Always‑On Retina\nСенсорный дисплей\nДа\nЯркость\nДо 1000 кд/м²\nРазрешение\n324×394 пикс.\nСтекло\nIon‑X\nПитание\nТип аккумулятора\nLi‑Ion, встроенный\nВремя автономной работы\nДо 18 часов\nБыстрая зарядка\nДа (до ~80% за ~45 мин)\nКорпус\nМатериал ремешка\nСиликон\nТип застёжки\nPin‑and‑tuck\nЦвет корпуса\nStarlight\nМатериал корпуса\nАлюминий\nМатериал задней панели\nКомпозит / сапфирное стекло\nДлина\n40 мм\nШирина\n34 мм\nТолщина\n10,7 мм\nВес\n~26,3–26,4 г\nДополнительно\nЗащита\nВодонепроницаемость до 50 м\nКомплектация\nВ комплекте\nМагнитный кабель для зарядки\nЗаводские данные\nСтрана производителя\nКитай\nСрок службы\n12 мес"
+      }
+    },
+    "generic": {
+      "16": [
+        "Apple Watch SE 3 40 Starlight 2025 S/M"
+      ]
+    },
+    "raw_field_count": 109
+  },
+  "system_fields": {
+    "autosave_id": "265a9405ddc544a1620ecd4f5bbaecef7",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Apple Watch SE 3 40mm GPS Starlight (Звездный свет) купить в Альметьевске | Магазин RBS",
+      "Apple Watch SE 3 40mm GPS Starlight (Звездный свет) купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Apple Watch SE 3 (GPS) 40 мм в корпусе «Звездный свет» (Starlight) с ремешком Starlight в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Apple Watch SE 3 (GPS) 40 мм в корпусе «Звездный свет» (Starlight) с ремешком Starlight в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Apple Watch SE 3 (GPS) 40 мм «Звездный свет» (Starlight) с ремешком Starlight S/M 2025",
+      "Apple Watch SE 3 (GPS) 40 мм «Звездный свет» (Starlight) с ремешком Starlight S/M 2025"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple Watch SE 3 40mm GPS Starlight | RBS Альметьевск",
+      "Apple Watch SE 3 40mm GPS Starlight | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-watch-se-3-40mm-gps-starlight-#ELEMENT_ID#",
+      "apple-watch-se-3-40mm-gps-starlight-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple Watch SE 3 40mm GPS Starlight | RBS Альметьевск",
+      "Apple Watch SE 3 40mm GPS Starlight | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-watch-se-3-40mm-gps-starlight-#ELEMENT_ID#",
+      "apple-watch-se-3-40mm-gps-starlight-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "ck_TAGS": false,
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "TMP_ID": "0"
+  },
+  "summary": {
+    "photo_count": 3,
+    "price_count": 6,
+    "generic_property_count": 1,
+    "spec_row_count": 29
+  }
+}

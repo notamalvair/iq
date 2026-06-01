@@ -1,0 +1,221 @@
+{
+  "name": "Apple Watch Series 11 Space Gray 42mm",
+  "description": "Apple Watch Series 11 42mm - стиль, технологии и мощь в одном корпусе\nАбсолютно новые Apple Watch Series 11 - это идеальное сочетание премиального дизайна и передовых функций для тех, кто ценит комфорт, стиль и контроль над своим днём.\n• Совершенный дисплей - увеличенная диагональ 42 мм с яркостью до 2000 нит, чёткое изображение даже под солнцем.\n• Производительность нового уровня - мощный чип S11 обеспечивает быструю работу и плавность во всём.\n• Следи за здоровьем - датчики ЭКГ, насыщения кислорода в крови (SpO₂), пульс, сон, активность и тренировки.\n• Защита от воды - можно спокойно плавать и не бояться дождя.\n• Уведомления и звонки на запястье - оставайся на связи без телефона.\n• Батарея до 36 часов работы - зарядки хватает на весь день и больше.\nApple Watch Series 11 - это не просто часы, это стиль жизни. Подойдут для спорта, деловых встреч и повседневного ношения.",
+  "short_description": "Apple Watch Series 11 42mm - стиль, технологии и мощь в одном корпусе",
+  "regular_price": "8990",
+  "sale_price": null,
+  "sku": "apple-watch-series-11-space-gray-42mm",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Смарт-часы > Apple Watch"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_optimize.webp",
+  "gallery": [],
+  "attributes": [
+    {
+      "name": "Серия",
+      "options": [
+        "Watch Series 11"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "Space Gray"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Циферблат",
+      "options": [
+        "42 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Вес (алюминий)",
+      "options": [
+        "34,9 г"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Датчики",
+      "options": [
+        "Электрический и оптический датчики сердечного ритма 4 поколения / Датчик SpO₂ / Датчик температуры / Компас / Высотомер / Акселерометр / Гироскоп / Датчик освещённости"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Уведомления",
+      "options": [
+        "Входящие и пропущенные вызовы / SMS / Почта / Приложения"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Модель процессора",
+      "options": [
+        "Apple S11 SiP"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Беспроводная сеть",
+      "options": [
+        "Wi-Fi (802.11n) / Bluetooth 5.3 / GPS"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Тип дисплея",
+      "options": [
+        "Всегда включённый OLED LTPO Retina"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Сенсорный дисплей",
+      "options": [
+        "Да"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Яркость",
+      "options": [
+        "до 2000 нит"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Разрешение",
+      "options": [
+        "396×484 пикселей"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Стекло",
+      "options": [
+        "Сапфировое"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Тип аккумулятора",
+      "options": [
+        "Li-Ion"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Время автономной работы",
+      "options": [
+        "До 36 часов"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Поддержка беспроводной зарядки",
+      "options": [
+        "Да, магнитная зарядка"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Защита",
+      "options": [
+        "Водонепроницаемость до 50 м, защита от пыли (IP6X)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    },
+    {
+      "name": "В комплекте",
+      "options": [
+        "Apple Watch, ремешок, кабель USB-C с магнитным креплением, коробка"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 18
+    },
+    {
+      "name": "Страна производителя",
+      "options": [
+        "Китай"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 19
+    },
+    {
+      "name": "Гарантия",
+      "options": [
+        "12 месяцев"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 20
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 3568
+    },
+    {
+      "key": "product_key",
+      "value": "3568_Apple Watch Series 11 Space Gray 42mm"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "3568_Apple Watch Series 11 Space Gray 42mm\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "3568_Apple Watch Series 11 Space Gray 42mm\\raw\\page.html"
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": null,
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

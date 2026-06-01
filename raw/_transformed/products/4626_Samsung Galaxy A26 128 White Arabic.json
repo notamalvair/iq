@@ -1,0 +1,395 @@
+{
+  "product_id": 4626,
+  "name": "Samsung Galaxy A26 128 White Arabic",
+  "code": "samsung-galaxy-a26-128-white-arabic",
+  "active": true,
+  "sort": 500,
+  "product_key": "4626_Samsung Galaxy A26 128 White Arabic",
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4626&WF=Y&find_section_section=357&lang=ru&type=catalog",
+    "fetched_at": "2026-04-02T11:27:45.116414+00:00",
+    "raw_html_path": "raw/page.html",
+    "product_dir": "bitrix_export_output\\4626_Samsung Galaxy A26 128 White Arabic"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Samsung Galaxy A26 128 White Arabic - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Samsung Galaxy A26 128 White Arabic - Редактирование"
+  },
+  "sections": {
+    "section_ids": [
+      357
+    ],
+    "primary_section_id": 0,
+    "find_section_section": 357
+  },
+  "content": {
+    "preview_text": "",
+    "preview_text_type": "text",
+    "detail_text": "",
+    "detail_text_type": "text",
+    "marketing_html": "Стильный смартфон в элегантном белом цвете, который сочетает современный внешний вид и практичность на каждый день. Samsung A26 отлично подойдёт для работы, общения и развлечений, обеспечивая стабильную и комфортную работу без лишних переплат.<br>\r\n <br>\r\n Белый корпус выглядит аккуратно и свежо, подчёркивая минималистичный дизайн устройства. Большой дисплей с чётким изображением делает просмотр контента, соцсетей и видео максимально удобным.<br>\r\n <br>\r\nКонфигурация 6 ГБ оперативной памяти и 128 ГБ встроенного хранилища позволяет быстро переключаться между приложениями и хранить всё необходимое без ограничений. Ёмкий аккумулятор обеспечивает длительную автономную работу, а камера позволяет делать качественные снимки в повседневной жизни.",
+    "marketing_text": "Стильный смартфон в элегантном белом цвете, который сочетает современный внешний вид и практичность на каждый день. Samsung A26 отлично подойдёт для работы, общения и развлечений, обеспечивая стабильную и комфортную работу без лишних переплат.\nБелый корпус выглядит аккуратно и свежо, подчёркивая минималистичный дизайн устройства. Большой дисплей с чётким изображением делает просмотр контента, соцсетей и видео максимально удобным.\nКонфигурация 6 ГБ оперативной памяти и 128 ГБ встроенного хранилища позволяет быстро переключаться между приложениями и хранить всё необходимое без ограничений. Ёмкий аккумулятор обеспечивает длительную автономную работу, а камера позволяет делать качественные снимки в повседневной жизни.",
+    "specs_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Модель\r\n\t</td>\r\n\t<td>\r\n\t\t Samsung Galaxy A26\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t White\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 6 ГБ ОЗУ / 128 ГБ ПЗУ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Версия\r\n\t</td>\r\n\t<td>\r\n\t\t Arabic\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t 6.5\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t PLS LCD\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t Full HD+\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота обновления\r\n\t</td>\r\n\t<td>\r\n\t\t 90 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Чипсет\r\n\t</td>\r\n\t<td>\r\n\t\t Exynos\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ядер\r\n\t</td>\r\n\t<td>\r\n\t\t 8\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота\r\n\t</td>\r\n\t<td>\r\n\t\t до 2.4 ГГц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Основная\r\n\t</td>\r\n\t<td>\r\n\t\t 50 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Широкоугольная, макро\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Фронтальная\r\n\t</td>\r\n\t<td>\r\n\t\t 13 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Сеть\r\n\t</td>\r\n\t<td>\r\n\t\t 4G LTE\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Интерфейсы\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi, Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Аккумулятор\r\n\t</td>\r\n\t<td>\r\n\t\t Ёмкость\r\n\t</td>\r\n\t<td>\r\n\t\t 5000 мАч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Быстрая зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал\r\n\t</td>\r\n\t<td>\r\n\t\t Пластик\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t ~200 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Сканер отпечатка пальца, Face Unlock\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "specs_text": "Основные характеристики\nМодель\nSamsung Galaxy A26\nЦвет\nWhite\nПамять\n6 ГБ ОЗУ / 128 ГБ ПЗУ\nВерсия\nArabic\nДисплей\nДиагональ\n6.5\"\nТип дисплея\nPLS LCD\nРазрешение\nFull HD+\nЧастота обновления\n90 Гц\nПроцессор\nЧипсет\nExynos\nЯдер\n8\nЧастота\nдо 2.4 ГГц\nКамера\nОсновная\n50 МП\nДополнительно\nШирокоугольная, макро\nФронтальная\n13 МП\nСвязь\nСеть\n4G LTE\nИнтерфейсы\nWi-Fi, Bluetooth\nАккумулятор\nЁмкость\n5000 мАч\nБыстрая зарядка\nДа\nКорпус\nМатериал\nПластик\nВес\n~200 г\nДополнительно\nОсобенности\nСканер отпечатка пальца, Face Unlock",
+    "spec_rows": [
+      {
+        "section": "Основные характеристики",
+        "name": "Модель",
+        "value": "Samsung Galaxy A26"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "Цвет",
+        "value": "White"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "Память",
+        "value": "6 ГБ ОЗУ / 128 ГБ ПЗУ"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "Версия",
+        "value": "Arabic"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Диагональ",
+        "value": "6.5\""
+      },
+      {
+        "section": "Дисплей",
+        "name": "Тип дисплея",
+        "value": "PLS LCD"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Разрешение",
+        "value": "Full HD+"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Частота обновления",
+        "value": "90 Гц"
+      },
+      {
+        "section": "Процессор",
+        "name": "Чипсет",
+        "value": "Exynos"
+      },
+      {
+        "section": "Процессор",
+        "name": "Ядер",
+        "value": "8"
+      },
+      {
+        "section": "Процессор",
+        "name": "Частота",
+        "value": "до 2.4 ГГц"
+      },
+      {
+        "section": "Камера",
+        "name": "Основная",
+        "value": "50 МП"
+      },
+      {
+        "section": "Камера",
+        "name": "Дополнительно",
+        "value": "Широкоугольная, макро"
+      },
+      {
+        "section": "Камера",
+        "name": "Фронтальная",
+        "value": "13 МП"
+      },
+      {
+        "section": "Связь",
+        "name": "Сеть",
+        "value": "4G LTE"
+      },
+      {
+        "section": "Связь",
+        "name": "Интерфейсы",
+        "value": "Wi-Fi, Bluetooth"
+      },
+      {
+        "section": "Аккумулятор",
+        "name": "Ёмкость",
+        "value": "5000 мАч"
+      },
+      {
+        "section": "Аккумулятор",
+        "name": "Быстрая зарядка",
+        "value": "Да"
+      },
+      {
+        "section": "Корпус",
+        "name": "Материал",
+        "value": "Пластик"
+      },
+      {
+        "section": "Корпус",
+        "name": "Вес",
+        "value": "~200 г"
+      },
+      {
+        "section": "Дополнительно",
+        "name": "Особенности",
+        "value": "Сканер отпечатка пальца, Face Unlock"
+      }
+    ]
+  },
+  "seo": {
+    "meta_title": "Samsung Galaxy A26 128GB Arabic White (Арабский белый) купить в Альметьевске | RBS",
+    "meta_keywords": null,
+    "meta_description": "Купить Samsung Galaxy A26 128 ГБ в цвете Arabic White (Арабский белый) в магазине RBS в Альметьевске. Стильный белый корпус, 128 ГБ памяти. Гарантия.",
+    "page_title": "Samsung Galaxy A26 128 ГБ Arabic White (Арабский белый)",
+    "tags": ""
+  },
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/4e2/9553ytlg3uciccgryxdiys2gy04y8xtm.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/4e2/9553ytlg3uciccgryxdiys2gy04y8xtm.webp",
+      "name": "4b898539d6c5d59f074182fdcd9e2f0824d0ebb75fd081cd7cd26f69d2a95341.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_4b898539d6c5d59f074182fdcd9e2f0824d0ebb75fd081cd7cd26f69d2a95341.jpg.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/1a4/qed7dbe6tiy82g2hcmict1busk7fiqjl.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/1a4/qed7dbe6tiy82g2hcmict1busk7fiqjl.webp",
+      "name": "fdd8dc605d1b1b94c4cf2ac298c93d12d1bdb672bb68bac21ff9b1535da3d77d.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_fdd8dc605d1b1b94c4cf2ac298c93d12d1bdb672bb68bac21ff9b1535da3d77d.jpg.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/378/lzlapcgwh6b16xqsp39m9qsj7courn51.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/378/lzlapcgwh6b16xqsp39m9qsj7courn51.webp",
+      "name": "fd09482c52c90a0ab178a986d9e0e8d6500dbc67ecab03ae401e5640b5547838.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_fd09482c52c90a0ab178a986d9e0e8d6500dbc67ecab03ae401e5640b5547838.jpg.webp"
+    }
+  ],
+  "photo_file_ids": [
+    10790,
+    10791,
+    10792
+  ],
+  "pricing": {
+    "offers": [
+      {
+        "row_key": "8719167",
+        "city_id": 2350,
+        "price": 18990,
+        "old_price": 18990,
+        "discount": 0
+      },
+      {
+        "row_key": "8719168",
+        "city_id": 1372,
+        "price": 18990,
+        "old_price": 18990,
+        "discount": 0
+      },
+      {
+        "row_key": "8719169",
+        "city_id": 3182,
+        "price": 18990,
+        "old_price": 18990,
+        "discount": 0
+      },
+      {
+        "row_key": "8719170",
+        "city_id": 2752,
+        "price": 18990,
+        "old_price": 18990,
+        "discount": 0
+      },
+      {
+        "row_key": "8719171",
+        "city_id": 3054,
+        "price": 18990,
+        "old_price": 18990,
+        "discount": 0
+      },
+      {
+        "row_key": "8719172",
+        "city_id": 2314,
+        "price": 18990,
+        "old_price": 18990,
+        "discount": 0
+      }
+    ],
+    "min_price": 18990,
+    "max_price": 18990,
+    "cities": [
+      1372,
+      2314,
+      2350,
+      2752,
+      3054,
+      3182
+    ]
+  },
+  "relations": {
+    "property_30_ids": [],
+    "property_32_ids": [],
+    "property_29_id": null,
+    "property_31_id": null
+  },
+  "flags": {
+    "property_18": [
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "properties": {
+    "html": {
+      "20": {
+        "type": "html",
+        "text": "Стильный смартфон в элегантном белом цвете, который сочетает современный внешний вид и практичность на каждый день. Samsung A26 отлично подойдёт для работы, общения и развлечений, обеспечивая стабильную и комфортную работу без лишних переплат.<br>\r\n <br>\r\n Белый корпус выглядит аккуратно и свежо, подчёркивая минималистичный дизайн устройства. Большой дисплей с чётким изображением делает просмотр контента, соцсетей и видео максимально удобным.<br>\r\n <br>\r\nКонфигурация 6 ГБ оперативной памяти и 128 ГБ встроенного хранилища позволяет быстро переключаться между приложениями и хранить всё необходимое без ограничений. Ёмкий аккумулятор обеспечивает длительную автономную работу, а камера позволяет делать качественные снимки в повседневной жизни.",
+        "clean_text": "Стильный смартфон в элегантном белом цвете, который сочетает современный внешний вид и практичность на каждый день. Samsung A26 отлично подойдёт для работы, общения и развлечений, обеспечивая стабильную и комфортную работу без лишних переплат.\nБелый корпус выглядит аккуратно и свежо, подчёркивая минималистичный дизайн устройства. Большой дисплей с чётким изображением делает просмотр контента, соцсетей и видео максимально удобным.\nКонфигурация 6 ГБ оперативной памяти и 128 ГБ встроенного хранилища позволяет быстро переключаться между приложениями и хранить всё необходимое без ограничений. Ёмкий аккумулятор обеспечивает длительную автономную работу, а камера позволяет делать качественные снимки в повседневной жизни."
+      },
+      "21": {
+        "type": "html",
+        "text": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Модель\r\n\t</td>\r\n\t<td>\r\n\t\t Samsung Galaxy A26\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t White\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 6 ГБ ОЗУ / 128 ГБ ПЗУ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Версия\r\n\t</td>\r\n\t<td>\r\n\t\t Arabic\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t 6.5\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t PLS LCD\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t Full HD+\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота обновления\r\n\t</td>\r\n\t<td>\r\n\t\t 90 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Чипсет\r\n\t</td>\r\n\t<td>\r\n\t\t Exynos\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ядер\r\n\t</td>\r\n\t<td>\r\n\t\t 8\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота\r\n\t</td>\r\n\t<td>\r\n\t\t до 2.4 ГГц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Основная\r\n\t</td>\r\n\t<td>\r\n\t\t 50 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Широкоугольная, макро\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Фронтальная\r\n\t</td>\r\n\t<td>\r\n\t\t 13 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Сеть\r\n\t</td>\r\n\t<td>\r\n\t\t 4G LTE\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Интерфейсы\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi, Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Аккумулятор\r\n\t</td>\r\n\t<td>\r\n\t\t Ёмкость\r\n\t</td>\r\n\t<td>\r\n\t\t 5000 мАч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Быстрая зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал\r\n\t</td>\r\n\t<td>\r\n\t\t Пластик\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t ~200 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Сканер отпечатка пальца, Face Unlock\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+        "clean_text": "Основные характеристики\nМодель\nSamsung Galaxy A26\nЦвет\nWhite\nПамять\n6 ГБ ОЗУ / 128 ГБ ПЗУ\nВерсия\nArabic\nДисплей\nДиагональ\n6.5\"\nТип дисплея\nPLS LCD\nРазрешение\nFull HD+\nЧастота обновления\n90 Гц\nПроцессор\nЧипсет\nExynos\nЯдер\n8\nЧастота\nдо 2.4 ГГц\nКамера\nОсновная\n50 МП\nДополнительно\nШирокоугольная, макро\nФронтальная\n13 МП\nСвязь\nСеть\n4G LTE\nИнтерфейсы\nWi-Fi, Bluetooth\nАккумулятор\nЁмкость\n5000 мАч\nБыстрая зарядка\nДа\nКорпус\nМатериал\nПластик\nВес\n~200 г\nДополнительно\nОсобенности\nСканер отпечатка пальца, Face Unlock"
+      }
+    },
+    "generic": {
+      "16": [
+        "Samsung Galaxy A26 128 White Arabic"
+      ]
+    },
+    "raw_field_count": 109
+  },
+  "system_fields": {
+    "autosave_id": "2d4ed7713a3e42ade9330dcec76552ae8",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Samsung Galaxy A26 128GB Arabic White (Арабский белый) купить в Альметьевске | RBS",
+      "Samsung Galaxy A26 128GB Arabic White (Арабский белый) купить в Альметьевске | RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Samsung Galaxy A26 128 ГБ в цвете Arabic White (Арабский белый) в магазине RBS в Альметьевске. Стильный белый корпус, 128 ГБ памяти. Гарантия.",
+      "Купить Samsung Galaxy A26 128 ГБ в цвете Arabic White (Арабский белый) в магазине RBS в Альметьевске. Стильный белый корпус, 128 ГБ памяти. Гарантия."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Samsung Galaxy A26 128 ГБ Arabic White (Арабский белый)",
+      "Samsung Galaxy A26 128 ГБ Arabic White (Арабский белый)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Samsung Galaxy A26 Arabic White 128GB | RBS Альметьевск",
+      "Samsung Galaxy A26 Arabic White 128GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "samsung-galaxy-a26-arabic-white-#ELEMENT_ID#",
+      "samsung-galaxy-a26-arabic-white-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Samsung Galaxy A26 Arabic White 128GB | RBS Альметьевск",
+      "Samsung Galaxy A26 Arabic White 128GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "samsung-galaxy-a26-arabic-white-#ELEMENT_ID#",
+      "samsung-galaxy-a26-arabic-white-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "ck_TAGS": false,
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "TMP_ID": "0"
+  },
+  "summary": {
+    "photo_count": 3,
+    "price_count": 6,
+    "generic_property_count": 1,
+    "spec_row_count": 21
+  }
+}

@@ -1,0 +1,540 @@
+{
+  "product_id": 3351,
+  "name": "Яндекс Станция Лайт 2",
+  "code": "stantsiya-layt-2-",
+  "active": true,
+  "sort": 500,
+  "product_key": "3351_Яндекс Станция Лайт 2",
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=3351&WF=Y&find_section_section=326&lang=ru&type=catalog",
+    "fetched_at": "2026-04-02T11:13:25.779601+00:00",
+    "raw_html_path": "raw/page.html",
+    "product_dir": "bitrix_export_output\\3351_Яндекс Станция Лайт 2"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Яндекс Станция Лайт 2  - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Яндекс Станция Лайт 2  - Редактирование"
+  },
+  "sections": {
+    "section_ids": [
+      326
+    ],
+    "primary_section_id": 0,
+    "find_section_section": 326
+  },
+  "content": {
+    "preview_text": "",
+    "preview_text_type": "text",
+    "detail_text": "",
+    "detail_text_type": "text",
+    "marketing_html": "Умная колонка Яндекс.Станция Лайт 2 с нейросетью YandexGPT5 обладает большим функционалом и точностью ответов на запросы в отличие от модели ранней серии. С помощью LED-дисплея Алиса выражает эмоции: подмигивает, удивляется, улыбается, смущается и обижается. Динамики на 6 Вт выдают чистый и объемный звук. Функция автоподключения к знакомым сетям Wi-Fi позволяет брать колонку с собой на дачу или в гости.",
+    "marketing_text": "Умная колонка Яндекс.Станция Лайт 2 с нейросетью YandexGPT5 обладает большим функционалом и точностью ответов на запросы в отличие от модели ранней серии. С помощью LED-дисплея Алиса выражает эмоции: подмигивает, удивляется, улыбается, смущается и обижается. Динамики на 6 Вт выдают чистый и объемный звук. Функция автоподключения к знакомым сетям Wi-Fi позволяет брать колонку с собой на дачу или в гости.",
+    "specs_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Модель\r\n\t</td>\r\n\t<td>\r\n\t\t Яндекс Станция Лайт 2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвета\r\n\t</td>\r\n\t<td>\r\n\t\t Фиолетовый, синий, розовый, зеленый, коралловый, серый\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t 350 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Размеры\r\n\t</td>\r\n\t<td>\r\n\t\t Высота: 65 мм, Диаметр: 90 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Тип экрана\r\n\t</td>\r\n\t<td>\r\n\t\t Монохромный LED-дисплей (36 сегментов)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t Отображение времени, температуры, анимации эмоций, уровня громкости\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Регулировка яркости, возможность отключения часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Звук\r\n\t</td>\r\n\t<td>\r\n\t\t Динамик\r\n\t</td>\r\n\t<td>\r\n\t\t 1 широкополосный динамик (44,5 мм)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Мощность\r\n\t</td>\r\n\t<td>\r\n\t\t 6 Вт\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частотный диапазон\r\n\t</td>\r\n\t<td>\r\n\t\t 120-16 000 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стереопара\r\n\t</td>\r\n\t<td>\r\n\t\t Возможность объединения двух колонок в стереопару\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Микрофоны\r\n\t</td>\r\n\t<td>\r\n\t\t Количество\r\n\t</td>\r\n\t<td>\r\n\t\t 2 микрофона\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции\r\n\t</td>\r\n\t<td>\r\n\t\t Распознавание голоса, определение детской речи\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Управление\r\n\t</td>\r\n\t<td>\r\n\t\t Кнопка отключения микрофонов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi\r\n\t</td>\r\n\t<td>\r\n\t\t 802.11b/g/n/ac (2,4 и 5 ГГц)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Bluetooth\r\n\t</td>\r\n\t<td>\r\n\t\t 4.2/5.0 BLE\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Поддержка Matter для умного дома\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Multi-Wi-Fi\r\n\t</td>\r\n\t<td>\r\n\t\t Запоминание нескольких сетей, автоматическое переключение\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Источник питания\r\n\t</td>\r\n\t<td>\r\n\t\t Адаптер 5В/0.35А (USB Type-C)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Портативный аккумулятор\r\n\t</td>\r\n\t<td>\r\n\t\t Опционально (отдельная покупка), до 3 часов работы\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Без аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\t Работа только от сети\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Алиса\r\n\t</td>\r\n\t<td>\r\n\t\t Эмоции\r\n\t</td>\r\n\t<td>\r\n\t\t Изменение интонаций, анимация эмоций на дисплее\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Распознавание голоса\r\n\t</td>\r\n\t<td>\r\n\t\t До 4 пользователей, определение детских голосов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Языки\r\n\t</td>\r\n\t<td>\r\n\t\t Русский, казахский; английский с опцией \"Алиса Про\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t YandexGPT\r\n\t</td>\r\n\t<td>\r\n\t\t Интеграция с YandexGPT 5 Lite в базовой версии\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Умный дом\r\n\t</td>\r\n\t<td>\r\n\t\t Управление\r\n\t</td>\r\n\t<td>\r\n\t\t Голосовое управление устройствами умного дома\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Протоколы\r\n\t</td>\r\n\t<td>\r\n\t\t Поддержка Matter\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Сценарии\r\n\t</td>\r\n\t<td>\r\n\t\t Создание и выполнение сценариев умного дома\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Детский режим\r\n\t</td>\r\n\t<td>\r\n\t\t Безопасный контент для детей, специальные сказки и музыка\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Режим шепота\r\n\t</td>\r\n\t<td>\r\n\t\t Ответы шепотом при тихом обращении\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Кастомизация\r\n\t</td>\r\n\t<td>\r\n\t\t Наклейки и маски в комплекте для персонализации\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t Основная\r\n\t</td>\r\n\t<td>\r\n\t\t Колонка, адаптер питания, инструкция\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Наклейки и маски для персонализации\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Аксессуары\r\n\t</td>\r\n\t<td>\r\n\t\t Портативный аккумулятор (покупается отдельно)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Приложение\r\n\t</td>\r\n\t<td>\r\n\t\t Управление\r\n\t</td>\r\n\t<td>\r\n\t\t Приложение \"Умный дом\" для настройки и управления\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Настройки\r\n\t</td>\r\n\t<td>\r\n\t\t Эквалайзер, управление яркостью дисплея, настройки умного дома\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "specs_text": "Основные характеристики\nМодель\nЯндекс Станция Лайт 2\nЦвета\nФиолетовый, синий, розовый, зеленый, коралловый, серый\nВес\n350 г\nРазмеры\nВысота: 65 мм, Диаметр: 90 мм\nДисплей\nТип экрана\nМонохромный LED-дисплей (36 сегментов)\nФункции дисплея\nОтображение времени, температуры, анимации эмоций, уровня громкости\nДополнительно\nРегулировка яркости, возможность отключения часов\nЗвук\nДинамик\n1 широкополосный динамик (44,5 мм)\nМощность\n6 Вт\nЧастотный диапазон\n120-16 000 Гц\nСтереопара\nВозможность объединения двух колонок в стереопару\nМикрофоны\nКоличество\n2 микрофона\nФункции\nРаспознавание голоса, определение детской речи\nУправление\nКнопка отключения микрофонов\nПодключение\nWi-Fi\n802.11b/g/n/ac (2,4 и 5 ГГц)\nBluetooth\n4.2/5.0 BLE\nДополнительно\nПоддержка Matter для умного дома\nMulti-Wi-Fi\nЗапоминание нескольких сетей, автоматическое переключение\nПитание\nИсточник питания\nАдаптер 5В/0.35А (USB Type-C)\nПортативный аккумулятор\nОпционально (отдельная покупка), до 3 часов работы\nБез аккумулятора\nРабота только от сети\nАлиса\nЭмоции\nИзменение интонаций, анимация эмоций на дисплее\nРаспознавание голоса\nДо 4 пользователей, определение детских голосов\nЯзыки\nРусский, казахский; английский с опцией \"Алиса Про\"\nYandexGPT\nИнтеграция с YandexGPT 5 Lite в базовой версии\nУмный дом\nУправление\nГолосовое управление устройствами умного дома\nПротоколы\nПоддержка Matter\nСценарии\nСоздание и выполнение сценариев умного дома\nОсобенности\nДетский режим\nБезопасный контент для детей, специальные сказки и музыка\nРежим шепота\nОтветы шепотом при тихом обращении\nКастомизация\nНаклейки и маски в комплекте для персонализации\nКомплектация\nОсновная\nКолонка, адаптер питания, инструкция\nДополнительно\nНаклейки и маски для персонализации\nАксессуары\nПортативный аккумулятор (покупается отдельно)\nПриложение\nУправление\nПриложение \"Умный дом\" для настройки и управления\nНастройки\nЭквалайзер, управление яркостью дисплея, настройки умного дома",
+    "spec_rows": [
+      {
+        "section": "Основные характеристики",
+        "name": "Модель",
+        "value": "Яндекс Станция Лайт 2"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "Цвета",
+        "value": "Фиолетовый, синий, розовый, зеленый, коралловый, серый"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "Вес",
+        "value": "350 г"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "Размеры",
+        "value": "Высота: 65 мм, Диаметр: 90 мм"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Тип экрана",
+        "value": "Монохромный LED-дисплей (36 сегментов)"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Функции дисплея",
+        "value": "Отображение времени, температуры, анимации эмоций, уровня громкости"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Дополнительно",
+        "value": "Регулировка яркости, возможность отключения часов"
+      },
+      {
+        "section": "Звук",
+        "name": "Динамик",
+        "value": "1 широкополосный динамик (44,5 мм)"
+      },
+      {
+        "section": "Звук",
+        "name": "Мощность",
+        "value": "6 Вт"
+      },
+      {
+        "section": "Звук",
+        "name": "Частотный диапазон",
+        "value": "120-16 000 Гц"
+      },
+      {
+        "section": "Звук",
+        "name": "Стереопара",
+        "value": "Возможность объединения двух колонок в стереопару"
+      },
+      {
+        "section": "Микрофоны",
+        "name": "Количество",
+        "value": "2 микрофона"
+      },
+      {
+        "section": "Микрофоны",
+        "name": "Функции",
+        "value": "Распознавание голоса, определение детской речи"
+      },
+      {
+        "section": "Микрофоны",
+        "name": "Управление",
+        "value": "Кнопка отключения микрофонов"
+      },
+      {
+        "section": "Подключение",
+        "name": "Wi-Fi",
+        "value": "802.11b/g/n/ac (2,4 и 5 ГГц)"
+      },
+      {
+        "section": "Подключение",
+        "name": "Bluetooth",
+        "value": "4.2/5.0 BLE"
+      },
+      {
+        "section": "Подключение",
+        "name": "Дополнительно",
+        "value": "Поддержка Matter для умного дома"
+      },
+      {
+        "section": "Подключение",
+        "name": "Multi-Wi-Fi",
+        "value": "Запоминание нескольких сетей, автоматическое переключение"
+      },
+      {
+        "section": "Питание",
+        "name": "Источник питания",
+        "value": "Адаптер 5В/0.35А (USB Type-C)"
+      },
+      {
+        "section": "Питание",
+        "name": "Портативный аккумулятор",
+        "value": "Опционально (отдельная покупка), до 3 часов работы"
+      },
+      {
+        "section": "Питание",
+        "name": "Без аккумулятора",
+        "value": "Работа только от сети"
+      },
+      {
+        "section": "Алиса",
+        "name": "Эмоции",
+        "value": "Изменение интонаций, анимация эмоций на дисплее"
+      },
+      {
+        "section": "Алиса",
+        "name": "Распознавание голоса",
+        "value": "До 4 пользователей, определение детских голосов"
+      },
+      {
+        "section": "Алиса",
+        "name": "Языки",
+        "value": "Русский, казахский; английский с опцией \"Алиса Про\""
+      },
+      {
+        "section": "Алиса",
+        "name": "YandexGPT",
+        "value": "Интеграция с YandexGPT 5 Lite в базовой версии"
+      },
+      {
+        "section": "Умный дом",
+        "name": "Управление",
+        "value": "Голосовое управление устройствами умного дома"
+      },
+      {
+        "section": "Умный дом",
+        "name": "Протоколы",
+        "value": "Поддержка Matter"
+      },
+      {
+        "section": "Умный дом",
+        "name": "Сценарии",
+        "value": "Создание и выполнение сценариев умного дома"
+      },
+      {
+        "section": "Особенности",
+        "name": "Детский режим",
+        "value": "Безопасный контент для детей, специальные сказки и музыка"
+      },
+      {
+        "section": "Особенности",
+        "name": "Режим шепота",
+        "value": "Ответы шепотом при тихом обращении"
+      },
+      {
+        "section": "Особенности",
+        "name": "Кастомизация",
+        "value": "Наклейки и маски в комплекте для персонализации"
+      },
+      {
+        "section": "Комплектация",
+        "name": "Основная",
+        "value": "Колонка, адаптер питания, инструкция"
+      },
+      {
+        "section": "Комплектация",
+        "name": "Дополнительно",
+        "value": "Наклейки и маски для персонализации"
+      },
+      {
+        "section": "Комплектация",
+        "name": "Аксессуары",
+        "value": "Портативный аккумулятор (покупается отдельно)"
+      },
+      {
+        "section": "Приложение",
+        "name": "Управление",
+        "value": "Приложение \"Умный дом\" для настройки и управления"
+      },
+      {
+        "section": "Приложение",
+        "name": "Настройки",
+        "value": "Эквалайзер, управление яркостью дисплея, настройки умного дома"
+      }
+    ]
+  },
+  "seo": {
+    "meta_title": "Яндекс Станция Лайт 2 купить в Альметьевске | Магазин RBS",
+    "meta_keywords": null,
+    "meta_description": "Купить умную колонку Яндекс Станция Лайт 2 в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+    "page_title": "Яндекс Станция Лайт 2",
+    "tags": ""
+  },
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/c99/0eqe9y9qtl1609pko5gxds1x97z418vs.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/c99/0eqe9y9qtl1609pko5gxds1x97z418vs.webp",
+      "name": "fb4f6b04a5b8458ba7228517be1d8cee44596f1a6e2059096e9baef168c6495b.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_fb4f6b04a5b8458ba7228517be1d8cee44596f1a6e2059096e9baef168c6495b.jpg.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/e97/d3qgzco3qz3o0pkg2s4lcm806c1u4tm9.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/e97/d3qgzco3qz3o0pkg2s4lcm806c1u4tm9.webp",
+      "name": "082709ef1ef04e058584291528e3b7e6bf40329e529ce0ed5c6366f5b854395e.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_082709ef1ef04e058584291528e3b7e6bf40329e529ce0ed5c6366f5b854395e.jpg.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/008/3etnhi6rh06g4vcs5waodnug1nmxy7m5.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/008/3etnhi6rh06g4vcs5waodnug1nmxy7m5.webp",
+      "name": "38952925cf50e8ae29b716594eda53286ec995c4b97231cae46a7cac822da101.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_38952925cf50e8ae29b716594eda53286ec995c4b97231cae46a7cac822da101.jpg.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/a1a/eqx9n1sdhfjv2fyk4sfcldosw6apg9sm.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/a1a/eqx9n1sdhfjv2fyk4sfcldosw6apg9sm.webp",
+      "name": "75933d831b6558ec1b82203277f449a2593cef6d0bfd520bf08b3f157aab0861.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_75933d831b6558ec1b82203277f449a2593cef6d0bfd520bf08b3f157aab0861.jpg.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/b15/kssfw78gx873khns75o6ih8tfghcv0uk.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/b15/kssfw78gx873khns75o6ih8tfghcv0uk.webp",
+      "name": "e329d8da2693203e7bb3ae12699172588f523375c4c272667153dbf15ee04ec0.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/005_e329d8da2693203e7bb3ae12699172588f523375c4c272667153dbf15ee04ec0.jpg.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/afb/n9o6z650ctp5l01af5mxg1w1yk2s2xa0.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/afb/n9o6z650ctp5l01af5mxg1w1yk2s2xa0.webp",
+      "name": "6f09bb16b3006d280092a7545f35516fb0823cd265519ff896c57ac1e7b74e5a.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/006_6f09bb16b3006d280092a7545f35516fb0823cd265519ff896c57ac1e7b74e5a.jpg.webp"
+    }
+  ],
+  "photo_file_ids": [
+    10310,
+    10311,
+    10312,
+    10313,
+    10314,
+    10315
+  ],
+  "pricing": {
+    "offers": [
+      {
+        "row_key": "8704706",
+        "city_id": 2350,
+        "price": 10990,
+        "old_price": 10990,
+        "discount": 0
+      },
+      {
+        "row_key": "8704707",
+        "city_id": 1372,
+        "price": 10990,
+        "old_price": 10990,
+        "discount": 0
+      },
+      {
+        "row_key": "8704708",
+        "city_id": 3182,
+        "price": 10990,
+        "old_price": 10990,
+        "discount": 0
+      },
+      {
+        "row_key": "8704709",
+        "city_id": 2752,
+        "price": 10990,
+        "old_price": 10990,
+        "discount": 0
+      },
+      {
+        "row_key": "8704710",
+        "city_id": 3054,
+        "price": 10990,
+        "old_price": 10990,
+        "discount": 0
+      },
+      {
+        "row_key": "8704711",
+        "city_id": 2345,
+        "price": 10990,
+        "old_price": 20990,
+        "discount": 10000
+      },
+      {
+        "row_key": "8704712",
+        "city_id": 3319,
+        "price": 6990,
+        "old_price": 9990,
+        "discount": 3000
+      },
+      {
+        "row_key": "8704713",
+        "city_id": 2314,
+        "price": 10990,
+        "old_price": 10990,
+        "discount": 0
+      },
+      {
+        "row_key": "8704714",
+        "city_id": 2344,
+        "price": 6990,
+        "old_price": 9990,
+        "discount": 3000
+      },
+      {
+        "row_key": "8704715",
+        "city_id": 2347,
+        "price": 6990,
+        "old_price": 9990,
+        "discount": 3000
+      },
+      {
+        "row_key": "8704716",
+        "city_id": 2349,
+        "price": 6990,
+        "old_price": 9990,
+        "discount": 3000
+      }
+    ],
+    "min_price": 6990,
+    "max_price": 10990,
+    "cities": [
+      1372,
+      2314,
+      2344,
+      2345,
+      2347,
+      2349,
+      2350,
+      2752,
+      3054,
+      3182,
+      3319
+    ]
+  },
+  "relations": {
+    "property_30_ids": [],
+    "property_32_ids": [],
+    "property_29_id": null,
+    "property_31_id": null
+  },
+  "flags": {
+    "property_18": [
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "properties": {
+    "html": {
+      "20": {
+        "type": "html",
+        "text": "Умная колонка Яндекс.Станция Лайт 2 с нейросетью YandexGPT5 обладает большим функционалом и точностью ответов на запросы в отличие от модели ранней серии. С помощью LED-дисплея Алиса выражает эмоции: подмигивает, удивляется, улыбается, смущается и обижается. Динамики на 6 Вт выдают чистый и объемный звук. Функция автоподключения к знакомым сетям Wi-Fi позволяет брать колонку с собой на дачу или в гости.",
+        "clean_text": "Умная колонка Яндекс.Станция Лайт 2 с нейросетью YandexGPT5 обладает большим функционалом и точностью ответов на запросы в отличие от модели ранней серии. С помощью LED-дисплея Алиса выражает эмоции: подмигивает, удивляется, улыбается, смущается и обижается. Динамики на 6 Вт выдают чистый и объемный звук. Функция автоподключения к знакомым сетям Wi-Fi позволяет брать колонку с собой на дачу или в гости."
+      },
+      "21": {
+        "type": "html",
+        "text": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Модель\r\n\t</td>\r\n\t<td>\r\n\t\t Яндекс Станция Лайт 2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвета\r\n\t</td>\r\n\t<td>\r\n\t\t Фиолетовый, синий, розовый, зеленый, коралловый, серый\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t 350 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Размеры\r\n\t</td>\r\n\t<td>\r\n\t\t Высота: 65 мм, Диаметр: 90 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Тип экрана\r\n\t</td>\r\n\t<td>\r\n\t\t Монохромный LED-дисплей (36 сегментов)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t Отображение времени, температуры, анимации эмоций, уровня громкости\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Регулировка яркости, возможность отключения часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Звук\r\n\t</td>\r\n\t<td>\r\n\t\t Динамик\r\n\t</td>\r\n\t<td>\r\n\t\t 1 широкополосный динамик (44,5 мм)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Мощность\r\n\t</td>\r\n\t<td>\r\n\t\t 6 Вт\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частотный диапазон\r\n\t</td>\r\n\t<td>\r\n\t\t 120-16 000 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стереопара\r\n\t</td>\r\n\t<td>\r\n\t\t Возможность объединения двух колонок в стереопару\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Микрофоны\r\n\t</td>\r\n\t<td>\r\n\t\t Количество\r\n\t</td>\r\n\t<td>\r\n\t\t 2 микрофона\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции\r\n\t</td>\r\n\t<td>\r\n\t\t Распознавание голоса, определение детской речи\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Управление\r\n\t</td>\r\n\t<td>\r\n\t\t Кнопка отключения микрофонов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi\r\n\t</td>\r\n\t<td>\r\n\t\t 802.11b/g/n/ac (2,4 и 5 ГГц)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Bluetooth\r\n\t</td>\r\n\t<td>\r\n\t\t 4.2/5.0 BLE\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Поддержка Matter для умного дома\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Multi-Wi-Fi\r\n\t</td>\r\n\t<td>\r\n\t\t Запоминание нескольких сетей, автоматическое переключение\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Источник питания\r\n\t</td>\r\n\t<td>\r\n\t\t Адаптер 5В/0.35А (USB Type-C)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Портативный аккумулятор\r\n\t</td>\r\n\t<td>\r\n\t\t Опционально (отдельная покупка), до 3 часов работы\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Без аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\t Работа только от сети\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Алиса\r\n\t</td>\r\n\t<td>\r\n\t\t Эмоции\r\n\t</td>\r\n\t<td>\r\n\t\t Изменение интонаций, анимация эмоций на дисплее\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Распознавание голоса\r\n\t</td>\r\n\t<td>\r\n\t\t До 4 пользователей, определение детских голосов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Языки\r\n\t</td>\r\n\t<td>\r\n\t\t Русский, казахский; английский с опцией \"Алиса Про\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t YandexGPT\r\n\t</td>\r\n\t<td>\r\n\t\t Интеграция с YandexGPT 5 Lite в базовой версии\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Умный дом\r\n\t</td>\r\n\t<td>\r\n\t\t Управление\r\n\t</td>\r\n\t<td>\r\n\t\t Голосовое управление устройствами умного дома\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Протоколы\r\n\t</td>\r\n\t<td>\r\n\t\t Поддержка Matter\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Сценарии\r\n\t</td>\r\n\t<td>\r\n\t\t Создание и выполнение сценариев умного дома\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Детский режим\r\n\t</td>\r\n\t<td>\r\n\t\t Безопасный контент для детей, специальные сказки и музыка\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Режим шепота\r\n\t</td>\r\n\t<td>\r\n\t\t Ответы шепотом при тихом обращении\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Кастомизация\r\n\t</td>\r\n\t<td>\r\n\t\t Наклейки и маски в комплекте для персонализации\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t Основная\r\n\t</td>\r\n\t<td>\r\n\t\t Колонка, адаптер питания, инструкция\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Наклейки и маски для персонализации\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Аксессуары\r\n\t</td>\r\n\t<td>\r\n\t\t Портативный аккумулятор (покупается отдельно)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Приложение\r\n\t</td>\r\n\t<td>\r\n\t\t Управление\r\n\t</td>\r\n\t<td>\r\n\t\t Приложение \"Умный дом\" для настройки и управления\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Настройки\r\n\t</td>\r\n\t<td>\r\n\t\t Эквалайзер, управление яркостью дисплея, настройки умного дома\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+        "clean_text": "Основные характеристики\nМодель\nЯндекс Станция Лайт 2\nЦвета\nФиолетовый, синий, розовый, зеленый, коралловый, серый\nВес\n350 г\nРазмеры\nВысота: 65 мм, Диаметр: 90 мм\nДисплей\nТип экрана\nМонохромный LED-дисплей (36 сегментов)\nФункции дисплея\nОтображение времени, температуры, анимации эмоций, уровня громкости\nДополнительно\nРегулировка яркости, возможность отключения часов\nЗвук\nДинамик\n1 широкополосный динамик (44,5 мм)\nМощность\n6 Вт\nЧастотный диапазон\n120-16 000 Гц\nСтереопара\nВозможность объединения двух колонок в стереопару\nМикрофоны\nКоличество\n2 микрофона\nФункции\nРаспознавание голоса, определение детской речи\nУправление\nКнопка отключения микрофонов\nПодключение\nWi-Fi\n802.11b/g/n/ac (2,4 и 5 ГГц)\nBluetooth\n4.2/5.0 BLE\nДополнительно\nПоддержка Matter для умного дома\nMulti-Wi-Fi\nЗапоминание нескольких сетей, автоматическое переключение\nПитание\nИсточник питания\nАдаптер 5В/0.35А (USB Type-C)\nПортативный аккумулятор\nОпционально (отдельная покупка), до 3 часов работы\nБез аккумулятора\nРабота только от сети\nАлиса\nЭмоции\nИзменение интонаций, анимация эмоций на дисплее\nРаспознавание голоса\nДо 4 пользователей, определение детских голосов\nЯзыки\nРусский, казахский; английский с опцией \"Алиса Про\"\nYandexGPT\nИнтеграция с YandexGPT 5 Lite в базовой версии\nУмный дом\nУправление\nГолосовое управление устройствами умного дома\nПротоколы\nПоддержка Matter\nСценарии\nСоздание и выполнение сценариев умного дома\nОсобенности\nДетский режим\nБезопасный контент для детей, специальные сказки и музыка\nРежим шепота\nОтветы шепотом при тихом обращении\nКастомизация\nНаклейки и маски в комплекте для персонализации\nКомплектация\nОсновная\nКолонка, адаптер питания, инструкция\nДополнительно\nНаклейки и маски для персонализации\nАксессуары\nПортативный аккумулятор (покупается отдельно)\nПриложение\nУправление\nПриложение \"Умный дом\" для настройки и управления\nНастройки\nЭквалайзер, управление яркостью дисплея, настройки умного дома"
+      }
+    },
+    "generic": {
+      "16": [
+        "Яндекс Станция Лайт 2"
+      ]
+    },
+    "raw_field_count": 127
+  },
+  "system_fields": {
+    "autosave_id": "2bd893d0a8623cd17b8f2da52ce8c6627",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Яндекс Станция Лайт 2 купить в Альметьевске | Магазин RBS",
+      "Яндекс Станция Лайт 2 купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить умную колонку Яндекс Станция Лайт 2 в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить умную колонку Яндекс Станция Лайт 2 в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Яндекс Станция Лайт 2",
+      "Яндекс Станция Лайт 2"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Яндекс Станция Лайт 2 | RBS Альметьевск",
+      "Яндекс Станция Лайт 2 | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "yandex-station-light-2-#ELEMENT_ID#",
+      "yandex-station-light-2-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Яндекс Станция Лайт 2 | RBS Альметьевск",
+      "Яндекс Станция Лайт 2 | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "yandex-station-light-2-#ELEMENT_ID#",
+      "yandex-station-light-2-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "ck_TAGS": false,
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "TMP_ID": "0"
+  },
+  "summary": {
+    "photo_count": 6,
+    "price_count": 11,
+    "generic_property_count": 1,
+    "spec_row_count": 36
+  }
+}

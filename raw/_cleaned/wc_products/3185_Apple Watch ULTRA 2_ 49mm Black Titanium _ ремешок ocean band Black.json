@@ -1,0 +1,225 @@
+{
+  "name": "Apple Watch ULTRA 2, 49mm Black Titanium + ремешок ocean band Black",
+  "description": "Apple Watch Ultra 2 - флагманская модель умных часов, разработанная для использования в экстремальных условиях.\nПрочный корпус из титана способен выдерживать сильные нагрузки, а обновленная система GPS точно отслеживает местонахождение пользователя в местах, где нет интернета.\nЧасы получили строгий и лаконичный дизайн. Закругленный дисплей, покрытый сапфировым стеклом, теперь может отображать динамическую информацию. Например, высоту над уровнем моря, глубину погружения под воду и положение в пространстве. Устройство можно использовать с новыми тканевыми ремешками и ремешками, изготовленными из переработанных материалов, благодаря чему пользователю удастся кастомизировать гаджет по своим предпочтениям;Ребристая структура поворотного колесика упрощает управление часами.\nПриведенные цены носят исключительно ознакомительный характер и не являются публичной офертой. Для получения подробной информации о наличии и стоимости устройства связывайтесь с менеджерами магазина.",
+  "short_description": "Apple Watch Ultra 2 - флагманская модель умных часов, разработанная для использования в экстремальных условиях.",
+  "regular_price": "82990",
+  "sale_price": "71990",
+  "sku": "apple-watch-ultra-2-49mm-black-titanium-remeshok-ocean-band-black",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Смартфоны > Apple > iPhone"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_49730754.jpg.webp",
+  "gallery": [],
+  "attributes": [
+    {
+      "name": "Серия",
+      "options": [
+        "Apple Ultra"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "Black Titanium"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Циферблат",
+      "options": [
+        "49mm"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Вес (алюминий)",
+      "options": [
+        "61,8 г"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Датчики",
+      "options": [
+        "В умных часах Apple Watch Ultra 2 расположены различные датчики, которые отвечают за мониторинг здоровья и отслеживание физической активности. Они расположены на керамической панели, которая прилегает к запястью."
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Уведомления",
+      "options": [
+        "Функция уведомлений на Apple Watch Ultra 2 позволяет получать оповещения о звонках, сообщениях, почте, календаре и других событиях прямо на запястье. Уведомления приходят моментально, как только часы синхронизированы с iPhone."
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Модель процессора",
+      "options": [
+        "Apple S9 SiP"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Беспроводная сеть и сотовая связь",
+      "options": [
+        "Стандарт Wi-Fi 4 (802.11n).\nПоддержка SIM-карт и eSIM.\nМодуль NFC."
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Тип дисплея",
+      "options": [
+        "Смарт-часы Apple Watch Ultra 2 оснащены дисплеем OLED LTPO с технологией Retina и поддерживают связь через различные интерфейсы."
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Сенсорный дисплей",
+      "options": [
+        "Да"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Яркость",
+      "options": [
+        "3000 нит"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Разрешение",
+      "options": [
+        "410×502 Пикс"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Стекло",
+      "options": [
+        "Сапфировое стекло"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Тип аккумулятора",
+      "options": [
+        "Li-Ion"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Время автономной работы",
+      "options": [
+        "до 36 часов"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Поддержка беспроводной зарядки AirPower",
+      "options": [
+        "Да"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Защита",
+      "options": [
+        "Водонепроницаемость на глубине до 50 м, IP68 - класс пыле-влагозащиты (IP) умных часов"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    },
+    {
+      "name": "В комплекте",
+      "options": [
+        "Кабель USB-C с магнитным креплением для быстрой зарядки"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 18
+    },
+    {
+      "name": "Страна производителя",
+      "options": [
+        "Китай"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 19
+    },
+    {
+      "name": "Срок службы",
+      "options": [
+        "12 мес"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 20
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 3185
+    },
+    {
+      "key": "product_key",
+      "value": "3185_Apple Watch ULTRA 2_ 49mm Black Titanium _ ремешок ocean band Black"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "3185_Apple Watch ULTRA 2_ 49mm Black Titanium _ ремешок ocean band Black\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "3185_Apple Watch ULTRA 2_ 49mm Black Titanium _ ремешок ocean band Black\\raw\\page.html"
+    },
+    {
+      "key": "property_31_id",
+      "value": 127
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": null,
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

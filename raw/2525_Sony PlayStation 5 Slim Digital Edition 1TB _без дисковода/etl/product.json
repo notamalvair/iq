@@ -1,0 +1,478 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=2525&WF=Y&find_section_section=262&lang=ru&type=catalog",
+    "product_id": "2525",
+    "fetched_at": "2026-04-02T10:01:58.159827+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Sony PlayStation 5 Slim Digital Edition 1TB (без дисковода) - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Sony PlayStation 5 Slim Digital Edition 1TB (без дисковода) - Редактирование",
+    "product_dir": "bitrix_export_output\\2525_Sony PlayStation 5 Slim Digital Edition 1TB _без дисковода"
+  },
+  "stats": {
+    "field_count": 139,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 6
+  },
+  "fields": {
+    "autosave_id": "2f1ba9b69c872fdf805b19d650351cea9",
+    "ACTIVE": [
+      "N",
+      false
+    ],
+    "NAME": "Sony PlayStation 5 Slim Digital Edition 1TB (без дисковода)",
+    "CODE": "sony-playstation-5-slim-digital-edition-bez-diskovoda",
+    "SORT": "279",
+    "PROP[15][3819618]": "8198",
+    "PROP[15][3819619]": "8199",
+    "PROP[15][3819620]": "8200",
+    "PROP[15][3819621]": "8201",
+    "PROP[15][3819622]": "8202",
+    "PROP[15][3819623]": "8203",
+    "PROP[19][n0]": "",
+    "PROP[16][2525:16]": "Sony PlayStation 5 Slim Digital Edition (без дисковода)",
+    "PROP[20][2525:20][VALUE]": "",
+    "PROP_20__2525_20__VALUE__TYPE_": "html",
+    "PROP_20__2525_20__VALUE__TEXT_": "Приготовьтесь встречать новую PlayStation 5 Slim. <br>\r\n <br>\r\n Она станет улучшенной во многих отношениях версией классической модели PS5, которая сможет предложить высокую скорость работы, более емкий накопитель для хранения игр и иных данных, а также ряд других фишек. Ее главные особенности — новый форм-фактор, который обеспечивает больший выбор и гибкость, а также подключаемый привод Blu-ray Ultra HD и твердотельный накопитель емкостью 1 ТБ. А обновленный дизайн с 4 боковыми панелями позволит легко персонализировать свою консоль и сделать ее неотъемлемой частью игровой зоны. И при этом она сохранит все те преимущества, благодаря которым уже успела завоевать любовь геймеров по всему миру. <br>\r\nВсе вместе это делает PlayStation 5 Slim привлекательной для игроков настолько, насколько это вообще возможно.",
+    "PROP[21][2525:21][VALUE]": "",
+    "PROP_21__2525_21__VALUE__TYPE_": "html",
+    "PROP_21__2525_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Белый\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Рекомендуемый возраст\r\n\t</td>\r\n\t<td>\r\n\t\t 12+\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Подсветка и индикация\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Встроенная память\r\n\t</td>\r\n\t<td>\r\n\t\t 825 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Дополнительные функции\r\n\t</td>\r\n\t<td>\r\n\t\t Процессор: 8-ядерный AMD 3.50 МГц. Производительность системы: 10.3 терафлоп. Графический процессор: AMD Custom RDNA2. Объем оперативной памяти: 16384 Мб. VRR со спецификацией HDMI версии 2. Поддержка телевизоров 8K. Поддержка 3D.\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Звук\r\n\t</td>\r\n\t<td>\r\n\t\t Встроенный динамик\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Конструкция\r\n\t</td>\r\n\t<td>\r\n\t\t Индикация включения\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][2525:31]": "1445",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8655359][VALUE][price]": "48,990",
+    "PROP[78][8655359][VALUE][city]": "2316",
+    "PROP[78][8655359][VALUE][old_price]": "53,990",
+    "PROP[78][8655360][VALUE][price]": "нет в рынке",
+    "PROP[78][8655360][VALUE][city]": "2315",
+    "PROP[78][8655360][VALUE][old_price]": "#VALUE!",
+    "PROP[78][8655361][VALUE][price]": "��� � �����",
+    "PROP[78][8655361][VALUE][city]": "2347",
+    "PROP[78][8655361][VALUE][old_price]": "#����!",
+    "PROP[78][8655362][VALUE][price]": "46990",
+    "PROP[78][8655362][VALUE][city]": "2346",
+    "PROP[78][8655362][VALUE][old_price]": "50990",
+    "PROP[78][8655363][VALUE][price]": "��� � �����",
+    "PROP[78][8655363][VALUE][city]": "2349",
+    "PROP[78][8655363][VALUE][old_price]": "#����!",
+    "PROP[78][8655364][VALUE][price]": "��� � �����",
+    "PROP[78][8655364][VALUE][city]": "2344",
+    "PROP[78][8655364][VALUE][old_price]": "#����!",
+    "PROP[78][8655365][VALUE][price]": "нет в рынке",
+    "PROP[78][8655365][VALUE][city]": "3012",
+    "PROP[78][8655365][VALUE][old_price]": "#VALUE!",
+    "PROP[78][8655366][VALUE][price]": "нет в рынке",
+    "PROP[78][8655366][VALUE][city]": "3108",
+    "PROP[78][8655366][VALUE][old_price]": "#VALUE!",
+    "PROP[78][8655367][VALUE][price]": "��� � �����",
+    "PROP[78][8655367][VALUE][city]": "3319",
+    "PROP[78][8655367][VALUE][old_price]": "#����!",
+    "PROP[78][8655368][VALUE][price]": "178990",
+    "PROP[78][8655368][VALUE][city]": "2350",
+    "PROP[78][8655368][VALUE][old_price]": "",
+    "PROP[78][8655369][VALUE][price]": "178990",
+    "PROP[78][8655369][VALUE][city]": "1372",
+    "PROP[78][8655369][VALUE][old_price]": "",
+    "PROP[78][8655370][VALUE][price]": "178990",
+    "PROP[78][8655370][VALUE][city]": "3182",
+    "PROP[78][8655370][VALUE][old_price]": "",
+    "PROP[78][8655371][VALUE][price]": "178990",
+    "PROP[78][8655371][VALUE][city]": "2752",
+    "PROP[78][8655371][VALUE][old_price]": "",
+    "PROP[78][8655372][VALUE][price]": "178990",
+    "PROP[78][8655372][VALUE][city]": "3054",
+    "PROP[78][8655372][VALUE][old_price]": "",
+    "PROP[78][8655373][VALUE][price]": "178990",
+    "PROP[78][8655373][VALUE][city]": "2314",
+    "PROP[78][8655373][VALUE][old_price]": "",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Sony PlayStation 5 Slim Digital Edition 1TB купить в Альметьевске | Магазин RBS",
+      "Sony PlayStation 5 Slim Digital Edition 1TB купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Sony PlayStation 5 Slim Digital Edition 1 ТБ (без дисковода) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Sony PlayStation 5 Slim Digital Edition 1 ТБ (без дисковода) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Sony PlayStation 5 Slim Digital Edition 1 ТБ (без дисковода)",
+      "Sony PlayStation 5 Slim Digital Edition 1 ТБ (без дисковода)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Sony PlayStation 5 Slim Digital Edition 1TB | RBS Альметьевск",
+      "Sony PlayStation 5 Slim Digital Edition 1TB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "sony-playstation-5-slim-digital-edition-1tb-#ELEMENT_ID#",
+      "sony-playstation-5-slim-digital-edition-1tb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Sony PlayStation 5 Slim Digital Edition 1TB | RBS Альметьевск",
+      "Sony PlayStation 5 Slim Digital Edition 1TB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "sony-playstation-5-slim-digital-edition-1tb-#ELEMENT_ID#",
+      "sony-playstation-5-slim-digital-edition-1tb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "262",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "262",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "2525",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__2525_20__VALUE__TEXT_": {
+      "raw_html": "Приготовьтесь встречать новую PlayStation 5 Slim. <br>\r\n <br>\r\n Она станет улучшенной во многих отношениях версией классической модели PS5, которая сможет предложить высокую скорость работы, более емкий накопитель для хранения игр и иных данных, а также ряд других фишек. Ее главные особенности — новый форм-фактор, который обеспечивает больший выбор и гибкость, а также подключаемый привод Blu-ray Ultra HD и твердотельный накопитель емкостью 1 ТБ. А обновленный дизайн с 4 боковыми панелями позволит легко персонализировать свою консоль и сделать ее неотъемлемой частью игровой зоны. И при этом она сохранит все те преимущества, благодаря которым уже успела завоевать любовь геймеров по всему миру. <br>\r\nВсе вместе это делает PlayStation 5 Slim привлекательной для игроков настолько, насколько это вообще возможно.",
+      "clean_text": "Приготовьтесь встречать новую PlayStation 5 Slim.\nОна станет улучшенной во многих отношениях версией классической модели PS5, которая сможет предложить высокую скорость работы, более емкий накопитель для хранения игр и иных данных, а также ряд других фишек. Ее главные особенности — новый форм-фактор, который обеспечивает больший выбор и гибкость, а также подключаемый привод Blu-ray Ultra HD и твердотельный накопитель емкостью 1 ТБ. А обновленный дизайн с 4 боковыми панелями позволит легко персонализировать свою консоль и сделать ее неотъемлемой частью игровой зоны. И при этом она сохранит все те преимущества, благодаря которым уже успела завоевать любовь геймеров по всему миру.\nВсе вместе это делает PlayStation 5 Slim привлекательной для игроков настолько, насколько это вообще возможно."
+    },
+    "PROP_21__2525_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Белый\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Рекомендуемый возраст\r\n\t</td>\r\n\t<td>\r\n\t\t 12+\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Подсветка и индикация\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Встроенная память\r\n\t</td>\r\n\t<td>\r\n\t\t 825 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Дополнительные функции\r\n\t</td>\r\n\t<td>\r\n\t\t Процессор: 8-ядерный AMD 3.50 МГц. Производительность системы: 10.3 терафлоп. Графический процессор: AMD Custom RDNA2. Объем оперативной памяти: 16384 Мб. VRR со спецификацией HDMI версии 2. Поддержка телевизоров 8K. Поддержка 3D.\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Звук\r\n\t</td>\r\n\t<td>\r\n\t\t Встроенный динамик\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Конструкция\r\n\t</td>\r\n\t<td>\r\n\t\t Индикация включения\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Заводские данные\nЦвет\nБелый\nДополнительно\nРекомендуемый возраст\n12+\nПодсветка и индикация\nДа\nВстроенная память\n825 ГБ\nДополнительные функции\nПроцессор: 8-ядерный AMD 3.50 МГц. Производительность системы: 10.3 терафлоп. Графический процессор: AMD Custom RDNA2. Объем оперативной памяти: 16384 Мб. VRR со спецификацией HDMI версии 2. Поддержка телевизоров 8K. Поддержка 3D.\nЗвук\nВстроенный динамик\nДа\nКонструкция\nИндикация включения\nДа\nКорпус\nСтрана производителя\nКитай\nГарантия, мес\n12"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "8198",
+          "name": "Снимок экрана 2025-04-07 в 02.28.04.png",
+          "description": "",
+          "type": "image/png",
+          "size": "389873",
+          "width": "724",
+          "height": "1206",
+          "input_name": "PROP[15][3819618]",
+          "real_url": "https://rbs-store.ru/upload/iblock/55f/p079gr32w0uov55g73lr853vjdc2xee0.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/55f/200_200_1/p079gr32w0uov55g73lr853vjdc2xee0.png"
+        },
+        {
+          "file_id": "8199",
+          "name": "Снимок экрана 2025-04-07 в 02.28.22.png",
+          "description": "",
+          "type": "image/png",
+          "size": "644505",
+          "width": "1196",
+          "height": "1112",
+          "input_name": "PROP[15][3819619]",
+          "real_url": "https://rbs-store.ru/upload/iblock/9bd/fjq7dr6943w2fuoobcc5i1jst2hje6me.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/9bd/200_200_1/fjq7dr6943w2fuoobcc5i1jst2hje6me.png"
+        },
+        {
+          "file_id": "8200",
+          "name": "Снимок экрана 2025-04-07 в 02.28.36.png",
+          "description": "",
+          "type": "image/png",
+          "size": "266302",
+          "width": "1196",
+          "height": "830",
+          "input_name": "PROP[15][3819620]",
+          "real_url": "https://rbs-store.ru/upload/iblock/869/q20hy4z6tqdoa9vmxyfck7jkgkhc408u.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/869/200_200_1/q20hy4z6tqdoa9vmxyfck7jkgkhc408u.png"
+        },
+        {
+          "file_id": "8201",
+          "name": "Снимок экрана 2025-04-07 в 02.28.47.png",
+          "description": "",
+          "type": "image/png",
+          "size": "494182",
+          "width": "1196",
+          "height": "830",
+          "input_name": "PROP[15][3819621]",
+          "real_url": "https://rbs-store.ru/upload/iblock/3c1/c7jz8t18zacv74fon2krs5pdy28qi0n0.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/3c1/200_200_1/c7jz8t18zacv74fon2krs5pdy28qi0n0.png"
+        },
+        {
+          "file_id": "8202",
+          "name": "Снимок экрана 2025-04-07 в 02.29.07.png",
+          "description": "",
+          "type": "image/png",
+          "size": "638996",
+          "width": "1128",
+          "height": "932",
+          "input_name": "PROP[15][3819622]",
+          "real_url": "https://rbs-store.ru/upload/iblock/7b4/nqdi1se3swijlhuh2hoj0kruxewhj4mg.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/7b4/200_200_1/nqdi1se3swijlhuh2hoj0kruxewhj4mg.png"
+        },
+        {
+          "file_id": "8203",
+          "name": "Снимок экрана 2025-04-07 в 02.29.25.png",
+          "description": "",
+          "type": "image/png",
+          "size": "654060",
+          "width": "1190",
+          "height": "990",
+          "input_name": "PROP[15][3819623]",
+          "real_url": "https://rbs-store.ru/upload/iblock/7f2/nygq1hhi0bhr0ty5jqygz5c995mhk7bz.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/7f2/200_200_1/nygq1hhi0bhr0ty5jqygz5c995mhk7bz.png"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "8198",
+          "name": "Снимок экрана 2025-04-07 в 02.28.04.png",
+          "description": "",
+          "type": "image/png",
+          "size": "389873",
+          "width": "724",
+          "height": "1206",
+          "input_name": "PROP[15][3819618]",
+          "real_url": "https://rbs-store.ru/upload/iblock/55f/p079gr32w0uov55g73lr853vjdc2xee0.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/55f/200_200_1/p079gr32w0uov55g73lr853vjdc2xee0.png",
+          "local_path": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-07 в 02.28.04.png"
+        },
+        {
+          "file_id": "8199",
+          "name": "Снимок экрана 2025-04-07 в 02.28.22.png",
+          "description": "",
+          "type": "image/png",
+          "size": "644505",
+          "width": "1196",
+          "height": "1112",
+          "input_name": "PROP[15][3819619]",
+          "real_url": "https://rbs-store.ru/upload/iblock/9bd/fjq7dr6943w2fuoobcc5i1jst2hje6me.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/9bd/200_200_1/fjq7dr6943w2fuoobcc5i1jst2hje6me.png",
+          "local_path": "photos/tr_PROPERTY_15/002_Снимок экрана 2025-04-07 в 02.28.22.png"
+        },
+        {
+          "file_id": "8200",
+          "name": "Снимок экрана 2025-04-07 в 02.28.36.png",
+          "description": "",
+          "type": "image/png",
+          "size": "266302",
+          "width": "1196",
+          "height": "830",
+          "input_name": "PROP[15][3819620]",
+          "real_url": "https://rbs-store.ru/upload/iblock/869/q20hy4z6tqdoa9vmxyfck7jkgkhc408u.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/869/200_200_1/q20hy4z6tqdoa9vmxyfck7jkgkhc408u.png",
+          "local_path": "photos/tr_PROPERTY_15/003_Снимок экрана 2025-04-07 в 02.28.36.png"
+        },
+        {
+          "file_id": "8201",
+          "name": "Снимок экрана 2025-04-07 в 02.28.47.png",
+          "description": "",
+          "type": "image/png",
+          "size": "494182",
+          "width": "1196",
+          "height": "830",
+          "input_name": "PROP[15][3819621]",
+          "real_url": "https://rbs-store.ru/upload/iblock/3c1/c7jz8t18zacv74fon2krs5pdy28qi0n0.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/3c1/200_200_1/c7jz8t18zacv74fon2krs5pdy28qi0n0.png",
+          "local_path": "photos/tr_PROPERTY_15/004_Снимок экрана 2025-04-07 в 02.28.47.png"
+        },
+        {
+          "file_id": "8202",
+          "name": "Снимок экрана 2025-04-07 в 02.29.07.png",
+          "description": "",
+          "type": "image/png",
+          "size": "638996",
+          "width": "1128",
+          "height": "932",
+          "input_name": "PROP[15][3819622]",
+          "real_url": "https://rbs-store.ru/upload/iblock/7b4/nqdi1se3swijlhuh2hoj0kruxewhj4mg.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/7b4/200_200_1/nqdi1se3swijlhuh2hoj0kruxewhj4mg.png",
+          "local_path": "photos/tr_PROPERTY_15/005_Снимок экрана 2025-04-07 в 02.29.07.png"
+        },
+        {
+          "file_id": "8203",
+          "name": "Снимок экрана 2025-04-07 в 02.29.25.png",
+          "description": "",
+          "type": "image/png",
+          "size": "654060",
+          "width": "1190",
+          "height": "990",
+          "input_name": "PROP[15][3819623]",
+          "real_url": "https://rbs-store.ru/upload/iblock/7f2/nygq1hhi0bhr0ty5jqygz5c995mhk7bz.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/7f2/200_200_1/nygq1hhi0bhr0ty5jqygz5c995mhk7bz.png",
+          "local_path": "photos/tr_PROPERTY_15/006_Снимок экрана 2025-04-07 в 02.29.25.png"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/55f/p079gr32w0uov55g73lr853vjdc2xee0.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/55f/p079gr32w0uov55g73lr853vjdc2xee0.png",
+      "name": "Снимок экрана 2025-04-07 в 02.28.04.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-07 в 02.28.04.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/9bd/fjq7dr6943w2fuoobcc5i1jst2hje6me.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/9bd/fjq7dr6943w2fuoobcc5i1jst2hje6me.png",
+      "name": "Снимок экрана 2025-04-07 в 02.28.22.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_Снимок экрана 2025-04-07 в 02.28.22.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/869/q20hy4z6tqdoa9vmxyfck7jkgkhc408u.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/869/q20hy4z6tqdoa9vmxyfck7jkgkhc408u.png",
+      "name": "Снимок экрана 2025-04-07 в 02.28.36.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_Снимок экрана 2025-04-07 в 02.28.36.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/3c1/c7jz8t18zacv74fon2krs5pdy28qi0n0.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/3c1/c7jz8t18zacv74fon2krs5pdy28qi0n0.png",
+      "name": "Снимок экрана 2025-04-07 в 02.28.47.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_Снимок экрана 2025-04-07 в 02.28.47.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/7b4/nqdi1se3swijlhuh2hoj0kruxewhj4mg.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/7b4/nqdi1se3swijlhuh2hoj0kruxewhj4mg.png",
+      "name": "Снимок экрана 2025-04-07 в 02.29.07.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/005_Снимок экрана 2025-04-07 в 02.29.07.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/7f2/nygq1hhi0bhr0ty5jqygz5c995mhk7bz.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/7f2/nygq1hhi0bhr0ty5jqygz5c995mhk7bz.png",
+      "name": "Снимок экрана 2025-04-07 в 02.29.25.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/006_Снимок экрана 2025-04-07 в 02.29.25.png"
+    }
+  ],
+  "page_photo_candidates": []
+}

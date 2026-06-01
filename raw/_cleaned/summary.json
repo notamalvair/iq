@@ -1,0 +1,19 @@
+{
+  "root_dir": "C:\\Users\\PC\\Desktop\\raw",
+  "mapping_path": "C:\\Users\\PC\\Desktop\\raw\\mapping.php",
+  "mapping_key_count": 41,
+  "product_count_found": 507,
+  "product_count_cleaned": 507,
+  "error_count": 0,
+  "errors": [],
+  "stats": {
+    "description_duplicates_removed": 0,
+    "description_source_had_html": 507,
+    "has_categories": 507,
+    "has_description": 507,
+    "has_specs": 500,
+    "spec_duplicates_removed": 0,
+    "spec_rows": 16587,
+    "spec_source_had_html": 506
+  }
+}

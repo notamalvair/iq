@@ -1,0 +1,342 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4567&WF=Y&find_section_section=353&lang=ru&type=catalog",
+    "product_id": "4567",
+    "fetched_at": "2026-04-02T11:24:36.631158+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Apple Watch SE 3 40 Starlight 2025 S/M - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Apple Watch SE 3 40 Starlight 2025 S/M - Редактирование",
+    "product_dir": "bitrix_export_output\\4567_Apple Watch SE 3 40 Starlight 2025 S_M"
+  },
+  "stats": {
+    "field_count": 109,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 3
+  },
+  "fields": {
+    "autosave_id": "265a9405ddc544a1620ecd4f5bbaecef7",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Apple Watch SE 3 40 Starlight 2025 S/M",
+    "CODE": "apple-watch-se-3-40-starlight-2025-s-m",
+    "SORT": "500",
+    "PROP[15][8709377]": "10736",
+    "PROP[15][8709378]": "10737",
+    "PROP[15][8709379]": "10738",
+    "PROP[19][n0]": "",
+    "PROP[16][4567:16]": "Apple Watch SE 3 40 Starlight 2025 S/M",
+    "PROP[20][4567:20][VALUE]": "",
+    "PROP_20__4567_20__VALUE__TYPE_": "html",
+    "PROP_20__4567_20__VALUE__TEXT_": "Apple Watch SE 3 40 mm Starlight\r\nОписание для сайта (чисто и по делу)\r\nApple Watch SE (3‑е поколение) в корпусе 40 мм цвета Starlight с ремешком S/M. Смарт‑часы с Retina‑дисплеем, мониторингом активности и здоровья, поддержкой уведомлений и быстрым доступом к функциям при подключении к iPhone. Прочные, водонепроницаемые до 50 м и с временем автономной работы до 18 часов.",
+    "PROP[21][4567:21][VALUE]": "",
+    "PROP_21__4567_21__VALUE__TYPE_": "html",
+    "PROP_21__4567_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\tОсновные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\tСерия\r\n\t</td>\r\n\t<td>\r\n\t\tWatch SE 2025\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет\r\n\t</td>\r\n\t<td>\r\n\t\tStarlight\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦиферблат\r\n\t</td>\r\n\t<td>\r\n\t\t40 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазмер ремешка\r\n\t</td>\r\n\t<td>\r\n\t\tS/M (130–180 мм)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tОбщие\r\n\t</td>\r\n\t<td>\r\n\t\tДатчики\r\n\t</td>\r\n\t<td>\r\n\t\tОптический датчик сердечного ритма 2‑го поколения / Температура / Компас / Высотомер / Гироскоп / Акселерометр / Датчик освещённости / Обнаружение падения / Экстренные вызовы / Siri\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tУведомления\r\n\t</td>\r\n\t<td>\r\n\t\tВходящие/пропущенные вызовы / SMS / Почта / Календарь / Уровень заряда iPhone\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tПроцессор\r\n\t</td>\r\n\t<td>\r\n\t\tМодель процессора\r\n\t</td>\r\n\t<td>\r\n\t\tApple S10\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tСвязь\r\n\t</td>\r\n\t<td>\r\n\t\tБеспроводная связь\r\n\t</td>\r\n\t<td>\r\n\t\tWi‑Fi (802.11 b/g/n, 2,4/5 ГГц) / Bluetooth 5.3 / GPS / NFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\tДисплей\r\n\t</td>\r\n\t<td>\r\n\t\tТип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\tOLED LTPO с Always‑On Retina\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСенсорный дисплей\r\n\t</td>\r\n\t<td>\r\n\t\tДа\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЯркость\r\n\t</td>\r\n\t<td>\r\n\t\tДо 1000 кд/м²\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазрешение\r\n\t</td>\r\n\t<td>\r\n\t\t324×394 пикс.\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСтекло\r\n\t</td>\r\n\t<td>\r\n\t\tIon‑X\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tПитание\r\n\t</td>\r\n\t<td>\r\n\t\tТип аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\tLi‑Ion, встроенный\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВремя автономной работы\r\n\t</td>\r\n\t<td>\r\n\t\tДо 18 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tБыстрая зарядка\r\n\t</td>\r\n\t<td>\r\n\t\tДа (до ~80% за ~45 мин)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"9\">\r\n\t\tКорпус\r\n\t</td>\r\n\t<td>\r\n\t\tМатериал ремешка\r\n\t</td>\r\n\t<td>\r\n\t\tСиликон\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТип застёжки\r\n\t</td>\r\n\t<td>\r\n\t\tPin‑and‑tuck\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет корпуса\r\n\t</td>\r\n\t<td>\r\n\t\tStarlight\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМатериал корпуса\r\n\t</td>\r\n\t<td>\r\n\t\tАлюминий\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМатериал задней панели\r\n\t</td>\r\n\t<td>\r\n\t\tКомпозит / сапфирное стекло\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tДлина\r\n\t</td>\r\n\t<td>\r\n\t\t40 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tШирина\r\n\t</td>\r\n\t<td>\r\n\t\t34 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТолщина\r\n\t</td>\r\n\t<td>\r\n\t\t10,7 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t~26,3–26,4 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tДополнительно\r\n\t</td>\r\n\t<td>\r\n\t\tЗащита\r\n\t</td>\r\n\t<td>\r\n\t\tВодонепроницаемость до 50 м\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tКомплектация\r\n\t</td>\r\n\t<td>\r\n\t\tВ комплекте\r\n\t</td>\r\n\t<td>\r\n\t\tМагнитный кабель для зарядки\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tЗаводские данные\r\n\t</td>\r\n\t<td>\r\n\t\tСтрана производителя\r\n\t</td>\r\n\t<td>\r\n\t\tКитай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСрок службы\r\n\t</td>\r\n\t<td>\r\n\t\t12 мес\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8714108][VALUE][price]": "27990",
+    "PROP[78][8714108][VALUE][city]": "2350",
+    "PROP[78][8714108][VALUE][old_price]": "35990",
+    "PROP[78][8714109][VALUE][price]": "27990",
+    "PROP[78][8714109][VALUE][city]": "1372",
+    "PROP[78][8714109][VALUE][old_price]": "35990",
+    "PROP[78][8714110][VALUE][price]": "27990",
+    "PROP[78][8714110][VALUE][city]": "3182",
+    "PROP[78][8714110][VALUE][old_price]": "35990",
+    "PROP[78][8714111][VALUE][price]": "27990",
+    "PROP[78][8714111][VALUE][city]": "2752",
+    "PROP[78][8714111][VALUE][old_price]": "35990",
+    "PROP[78][8714112][VALUE][price]": "27990",
+    "PROP[78][8714112][VALUE][city]": "3054",
+    "PROP[78][8714112][VALUE][old_price]": "35990",
+    "PROP[78][8714113][VALUE][price]": "27990",
+    "PROP[78][8714113][VALUE][city]": "2314",
+    "PROP[78][8714113][VALUE][old_price]": "35990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Apple Watch SE 3 40mm GPS Starlight (Звездный свет) купить в Альметьевске | Магазин RBS",
+      "Apple Watch SE 3 40mm GPS Starlight (Звездный свет) купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Apple Watch SE 3 (GPS) 40 мм в корпусе «Звездный свет» (Starlight) с ремешком Starlight в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Apple Watch SE 3 (GPS) 40 мм в корпусе «Звездный свет» (Starlight) с ремешком Starlight в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Apple Watch SE 3 (GPS) 40 мм «Звездный свет» (Starlight) с ремешком Starlight S/M 2025",
+      "Apple Watch SE 3 (GPS) 40 мм «Звездный свет» (Starlight) с ремешком Starlight S/M 2025"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple Watch SE 3 40mm GPS Starlight | RBS Альметьевск",
+      "Apple Watch SE 3 40mm GPS Starlight | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-watch-se-3-40mm-gps-starlight-#ELEMENT_ID#",
+      "apple-watch-se-3-40mm-gps-starlight-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple Watch SE 3 40mm GPS Starlight | RBS Альметьевск",
+      "Apple Watch SE 3 40mm GPS Starlight | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-watch-se-3-40mm-gps-starlight-#ELEMENT_ID#",
+      "apple-watch-se-3-40mm-gps-starlight-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "353",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "353",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "4567",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_21__4567_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\tОсновные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\tСерия\r\n\t</td>\r\n\t<td>\r\n\t\tWatch SE 2025\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет\r\n\t</td>\r\n\t<td>\r\n\t\tStarlight\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦиферблат\r\n\t</td>\r\n\t<td>\r\n\t\t40 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазмер ремешка\r\n\t</td>\r\n\t<td>\r\n\t\tS/M (130–180 мм)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tОбщие\r\n\t</td>\r\n\t<td>\r\n\t\tДатчики\r\n\t</td>\r\n\t<td>\r\n\t\tОптический датчик сердечного ритма 2‑го поколения / Температура / Компас / Высотомер / Гироскоп / Акселерометр / Датчик освещённости / Обнаружение падения / Экстренные вызовы / Siri\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tУведомления\r\n\t</td>\r\n\t<td>\r\n\t\tВходящие/пропущенные вызовы / SMS / Почта / Календарь / Уровень заряда iPhone\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tПроцессор\r\n\t</td>\r\n\t<td>\r\n\t\tМодель процессора\r\n\t</td>\r\n\t<td>\r\n\t\tApple S10\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tСвязь\r\n\t</td>\r\n\t<td>\r\n\t\tБеспроводная связь\r\n\t</td>\r\n\t<td>\r\n\t\tWi‑Fi (802.11 b/g/n, 2,4/5 ГГц) / Bluetooth 5.3 / GPS / NFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\tДисплей\r\n\t</td>\r\n\t<td>\r\n\t\tТип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\tOLED LTPO с Always‑On Retina\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСенсорный дисплей\r\n\t</td>\r\n\t<td>\r\n\t\tДа\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЯркость\r\n\t</td>\r\n\t<td>\r\n\t\tДо 1000 кд/м²\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазрешение\r\n\t</td>\r\n\t<td>\r\n\t\t324×394 пикс.\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСтекло\r\n\t</td>\r\n\t<td>\r\n\t\tIon‑X\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tПитание\r\n\t</td>\r\n\t<td>\r\n\t\tТип аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\tLi‑Ion, встроенный\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВремя автономной работы\r\n\t</td>\r\n\t<td>\r\n\t\tДо 18 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tБыстрая зарядка\r\n\t</td>\r\n\t<td>\r\n\t\tДа (до ~80% за ~45 мин)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"9\">\r\n\t\tКорпус\r\n\t</td>\r\n\t<td>\r\n\t\tМатериал ремешка\r\n\t</td>\r\n\t<td>\r\n\t\tСиликон\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТип застёжки\r\n\t</td>\r\n\t<td>\r\n\t\tPin‑and‑tuck\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет корпуса\r\n\t</td>\r\n\t<td>\r\n\t\tStarlight\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМатериал корпуса\r\n\t</td>\r\n\t<td>\r\n\t\tАлюминий\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМатериал задней панели\r\n\t</td>\r\n\t<td>\r\n\t\tКомпозит / сапфирное стекло\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tДлина\r\n\t</td>\r\n\t<td>\r\n\t\t40 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tШирина\r\n\t</td>\r\n\t<td>\r\n\t\t34 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТолщина\r\n\t</td>\r\n\t<td>\r\n\t\t10,7 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t~26,3–26,4 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tДополнительно\r\n\t</td>\r\n\t<td>\r\n\t\tЗащита\r\n\t</td>\r\n\t<td>\r\n\t\tВодонепроницаемость до 50 м\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tКомплектация\r\n\t</td>\r\n\t<td>\r\n\t\tВ комплекте\r\n\t</td>\r\n\t<td>\r\n\t\tМагнитный кабель для зарядки\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tЗаводские данные\r\n\t</td>\r\n\t<td>\r\n\t\tСтрана производителя\r\n\t</td>\r\n\t<td>\r\n\t\tКитай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСрок службы\r\n\t</td>\r\n\t<td>\r\n\t\t12 мес\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nСерия\nWatch SE 2025\nЦвет\nStarlight\nЦиферблат\n40 мм\nРазмер ремешка\nS/M (130–180 мм)\nОбщие\nДатчики\nОптический датчик сердечного ритма 2‑го поколения / Температура / Компас / Высотомер / Гироскоп / Акселерометр / Датчик освещённости / Обнаружение падения / Экстренные вызовы / Siri\nУведомления\nВходящие/пропущенные вызовы / SMS / Почта / Календарь / Уровень заряда iPhone\nПроцессор\nМодель процессора\nApple S10\nСвязь\nБеспроводная связь\nWi‑Fi (802.11 b/g/n, 2,4/5 ГГц) / Bluetooth 5.3 / GPS / NFC\nДисплей\nТип дисплея\nOLED LTPO с Always‑On Retina\nСенсорный дисплей\nДа\nЯркость\nДо 1000 кд/м²\nРазрешение\n324×394 пикс.\nСтекло\nIon‑X\nПитание\nТип аккумулятора\nLi‑Ion, встроенный\nВремя автономной работы\nДо 18 часов\nБыстрая зарядка\nДа (до ~80% за ~45 мин)\nКорпус\nМатериал ремешка\nСиликон\nТип застёжки\nPin‑and‑tuck\nЦвет корпуса\nStarlight\nМатериал корпуса\nАлюминий\nМатериал задней панели\nКомпозит / сапфирное стекло\nДлина\n40 мм\nШирина\n34 мм\nТолщина\n10,7 мм\nВес\n~26,3–26,4 г\nДополнительно\nЗащита\nВодонепроницаемость до 50 м\nКомплектация\nВ комплекте\nМагнитный кабель для зарядки\nЗаводские данные\nСтрана производителя\nКитай\nСрок службы\n12 мес"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10736",
+          "name": "d577dda10b024427951509d421db8c2c.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "96954",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][8709377]",
+          "real_url": "https://rbs-store.ru/upload/iblock/185/i4r81ymn12ptxgnji55nks3d6wa9rz5x.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/185/200_200_1/i4r81ymn12ptxgnji55nks3d6wa9rz5x.jpg"
+        },
+        {
+          "file_id": "10737",
+          "name": "e119e22445f74e3fa58a7bd005b9aaaf.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "44799",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][8709378]",
+          "real_url": "https://rbs-store.ru/upload/iblock/45d/vw070g8yt1nx2z5t92nebb2746tpzrkt.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/45d/200_200_1/vw070g8yt1nx2z5t92nebb2746tpzrkt.jpg"
+        },
+        {
+          "file_id": "10738",
+          "name": "85c3c20225524df1bc1bb6bc37762450.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "90920",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][8709379]",
+          "real_url": "https://rbs-store.ru/upload/iblock/ce4/k2ks4pe9d62wfo5ms3bowvcjaavxq1mp.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/ce4/200_200_1/k2ks4pe9d62wfo5ms3bowvcjaavxq1mp.jpg"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10736",
+          "name": "d577dda10b024427951509d421db8c2c.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "96954",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][8709377]",
+          "real_url": "https://rbs-store.ru/upload/iblock/185/i4r81ymn12ptxgnji55nks3d6wa9rz5x.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/185/200_200_1/i4r81ymn12ptxgnji55nks3d6wa9rz5x.jpg",
+          "local_path": "photos/tr_PROPERTY_15/001_d577dda10b024427951509d421db8c2c.jpg"
+        },
+        {
+          "file_id": "10737",
+          "name": "e119e22445f74e3fa58a7bd005b9aaaf.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "44799",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][8709378]",
+          "real_url": "https://rbs-store.ru/upload/iblock/45d/vw070g8yt1nx2z5t92nebb2746tpzrkt.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/45d/200_200_1/vw070g8yt1nx2z5t92nebb2746tpzrkt.jpg",
+          "local_path": "photos/tr_PROPERTY_15/002_e119e22445f74e3fa58a7bd005b9aaaf.jpg"
+        },
+        {
+          "file_id": "10738",
+          "name": "85c3c20225524df1bc1bb6bc37762450.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "90920",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][8709379]",
+          "real_url": "https://rbs-store.ru/upload/iblock/ce4/k2ks4pe9d62wfo5ms3bowvcjaavxq1mp.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/ce4/200_200_1/k2ks4pe9d62wfo5ms3bowvcjaavxq1mp.jpg",
+          "local_path": "photos/tr_PROPERTY_15/003_85c3c20225524df1bc1bb6bc37762450.jpg"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/185/i4r81ymn12ptxgnji55nks3d6wa9rz5x.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/185/i4r81ymn12ptxgnji55nks3d6wa9rz5x.jpg",
+      "name": "d577dda10b024427951509d421db8c2c.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_d577dda10b024427951509d421db8c2c.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/45d/vw070g8yt1nx2z5t92nebb2746tpzrkt.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/45d/vw070g8yt1nx2z5t92nebb2746tpzrkt.jpg",
+      "name": "e119e22445f74e3fa58a7bd005b9aaaf.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_e119e22445f74e3fa58a7bd005b9aaaf.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/ce4/k2ks4pe9d62wfo5ms3bowvcjaavxq1mp.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/ce4/k2ks4pe9d62wfo5ms3bowvcjaavxq1mp.jpg",
+      "name": "85c3c20225524df1bc1bb6bc37762450.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_85c3c20225524df1bc1bb6bc37762450.jpg"
+    }
+  ],
+  "page_photo_candidates": []
+}

@@ -1,0 +1,339 @@
+{
+  "name": "Яндекс Станция Лайт 2",
+  "description": "Умная колонка Яндекс.Станция Лайт 2 с нейросетью YandexGPT5 обладает большим функционалом и точностью ответов на запросы в отличие от модели ранней серии. С помощью LED-дисплея Алиса выражает эмоции: подмигивает, удивляется, улыбается, смущается и обижается. Динамики на 6 Вт выдают чистый и объемный звук. Функция автоподключения к знакомым сетям Wi-Fi позволяет брать колонку с собой на дачу или в гости.",
+  "short_description": "Умная колонка Яндекс.Станция Лайт 2 с нейросетью YandexGPT5 обладает большим функционалом и точностью ответов на запросы в отличие от модели ранней серии. С помощью LED-дисплея Алиса выражает эмоции: подмигивает, удивляется, улыбается, смущается и обижается. Динамики на 6 Вт выдают чистый и объемный звук. Функция автоподключения к знакомым сетям Wi-Fi позволяет брать колонку с собой на дачу или в гости.",
+  "regular_price": "9990",
+  "sale_price": "6990",
+  "sku": "stantsiya-layt-2-",
+  "stock_quantity": null,
+  "categories": [
+    "Умный дом > Умные колонки > Яндекс"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_fb4f6b04a5b8458ba7228517be1d8cee44596f1a6e2059096e9baef168c6495b.jpg.webp",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_082709ef1ef04e058584291528e3b7e6bf40329e529ce0ed5c6366f5b854395e.jpg.webp",
+    "photos/tr_PROPERTY_15/003_38952925cf50e8ae29b716594eda53286ec995c4b97231cae46a7cac822da101.jpg.webp",
+    "photos/tr_PROPERTY_15/004_75933d831b6558ec1b82203277f449a2593cef6d0bfd520bf08b3f157aab0861.jpg.webp",
+    "photos/tr_PROPERTY_15/005_e329d8da2693203e7bb3ae12699172588f523375c4c272667153dbf15ee04ec0.jpg.webp",
+    "photos/tr_PROPERTY_15/006_6f09bb16b3006d280092a7545f35516fb0823cd265519ff896c57ac1e7b74e5a.jpg.webp"
+  ],
+  "attributes": [
+    {
+      "name": "Модель",
+      "options": [
+        "Яндекс Станция Лайт 2"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Цвета",
+      "options": [
+        "Фиолетовый, синий, розовый, зеленый, коралловый, серый"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Вес",
+      "options": [
+        "350 г"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Размеры",
+      "options": [
+        "Высота: 65 мм, Диаметр: 90 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Тип экрана",
+      "options": [
+        "Монохромный LED-дисплей (36 сегментов)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Функции дисплея",
+      "options": [
+        "Отображение времени, температуры, анимации эмоций, уровня громкости"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Дополнительно",
+      "options": [
+        "Регулировка яркости, возможность отключения часов",
+        "Поддержка Matter для умного дома",
+        "Наклейки и маски для персонализации"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Динамик",
+      "options": [
+        "1 широкополосный динамик (44,5 мм)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Мощность",
+      "options": [
+        "6 Вт"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Частотный диапазон",
+      "options": [
+        "120-16 000 Гц"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Стереопара",
+      "options": [
+        "Возможность объединения двух колонок в стереопару"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Количество",
+      "options": [
+        "2 микрофона"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Функции",
+      "options": [
+        "Распознавание голоса, определение детской речи"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Управление",
+      "options": [
+        "Кнопка отключения микрофонов",
+        "Голосовое управление устройствами умного дома",
+        "Приложение \"Умный дом\" для настройки и управления"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Wi-Fi",
+      "options": [
+        "802.11b/g/n/ac (2,4 и 5 ГГц)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Bluetooth",
+      "options": [
+        "4.2/5.0 BLE"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Multi-Wi-Fi",
+      "options": [
+        "Запоминание нескольких сетей, автоматическое переключение"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    },
+    {
+      "name": "Источник питания",
+      "options": [
+        "Адаптер 5В/0.35А (USB Type-C)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 18
+    },
+    {
+      "name": "Портативный аккумулятор",
+      "options": [
+        "Опционально (отдельная покупка), до 3 часов работы"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 19
+    },
+    {
+      "name": "Без аккумулятора",
+      "options": [
+        "Работа только от сети"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 20
+    },
+    {
+      "name": "Эмоции",
+      "options": [
+        "Изменение интонаций, анимация эмоций на дисплее"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 21
+    },
+    {
+      "name": "Распознавание голоса",
+      "options": [
+        "До 4 пользователей, определение детских голосов"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 22
+    },
+    {
+      "name": "Языки",
+      "options": [
+        "Русский, казахский; английский с опцией \"Алиса Про\""
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 23
+    },
+    {
+      "name": "YandexGPT",
+      "options": [
+        "Интеграция с YandexGPT 5 Lite в базовой версии"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 24
+    },
+    {
+      "name": "Протоколы",
+      "options": [
+        "Поддержка Matter"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 25
+    },
+    {
+      "name": "Сценарии",
+      "options": [
+        "Создание и выполнение сценариев умного дома"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 26
+    },
+    {
+      "name": "Детский режим",
+      "options": [
+        "Безопасный контент для детей, специальные сказки и музыка"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 27
+    },
+    {
+      "name": "Режим шепота",
+      "options": [
+        "Ответы шепотом при тихом обращении"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 28
+    },
+    {
+      "name": "Кастомизация",
+      "options": [
+        "Наклейки и маски в комплекте для персонализации"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 29
+    },
+    {
+      "name": "Основная",
+      "options": [
+        "Колонка, адаптер питания, инструкция"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 30
+    },
+    {
+      "name": "Аксессуары",
+      "options": [
+        "Портативный аккумулятор (покупается отдельно)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 31
+    },
+    {
+      "name": "Настройки",
+      "options": [
+        "Эквалайзер, управление яркостью дисплея, настройки умного дома"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 32
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 3351
+    },
+    {
+      "key": "product_key",
+      "value": "3351_Яндекс Станция Лайт 2"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "3351_Яндекс Станция Лайт 2\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "3351_Яндекс Станция Лайт 2\\raw\\page.html"
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": "350 г",
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

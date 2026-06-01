@@ -1,0 +1,374 @@
+{
+  "name": "Xiaomi Redmi Note 14 Pro 4G 12/512GB Aurora Purple",
+  "description": "Мощь камер для невероятных фото\nXiaomi Redmi Note 14 Pro 4G оснащён флагманской камерой на 200 МП с поддержкой оптической стабилизации изображения (OIS) и крупным сенсором размером 1/1.4\". Эта камера позволяет захватывать мельчайшие детали и создавать яркие снимки даже в условиях слабого освещения. С помощью 4-кратного оптического зума можно с лёгкостью приближать объект съёмки, сохраняя качество изображения. Технология AI Erase Pro позволяет удалять нежелательные элементы, а функция AI Bokeh добавляет профессиональное размытие заднего плана, подчёркивая основной объект.\nЭстетика и долговечность\nСмартфон выполнен в премиальном дизайне с изогнутым AMOLED-экраном диагональю 6.67 дюйма. Корпус защищён стеклом Corning Gorilla Glass Victus 2, которое устойчиво к царапинам и падениям. Класс защиты IP64 гарантирует устойчивость к пыли и брызгам. Внутренняя структура с полимерными амортизаторами и усиленной рамой из алюминия обеспечивает защиту от механических повреждений.\nЯркий экран для комфортного просмотра\nДисплей Redmi Note 14 Pro 4G поддерживает разрешение 2400×1080 пикселей, 120 Гц частоту обновления и яркость до 1800 нит, что делает просмотр контента максимально комфортным даже при ярком освещении. Широкий цветовой охват DCI-P3 и 10-битная глубина цвета обеспечивают невероятную насыщенность и реалистичность изображения. Сертификация TÜV Rheinland подтверждает низкий уровень синего света, что снижает нагрузку на глаза.\nМощность и производительность\nRedmi Note 14 Pro 4G оснащён процессором MediaTek Helio G100-Ultra, который обеспечивает высокую производительность и энергоэффективность. Благодаря аккумулятору емкостью 5500 мАч вы можете использовать устройство до 23 часов в социальных сетях или до 14 часов при стриминге видео. Поддержка быстрой зарядки на 45 Вт позволяет полностью зарядить устройство за считанные минуты.\nЗвук и медиа\nПогрузитесь в мир звука с помощью стереодинамиков Dolby Atmos®. Redmi Note 14 Pro 4G обеспечивает кинематографическое звучание, создавая эффект полного погружения.\nИнтеллектуальные функции для Вашего комфорта\nБлагодаря AI-ассистенту Gemini вы сможете создавать изображения, редактировать фото и даже организовывать задачи с помощью искусственного интеллекта. Смартфон станет вашим надёжным помощником в повседневной жизни.",
+  "short_description": "Мощь камер для невероятных фото",
+  "regular_price": "27990",
+  "sale_price": "23990",
+  "sku": "xiaomi-redmi-note-14-pro-4g-12-512gb-aurora-purple",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Смартфоны"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-18 в 00.20.01.png",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_Снимок экрана 2025-04-18 в 00.20.04.png",
+    "photos/tr_PROPERTY_15/003_Снимок экрана 2025-04-18 в 00.20.06.png",
+    "photos/tr_PROPERTY_15/004_Снимок экрана 2025-04-18 в 00.20.08.png",
+    "photos/tr_PROPERTY_15/005_Снимок экрана 2025-04-18 в 00.20.10.png",
+    "photos/tr_PROPERTY_15/006_Снимок экрана 2025-04-18 в 00.20.12.png"
+  ],
+  "attributes": [
+    {
+      "name": "Производитель",
+      "options": [
+        "Xiaomi"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Оперативная память / Память",
+      "options": [
+        "12/512 ГБ"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "«Aurora Purple»"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Процессор",
+      "options": [
+        "Mediatek Helio G100 Ultra / 2200 МГц"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Диагональ",
+      "options": [
+        "6.67\""
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Разрешение",
+      "options": [
+        "2400 x 1080"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Яркость",
+      "options": [
+        "до 1 200 нит (1 800 нит для HDR-контента)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Частота обновления",
+      "options": [
+        "120 ГЦ"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Плотность пикселей на дюйм",
+      "options": [
+        "395 пикс/дюйм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Тип дисплея",
+      "options": [
+        "AMOLED"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Стекло",
+      "options": [
+        "защитное стекло Corning Gorilla Glass Victus 2"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Разрешение камеры",
+      "options": [
+        "200 Мп + 8 Мп + 2 Мп"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Макс. разрешение видео",
+      "options": [
+        "1920x1080"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Диафрагма",
+      "options": [
+        "главная - 200 Мп, диафрагма f/1.65, PDAF, OIS;\nультраширокоугольная - 8 Мп, диафрагма f/2.2;\nмакрокамера - 2 Мп, диафрагма f/2.4.\nФронтальная: 32 Мп, диафрагма f/2.2"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Стабилизация изображения",
+      "options": [
+        "Оптическая стабилизация изображения"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Зум (фото)",
+      "options": [
+        "Оптический зум без потери качества 2-кратный и 4-кратный"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Видеопроцессор",
+      "options": [
+        "Mali-G57 MC2"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    },
+    {
+      "name": "Вспышка",
+      "options": [
+        "LED"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 18
+    },
+    {
+      "name": "Функции камеры",
+      "options": [
+        "одновременная запись видео с передней и задней камер, камера с искусственным интеллектом, HDR, панорама"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 19
+    },
+    {
+      "name": "Сотовая и беспроводная сеть",
+      "options": [
+        "GSM 900/1800/1900, 3G, 4G LTE, VoLTE / 802.11ac, IRDA, NFC, Bluetooth 5.3"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 20
+    },
+    {
+      "name": "Функции",
+      "options": [
+        "степень защиты IP64, одновременная запись видео с передней и задней камер, камера с искусственным интеллектом, сертификация средств защиты глаз TÜV Rheinland, сканер отпечатков пальцев на экране, двойные динамики, поддержка Dolby Atmos"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 21
+    },
+    {
+      "name": "Разъём",
+      "options": [
+        "USB Type-C"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 22
+    },
+    {
+      "name": "SIM-карта",
+      "options": [
+        "dual-SIM"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 23
+    },
+    {
+      "name": "Тип аккумулятора",
+      "options": [
+        "Li-polymer"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 24
+    },
+    {
+      "name": "Емкость аккумулятора",
+      "options": [
+        "5500 mAh"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 25
+    },
+    {
+      "name": "Материал",
+      "options": [
+        "Алюминий, пластик"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 26
+    },
+    {
+      "name": "Высота",
+      "options": [
+        "162 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 27
+    },
+    {
+      "name": "Ширина",
+      "options": [
+        "75 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 28
+    },
+    {
+      "name": "Толщина",
+      "options": [
+        "8,3 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 29
+    },
+    {
+      "name": "Вес",
+      "options": [
+        "190 г"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 30
+    },
+    {
+      "name": "Страна производителя",
+      "options": [
+        "Китай"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 31
+    },
+    {
+      "name": "Гарантия, мес",
+      "options": [
+        "12"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 32
+    },
+    {
+      "name": "Срок службы, мес",
+      "options": [
+        "12"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 33
+    },
+    {
+      "name": "В комплекте",
+      "options": [
+        "скрепка для извлечения слота SIM-карт, адаптер питания, кабель USB Type-C, документация, чехол"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 34
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 2742
+    },
+    {
+      "key": "product_key",
+      "value": "2742_Xiaomi Redmi Note 14 Pro 4G 12_512GB Aurora Purple"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "2742_Xiaomi Redmi Note 14 Pro 4G 12_512GB Aurora Purple\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "2742_Xiaomi Redmi Note 14 Pro 4G 12_512GB Aurora Purple\\raw\\page.html"
+    },
+    {
+      "key": "property_29_id",
+      "value": 46
+    },
+    {
+      "key": "property_31_id",
+      "value": 1456
+    },
+    {
+      "key": "property_30_ids",
+      "value": [
+        2739
+      ]
+    },
+    {
+      "key": "property_32_ids",
+      "value": [
+        2740,
+        2741
+      ]
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": "190 г",
+  "length": null,
+  "width": "75 мм",
+  "height": "162 мм",
+  "mapping_source": "mapping.php"
+}

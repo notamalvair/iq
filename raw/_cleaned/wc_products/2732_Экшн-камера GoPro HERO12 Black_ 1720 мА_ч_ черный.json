@@ -1,0 +1,183 @@
+{
+  "name": "Экшн-камера GoPro HERO12 Black, 1720 мА·ч, черный",
+  "description": "Представляем камеру HERO12 Black\nЛучшее в своем классе качество изображения, улучшенная стабилизация видео HyperSmooth и значительно увеличенное время работы от аккумулятора - все это отличает самую универсальную камеру в мире. Она поддерживает видео 5.3K и расширенный динамический диапазон (HDR), чтобы вы не упустили ни одной детали. Эта прочная и легкая камера способна выдержать любые испытания на суше или в воде, а благодаря усовершенствованной стабилизации отснятые материалы будут плавными даже при движении по бездорожью.\nОсобенности:\nРазрешение 5.3K60 + 4K120\nСтабилизация видео HyperSmooth 6.0\nФото + видео HDR\nУниверсальное соотношение сторон 8:7\nВодонепроницаемость (10 м)\nВремя работы от аккумулятора до двух раз дольше\nИнформация о продукте\nВ комплект входят камера HERO12 Black, аккумулятор Enduro, изогнутое клеящееся крепление, крепежная пряжка + крепежный винт и кабель USB-C.\nВидео- + фотосъемка с HDR (расширенный динамический диапазон) для создания еще более реалистичного контента.\nВремя непрерывной записи в формате 5.3K60 вдвое дольше, в формате 5.3K30 - 1,5 ч, а в формате 1080p30 - более 2,5 ч.\nРазрешение видео 5.3K60, 4K120 и 2.7K240.\nСовместимость с модулем объектива Max 2.0 для записи в формате 4K60 с самым широким в отрасли углом обзора 177°.\nСтабилизация видео HyperSmooth 6.0 и блокировка горизонта при повороте на 360°.\nПодключение AirPods + других наушников в качестве беспроводного микрофона по Bluetooth.\nБольшая матрица обеспечивает сверхширокий угол обзора 156° в формате 8:7.\nФото 27 Мп и стоп-кадры 24,7 Мп из видео.\nПрочность + водонепроницаемость на глубине до 10 м.",
+  "short_description": "Представляем камеру HERO12 Black",
+  "regular_price": "31990",
+  "sale_price": "25990",
+  "sku": "ekshn-kamera-gopro-hero12-black-1720-ma-ch-chernyy",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Наушники > Apple > AirPods"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-17 в 21.48.10.png",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_Снимок экрана 2025-04-17 в 21.48.57.png",
+    "photos/tr_PROPERTY_15/003_Снимок экрана 2025-04-17 в 21.49.19.png"
+  ],
+  "attributes": [
+    {
+      "name": "Бренд",
+      "options": [
+        "GoPro"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Тип",
+      "options": [
+        "экшн-камера"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Качество съемки",
+      "options": [
+        "5.3К"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Разрешение видеосъемки",
+      "options": [
+        "5х4"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Беспроводное подключение",
+      "options": [
+        "Bluetooth, WiFi"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Версия Bluetooth",
+      "options": [
+        "5.3"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Режим работы от аккумулятора",
+      "options": [
+        "2,5 часа"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Емкость аккумулятора",
+      "options": [
+        "1720 mAh"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Режимы съемки",
+      "options": [
+        "Time-lapse, замедленная, ночная, фоторежим"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Число кадров в секунду при разрешении 4K",
+      "options": [
+        "120"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Диагональ ЖК-экрана",
+      "options": [
+        "2.27\""
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Разрешение ЖК-экрана",
+      "options": [
+        "23 пиксель"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Опции и комплект",
+      "options": [
+        "запись на карту памяти, сенсорный дисплей, стабилизатор изображения"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Срок годности",
+      "options": [
+        "3 года"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Гарантия",
+      "options": [
+        "12 мес"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 2732
+    },
+    {
+      "key": "product_key",
+      "value": "2732_Экшн-камера GoPro HERO12 Black_ 1720 мА_ч_ черный"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "2732_Экшн-камера GoPro HERO12 Black_ 1720 мА_ч_ черный\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "2732_Экшн-камера GoPro HERO12 Black_ 1720 мА_ч_ черный\\raw\\page.html"
+    },
+    {
+      "key": "property_31_id",
+      "value": 1427
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": null,
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

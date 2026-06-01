@@ -1,0 +1,346 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4627&WF=Y&find_section_section=358&lang=ru&type=catalog",
+    "product_id": "4627",
+    "fetched_at": "2026-04-02T11:27:53.174734+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Samsung Galaxy A17 128 ГБ Light Blue - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Samsung Galaxy A17 128 ГБ Light Blue - Редактирование",
+    "product_dir": "bitrix_export_output\\4627_Samsung Galaxy A17 128 ГБ Light Blue"
+  },
+  "stats": {
+    "field_count": 109,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 3
+  },
+  "fields": {
+    "autosave_id": "270a154bcbdf0d5eb16aba2a702001c2a",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Samsung Galaxy A17 128 ГБ Light Blue",
+    "CODE": "samsung-galaxy-a17-128-gb-light-blue",
+    "SORT": "500",
+    "PROP[15][8717323]": "10793",
+    "PROP[15][8717324]": "10794",
+    "PROP[15][8717325]": "10795",
+    "PROP[19][n0]": "",
+    "PROP[16][4627:16]": "Samsung Galaxy A17 128 ГБ Light Blue",
+    "PROP[20][4627:20][VALUE]": "",
+    "PROP_20__4627_20__VALUE__TYPE_": "html",
+    "PROP_20__4627_20__VALUE__TEXT_": "Лёгкий, стильный и удобный смартфон для повседневного использования. Samsung A17 в цвете Light Blue — это свежий и современный вариант, который выделяется аккуратным внешним видом и универсальностью.<br>\r\n <br>\r\n Большой экран с чёткой и насыщенной картинкой отлично подходит для просмотра видео, общения и работы с приложениями. Благодаря частоте обновления 90 Гц изображение выглядит плавным и приятным для глаз. ￼<br>\r\n <br>\r\n Конфигурация 4 ГБ оперативной памяти и 128 ГБ встроенного хранилища обеспечивает стабильную работу системы и достаточно места для всех необходимых файлов. При необходимости память можно расширить с помощью карты microSD. ￼<br>\r\n <br>\r\nОсновная камера позволяет делать детализированные снимки, а фронтальная отлично справляется с селфи и видеозвонками. Ёмкий аккумулятор на 5000 мАч даёт возможность пользоваться смартфоном в течение всего дня без частой подзарядки.",
+    "PROP[21][4627:21][VALUE]": "",
+    "PROP_21__4627_21__VALUE__TYPE_": "html",
+    "PROP_21__4627_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Модель\r\n\t</td>\r\n\t<td>\r\n\t\t Samsung Galaxy A17\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Light Blue\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 4 ГБ ОЗУ / 128 ГБ ПЗУ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t SIM\r\n\t</td>\r\n\t<td>\r\n\t\t Dual SIM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t 6.7\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t Super AMOLED\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 2340 × 1080 (Full HD+)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота обновления\r\n\t</td>\r\n\t<td>\r\n\t\t 90 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Чипсет\r\n\t</td>\r\n\t<td>\r\n\t\t Helio G99\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ядер\r\n\t</td>\r\n\t<td>\r\n\t\t 8\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота\r\n\t</td>\r\n\t<td>\r\n\t\t до 2.2 ГГц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Основная\r\n\t</td>\r\n\t<td>\r\n\t\t 50 МП + 5 МП + 2 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Фронтальная\r\n\t</td>\r\n\t<td>\r\n\t\t 13 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Видео\r\n\t</td>\r\n\t<td>\r\n\t\t Full HD\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Сеть\r\n\t</td>\r\n\t<td>\r\n\t\t 4G LTE\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Интерфейсы\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi, Bluetooth 5.3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Аккумулятор\r\n\t</td>\r\n\t<td>\r\n\t\t Ёмкость\r\n\t</td>\r\n\t<td>\r\n\t\t 5000 мАч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Быстрая зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t 25W\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t ~190 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t IP54 (защита от брызг)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Сканер отпечатка пальца, Face Unlock, microSD до 2 ТБ\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8719173][VALUE][price]": "12990",
+    "PROP[78][8719173][VALUE][city]": "2350",
+    "PROP[78][8719173][VALUE][old_price]": "12990",
+    "PROP[78][8719174][VALUE][price]": "12990",
+    "PROP[78][8719174][VALUE][city]": "1372",
+    "PROP[78][8719174][VALUE][old_price]": "12990",
+    "PROP[78][8719175][VALUE][price]": "12990",
+    "PROP[78][8719175][VALUE][city]": "3182",
+    "PROP[78][8719175][VALUE][old_price]": "12990",
+    "PROP[78][8719176][VALUE][price]": "12990",
+    "PROP[78][8719176][VALUE][city]": "2752",
+    "PROP[78][8719176][VALUE][old_price]": "12990",
+    "PROP[78][8719177][VALUE][price]": "12990",
+    "PROP[78][8719177][VALUE][city]": "3054",
+    "PROP[78][8719177][VALUE][old_price]": "12990",
+    "PROP[78][8719178][VALUE][price]": "12990",
+    "PROP[78][8719178][VALUE][city]": "2314",
+    "PROP[78][8719178][VALUE][old_price]": "12990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Samsung Galaxy A17 128GB Light Blue купить в Альметьевске | Магазин RBS",
+      "Samsung Galaxy A17 128GB Light Blue купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Samsung Galaxy A17 128 ГБ в цвете Light Blue (голубой) в магазине RBS в Альметьевске. Отличная камера, емкий аккумулятор.",
+      "Купить Samsung Galaxy A17 128 ГБ в цвете Light Blue (голубой) в магазине RBS в Альметьевске. Отличная камера, емкий аккумулятор."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Samsung Galaxy A17 128 ГБ Light Blue (Голубой)",
+      "Samsung Galaxy A17 128 ГБ Light Blue (Голубой)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Samsung Galaxy A17 Light Blue 128GB | RBS Альметьевск",
+      "Samsung Galaxy A17 Light Blue 128GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "samsung-galaxy-a17-light-blue-#ELEMENT_ID#",
+      "samsung-galaxy-a17-light-blue-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Samsung Galaxy A17 Light Blue 128GB | RBS Альметьевск",
+      "Samsung Galaxy A17 Light Blue 128GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "samsung-galaxy-a17-light-blue-detail-#ELEMENT_ID#",
+      "samsung-galaxy-a17-light-blue-detail-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "358",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "358",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "4627",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__4627_20__VALUE__TEXT_": {
+      "raw_html": "Лёгкий, стильный и удобный смартфон для повседневного использования. Samsung A17 в цвете Light Blue — это свежий и современный вариант, который выделяется аккуратным внешним видом и универсальностью.<br>\r\n <br>\r\n Большой экран с чёткой и насыщенной картинкой отлично подходит для просмотра видео, общения и работы с приложениями. Благодаря частоте обновления 90 Гц изображение выглядит плавным и приятным для глаз. ￼<br>\r\n <br>\r\n Конфигурация 4 ГБ оперативной памяти и 128 ГБ встроенного хранилища обеспечивает стабильную работу системы и достаточно места для всех необходимых файлов. При необходимости память можно расширить с помощью карты microSD. ￼<br>\r\n <br>\r\nОсновная камера позволяет делать детализированные снимки, а фронтальная отлично справляется с селфи и видеозвонками. Ёмкий аккумулятор на 5000 мАч даёт возможность пользоваться смартфоном в течение всего дня без частой подзарядки.",
+      "clean_text": "Лёгкий, стильный и удобный смартфон для повседневного использования. Samsung A17 в цвете Light Blue — это свежий и современный вариант, который выделяется аккуратным внешним видом и универсальностью.\nБольшой экран с чёткой и насыщенной картинкой отлично подходит для просмотра видео, общения и работы с приложениями. Благодаря частоте обновления 90 Гц изображение выглядит плавным и приятным для глаз. ￼\nКонфигурация 4 ГБ оперативной памяти и 128 ГБ встроенного хранилища обеспечивает стабильную работу системы и достаточно места для всех необходимых файлов. При необходимости память можно расширить с помощью карты microSD. ￼\nОсновная камера позволяет делать детализированные снимки, а фронтальная отлично справляется с селфи и видеозвонками. Ёмкий аккумулятор на 5000 мАч даёт возможность пользоваться смартфоном в течение всего дня без частой подзарядки."
+    },
+    "PROP_21__4627_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Модель\r\n\t</td>\r\n\t<td>\r\n\t\t Samsung Galaxy A17\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Light Blue\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 4 ГБ ОЗУ / 128 ГБ ПЗУ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t SIM\r\n\t</td>\r\n\t<td>\r\n\t\t Dual SIM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t 6.7\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t Super AMOLED\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 2340 × 1080 (Full HD+)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота обновления\r\n\t</td>\r\n\t<td>\r\n\t\t 90 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Чипсет\r\n\t</td>\r\n\t<td>\r\n\t\t Helio G99\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ядер\r\n\t</td>\r\n\t<td>\r\n\t\t 8\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота\r\n\t</td>\r\n\t<td>\r\n\t\t до 2.2 ГГц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Основная\r\n\t</td>\r\n\t<td>\r\n\t\t 50 МП + 5 МП + 2 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Фронтальная\r\n\t</td>\r\n\t<td>\r\n\t\t 13 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Видео\r\n\t</td>\r\n\t<td>\r\n\t\t Full HD\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Сеть\r\n\t</td>\r\n\t<td>\r\n\t\t 4G LTE\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Интерфейсы\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi, Bluetooth 5.3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Аккумулятор\r\n\t</td>\r\n\t<td>\r\n\t\t Ёмкость\r\n\t</td>\r\n\t<td>\r\n\t\t 5000 мАч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Быстрая зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t 25W\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t ~190 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t IP54 (защита от брызг)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Сканер отпечатка пальца, Face Unlock, microSD до 2 ТБ\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nМодель\nSamsung Galaxy A17\nЦвет\nLight Blue\nПамять\n4 ГБ ОЗУ / 128 ГБ ПЗУ\nSIM\nDual SIM\nДисплей\nДиагональ\n6.7\"\nТип дисплея\nSuper AMOLED\nРазрешение\n2340 × 1080 (Full HD+)\nЧастота обновления\n90 Гц\nПроцессор\nЧипсет\nHelio G99\nЯдер\n8\nЧастота\nдо 2.2 ГГц\nКамера\nОсновная\n50 МП + 5 МП + 2 МП\nФронтальная\n13 МП\nВидео\nFull HD\nСвязь\nСеть\n4G LTE\nИнтерфейсы\nWi-Fi, Bluetooth 5.3\nАккумулятор\nЁмкость\n5000 мАч\nБыстрая зарядка\n25W\nКорпус\nВес\n~190 г\nЗащита\nIP54 (защита от брызг)\nДополнительно\nОсобенности\nСканер отпечатка пальца, Face Unlock, microSD до 2 ТБ"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10793",
+          "name": "81c62ecfef9123154da86bb6667123b27515dfbe12386798386827ecccc6e6b5.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "50574",
+          "width": "1216",
+          "height": "1236",
+          "input_name": "PROP[15][8717323]",
+          "real_url": "https://rbs-store.ru/upload/iblock/711/nau0k1gn7yc626weal9t6bz471bzt9jy.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/711/200_200_1/nau0k1gn7yc626weal9t6bz471bzt9jy.webp"
+        },
+        {
+          "file_id": "10794",
+          "name": "2f6e99ae3d35e76e8f60976205d78c25d40b294178ae97176a28fa1499f97c05.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "31584",
+          "width": "545",
+          "height": "1266",
+          "input_name": "PROP[15][8717324]",
+          "real_url": "https://rbs-store.ru/upload/iblock/042/rcp0tt0z809wwblh2g5e24z5qfnedfnk.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/042/200_200_1/rcp0tt0z809wwblh2g5e24z5qfnedfnk.webp"
+        },
+        {
+          "file_id": "10795",
+          "name": "7efab1584deeb3929b998416beb5dbcbde06ff66ff155da4b1945fbbdf47f50b.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "28576",
+          "width": "596",
+          "height": "1236",
+          "input_name": "PROP[15][8717325]",
+          "real_url": "https://rbs-store.ru/upload/iblock/17f/0t8m3ihkaziikas31t8dxofdcsk1v0i8.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/17f/200_200_1/0t8m3ihkaziikas31t8dxofdcsk1v0i8.webp"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10793",
+          "name": "81c62ecfef9123154da86bb6667123b27515dfbe12386798386827ecccc6e6b5.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "50574",
+          "width": "1216",
+          "height": "1236",
+          "input_name": "PROP[15][8717323]",
+          "real_url": "https://rbs-store.ru/upload/iblock/711/nau0k1gn7yc626weal9t6bz471bzt9jy.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/711/200_200_1/nau0k1gn7yc626weal9t6bz471bzt9jy.webp",
+          "local_path": "photos/tr_PROPERTY_15/001_81c62ecfef9123154da86bb6667123b27515dfbe12386798386827ecccc6e6b5.jpg.webp"
+        },
+        {
+          "file_id": "10794",
+          "name": "2f6e99ae3d35e76e8f60976205d78c25d40b294178ae97176a28fa1499f97c05.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "31584",
+          "width": "545",
+          "height": "1266",
+          "input_name": "PROP[15][8717324]",
+          "real_url": "https://rbs-store.ru/upload/iblock/042/rcp0tt0z809wwblh2g5e24z5qfnedfnk.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/042/200_200_1/rcp0tt0z809wwblh2g5e24z5qfnedfnk.webp",
+          "local_path": "photos/tr_PROPERTY_15/002_2f6e99ae3d35e76e8f60976205d78c25d40b294178ae97176a28fa1499f97c05.jpg.webp"
+        },
+        {
+          "file_id": "10795",
+          "name": "7efab1584deeb3929b998416beb5dbcbde06ff66ff155da4b1945fbbdf47f50b.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "28576",
+          "width": "596",
+          "height": "1236",
+          "input_name": "PROP[15][8717325]",
+          "real_url": "https://rbs-store.ru/upload/iblock/17f/0t8m3ihkaziikas31t8dxofdcsk1v0i8.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/17f/200_200_1/0t8m3ihkaziikas31t8dxofdcsk1v0i8.webp",
+          "local_path": "photos/tr_PROPERTY_15/003_7efab1584deeb3929b998416beb5dbcbde06ff66ff155da4b1945fbbdf47f50b.jpg.webp"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/711/nau0k1gn7yc626weal9t6bz471bzt9jy.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/711/nau0k1gn7yc626weal9t6bz471bzt9jy.webp",
+      "name": "81c62ecfef9123154da86bb6667123b27515dfbe12386798386827ecccc6e6b5.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_81c62ecfef9123154da86bb6667123b27515dfbe12386798386827ecccc6e6b5.jpg.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/042/rcp0tt0z809wwblh2g5e24z5qfnedfnk.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/042/rcp0tt0z809wwblh2g5e24z5qfnedfnk.webp",
+      "name": "2f6e99ae3d35e76e8f60976205d78c25d40b294178ae97176a28fa1499f97c05.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_2f6e99ae3d35e76e8f60976205d78c25d40b294178ae97176a28fa1499f97c05.jpg.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/17f/0t8m3ihkaziikas31t8dxofdcsk1v0i8.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/17f/0t8m3ihkaziikas31t8dxofdcsk1v0i8.webp",
+      "name": "7efab1584deeb3929b998416beb5dbcbde06ff66ff155da4b1945fbbdf47f50b.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_7efab1584deeb3929b998416beb5dbcbde06ff66ff155da4b1945fbbdf47f50b.jpg.webp"
+    }
+  ],
+  "page_photo_candidates": []
+}

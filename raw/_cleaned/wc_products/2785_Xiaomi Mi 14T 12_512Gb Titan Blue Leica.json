@@ -1,0 +1,372 @@
+{
+  "name": "Xiaomi Mi 14T 12/512Gb Titan Blue Leica",
+  "description": "Флагман для начинающих\nОбновлений в серии “Т” у Xiaomi настоящие техно-гики ждут с нетерпением. Ведь постоянно хочется узнать, чем же в этот раз будут удивлять инженеры из поднебесной. И вот мы дождались - Xiaomi 14T начал покорять сердца тысячи пользователей. А всё благодаря новому, мощному процессору и полностью обновленному дизайну. Эта “машина” стала не просто мощнее, но и смотрится как дорогущий флагман и также приятно лежит в руке. Ну а рамка из прочного металлического сплава защищает всю эту красоту от ударов. Xiaomi 14T - отличное решение, чтоб прочувствовать, что такое флагман.\nИскусственный интеллект в помощь человечеству\nXiaomi 14T - смартфон-коллаборация, ведь в нём используются передовые технологии не только Leica и Sony, но и Google. Гаджет обладает множеством фишек с искусственным интеллектом. Например, встроенный Gemini поможет ответить на вопросы, или даже найдёт объект на фотографии, опишет его и расскажет зачем оно нужно. Ну а для создателей контента есть возможность редактировать фото с помощью ИИ. Кроме того, встретить искусственный интеллект можно и в большом экране на 144 Гц, который автоматически изменяет яркость и адаптирует цвета в зависимости от окружающей среды.\nДля настоящих творцов\nXiaomi сильно прокачали свои камеры в последнее время. А всё благодаря тому, что одна голова хорошо, а две лучше. Ведь работали над устройством совместно с компанией Leica, которая предоставила свою оптику и несколько фирменных фильтров. Тройной модуль имеет основную камеру на 50 Мп, телеобъектив на 50 Мп и сверхширокоугольный модуль на 12 Мп. Ко всему этому добавляется датчик Sony IMX906 и вуаля! Аппарат для создания идеальных снимков готов. Теперь можно хоть фотографии на выставку снимать.\nДаже не заметил, как зарядился\nXiaomi 14T достаточно мощный смартфон, который потребляет большое количество энергии. Именно поэтому в нём установлен ёмкий аккумулятор, обеспечивающий ему до 15 часов активной автономной работы. Так что можно хоть весь день играть в Brawl Stars и не бояться разряда батареи. А когда это всё же случится, просто на 45 оставляем гаджет на зарядке, делимся впечатлениями от сегодняшних игр с друзьями, а по возвращению получаем полностью заряженный девайс.",
+  "short_description": "Флагман для начинающих",
+  "regular_price": "41990",
+  "sale_price": "36990",
+  "sku": "xiaomi-mi-14t-12-512gb-titan-blue-leica",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Смартфоны"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-22 в 22.16.53.png",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_Снимок экрана 2025-04-22 в 22.16.56.png",
+    "photos/tr_PROPERTY_15/003_Снимок экрана 2025-04-22 в 22.16.58.png",
+    "photos/tr_PROPERTY_15/004_Снимок экрана 2025-04-22 в 22.17.01.png",
+    "photos/tr_PROPERTY_15/005_Снимок экрана 2025-04-22 в 22.17.03.png",
+    "photos/tr_PROPERTY_15/006_Снимок экрана 2025-04-22 в 22.17.06.png",
+    "photos/tr_PROPERTY_15/007_Снимок экрана 2025-04-22 в 22.17.08.png",
+    "photos/tr_PROPERTY_15/008_Снимок экрана 2025-04-22 в 22.17.11.png",
+    "photos/tr_PROPERTY_15/009_Снимок экрана 2025-04-22 в 22.17.14.png"
+  ],
+  "attributes": [
+    {
+      "name": "Производитель",
+      "options": [
+        "Xiaomi"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Оперативная память / Память",
+      "options": [
+        "12/512 ГБ"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "«blue»"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Процессор",
+      "options": [
+        "MediaTek Dimensity 8300 Ultra / 3350 ГГц / 8 ядер"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Диагональ",
+      "options": [
+        "6.67\""
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Разрешение",
+      "options": [
+        "2712x1220"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Макс. яркость",
+      "options": [
+        "4000 нит"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Частота обновления",
+      "options": [
+        "144 ГЦ"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Плотность пикселей на дюйм",
+      "options": [
+        "446 пикс/дюйм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Тип дисплея",
+      "options": [
+        "AMOLED"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Стекло",
+      "options": [
+        "защитное стекло Corning Gorilla Glass 5"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Разрешение камеры",
+      "options": [
+        "50 Мп + 8 Мп + 50 Мп"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Макс. разрешение видео",
+      "options": [
+        "4K в 24, 30, 60 fps"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Диафрагма",
+      "options": [
+        "Широкоугольная - 50 Мп, диафрагма f/1.7;\nсверхширокоугольная - 8 Мп, диафрагма f/2.2;\nтелеобъектив - 50 Мп, диафрагма f/1.9;\nФронтальная: 32 Мп, диафрагма f/2.2"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Стабилизация изображения",
+      "options": [
+        "Оптическая стабилизация изображения"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Зум (фото)",
+      "options": [
+        "Оптический зум 2.0х"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Установленные объективы",
+      "options": [
+        "Широкоугольный, Сверхширокоугольный, Телеобъектив"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    },
+    {
+      "name": "Вспышка",
+      "options": [
+        "LED"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 18
+    },
+    {
+      "name": "Функции камер",
+      "options": [
+        "распознавание лиц"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 19
+    },
+    {
+      "name": "Сотовая и беспроводная сеть",
+      "options": [
+        "2G, 3G, 4G(LTE), 5G / 802.11a, 802.11ac (Wi-Fi 5), 802.11ax (Wi-Fi 6E), 802.11b, 802.11g, 802.11n"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 20
+    },
+    {
+      "name": "Датчики",
+      "options": [
+        "Акселерометр, Гироскоп, Датчик освещенности, Датчик приближения, Компас"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 21
+    },
+    {
+      "name": "Разъём",
+      "options": [
+        "USB Type-C"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 22
+    },
+    {
+      "name": "SIM-карта",
+      "options": [
+        "dual-SIM"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 23
+    },
+    {
+      "name": "Тип аккумулятора",
+      "options": [
+        "Li-polymer"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 24
+    },
+    {
+      "name": "Емкость аккумулятора",
+      "options": [
+        "5000 mAh"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 25
+    },
+    {
+      "name": "Материал",
+      "options": [
+        "Стекло, пластик"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 26
+    },
+    {
+      "name": "Высота",
+      "options": [
+        "161 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 27
+    },
+    {
+      "name": "Ширина",
+      "options": [
+        "75 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 28
+    },
+    {
+      "name": "Толщина",
+      "options": [
+        "8 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 29
+    },
+    {
+      "name": "Вес",
+      "options": [
+        "193 г"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 30
+    },
+    {
+      "name": "Страна производителя",
+      "options": [
+        "Китай"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 31
+    },
+    {
+      "name": "Гарантия, мес",
+      "options": [
+        "12"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 32
+    },
+    {
+      "name": "Срок службы, мес",
+      "options": [
+        "12"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 33
+    },
+    {
+      "name": "В комплекте",
+      "options": [
+        "Документация, Зарядное устройство, Кабель для зарядки, Скрепка, Смартфон"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 34
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 2785
+    },
+    {
+      "key": "product_key",
+      "value": "2785_Xiaomi Mi 14T 12_512Gb Titan Blue Leica"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "2785_Xiaomi Mi 14T 12_512Gb Titan Blue Leica\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "2785_Xiaomi Mi 14T 12_512Gb Titan Blue Leica\\raw\\page.html"
+    },
+    {
+      "key": "property_29_id",
+      "value": 46
+    },
+    {
+      "key": "property_31_id",
+      "value": 1455
+    },
+    {
+      "key": "property_32_ids",
+      "value": [
+        2782,
+        2783,
+        2784
+      ]
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": "193 г",
+  "length": null,
+  "width": "75 мм",
+  "height": "161 мм",
+  "mapping_source": "mapping.php"
+}

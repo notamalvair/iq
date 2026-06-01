@@ -1,0 +1,370 @@
+{
+  "name": "Xiaomi Redmi Note 14 Pro Plus 5G 8/256GB Midnight Black",
+  "description": "Идеальный баланс\nВыбрать смартфон сегодня - задача не из лёгких. Либо приходится переплачивать за флагманы, либо мириться с компромиссами в середняках. Но иногда случаются приятные исключения - например, Redmi Note 14 Pro 5G. Это не просто “очередной” смартфон из линейки Xiaomi, а устройство, которое даёт ощущение премиального гаджета без лишних затрат. Большой, яркий экран, мощная камера, производительная начинка и быстрая зарядка - тут есть всё, что нужно, чтобы наслаждаться гаджетом каждый день.\nПриятно смотреть\nЕсли где-то и умеют делать экраны, так это в Xiaomi. Redmi Note 14 Pro 5G получил 6,67-дюймовый AMOLED-дисплей с разрешением 1,5К, дающий чёткую и детализированную картинку без лишней нагрузки на аккумулятор. Яркость? До 3000 нит! Даже под летним солнцем дисплей остаётся читаемым, а насыщенные цвета и полный охват DCI-P3 делают изображение максимально реалистичным. Ну и не забыли о комфорте для глаз - минимум вредного синего свечения и продвинутые технологии защиты зрения позволяют смотреть на экран хоть весь день без ощущения усталости.\nОтличная тройная камера\nЦифры - это, конечно, здорово, но без грамотной обработки и технологий даже 200 МП не спасут. К счастью, Xiaomi не просто накрутили мегапиксели, а сделали действительно качественную камеру. Основной модуль выдаёт детализированные снимки, ночная съёмка стала ещё лучше благодаря новому алгоритму обработки, а оптическая стабилизация спасает кадры даже в движении. Плюс к этому - широкий угол для эффектных пейзажей и макрообъектив для тех, кто любит снимать детали. Хотите сфотографировать любимый кофе так, чтобы он выглядел как на рекламных снимках? Пожалуйста. Красивый закат? Без проблем. Тут камера не просто снимает, а действительно создаёт шедевры.\nМощный и живучий\nПроизводительность - это не только мощный процессор (а он тут есть), но и правильный подход к охлаждению. Redmi Note 14 Pro 5G справляется с любыми задачами: можно залипать в соцсетях, запускать тяжёлые игры, монтировать видео - и всё это без лагов и перегрева. А ещё тут ёмкая батарея на 5110 мАч - хватит на весь день активного использования без подзарядки. Но, когда заряд всё же потребуется, 45-ваттная быстрая зарядка сделает своё дело. Пока нальёте себе кофе, смартфон уже получит хороший процент заряда.",
+  "short_description": "Идеальный баланс",
+  "regular_price": "35990",
+  "sale_price": "29990",
+  "sku": "xiaomi-redmi-note-14-pro-plus-5g-8-256gb-midnight-black",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Смартфоны"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-18 в 00.41.51.png",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_Снимок экрана 2025-04-18 в 00.41.54.png",
+    "photos/tr_PROPERTY_15/003_Снимок экрана 2025-04-18 в 00.41.56.png",
+    "photos/tr_PROPERTY_15/004_Снимок экрана 2025-04-18 в 00.41.59.png",
+    "photos/tr_PROPERTY_15/005_Снимок экрана 2025-04-18 в 00.42.03.png",
+    "photos/tr_PROPERTY_15/006_Снимок экрана 2025-04-18 в 00.42.06.png",
+    "photos/tr_PROPERTY_15/007_Снимок экрана 2025-04-18 в 00.42.09.png",
+    "photos/tr_PROPERTY_15/008_Снимок экрана 2025-04-18 в 00.42.12.png"
+  ],
+  "attributes": [
+    {
+      "name": "Производитель",
+      "options": [
+        "Xiaomi"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Оперативная память / Память",
+      "options": [
+        "8/256 ГБ"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "«Midnight black»"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Процессор",
+      "options": [
+        "Snapdragon 7s Gen 3 / 2500 МГц / 8 ядер"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Диагональ",
+      "options": [
+        "6.67\""
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Разрешение",
+      "options": [
+        "2712 x 1220"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Макс. яркость",
+      "options": [
+        "3000 нит"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Частота обновления",
+      "options": [
+        "120 ГЦ"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Плотность пикселей на дюйм",
+      "options": [
+        "446 пикс/дюйм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Тип дисплея",
+      "options": [
+        "AMOLED"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Стекло",
+      "options": [
+        "защитное стекло Corning Gorilla Glass Victus 2"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Разрешение камеры",
+      "options": [
+        "200 Мп + 8 Мп + 2 Мп"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Макс. разрешение видео",
+      "options": [
+        "4K"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Диафрагма",
+      "options": [
+        "главная - 200 Мп, диафрагма f/1.7;\nультраширокоугольная - 8 Мп, диафрагма f/2.2;\nФронтальная: 20 Мп, диафрагма f/2.2"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Стабилизация изображения",
+      "options": [
+        "Оптическая стабилизация изображения"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Зум (фото)",
+      "options": [
+        "Оптический зум 2.5х"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Установленные объективы",
+      "options": [
+        "Сверхширокоугольный, Телеобъектив, Широкоугольный"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    },
+    {
+      "name": "Вспышка",
+      "options": [
+        "LED"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 18
+    },
+    {
+      "name": "Функции камер",
+      "options": [
+        "эффект \"Боке\", режим \"Pro\" HDR, панорама"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 19
+    },
+    {
+      "name": "Сотовая и беспроводная сеть",
+      "options": [
+        "2G, 3G, 4G(LTE), 5G / 802.11a, 802.11ac (Wi-Fi 5), 802.11ax (Wi-Fi 6), 802.11b, 802.11g, 802.11n/ NFC, Bluetooth 5.3"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 20
+    },
+    {
+      "name": "Датчики",
+      "options": [
+        "Акселерометр, Гироскоп, Датчик освещенности, Датчик приближения, Компас"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 21
+    },
+    {
+      "name": "Разъём",
+      "options": [
+        "USB Type-C"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 22
+    },
+    {
+      "name": "SIM-карта",
+      "options": [
+        "dual-SIM"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 23
+    },
+    {
+      "name": "Тип аккумулятора",
+      "options": [
+        "Li-polymer"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 24
+    },
+    {
+      "name": "Емкость аккумулятора",
+      "options": [
+        "5110 mAh"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 25
+    },
+    {
+      "name": "Материал",
+      "options": [
+        "Алюминий, пластик"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 26
+    },
+    {
+      "name": "Высота",
+      "options": [
+        "162 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 27
+    },
+    {
+      "name": "Ширина",
+      "options": [
+        "75 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 28
+    },
+    {
+      "name": "Толщина",
+      "options": [
+        "8,8 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 29
+    },
+    {
+      "name": "Вес",
+      "options": [
+        "205 г"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 30
+    },
+    {
+      "name": "Страна производителя",
+      "options": [
+        "Китай"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 31
+    },
+    {
+      "name": "Гарантия, мес",
+      "options": [
+        "12"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 32
+    },
+    {
+      "name": "Срок службы, мес",
+      "options": [
+        "12"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 33
+    },
+    {
+      "name": "В комплекте",
+      "options": [
+        "Адаптер питания, Документация, Защитная пленка, Защитный чехол, Инструкция, Кабель USB Type-C, Скрепка, Смартфон"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 34
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 2743
+    },
+    {
+      "key": "product_key",
+      "value": "2743_Xiaomi Redmi Note 14 Pro Plus 5G 8_256GB Midnight Black"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "2743_Xiaomi Redmi Note 14 Pro Plus 5G 8_256GB Midnight Black\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "2743_Xiaomi Redmi Note 14 Pro Plus 5G 8_256GB Midnight Black\\raw\\page.html"
+    },
+    {
+      "key": "property_29_id",
+      "value": 45
+    },
+    {
+      "key": "property_31_id",
+      "value": 1429
+    },
+    {
+      "key": "property_32_ids",
+      "value": [
+        2744,
+        2745
+      ]
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": "205 г",
+  "length": null,
+  "width": "75 мм",
+  "height": "162 мм",
+  "mapping_source": "mapping.php"
+}

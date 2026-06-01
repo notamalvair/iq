@@ -1,0 +1,279 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4187&WF=Y&find_section_section=333&lang=ru&type=catalog",
+    "product_id": "4187",
+    "fetched_at": "2026-04-02T11:19:39.032250+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Xiaomi Pad 7 Pro 8/256 Gray Wi-Fi - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Xiaomi Pad 7 Pro 8/256 Gray Wi-Fi - Редактирование",
+    "product_dir": "bitrix_export_output\\4187_Xiaomi Pad 7 Pro 8_256 Gray Wi-Fi"
+  },
+  "stats": {
+    "field_count": 110,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 1
+  },
+  "fields": {
+    "autosave_id": "2e263b9d45ad5559054b1f1132bab2c1f",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Xiaomi Pad 7 Pro 8/256 Gray Wi-Fi",
+    "CODE": "xiaomi-pad-7-pro-8-256-gray-wi-fi",
+    "SORT": "500",
+    "PROP[15][7658087]": "10580",
+    "PROP[19][n0]": "",
+    "PROP[16][4187:16]": "Xiaomi Pad 7 Pro 8/256 Gray Wi-Fi",
+    "PROP[20][4187:20][VALUE]": "",
+    "PROP_20__4187_20__VALUE__TYPE_": "html",
+    "PROP_20__4187_20__VALUE__TEXT_": "Xiaomi Pad 7 Pro — это планшет с большим 11,2-дюймовым экраном и современной аппаратной платформой, подходящий для игр, мультимедиа и многозадачности. Устройство оснащено ярким IPS-дисплеем с высоким разрешением 3200×2136 и частотой обновления до 144 Гц, что делает движение на экране более плавным и чётким.<br>\r\n <br>\r\n Планшет работает на базе восьмиядерного процессора Qualcomm Snapdragon 8s Gen 3 в сочетании с графикой Adreno 735, что обеспечивает достаточную производительность для повседневных задач и ресурсоёмких приложений. Объём оперативной памяти — 8 ГБ, а встроенного хранилища — 256 ГБ, что позволяет хранить большие файлы и запускать несколько приложений одновременно.<br>\r\n <br>\r\nКамеры здесь представлены 50-мегапиксельной основной и 32-мегапиксельной фронтальной, пригодными для фото, видеозвонков и записи видео вплоть до 4K. Планшет поддерживает современный стандарт беспроводной связи Wi-Fi 7 и Bluetooth 5.4, а за звук отвечают четыре стереодинамика. Ёмкость аккумулятора составляет 8850 мА·ч с поддержкой быстрой зарядки 67 Вт (адаптер может продаваться отдельно).",
+    "PROP[21][4187:21][VALUE]": "",
+    "PROP_21__4187_21__VALUE__TYPE_": "html",
+    "PROP_21__4187_21__VALUE__TEXT_": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tXiaomi Pad 7 Pro\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tGray\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t8 ГБ RAM / 256 ГБ встроенной памяти\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Операционная система</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid 15 с Xiaomi HyperOS 2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t11.2″ IPS, 3200×2136, 144 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tQualcomm Snapdragon 8s Gen 3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Графика</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAdreno 735\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Основная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t50 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Фронтальная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t32 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Видео</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tЗапись до 4K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWi-Fi 7, Bluetooth 5.4\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t4 стереодинамика\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аккумулятор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t8850 мА·ч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Зарядка</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t67 W быстрая зарядка\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Защита корпуса</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tНет\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Габариты</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t251.22 × 173.42 × 6.18 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Вес</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈500 г\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8700675][VALUE][price]": "42990",
+    "PROP[78][8700675][VALUE][city]": "2350",
+    "PROP[78][8700675][VALUE][old_price]": "42990",
+    "PROP[78][8700676][VALUE][price]": "42990",
+    "PROP[78][8700676][VALUE][city]": "1372",
+    "PROP[78][8700676][VALUE][old_price]": "42990",
+    "PROP[78][8700677][VALUE][price]": "42990",
+    "PROP[78][8700677][VALUE][city]": "2752",
+    "PROP[78][8700677][VALUE][old_price]": "42990",
+    "PROP[78][8700678][VALUE][price]": "42990",
+    "PROP[78][8700678][VALUE][city]": "3054",
+    "PROP[78][8700678][VALUE][old_price]": "42990",
+    "PROP[78][8700679][VALUE][price]": "42990",
+    "PROP[78][8700679][VALUE][city]": "3182",
+    "PROP[78][8700679][VALUE][old_price]": "42990",
+    "PROP[78][8700680][VALUE][price]": "42990",
+    "PROP[78][8700680][VALUE][city]": "2314",
+    "PROP[78][8700680][VALUE][old_price]": "42990",
+    "PROP[78][8700681][VALUE][price]": "42990",
+    "PROP[78][8700681][VALUE][city]": "2345",
+    "PROP[78][8700681][VALUE][old_price]": "52990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Xiaomi Pad 7 Pro 8/256GB Gray Wi-Fi купить в Альметьевске | Магазин RBS",
+      "Xiaomi Pad 7 Pro 8/256GB Gray Wi-Fi купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Xiaomi Pad 7 Pro 8/256 ГБ в сером цвете (Wi-Fi) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Xiaomi Pad 7 Pro 8/256 ГБ в сером цвете (Wi-Fi) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Xiaomi Pad 7 Pro 8/256 ГБ Gray Wi-Fi (Серый)",
+      "Xiaomi Pad 7 Pro 8/256 ГБ Gray Wi-Fi (Серый)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Xiaomi Pad 7 Pro Gray 8/256GB Wi-Fi | RBS Альметьевск",
+      "Xiaomi Pad 7 Pro Gray 8/256GB Wi-Fi | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "xiaomi-pad-7-pro-gray-8-256gb-wifi-#ELEMENT_ID#",
+      "xiaomi-pad-7-pro-gray-8-256gb-wifi-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Xiaomi Pad 7 Pro Gray 8/256GB Wi-Fi | RBS Альметьевск",
+      "Xiaomi Pad 7 Pro Gray 8/256GB Wi-Fi | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "xiaomi-pad-7-pro-gray-8-256gb-wifi-#ELEMENT_ID#",
+      "xiaomi-pad-7-pro-gray-8-256gb-wifi-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "333",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "333",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "4187",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__4187_20__VALUE__TEXT_": {
+      "raw_html": "Xiaomi Pad 7 Pro — это планшет с большим 11,2-дюймовым экраном и современной аппаратной платформой, подходящий для игр, мультимедиа и многозадачности. Устройство оснащено ярким IPS-дисплеем с высоким разрешением 3200×2136 и частотой обновления до 144 Гц, что делает движение на экране более плавным и чётким.<br>\r\n <br>\r\n Планшет работает на базе восьмиядерного процессора Qualcomm Snapdragon 8s Gen 3 в сочетании с графикой Adreno 735, что обеспечивает достаточную производительность для повседневных задач и ресурсоёмких приложений. Объём оперативной памяти — 8 ГБ, а встроенного хранилища — 256 ГБ, что позволяет хранить большие файлы и запускать несколько приложений одновременно.<br>\r\n <br>\r\nКамеры здесь представлены 50-мегапиксельной основной и 32-мегапиксельной фронтальной, пригодными для фото, видеозвонков и записи видео вплоть до 4K. Планшет поддерживает современный стандарт беспроводной связи Wi-Fi 7 и Bluetooth 5.4, а за звук отвечают четыре стереодинамика. Ёмкость аккумулятора составляет 8850 мА·ч с поддержкой быстрой зарядки 67 Вт (адаптер может продаваться отдельно).",
+      "clean_text": "Xiaomi Pad 7 Pro — это планшет с большим 11,2-дюймовым экраном и современной аппаратной платформой, подходящий для игр, мультимедиа и многозадачности. Устройство оснащено ярким IPS-дисплеем с высоким разрешением 3200×2136 и частотой обновления до 144 Гц, что делает движение на экране более плавным и чётким.\nПланшет работает на базе восьмиядерного процессора Qualcomm Snapdragon 8s Gen 3 в сочетании с графикой Adreno 735, что обеспечивает достаточную производительность для повседневных задач и ресурсоёмких приложений. Объём оперативной памяти — 8 ГБ, а встроенного хранилища — 256 ГБ, что позволяет хранить большие файлы и запускать несколько приложений одновременно.\nКамеры здесь представлены 50-мегапиксельной основной и 32-мегапиксельной фронтальной, пригодными для фото, видеозвонков и записи видео вплоть до 4K. Планшет поддерживает современный стандарт беспроводной связи Wi-Fi 7 и Bluetooth 5.4, а за звук отвечают четыре стереодинамика. Ёмкость аккумулятора составляет 8850 мА·ч с поддержкой быстрой зарядки 67 Вт (адаптер может продаваться отдельно)."
+    },
+    "PROP_21__4187_21__VALUE__TEXT_": {
+      "raw_html": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tXiaomi Pad 7 Pro\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tGray\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t8 ГБ RAM / 256 ГБ встроенной памяти\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Операционная система</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid 15 с Xiaomi HyperOS 2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t11.2″ IPS, 3200×2136, 144 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tQualcomm Snapdragon 8s Gen 3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Графика</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAdreno 735\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Основная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t50 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Фронтальная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t32 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Видео</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tЗапись до 4K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWi-Fi 7, Bluetooth 5.4\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t4 стереодинамика\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аккумулятор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t8850 мА·ч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Зарядка</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t67 W быстрая зарядка\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Защита корпуса</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tНет\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Габариты</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t251.22 × 173.42 × 6.18 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Вес</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈500 г\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Модель\nXiaomi Pad 7 Pro\nЦвет\nGray\nПамять\n8 ГБ RAM / 256 ГБ встроенной памяти\nОперационная система\nAndroid 15 с Xiaomi HyperOS 2\nЭкран\n11.2″ IPS, 3200×2136, 144 Гц\nПроцессор\nQualcomm Snapdragon 8s Gen 3\nГрафика\nAdreno 735\nОсновная камера\n50 Мп\nФронтальная камера\n32 Мп\nВидео\nЗапись до 4K\nСвязь\nWi-Fi 7, Bluetooth 5.4\nАудио\n4 стереодинамика\nАккумулятор\n8850 мА·ч\nЗарядка\n67 W быстрая зарядка\nЗащита корпуса\nНет\nГабариты\n251.22 × 173.42 × 6.18 мм\nВес\n≈500 г"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10580",
+          "name": "40524.970.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "49012",
+          "width": "800",
+          "height": "800",
+          "input_name": "PROP[15][7658087]",
+          "real_url": "https://rbs-store.ru/upload/iblock/c17/f55tqt8dqagj4x41vt967ftfn3z4ka1r.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/c17/200_200_1/f55tqt8dqagj4x41vt967ftfn3z4ka1r.webp"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10580",
+          "name": "40524.970.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "49012",
+          "width": "800",
+          "height": "800",
+          "input_name": "PROP[15][7658087]",
+          "real_url": "https://rbs-store.ru/upload/iblock/c17/f55tqt8dqagj4x41vt967ftfn3z4ka1r.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/c17/200_200_1/f55tqt8dqagj4x41vt967ftfn3z4ka1r.webp",
+          "local_path": "photos/tr_PROPERTY_15/001_40524.970.webp"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/c17/f55tqt8dqagj4x41vt967ftfn3z4ka1r.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/c17/f55tqt8dqagj4x41vt967ftfn3z4ka1r.webp",
+      "name": "40524.970.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_40524.970.webp"
+    }
+  ],
+  "page_photo_candidates": []
+}

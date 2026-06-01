@@ -1,0 +1,378 @@
+{
+  "name": "Xiaomi Poco X7 5G 12/512Gb Silver",
+  "description": "Эволюция мощности!\nКаждое поколение серии X приносит что-то новое, и POCO X7 не стал исключением. Помимо уже привычной для линейки высокой производительности, в этом смартфоне улучшили буквально всё: дисплей стал более плавным и комфортным для глаз, система охлаждения - ещё эффективнее, а защита корпуса достигла нового уровня. Это не просто продолжение серии, а настоящий апгрейд, который делает игровой процесс ещё комфортнее, а сам смартфон - надёжнее.\nВпервые у POCO\n6,67-дюймовый AMOLED-дисплей POCO X7 не только обладает частотой обновления 120 Гц, но и впервые в серии получил 3D-изогнутую форму. Это не просто красиво, но и удобно: смартфон лучше лежит в руке, а изображение кажется ещё более погружающим в себя. А яркость в 3000 нит позволяет легко играть даже на улице, и тройной сертификат TUV Rheinland защищает глаза от вредного синего света, мерцания и излишнего напряжения. Долгие игровые сессии больше не будут вызывать усталость, а значит, можно выигрывать больше!\nСтабильная температура всегда\nPOCO X7 получил мощный процессор, который справляется с любыми задачами: от требовательных игр до многозадачности для работы. Но что ещё важнее - смартфон не перегревается даже при долгих нагрузках. Ведь в системе охлаждения используется графитовая пластина площадью 13780 мм², которая эффективно отводит тепло. И это значит, что даже в самых “жарких” боях производительность останется стабильной, а корпус не будет обжигать руки.\nВыдержит любой матч\nЧто примечательно, POCO X7 готов к любым испытаниям. Он оснащён аккумулятором ёмкостью 5110 мАч, который обеспечит целый день активного использования, а 45-ваттная турбозарядка быстро вернёт его к жизни, даже если аккумулятор получится разрядить. Впервые в истории бренда смартфон получил защиту IP68, так что ему не страшны ни пыль, ни вода. А стекло Corning Gorilla Glass Victus 2 делает экран устойчивым к царапинам и падениям. Надёжность, автономность и мощь - теперь всё это сочетается в одном устройстве.",
+  "short_description": "Эволюция мощности!",
+  "regular_price": "27990",
+  "sale_price": "23990",
+  "sku": "xiaomi-poco-x7-5g-12-512gb-silver",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Смартфоны"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-19 в 01.36.18.png",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_Снимок экрана 2025-04-19 в 01.36.21.png",
+    "photos/tr_PROPERTY_15/003_Снимок экрана 2025-04-19 в 01.36.24.png",
+    "photos/tr_PROPERTY_15/004_Снимок экрана 2025-04-19 в 01.36.26.png",
+    "photos/tr_PROPERTY_15/005_Снимок экрана 2025-04-19 в 01.36.29.png",
+    "photos/tr_PROPERTY_15/006_Снимок экрана 2025-04-19 в 01.36.32.png",
+    "photos/tr_PROPERTY_15/007_Снимок экрана 2025-04-19 в 01.36.37.png",
+    "photos/tr_PROPERTY_15/008_Снимок экрана 2025-04-19 в 01.36.43.png",
+    "photos/tr_PROPERTY_15/009_Снимок экрана 2025-04-19 в 01.36.46.png",
+    "photos/tr_PROPERTY_15/010_Снимок экрана 2025-04-19 в 01.36.50.png"
+  ],
+  "attributes": [
+    {
+      "name": "Производитель",
+      "options": [
+        "Xiaomi"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Оперативная память / Память",
+      "options": [
+        "12/512 ГБ"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "«silver»"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Процессор",
+      "options": [
+        "MediaTek Dimensity 7300 Ultra / 2500 МГц / 8 ядер"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Диагональ",
+      "options": [
+        "6.67\""
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Разрешение",
+      "options": [
+        "2712x1220"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Макс. яркость",
+      "options": [
+        "3000 нит"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Частота обновления",
+      "options": [
+        "120 ГЦ"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Плотность пикселей на дюйм",
+      "options": [
+        "446 пикс/дюйм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Тип дисплея",
+      "options": [
+        "AMOLED"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Стекло",
+      "options": [
+        "защитное стекло Corning Gorilla Glass"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Разрешение камеры",
+      "options": [
+        "50 Мп + 8 Мп + 2 Мп"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Макс. разрешение видео",
+      "options": [
+        "4K"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Диафрагма",
+      "options": [
+        "Широкоугольная - 50 Мп, диафрагма f/1.5;\nсверхширокоугольная - 8 Мп, диафрагма f/2.2;\nмакро - 2 мп, сенсор макро объектива - 1/4.0\"\nФронтальная: 20 Мп, диафрагма f/2.2"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Стабилизация изображения",
+      "options": [
+        "Оптическая стабилизация изображения"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Зум (фото)",
+      "options": [
+        "Оптический зум 2.5х"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Установленные объективы",
+      "options": [
+        "Широкоугольный, Сверхширокоугольный, Макро"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    },
+    {
+      "name": "Вспышка",
+      "options": [
+        "LED"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 18
+    },
+    {
+      "name": "Функции камер",
+      "options": [
+        "HDR, панорама"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 19
+    },
+    {
+      "name": "Сотовая и беспроводная сеть",
+      "options": [
+        "2G, 3G, 4G(LTE), 5G / 802.11a, 802.11ac (Wi-Fi 5), 802.11ax (Wi-Fi 6), 802.11b, 802.11g, 802.11n"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 20
+    },
+    {
+      "name": "Датчики",
+      "options": [
+        "Акселерометр, Гироскоп, Датчик приближения, Компас"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 21
+    },
+    {
+      "name": "Разъём",
+      "options": [
+        "USB Type-C"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 22
+    },
+    {
+      "name": "SIM-карта",
+      "options": [
+        "dual-SIM"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 23
+    },
+    {
+      "name": "Тип аккумулятора",
+      "options": [
+        "Li-polymer"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 24
+    },
+    {
+      "name": "Емкость аккумулятора",
+      "options": [
+        "5500 mAh"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 25
+    },
+    {
+      "name": "Материал",
+      "options": [
+        "Экокожа, пластик"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 26
+    },
+    {
+      "name": "Высота",
+      "options": [
+        "162 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 27
+    },
+    {
+      "name": "Ширина",
+      "options": [
+        "75 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 28
+    },
+    {
+      "name": "Толщина",
+      "options": [
+        "8,4 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 29
+    },
+    {
+      "name": "Вес",
+      "options": [
+        "186 г"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 30
+    },
+    {
+      "name": "Страна производителя",
+      "options": [
+        "Китай"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 31
+    },
+    {
+      "name": "Гарантия, мес",
+      "options": [
+        "12"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 32
+    },
+    {
+      "name": "Срок службы, мес",
+      "options": [
+        "12"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 33
+    },
+    {
+      "name": "В комплекте",
+      "options": [
+        "Адаптер питания, Документация, Защитный чехол, Инструкция, Кабель Type-C, Скрепка, Смартфон"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 34
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 2765
+    },
+    {
+      "key": "product_key",
+      "value": "2765_Xiaomi Poco X7 5G 12_512Gb Silver"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "2765_Xiaomi Poco X7 5G 12_512Gb Silver\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "2765_Xiaomi Poco X7 5G 12_512Gb Silver\\raw\\page.html"
+    },
+    {
+      "key": "property_29_id",
+      "value": 46
+    },
+    {
+      "key": "property_31_id",
+      "value": 1445
+    },
+    {
+      "key": "property_30_ids",
+      "value": [
+        2762
+      ]
+    },
+    {
+      "key": "property_32_ids",
+      "value": [
+        2764,
+        2766
+      ]
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": "186 г",
+  "length": null,
+  "width": "75 мм",
+  "height": "162 мм",
+  "mapping_source": "mapping.php"
+}

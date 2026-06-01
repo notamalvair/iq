@@ -1,0 +1,518 @@
+{
+  "product_id": 4571,
+  "product_key": "4571_Apple Watch S11 42 Rose Gold Al LB S_M GPS",
+  "name": "Apple Watch S11 42 Rose Gold Al LB S/M GPS",
+  "code": "apple-watch-s11-42-rose-gold-al-lb-s-m-gps",
+  "active": true,
+  "sort": 500,
+  "description": "Apple Watch Series 11 42 мм Rose Gold, S/M, 2025\nСмарт-часы Apple с корпусом 42 мм в цвете Rose Gold. OLED Always-On дисплей, расширенные функции здоровья и активности, интегрированный GPS, уведомления, звонки и приложения при подключении к iPhone. Водонепроницаемость до 50 м, защита от пыли (IP6X). До 24 ч автономной работы в стандартном режиме. Ремешок S/M подходит для среднего запястья.",
+  "specifications_text": "Основные характеристики\nСерия: Watch Series 11 2025\nЦвет: Rose Gold\nЦиферблат: 42 мм\nРазмер ремешка: S/M (130-200 мм)\nОбщие\nДатчики: Оптический датчик сердечного ритма 3-го поколения / Электрокардиограмма (ECG) / Датчик SpO₂ / Температурный датчик / Высотомер / Компас / Гироскоп / Акселерометр / Датчик внешней освещённости / Обнаружение падения / Экстренные вызовы / Siri\nУведомления: Входящие/пропущенные вызовы / SMS / Почта / Сообщения приложений / События календаря / Уровень заряда iPhone\nПроцессор\nМодель процессора: S10 (64-bit dual-core, Neural Engine)\nСвязь\nБеспроводная связь: Wi-Fi / Bluetooth 5.3 / GPS / GNSS / NFC / Опционально LTE (в модели Cellular)\nДисплей\nТип дисплея: OLED LTPO3 Always-On Retina\nСенсорный дисплей: Да\nЯркость: До 2000 нит\nРазрешение: 374×446 пикселей\nСтекло: Ion-X с устойчивостью к царапинам\nПитание\nТип аккумулятора: Li-Ion встроенный\nВремя автономной работы: До 24 ч (обычное) / до ~38 ч (режим энергосбережения)\nБыстрая зарядка: Да (примерно 15-30 мин до значительного уровня заряда)\nКорпус\nМатериал ремешка: Флюороэластомер (спортивный ремешок)\nТип застёжки: Pin-and-tuck\nЦвет корпуса: Rose Gold (розовое золото)\nМатериал корпуса: Алюминий\nМатериал задней панели: Композит / сапфирное стекло\nДлина: 42 мм\nШирина: 36 мм\nТолщина: 9.7 мм\nВес: ~30.3 г\nДополнительно\nЗащита: Водонепроницаемость до 50 м / IP6X пылезащита\nКомплектация\nВ комплекте: Apple Watch / Спортивный ремешок / Магнитный зарядный кабель USB-C / Документация\nЗаводские данные\nСтрана производителя: Китай\nСрок службы: 12 мес",
+  "specifications": [
+    {
+      "section": "Основные характеристики",
+      "name": "Серия",
+      "value": "Watch Series 11 2025"
+    },
+    {
+      "section": "Основные характеристики",
+      "name": "Цвет",
+      "value": "Rose Gold"
+    },
+    {
+      "section": "Основные характеристики",
+      "name": "Циферблат",
+      "value": "42 мм"
+    },
+    {
+      "section": "Основные характеристики",
+      "name": "Размер ремешка",
+      "value": "S/M (130-200 мм)"
+    },
+    {
+      "section": "Общие",
+      "name": "Датчики",
+      "value": "Оптический датчик сердечного ритма 3-го поколения / Электрокардиограмма (ECG) / Датчик SpO₂ / Температурный датчик / Высотомер / Компас / Гироскоп / Акселерометр / Датчик внешней освещённости / Обнаружение падения / Экстренные вызовы / Siri"
+    },
+    {
+      "section": "Общие",
+      "name": "Уведомления",
+      "value": "Входящие/пропущенные вызовы / SMS / Почта / Сообщения приложений / События календаря / Уровень заряда iPhone"
+    },
+    {
+      "section": "Процессор",
+      "name": "Модель процессора",
+      "value": "S10 (64-bit dual-core, Neural Engine)"
+    },
+    {
+      "section": "Связь",
+      "name": "Беспроводная связь",
+      "value": "Wi-Fi / Bluetooth 5.3 / GPS / GNSS / NFC / Опционально LTE (в модели Cellular)"
+    },
+    {
+      "section": "Дисплей",
+      "name": "Тип дисплея",
+      "value": "OLED LTPO3 Always-On Retina"
+    },
+    {
+      "section": "Дисплей",
+      "name": "Сенсорный дисплей",
+      "value": "Да"
+    },
+    {
+      "section": "Дисплей",
+      "name": "Яркость",
+      "value": "До 2000 нит"
+    },
+    {
+      "section": "Дисплей",
+      "name": "Разрешение",
+      "value": "374×446 пикселей"
+    },
+    {
+      "section": "Дисплей",
+      "name": "Стекло",
+      "value": "Ion-X с устойчивостью к царапинам"
+    },
+    {
+      "section": "Питание",
+      "name": "Тип аккумулятора",
+      "value": "Li-Ion встроенный"
+    },
+    {
+      "section": "Питание",
+      "name": "Время автономной работы",
+      "value": "До 24 ч (обычное) / до ~38 ч (режим энергосбережения)"
+    },
+    {
+      "section": "Питание",
+      "name": "Быстрая зарядка",
+      "value": "Да (примерно 15-30 мин до значительного уровня заряда)"
+    },
+    {
+      "section": "Корпус",
+      "name": "Материал ремешка",
+      "value": "Флюороэластомер (спортивный ремешок)"
+    },
+    {
+      "section": "Корпус",
+      "name": "Тип застёжки",
+      "value": "Pin-and-tuck"
+    },
+    {
+      "section": "Корпус",
+      "name": "Цвет корпуса",
+      "value": "Rose Gold (розовое золото)"
+    },
+    {
+      "section": "Корпус",
+      "name": "Материал корпуса",
+      "value": "Алюминий"
+    },
+    {
+      "section": "Корпус",
+      "name": "Материал задней панели",
+      "value": "Композит / сапфирное стекло"
+    },
+    {
+      "section": "Корпус",
+      "name": "Длина",
+      "value": "42 мм"
+    },
+    {
+      "section": "Корпус",
+      "name": "Ширина",
+      "value": "36 мм"
+    },
+    {
+      "section": "Корпус",
+      "name": "Толщина",
+      "value": "9.7 мм"
+    },
+    {
+      "section": "Корпус",
+      "name": "Вес",
+      "value": "~30.3 г"
+    },
+    {
+      "section": "Дополнительно",
+      "name": "Защита",
+      "value": "Водонепроницаемость до 50 м / IP6X пылезащита"
+    },
+    {
+      "section": "Комплектация",
+      "name": "В комплекте",
+      "value": "Apple Watch / Спортивный ремешок / Магнитный зарядный кабель USB-C / Документация"
+    },
+    {
+      "section": "Заводские данные",
+      "name": "Страна производителя",
+      "value": "Китай"
+    },
+    {
+      "section": "Заводские данные",
+      "name": "Срок службы",
+      "value": "12 мес"
+    }
+  ],
+  "category_path": [
+    "Электроника",
+    "Смартфоны",
+    "Apple",
+    "iPhone"
+  ],
+  "categories": [
+    "Электроника > Смартфоны > Apple > iPhone"
+  ],
+  "prices": [
+    {
+      "city_id": "2350",
+      "price": 38990,
+      "old_price": 45990
+    },
+    {
+      "city_id": "1372",
+      "price": 38990,
+      "old_price": 45990
+    },
+    {
+      "city_id": "3182",
+      "price": 38990,
+      "old_price": 45990
+    },
+    {
+      "city_id": "2752",
+      "price": 38990,
+      "old_price": 45990
+    },
+    {
+      "city_id": "3054",
+      "price": 38990,
+      "old_price": 45990
+    },
+    {
+      "city_id": "2314",
+      "price": 38990,
+      "old_price": 45990
+    }
+  ],
+  "relations": {
+    "property_29_id": null,
+    "property_31_id": null,
+    "property_30_ids": [],
+    "property_32_ids": []
+  },
+  "photos": [
+    "photos/tr_PROPERTY_15/001_658837686e0a4e92b98314678dab8093.jpg",
+    "photos/tr_PROPERTY_15/002_222f583edc1440919fb8e6d448ae15fb.jpg",
+    "photos/tr_PROPERTY_15/003_e1856479b98148079b03601d780bf704.jpg"
+  ],
+  "source": {
+    "product_json_path": "4571_Apple Watch S11 42 Rose Gold Al LB S_M GPS\\etl\\product.json",
+    "page_html_path": "4571_Apple Watch S11 42 Rose Gold Al LB S_M GPS\\raw\\page.html"
+  },
+  "woocommerce": {
+    "name": "Apple Watch S11 42 Rose Gold Al LB S/M GPS",
+    "description": "Apple Watch Series 11 42 мм Rose Gold, S/M, 2025\nСмарт-часы Apple с корпусом 42 мм в цвете Rose Gold. OLED Always-On дисплей, расширенные функции здоровья и активности, интегрированный GPS, уведомления, звонки и приложения при подключении к iPhone. Водонепроницаемость до 50 м, защита от пыли (IP6X). До 24 ч автономной работы в стандартном режиме. Ремешок S/M подходит для среднего запястья.",
+    "short_description": "Apple Watch Series 11 42 мм Rose Gold, S/M, 2025",
+    "regular_price": "45990",
+    "sale_price": "38990",
+    "sku": "apple-watch-s11-42-rose-gold-al-lb-s-m-gps",
+    "stock_quantity": null,
+    "categories": [
+      "Электроника > Смартфоны > Apple > iPhone"
+    ],
+    "image": "photos/tr_PROPERTY_15/001_658837686e0a4e92b98314678dab8093.jpg",
+    "gallery": [
+      "photos/tr_PROPERTY_15/002_222f583edc1440919fb8e6d448ae15fb.jpg",
+      "photos/tr_PROPERTY_15/003_e1856479b98148079b03601d780bf704.jpg"
+    ],
+    "attributes": [
+      {
+        "name": "Серия",
+        "options": [
+          "Watch Series 11 2025"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 1
+      },
+      {
+        "name": "Цвет",
+        "options": [
+          "Rose Gold"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 2
+      },
+      {
+        "name": "Циферблат",
+        "options": [
+          "42 мм"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 3
+      },
+      {
+        "name": "Размер ремешка",
+        "options": [
+          "S/M (130-200 мм)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 4
+      },
+      {
+        "name": "Датчики",
+        "options": [
+          "Оптический датчик сердечного ритма 3-го поколения / Электрокардиограмма (ECG) / Датчик SpO₂ / Температурный датчик / Высотомер / Компас / Гироскоп / Акселерометр / Датчик внешней освещённости / Обнаружение падения / Экстренные вызовы / Siri"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 5
+      },
+      {
+        "name": "Уведомления",
+        "options": [
+          "Входящие/пропущенные вызовы / SMS / Почта / Сообщения приложений / События календаря / Уровень заряда iPhone"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 6
+      },
+      {
+        "name": "Модель процессора",
+        "options": [
+          "S10 (64-bit dual-core, Neural Engine)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 7
+      },
+      {
+        "name": "Беспроводная связь",
+        "options": [
+          "Wi-Fi / Bluetooth 5.3 / GPS / GNSS / NFC / Опционально LTE (в модели Cellular)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 8
+      },
+      {
+        "name": "Тип дисплея",
+        "options": [
+          "OLED LTPO3 Always-On Retina"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 9
+      },
+      {
+        "name": "Сенсорный дисплей",
+        "options": [
+          "Да"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 10
+      },
+      {
+        "name": "Яркость",
+        "options": [
+          "До 2000 нит"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 11
+      },
+      {
+        "name": "Разрешение",
+        "options": [
+          "374×446 пикселей"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 12
+      },
+      {
+        "name": "Стекло",
+        "options": [
+          "Ion-X с устойчивостью к царапинам"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 13
+      },
+      {
+        "name": "Тип аккумулятора",
+        "options": [
+          "Li-Ion встроенный"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 14
+      },
+      {
+        "name": "Время автономной работы",
+        "options": [
+          "До 24 ч (обычное) / до ~38 ч (режим энергосбережения)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 15
+      },
+      {
+        "name": "Быстрая зарядка",
+        "options": [
+          "Да (примерно 15-30 мин до значительного уровня заряда)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 16
+      },
+      {
+        "name": "Материал ремешка",
+        "options": [
+          "Флюороэластомер (спортивный ремешок)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 17
+      },
+      {
+        "name": "Тип застёжки",
+        "options": [
+          "Pin-and-tuck"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 18
+      },
+      {
+        "name": "Цвет корпуса",
+        "options": [
+          "Rose Gold (розовое золото)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 19
+      },
+      {
+        "name": "Материал корпуса",
+        "options": [
+          "Алюминий"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 20
+      },
+      {
+        "name": "Материал задней панели",
+        "options": [
+          "Композит / сапфирное стекло"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 21
+      },
+      {
+        "name": "Длина",
+        "options": [
+          "42 мм"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 22
+      },
+      {
+        "name": "Ширина",
+        "options": [
+          "36 мм"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 23
+      },
+      {
+        "name": "Толщина",
+        "options": [
+          "9.7 мм"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 24
+      },
+      {
+        "name": "Вес",
+        "options": [
+          "~30.3 г"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 25
+      },
+      {
+        "name": "Защита",
+        "options": [
+          "Водонепроницаемость до 50 м / IP6X пылезащита"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 26
+      },
+      {
+        "name": "В комплекте",
+        "options": [
+          "Apple Watch / Спортивный ремешок / Магнитный зарядный кабель USB-C / Документация"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 27
+      },
+      {
+        "name": "Страна производителя",
+        "options": [
+          "Китай"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 28
+      },
+      {
+        "name": "Срок службы",
+        "options": [
+          "12 мес"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 29
+      }
+    ],
+    "meta": [
+      {
+        "key": "source_product_id",
+        "value": 4571
+      },
+      {
+        "key": "product_key",
+        "value": "4571_Apple Watch S11 42 Rose Gold Al LB S_M GPS"
+      },
+      {
+        "key": "source_product_json_path",
+        "value": "4571_Apple Watch S11 42 Rose Gold Al LB S_M GPS\\etl\\product.json"
+      },
+      {
+        "key": "source_page_html_path",
+        "value": "4571_Apple Watch S11 42 Rose Gold Al LB S_M GPS\\raw\\page.html"
+      }
+    ],
+    "tags": [],
+    "status": "publish",
+    "weight": "~30.3 г",
+    "length": "42 мм",
+    "width": "36 мм",
+    "height": null,
+    "mapping_source": "mapping.php"
+  }
+}

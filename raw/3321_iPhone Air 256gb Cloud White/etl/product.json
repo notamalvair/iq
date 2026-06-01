@@ -1,0 +1,294 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=3321&WF=Y&find_section_section=298&lang=ru&type=catalog",
+    "product_id": "3321",
+    "fetched_at": "2026-04-02T11:11:17.145894+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: iPhone Air 256gb Cloud White - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: iPhone Air 256gb Cloud White - Редактирование",
+    "product_dir": "bitrix_export_output\\3321_iPhone Air 256gb Cloud White"
+  },
+  "stats": {
+    "field_count": 125,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 1
+  },
+  "fields": {
+    "autosave_id": "264598dc0f9b32ed5392bb2de77458388",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "iPhone Air 256gb Cloud White",
+    "CODE": "iphone-air-256gb-cloud-white",
+    "SORT": "500",
+    "PROP[15][6237215]": "10279",
+    "PROP[19][n0]": "",
+    "PROP[16][3321:16]": "iPhone Air 256gb Cloud White",
+    "PROP[20][3321:20][VALUE]": "",
+    "PROP_20__3321_20__VALUE__TYPE_": "html",
+    "PROP_20__3321_20__VALUE__TEXT_": "<h3>iPhone Air — будущее в твоей руке</h3>\r\n Самый тонкий iPhone в истории — всего 5,6 мм и 165 г. Лёгкий в руке, но с мощью флагманского чипа A19 Pro.\r\n<h3>Невесомый и прочный</h3>\r\n Корпус из титана премиум-класса (80% переработанного) — изящный и надёжный. Ceramic Shield 2 делает экран в 3 раза устойчивее к царапинам, а задняя панель — в 4 раза прочнее при падениях.\r\n<h3>Фантастический дисплей</h3>\r\n 6,5″ Super Retina XDR с яркостью до 3000 нит и частотой 120 Гц — сочная картинка и отличная читаемость даже на солнце.\r\n<h3>Камеры, которые влюбляют</h3>\r\n<ul style=\"width: 912px;\">\r\n\t<li>48 МП Fusion камера — ультрачёткие фото «как на профессиональный фотоаппарат».</li>\r\n\t<li>Новая 18 МП фронтальная камера с Center Stage — умные селфи и групповые кадры.</li>\r\n\t<li>Одновременная запись с фронтальной и основной камер, 4K Dolby Vision — для блогеров и путешествий.</li>\r\n</ul>\r\n<h3>Эмоции, а не настройки</h3>\r\n Фокусируйтесь на моменте — ИИ подстроит кадр и сохранит вас в центре внимания на звонках и видео.\r\n<h3>Автономность на весь день</h3>\r\n Продуманная архитектура и эффективный A19 Pro обеспечивают заряд «с утра до позднего вечера» — даже при играх, съёмке и активном использовании.\r\n<h3>Всё быстрее и умнее</h3>\r\n<ul style=\"width: 912px;\">\r\n\t<li>Apple Intelligence — помощник для фото, заметок, креатива и работы.</li>\r\n\t<li>Поддержка Wi Fi 7, Bluetooth 6 и 5G — молниеносные соединения.</li>\r\n\t<li>Кнопка Action — мгновенный доступ к любимым функциям.</li>\r\n\t<li>Новый ремешок Crossbody — носите iPhone Air как стильный аксессуар и освобождайте руки.</li>\r\n</ul>\r\n<h3>Лёгкость, прочность, технологии</h3>\r\niPhone Air сочетает невесомость, надёжные материалы и умные возможности, которые делают жизнь проще и ярче.",
+    "PROP[21][3321:21][VALUE]": "",
+    "PROP_21__3321_21__VALUE__TYPE_": "html",
+    "PROP_21__3321_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t iPhone Air\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 256ГБ (доступны версии на 512 ГБ и 1 ТБ)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\tCloud White\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t A19 Pro Bionic\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"7\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t 6,5 дюймов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 2736x1260\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Яркость\r\n\t</td>\r\n\t<td>\r\n\t\t 3000 нит (пиковая)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Контрастность\r\n\t</td>\r\n\t<td>\r\n\t\t 2 000 000:1\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Плотность пикселей на дюйм\r\n\t</td>\r\n\t<td>\r\n\t\t 460 пикс/дюйм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t OLED Super Retina XDR с технологией ProMotion\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Технологии дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t True Tone, Always-On Display\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"8\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение камеры\r\n\t</td>\r\n\t<td>\r\n\t\t 48 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип объектива\r\n\t</td>\r\n\t<td>\r\n\t\t Dual Fusion\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Диафрагма\r\n\t</td>\r\n\t<td>\r\n\t\t ƒ/1.6\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стабилизация изображения\r\n\t</td>\r\n\t<td>\r\n\t\t Оптическая стабилизация со сдвигом матрицы\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зум (фото)\r\n\t</td>\r\n\t<td>\r\n\t\t 1x, 2x (оптического качества), до 10x (цифровой)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита объектива\r\n\t</td>\r\n\t<td>\r\n\t\t Сапфировое стекло\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции камеры\r\n\t</td>\r\n\t<td>\r\n\t\t Smart HDR 5, Ночной режим, Портретный режим\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение видео\r\n\t</td>\r\n\t<td>\r\n\t\t 4K Dolby Vision при 60 кадрах/с\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Фронтальная камера\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t 18 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Диафрагма фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t ƒ/1.9\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t Center Stage, Dual Capture\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение видео фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t 4K при 60 кадрах/с\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Связь и подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Сотовая и беспроводная сеть\r\n\t</td>\r\n\t<td>\r\n\t\t 5G, Wi-Fi 7, Bluetooth 6\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Навигация\r\n\t</td>\r\n\t<td>\r\n\t\t GPS, ГЛОНАСС, Galileo, QZSS, BeiDou\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разъём\r\n\t</td>\r\n\t<td>\r\n\t\t USB Type-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t SIM-карта\r\n\t</td>\r\n\t<td>\r\n\t\t Dual eSIM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Тип аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\t Li-Ion\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t Беспроводная (MagSafe), быстрая проводная\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Время работы\r\n\t</td>\r\n\t<td>\r\n\t\t Воспроизведение видео\r\n\t</td>\r\n\t<td>\r\n\t\t До 27 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Просмотр видео в режиме стриминга\r\n\t</td>\r\n\t<td>\r\n\t\t До 22 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Воспроизведение аудио\r\n\t</td>\r\n\t<td>\r\n\t\t До 80 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал\r\n\t</td>\r\n\t<td>\r\n\t\t Титан\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Высота\r\n\t</td>\r\n\t<td>\r\n\t\t 156,2 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ширина\r\n\t</td>\r\n\t<td>\r\n\t\t 74,7 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Толщина\r\n\t</td>\r\n\t<td>\r\n\t\t 5,6 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t 165 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"6\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Поддержка MagSafe\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип разблокировки\r\n\t</td>\r\n\t<td>\r\n\t\t Face ID\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Кнопка Action\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита от воды\r\n\t</td>\r\n\t<td>\r\n\t\t IP68 (до 6 метров в течение 30 минут)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Доп. возможности\r\n\t</td>\r\n\t<td>\r\n\t\t Apple Intelligence, экстренный вызов SOS через спутник\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t Кабель USB-C (1 м)\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8733201][VALUE][price]": "189990",
+    "PROP[78][8733201][VALUE][city]": "",
+    "PROP[78][8733201][VALUE][old_price]": "210990",
+    "PROP[78][8733202][VALUE][price]": "71990",
+    "PROP[78][8733202][VALUE][city]": "2350",
+    "PROP[78][8733202][VALUE][old_price]": "106990",
+    "PROP[78][8733203][VALUE][price]": "71990",
+    "PROP[78][8733203][VALUE][city]": "1372",
+    "PROP[78][8733203][VALUE][old_price]": "106990",
+    "PROP[78][8733204][VALUE][price]": "71990",
+    "PROP[78][8733204][VALUE][city]": "3182",
+    "PROP[78][8733204][VALUE][old_price]": "106990",
+    "PROP[78][8733205][VALUE][price]": "71990",
+    "PROP[78][8733205][VALUE][city]": "2752",
+    "PROP[78][8733205][VALUE][old_price]": "106990",
+    "PROP[78][8733206][VALUE][price]": "71990",
+    "PROP[78][8733206][VALUE][city]": "3054",
+    "PROP[78][8733206][VALUE][old_price]": "106990",
+    "PROP[78][8733207][VALUE][price]": "79990",
+    "PROP[78][8733207][VALUE][city]": "2345",
+    "PROP[78][8733207][VALUE][old_price]": "92990",
+    "PROP[78][8733208][VALUE][price]": "92000",
+    "PROP[78][8733208][VALUE][city]": "3319",
+    "PROP[78][8733208][VALUE][old_price]": "199990",
+    "PROP[78][8733209][VALUE][price]": "71990",
+    "PROP[78][8733209][VALUE][city]": "2314",
+    "PROP[78][8733209][VALUE][old_price]": "106990",
+    "PROP[78][8733210][VALUE][price]": "74990",
+    "PROP[78][8733210][VALUE][city]": "2344",
+    "PROP[78][8733210][VALUE][old_price]": "199990",
+    "PROP[78][8733211][VALUE][price]": "74990",
+    "PROP[78][8733211][VALUE][city]": "2347",
+    "PROP[78][8733211][VALUE][old_price]": "199990",
+    "PROP[78][8733212][VALUE][price]": "105990",
+    "PROP[78][8733212][VALUE][city]": "2349",
+    "PROP[78][8733212][VALUE][old_price]": "110990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Apple iPhone Air 256GB Cloud White купить в Альметьевске | Магазин RBS",
+      "Apple iPhone Air 256GB Cloud White купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Apple iPhone Air 256 ГБ в цвете Cloud White (облачно-белый) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Apple iPhone Air 256 ГБ в цвете Cloud White (облачно-белый) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Apple iPhone Air 256 ГБ Cloud White (Облачно-белый)",
+      "Apple iPhone Air 256 ГБ Cloud White (Облачно-белый)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple iPhone Air Cloud White 256GB | RBS Альметьевск",
+      "Apple iPhone Air Cloud White 256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-iphone-air-cloud-white-256gb-#ELEMENT_ID#",
+      "apple-iphone-air-cloud-white-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple iPhone Air Cloud White 256GB | RBS Альметьевск",
+      "Apple iPhone Air Cloud White 256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-iphone-air-cloud-white-256gb-#ELEMENT_ID#",
+      "apple-iphone-air-cloud-white-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "298",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "298",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "3321",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__3321_20__VALUE__TEXT_": {
+      "raw_html": "<h3>iPhone Air — будущее в твоей руке</h3>\r\n Самый тонкий iPhone в истории — всего 5,6 мм и 165 г. Лёгкий в руке, но с мощью флагманского чипа A19 Pro.\r\n<h3>Невесомый и прочный</h3>\r\n Корпус из титана премиум-класса (80% переработанного) — изящный и надёжный. Ceramic Shield 2 делает экран в 3 раза устойчивее к царапинам, а задняя панель — в 4 раза прочнее при падениях.\r\n<h3>Фантастический дисплей</h3>\r\n 6,5″ Super Retina XDR с яркостью до 3000 нит и частотой 120 Гц — сочная картинка и отличная читаемость даже на солнце.\r\n<h3>Камеры, которые влюбляют</h3>\r\n<ul style=\"width: 912px;\">\r\n\t<li>48 МП Fusion камера — ультрачёткие фото «как на профессиональный фотоаппарат».</li>\r\n\t<li>Новая 18 МП фронтальная камера с Center Stage — умные селфи и групповые кадры.</li>\r\n\t<li>Одновременная запись с фронтальной и основной камер, 4K Dolby Vision — для блогеров и путешествий.</li>\r\n</ul>\r\n<h3>Эмоции, а не настройки</h3>\r\n Фокусируйтесь на моменте — ИИ подстроит кадр и сохранит вас в центре внимания на звонках и видео.\r\n<h3>Автономность на весь день</h3>\r\n Продуманная архитектура и эффективный A19 Pro обеспечивают заряд «с утра до позднего вечера» — даже при играх, съёмке и активном использовании.\r\n<h3>Всё быстрее и умнее</h3>\r\n<ul style=\"width: 912px;\">\r\n\t<li>Apple Intelligence — помощник для фото, заметок, креатива и работы.</li>\r\n\t<li>Поддержка Wi Fi 7, Bluetooth 6 и 5G — молниеносные соединения.</li>\r\n\t<li>Кнопка Action — мгновенный доступ к любимым функциям.</li>\r\n\t<li>Новый ремешок Crossbody — носите iPhone Air как стильный аксессуар и освобождайте руки.</li>\r\n</ul>\r\n<h3>Лёгкость, прочность, технологии</h3>\r\niPhone Air сочетает невесомость, надёжные материалы и умные возможности, которые делают жизнь проще и ярче.",
+      "clean_text": "iPhone Air — будущее в твоей руке\nСамый тонкий iPhone в истории — всего 5,6 мм и 165 г. Лёгкий в руке, но с мощью флагманского чипа A19 Pro.\nНевесомый и прочный\nКорпус из титана премиум-класса (80% переработанного) — изящный и надёжный. Ceramic Shield 2 делает экран в 3 раза устойчивее к царапинам, а задняя панель — в 4 раза прочнее при падениях.\nФантастический дисплей\n6,5″ Super Retina XDR с яркостью до 3000 нит и частотой 120 Гц — сочная картинка и отличная читаемость даже на солнце.\nКамеры, которые влюбляют\n48 МП Fusion камера — ультрачёткие фото «как на профессиональный фотоаппарат».\nНовая 18 МП фронтальная камера с Center Stage — умные селфи и групповые кадры.\nОдновременная запись с фронтальной и основной камер, 4K Dolby Vision — для блогеров и путешествий.\nЭмоции, а не настройки\nФокусируйтесь на моменте — ИИ подстроит кадр и сохранит вас в центре внимания на звонках и видео.\nАвтономность на весь день\nПродуманная архитектура и эффективный A19 Pro обеспечивают заряд «с утра до позднего вечера» — даже при играх, съёмке и активном использовании.\nВсё быстрее и умнее\nApple Intelligence — помощник для фото, заметок, креатива и работы.\nПоддержка Wi Fi 7, Bluetooth 6 и 5G — молниеносные соединения.\nКнопка Action — мгновенный доступ к любимым функциям.\nНовый ремешок Crossbody — носите iPhone Air как стильный аксессуар и освобождайте руки.\nЛёгкость, прочность, технологии\niPhone Air сочетает невесомость, надёжные материалы и умные возможности, которые делают жизнь проще и ярче."
+    },
+    "PROP_21__3321_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t iPhone Air\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 256ГБ (доступны версии на 512 ГБ и 1 ТБ)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\tCloud White\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t A19 Pro Bionic\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"7\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t 6,5 дюймов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 2736x1260\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Яркость\r\n\t</td>\r\n\t<td>\r\n\t\t 3000 нит (пиковая)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Контрастность\r\n\t</td>\r\n\t<td>\r\n\t\t 2 000 000:1\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Плотность пикселей на дюйм\r\n\t</td>\r\n\t<td>\r\n\t\t 460 пикс/дюйм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t OLED Super Retina XDR с технологией ProMotion\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Технологии дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t True Tone, Always-On Display\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"8\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение камеры\r\n\t</td>\r\n\t<td>\r\n\t\t 48 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип объектива\r\n\t</td>\r\n\t<td>\r\n\t\t Dual Fusion\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Диафрагма\r\n\t</td>\r\n\t<td>\r\n\t\t ƒ/1.6\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стабилизация изображения\r\n\t</td>\r\n\t<td>\r\n\t\t Оптическая стабилизация со сдвигом матрицы\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зум (фото)\r\n\t</td>\r\n\t<td>\r\n\t\t 1x, 2x (оптического качества), до 10x (цифровой)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита объектива\r\n\t</td>\r\n\t<td>\r\n\t\t Сапфировое стекло\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции камеры\r\n\t</td>\r\n\t<td>\r\n\t\t Smart HDR 5, Ночной режим, Портретный режим\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение видео\r\n\t</td>\r\n\t<td>\r\n\t\t 4K Dolby Vision при 60 кадрах/с\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Фронтальная камера\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t 18 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Диафрагма фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t ƒ/1.9\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t Center Stage, Dual Capture\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение видео фронтальной камеры\r\n\t</td>\r\n\t<td>\r\n\t\t 4K при 60 кадрах/с\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Связь и подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Сотовая и беспроводная сеть\r\n\t</td>\r\n\t<td>\r\n\t\t 5G, Wi-Fi 7, Bluetooth 6\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Навигация\r\n\t</td>\r\n\t<td>\r\n\t\t GPS, ГЛОНАСС, Galileo, QZSS, BeiDou\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разъём\r\n\t</td>\r\n\t<td>\r\n\t\t USB Type-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t SIM-карта\r\n\t</td>\r\n\t<td>\r\n\t\t Dual eSIM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Тип аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\t Li-Ion\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t Беспроводная (MagSafe), быстрая проводная\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Время работы\r\n\t</td>\r\n\t<td>\r\n\t\t Воспроизведение видео\r\n\t</td>\r\n\t<td>\r\n\t\t До 27 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Просмотр видео в режиме стриминга\r\n\t</td>\r\n\t<td>\r\n\t\t До 22 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Воспроизведение аудио\r\n\t</td>\r\n\t<td>\r\n\t\t До 80 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал\r\n\t</td>\r\n\t<td>\r\n\t\t Титан\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Высота\r\n\t</td>\r\n\t<td>\r\n\t\t 156,2 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ширина\r\n\t</td>\r\n\t<td>\r\n\t\t 74,7 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Толщина\r\n\t</td>\r\n\t<td>\r\n\t\t 5,6 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t 165 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"6\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Поддержка MagSafe\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип разблокировки\r\n\t</td>\r\n\t<td>\r\n\t\t Face ID\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Кнопка Action\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита от воды\r\n\t</td>\r\n\t<td>\r\n\t\t IP68 (до 6 метров в течение 30 минут)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Доп. возможности\r\n\t</td>\r\n\t<td>\r\n\t\t Apple Intelligence, экстренный вызов SOS через спутник\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t Кабель USB-C (1 м)\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nСерия\niPhone Air\nПамять\n256ГБ (доступны версии на 512 ГБ и 1 ТБ)\nЦвет\nCloud White\nПроцессор\nПроцессор\nA19 Pro Bionic\nДисплей\nДиагональ\n6,5 дюймов\nРазрешение\n2736x1260\nЯркость\n3000 нит (пиковая)\nКонтрастность\n2 000 000:1\nПлотность пикселей на дюйм\n460 пикс/дюйм\nТип дисплея\nOLED Super Retina XDR с технологией ProMotion\nТехнологии дисплея\nTrue Tone, Always-On Display\nКамера\nРазрешение камеры\n48 Мп\nТип объектива\nDual Fusion\nДиафрагма\nƒ/1.6\nСтабилизация изображения\nОптическая стабилизация со сдвигом матрицы\nЗум (фото)\n1x, 2x (оптического качества), до 10x (цифровой)\nЗащита объектива\nСапфировое стекло\nФункции камеры\nSmart HDR 5, Ночной режим, Портретный режим\nРазрешение видео\n4K Dolby Vision при 60 кадрах/с\nФронтальная камера\nРазрешение фронтальной камеры\n18 Мп\nДиафрагма фронтальной камеры\nƒ/1.9\nФункции фронтальной камеры\nCenter Stage, Dual Capture\nРазрешение видео фронтальной камеры\n4K при 60 кадрах/с\nСвязь и подключение\nСотовая и беспроводная сеть\n5G, Wi-Fi 7, Bluetooth 6\nНавигация\nGPS, ГЛОНАСС, Galileo, QZSS, BeiDou\nРазъём\nUSB Type-C\nSIM-карта\nDual eSIM\nПитание\nТип аккумулятора\nLi-Ion\nЗарядка\nБеспроводная (MagSafe), быстрая проводная\nВремя работы\nВоспроизведение видео\nДо 27 часов\nПросмотр видео в режиме стриминга\nДо 22 часов\nВоспроизведение аудио\nДо 80 часов\nКорпус\nМатериал\nТитан\nВысота\n156,2 мм\nШирина\n74,7 мм\nТолщина\n5,6 мм\nВес\n165 г\nДополнительно\nПоддержка MagSafe\nДа\nТип разблокировки\nFace ID\nКнопка Action\nДа\nЗащита от воды\nIP68 (до 6 метров в течение 30 минут)\nДоп. возможности\nApple Intelligence, экстренный вызов SOS через спутник\nКомплектация\nКабель USB-C (1 м)"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10279",
+          "name": "56110333.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "6228",
+          "width": "800",
+          "height": "800",
+          "input_name": "PROP[15][6237215]",
+          "real_url": "https://rbs-store.ru/upload/iblock/69f/ifzi2yec028ri6d9009aa2m3g3eb1s9j.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/69f/200_200_1/ifzi2yec028ri6d9009aa2m3g3eb1s9j.webp"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10279",
+          "name": "56110333.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "6228",
+          "width": "800",
+          "height": "800",
+          "input_name": "PROP[15][6237215]",
+          "real_url": "https://rbs-store.ru/upload/iblock/69f/ifzi2yec028ri6d9009aa2m3g3eb1s9j.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/69f/200_200_1/ifzi2yec028ri6d9009aa2m3g3eb1s9j.webp",
+          "local_path": "photos/tr_PROPERTY_15/001_56110333.jpg.webp"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/69f/ifzi2yec028ri6d9009aa2m3g3eb1s9j.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/69f/ifzi2yec028ri6d9009aa2m3g3eb1s9j.webp",
+      "name": "56110333.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_56110333.jpg.webp"
+    }
+  ],
+  "page_photo_candidates": []
+}

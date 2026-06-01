@@ -1,0 +1,305 @@
+{
+  "name": "Apple Watch S11 42 Jet Black Al Black SB M/L GPS",
+  "description": "Apple Watch Series 11 42 мм Jet Black с ремешком S/M. Смарт-часы с ярким OLED Always-On дисплеем, расширенными функциями здоровья и активности, интегрированной GPS и поддержкой уведомлений, звонков и приложений при подключении к iPhone. Водонепроницаемость до 50 м, устойчивы к пыли (IP6X). До 24 ч автономной работы в обычном режиме, дополнительное энергосбережение до ~38 ч. Современный чип S10 и 64 GB памяти для smooth-работы интерфейса и приложений.",
+  "short_description": "Apple Watch Series 11 42 мм Jet Black с ремешком S/M. Смарт-часы с ярким OLED Always-On дисплеем, расширенными функциями здоровья и активности, интегрированной GPS и поддержкой уведомлений, звонков и приложений при подключении к iPhone. Водонепроницаемость до 50 м, устойчивы к пыли (IP6X). До 24 ч автономной работы в обычном режиме, дополнительное энергосбережение до ~38 ч. Современный чип S10 и 64 GB памяти для smooth-работы интерфейса и приложений.",
+  "regular_price": "45990",
+  "sale_price": "38990",
+  "sku": "apple-watch-s11-42-jet-black-al-black-sb-m-l-gps",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Смартфоны > Apple > iPhone"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_4557a47686f348ccb3e967fd35e3cabb.jpg",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_74f0589ca3c4435a99693dcf7ffe7c59.jpg",
+    "photos/tr_PROPERTY_15/003_73cbbfc2df2e4fa5ae8edcd4f0825c34.jpg"
+  ],
+  "attributes": [
+    {
+      "name": "Серия",
+      "options": [
+        "Watch Series 11 2025"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "Jet Black"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Циферблат",
+      "options": [
+        "42 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Размер ремешка",
+      "options": [
+        "S/M (130-200 мм)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Датчики",
+      "options": [
+        "Оптический датчик сердечного ритма 3-го поколения / Электрический датчик сердечного ритма (ECG) / Датчик SpO₂ / Температурный датчик / Высотомер / Компас / Гироскоп / Акселерометр / Световой датчик / Обнаружение падения / SOS / Siri"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Уведомления",
+      "options": [
+        "Входящие/пропущенные вызовы / SMS / Почта / Календарь / Сообщения приложений / Уровень заряда iPhone"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Модель процессора",
+      "options": [
+        "S10 (64-bit dual-core, Neural Engine)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Беспроводная связь",
+      "options": [
+        "Wi-Fi / Bluetooth 5.3 / GPS / GNSS / NFC / Опционально LTE (в модели Cellular)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Тип дисплея",
+      "options": [
+        "OLED LTPO3 Always-On Retina"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Сенсорный дисплей",
+      "options": [
+        "Да"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Яркость",
+      "options": [
+        "До 2000 нит"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Разрешение",
+      "options": [
+        "374×446 пикселей"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Стекло",
+      "options": [
+        "Ion-X с повышенной устойчивостью кцарапинам"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Тип аккумулятора",
+      "options": [
+        "Li-Ion встроенный"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Время автономной работы",
+      "options": [
+        "До 24 ч (обычное) / до ~38 ч (режим энергосбережения)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Быстрая зарядка",
+      "options": [
+        "Да (~8 ч зарядки после ~15 мин)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Материал ремешка",
+      "options": [
+        "Флюороэластомер (спортивный ремешок)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    },
+    {
+      "name": "Тип застёжки",
+      "options": [
+        "Pin-and-tuck"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 18
+    },
+    {
+      "name": "Цвет корпуса",
+      "options": [
+        "Jet Black (чёрный)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 19
+    },
+    {
+      "name": "Материал корпуса",
+      "options": [
+        "Алюминий"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 20
+    },
+    {
+      "name": "Материал задней панели",
+      "options": [
+        "Композит / сапфирное стекло (несколько сенсоров)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 21
+    },
+    {
+      "name": "Длина",
+      "options": [
+        "42 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 22
+    },
+    {
+      "name": "Ширина",
+      "options": [
+        "36 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 23
+    },
+    {
+      "name": "Толщина",
+      "options": [
+        "9.7 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 24
+    },
+    {
+      "name": "Вес",
+      "options": [
+        "~30.3 г"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 25
+    },
+    {
+      "name": "Защита",
+      "options": [
+        "Водонепроницаемость до 50 м / IP6X пылезащита"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 26
+    },
+    {
+      "name": "В комплекте",
+      "options": [
+        "Apple Watch / Спортивный ремешок / Магнитный зарядный кабель USB-C / Документация"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 27
+    },
+    {
+      "name": "Страна производителя",
+      "options": [
+        "Китай"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 28
+    },
+    {
+      "name": "Срок службы",
+      "options": [
+        "12 мес"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 29
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 4570
+    },
+    {
+      "key": "product_key",
+      "value": "4570_Apple Watch S11 42 Jet Black Al Black SB M_L GPS"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "4570_Apple Watch S11 42 Jet Black Al Black SB M_L GPS\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "4570_Apple Watch S11 42 Jet Black Al Black SB M_L GPS\\raw\\page.html"
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": "~30.3 г",
+  "length": "42 мм",
+  "width": "36 мм",
+  "height": null,
+  "mapping_source": "mapping.php"
+}

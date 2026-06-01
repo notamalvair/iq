@@ -1,0 +1,408 @@
+{
+  "product_id": 4166,
+  "name": "OnePlus 15 12/256 Black",
+  "code": "oneplus-15-12-256-black",
+  "active": true,
+  "sort": 500,
+  "product_key": "4166_OnePlus 15 12_256 Black",
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4166&WF=Y&find_section_section=320&lang=ru&type=catalog",
+    "fetched_at": "2026-04-02T11:17:52.305137+00:00",
+    "raw_html_path": "raw/page.html",
+    "product_dir": "bitrix_export_output\\4166_OnePlus 15 12_256 Black"
+  },
+  "document": {
+    "title": "Каталог: Элемент: OnePlus 15 12/256 Black - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: OnePlus 15 12/256 Black - Редактирование"
+  },
+  "sections": {
+    "section_ids": [
+      320
+    ],
+    "primary_section_id": 0,
+    "find_section_section": 320
+  },
+  "content": {
+    "preview_text": "",
+    "preview_text_type": "text",
+    "detail_text": "",
+    "detail_text_type": "text",
+    "marketing_html": "OnePlus 15 12/256 Black — современный флагманский смартфон с крупным экраном, мощной аппаратной платформой и продуманной функциональностью. Устройство оснащено ярким AMOLED‑экраном с высокой частотой обновления, обеспечивающим плавную прокрутку интерфейса и качественную передачу изображения при любых задачах — от интерфейса до игр. <br>\r\n PhoneArena<br>\r\n <br>\r\n В основе модели лежит производительный чип Snapdragon 8 Elite Gen 5, который обеспечивает высокую скорость работы системы и многозадачности. Большой объём оперативной памяти (12 ГБ) и встроенное хранилище на 256 ГБ позволяют хранить фото, видео и приложения без необходимости использования внешних карт памяти. <br>\r\n PhoneArena<br>\r\n <br>\r\n Основная камера включает несколько сенсоров с высоким разрешением для универсальной съёмки, а фронтальная камера подходит для видеозвонков и автопортретов. Аккумулятор большой ёмкости обеспечивает длительное время работы без подзарядки и поддерживает быстрые методы зарядки. <br>\r\n PhoneArena<br>\r\n <br>\r\nСмартфон работает под управлением актуальной версии Android с фирменной оболочкой, поддерживает современные стандарты связи и ориентирован на пользователей, которым важны производительность, автономность и функциональность.",
+    "marketing_text": "OnePlus 15 12/256 Black — современный флагманский смартфон с крупным экраном, мощной аппаратной платформой и продуманной функциональностью. Устройство оснащено ярким AMOLED‑экраном с высокой частотой обновления, обеспечивающим плавную прокрутку интерфейса и качественную передачу изображения при любых задачах — от интерфейса до игр.\nPhoneArena\nВ основе модели лежит производительный чип Snapdragon 8 Elite Gen 5, который обеспечивает высокую скорость работы системы и многозадачности. Большой объём оперативной памяти (12 ГБ) и встроенное хранилище на 256 ГБ позволяют хранить фото, видео и приложения без необходимости использования внешних карт памяти.\nPhoneArena\nОсновная камера включает несколько сенсоров с высоким разрешением для универсальной съёмки, а фронтальная камера подходит для видеозвонков и автопортретов. Аккумулятор большой ёмкости обеспечивает длительное время работы без подзарядки и поддерживает быстрые методы зарядки.\nPhoneArena\nСмартфон работает под управлением актуальной версии Android с фирменной оболочкой, поддерживает современные стандарты связи и ориентирован на пользователей, которым важны производительность, автономность и функциональность.",
+    "specs_html": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tOnePlus 15\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tBlack\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Оперативная память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t12 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Встроенная память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t256 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Операционная система</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid 16 с OxygenOS / ColorOS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t6.78″ LTPO AMOLED, 2772×1272, 165 Гц, HDR10+\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tQualcomm Snapdragon 8 Elite Gen 5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Графический процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAdreno 840\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Основная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tТройной модуль 50 Мп + 50 Мп + 50 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Фронтальная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t32 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Видео</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tЗапись до 8K / 4K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t5G, Wi‑Fi 6/7, Bluetooth, NFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСтереодинамики\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Батарея</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t7300 мА·ч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Зарядка</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t120 W проводная, 50 W беспроводная\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Защита корпуса</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tПыле/влагозащита IP68 / IP69K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Габариты</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t161.4 × 76.7 × 8.2 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Вес</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈215 г\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "specs_text": "Модель\nOnePlus 15\nЦвет\nBlack\nОперативная память\n12 ГБ\nВстроенная память\n256 ГБ\nОперационная система\nAndroid 16 с OxygenOS / ColorOS\nЭкран\n6.78″ LTPO AMOLED, 2772×1272, 165 Гц, HDR10+\nПроцессор\nQualcomm Snapdragon 8 Elite Gen 5\nГрафический процессор\nAdreno 840\nОсновная камера\nТройной модуль 50 Мп + 50 Мп + 50 Мп\nФронтальная камера\n32 Мп\nВидео\nЗапись до 8K / 4K\nСвязь\n5G, Wi‑Fi 6/7, Bluetooth, NFC\nАудио\nСтереодинамики\nБатарея\n7300 мА·ч\nЗарядка\n120 W проводная, 50 W беспроводная\nЗащита корпуса\nПыле/влагозащита IP68 / IP69K\nГабариты\n161.4 × 76.7 × 8.2 мм\nВес\n≈215 г",
+    "spec_rows": [
+      {
+        "section": "",
+        "name": "Модель",
+        "value": "OnePlus 15"
+      },
+      {
+        "section": "",
+        "name": "Цвет",
+        "value": "Black"
+      },
+      {
+        "section": "",
+        "name": "Оперативная память",
+        "value": "12 ГБ"
+      },
+      {
+        "section": "",
+        "name": "Встроенная память",
+        "value": "256 ГБ"
+      },
+      {
+        "section": "",
+        "name": "Операционная система",
+        "value": "Android 16 с OxygenOS / ColorOS"
+      },
+      {
+        "section": "",
+        "name": "Экран",
+        "value": "6.78″ LTPO AMOLED, 2772×1272, 165 Гц, HDR10+"
+      },
+      {
+        "section": "",
+        "name": "Процессор",
+        "value": "Qualcomm Snapdragon 8 Elite Gen 5"
+      },
+      {
+        "section": "",
+        "name": "Графический процессор",
+        "value": "Adreno 840"
+      },
+      {
+        "section": "",
+        "name": "Основная камера",
+        "value": "Тройной модуль 50 Мп + 50 Мп + 50 Мп"
+      },
+      {
+        "section": "",
+        "name": "Фронтальная камера",
+        "value": "32 Мп"
+      },
+      {
+        "section": "",
+        "name": "Видео",
+        "value": "Запись до 8K / 4K"
+      },
+      {
+        "section": "",
+        "name": "Связь",
+        "value": "5G, Wi‑Fi 6/7, Bluetooth, NFC"
+      },
+      {
+        "section": "",
+        "name": "Аудио",
+        "value": "Стереодинамики"
+      },
+      {
+        "section": "",
+        "name": "Батарея",
+        "value": "7300 мА·ч"
+      },
+      {
+        "section": "",
+        "name": "Зарядка",
+        "value": "120 W проводная, 50 W беспроводная"
+      },
+      {
+        "section": "",
+        "name": "Защита корпуса",
+        "value": "Пыле/влагозащита IP68 / IP69K"
+      },
+      {
+        "section": "",
+        "name": "Габариты",
+        "value": "161.4 × 76.7 × 8.2 мм"
+      },
+      {
+        "section": "",
+        "name": "Вес",
+        "value": "≈215 г"
+      }
+    ]
+  },
+  "seo": {
+    "meta_title": "OnePlus 15 12/256GB Black купить в Альметьевске | Магазин RBS",
+    "meta_keywords": null,
+    "meta_description": "Купить OnePlus 15 12/256 ГБ в черном цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+    "page_title": "OnePlus 15 12/256 ГБ Black (Черный)",
+    "tags": ""
+  },
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/eb0/mgec5506h1np2lzguummb44y3too5nfw.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/eb0/mgec5506h1np2lzguummb44y3too5nfw.jpg",
+      "name": "0dda7989df854f76a6bb7c44342150dd.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_0dda7989df854f76a6bb7c44342150dd.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/1e0/0asd7nc76rs6890qnlyddrjyr6kjpn49.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/1e0/0asd7nc76rs6890qnlyddrjyr6kjpn49.jpg",
+      "name": "a73deae547504c6082390f70858d548c.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_a73deae547504c6082390f70858d548c.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/bfc/jgwai7zqqstx0xxl9sjk4lhl000bb7xj.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/bfc/jgwai7zqqstx0xxl9sjk4lhl000bb7xj.jpg",
+      "name": "c4a3700d2bb8421b931fbba09449b8e8.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_c4a3700d2bb8421b931fbba09449b8e8.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/5ed/f414r1n6qhfrv9yg3b64jahs7130z9ek.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/5ed/f414r1n6qhfrv9yg3b64jahs7130z9ek.jpg",
+      "name": "8277caad374243a8bff281011d417ddc.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_8277caad374243a8bff281011d417ddc.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/08a/jtwfvl5a7xn0vjywwec03ome2809bni9.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/08a/jtwfvl5a7xn0vjywwec03ome2809bni9.jpg",
+      "name": "45cfb7d2b05942ae8b9d2d02bae1ef1d.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/005_45cfb7d2b05942ae8b9d2d02bae1ef1d.jpg"
+    }
+  ],
+  "photo_file_ids": [
+    10529,
+    10530,
+    10531,
+    10532,
+    10533
+  ],
+  "pricing": {
+    "offers": [
+      {
+        "row_key": "8700584",
+        "city_id": 2350,
+        "price": 74990,
+        "old_price": 79990,
+        "discount": 5000
+      },
+      {
+        "row_key": "8700585",
+        "city_id": 1372,
+        "price": 74990,
+        "old_price": 79990,
+        "discount": 5000
+      },
+      {
+        "row_key": "8700586",
+        "city_id": 3182,
+        "price": 74990,
+        "old_price": 79990,
+        "discount": 5000
+      },
+      {
+        "row_key": "8700587",
+        "city_id": 2752,
+        "price": 74990,
+        "old_price": 79990,
+        "discount": 5000
+      },
+      {
+        "row_key": "8700588",
+        "city_id": 3054,
+        "price": 74990,
+        "old_price": 79990,
+        "discount": 5000
+      },
+      {
+        "row_key": "8700589",
+        "city_id": 2314,
+        "price": 74990,
+        "old_price": 79990,
+        "discount": 5000
+      },
+      {
+        "row_key": "8700590",
+        "city_id": 2345,
+        "price": 74990,
+        "old_price": 84990,
+        "discount": 10000
+      }
+    ],
+    "min_price": 74990,
+    "max_price": 74990,
+    "cities": [
+      1372,
+      2314,
+      2345,
+      2350,
+      2752,
+      3054,
+      3182
+    ]
+  },
+  "relations": {
+    "property_30_ids": [],
+    "property_32_ids": [],
+    "property_29_id": null,
+    "property_31_id": null
+  },
+  "flags": {
+    "property_18": [
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "properties": {
+    "html": {
+      "20": {
+        "type": "html",
+        "text": "OnePlus 15 12/256 Black — современный флагманский смартфон с крупным экраном, мощной аппаратной платформой и продуманной функциональностью. Устройство оснащено ярким AMOLED‑экраном с высокой частотой обновления, обеспечивающим плавную прокрутку интерфейса и качественную передачу изображения при любых задачах — от интерфейса до игр. <br>\r\n PhoneArena<br>\r\n <br>\r\n В основе модели лежит производительный чип Snapdragon 8 Elite Gen 5, который обеспечивает высокую скорость работы системы и многозадачности. Большой объём оперативной памяти (12 ГБ) и встроенное хранилище на 256 ГБ позволяют хранить фото, видео и приложения без необходимости использования внешних карт памяти. <br>\r\n PhoneArena<br>\r\n <br>\r\n Основная камера включает несколько сенсоров с высоким разрешением для универсальной съёмки, а фронтальная камера подходит для видеозвонков и автопортретов. Аккумулятор большой ёмкости обеспечивает длительное время работы без подзарядки и поддерживает быстрые методы зарядки. <br>\r\n PhoneArena<br>\r\n <br>\r\nСмартфон работает под управлением актуальной версии Android с фирменной оболочкой, поддерживает современные стандарты связи и ориентирован на пользователей, которым важны производительность, автономность и функциональность.",
+        "clean_text": "OnePlus 15 12/256 Black — современный флагманский смартфон с крупным экраном, мощной аппаратной платформой и продуманной функциональностью. Устройство оснащено ярким AMOLED‑экраном с высокой частотой обновления, обеспечивающим плавную прокрутку интерфейса и качественную передачу изображения при любых задачах — от интерфейса до игр.\nPhoneArena\nВ основе модели лежит производительный чип Snapdragon 8 Elite Gen 5, который обеспечивает высокую скорость работы системы и многозадачности. Большой объём оперативной памяти (12 ГБ) и встроенное хранилище на 256 ГБ позволяют хранить фото, видео и приложения без необходимости использования внешних карт памяти.\nPhoneArena\nОсновная камера включает несколько сенсоров с высоким разрешением для универсальной съёмки, а фронтальная камера подходит для видеозвонков и автопортретов. Аккумулятор большой ёмкости обеспечивает длительное время работы без подзарядки и поддерживает быстрые методы зарядки.\nPhoneArena\nСмартфон работает под управлением актуальной версии Android с фирменной оболочкой, поддерживает современные стандарты связи и ориентирован на пользователей, которым важны производительность, автономность и функциональность."
+      },
+      "21": {
+        "type": "html",
+        "text": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tOnePlus 15\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tBlack\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Оперативная память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t12 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Встроенная память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t256 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Операционная система</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid 16 с OxygenOS / ColorOS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t6.78″ LTPO AMOLED, 2772×1272, 165 Гц, HDR10+\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tQualcomm Snapdragon 8 Elite Gen 5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Графический процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAdreno 840\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Основная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tТройной модуль 50 Мп + 50 Мп + 50 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Фронтальная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t32 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Видео</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tЗапись до 8K / 4K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t5G, Wi‑Fi 6/7, Bluetooth, NFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tСтереодинамики\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Батарея</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t7300 мА·ч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Зарядка</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t120 W проводная, 50 W беспроводная\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Защита корпуса</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tПыле/влагозащита IP68 / IP69K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Габариты</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t161.4 × 76.7 × 8.2 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Вес</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈215 г\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+        "clean_text": "Модель\nOnePlus 15\nЦвет\nBlack\nОперативная память\n12 ГБ\nВстроенная память\n256 ГБ\nОперационная система\nAndroid 16 с OxygenOS / ColorOS\nЭкран\n6.78″ LTPO AMOLED, 2772×1272, 165 Гц, HDR10+\nПроцессор\nQualcomm Snapdragon 8 Elite Gen 5\nГрафический процессор\nAdreno 840\nОсновная камера\nТройной модуль 50 Мп + 50 Мп + 50 Мп\nФронтальная камера\n32 Мп\nВидео\nЗапись до 8K / 4K\nСвязь\n5G, Wi‑Fi 6/7, Bluetooth, NFC\nАудио\nСтереодинамики\nБатарея\n7300 мА·ч\nЗарядка\n120 W проводная, 50 W беспроводная\nЗащита корпуса\nПыле/влагозащита IP68 / IP69K\nГабариты\n161.4 × 76.7 × 8.2 мм\nВес\n≈215 г"
+      }
+    },
+    "generic": {
+      "16": [
+        "OnePlus 15 12/256 Black"
+      ]
+    },
+    "raw_field_count": 114
+  },
+  "system_fields": {
+    "autosave_id": "261c5db047974e372f5fd18de1280b3a9",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "OnePlus 15 12/256GB Black купить в Альметьевске | Магазин RBS",
+      "OnePlus 15 12/256GB Black купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить OnePlus 15 12/256 ГБ в черном цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить OnePlus 15 12/256 ГБ в черном цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "OnePlus 15 12/256 ГБ Black (Черный)",
+      "OnePlus 15 12/256 ГБ Black (Черный)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "OnePlus 15 Black 12/256GB | RBS Альметьевск",
+      "OnePlus 15 Black 12/256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "oneplus-15-black-12-256gb-#ELEMENT_ID#",
+      "oneplus-15-black-12-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "OnePlus 15 Black 12/256GB | RBS Альметьевск",
+      "OnePlus 15 Black 12/256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "oneplus-15-black-12-256gb-#ELEMENT_ID#",
+      "oneplus-15-black-12-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "ck_TAGS": false,
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "TMP_ID": "0"
+  },
+  "summary": {
+    "photo_count": 5,
+    "price_count": 7,
+    "generic_property_count": 1,
+    "spec_row_count": 18
+  }
+}

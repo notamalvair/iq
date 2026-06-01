@@ -1,0 +1,384 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4177&WF=Y&find_section_section=262&lang=ru&type=catalog",
+    "product_id": "4177",
+    "fetched_at": "2026-04-02T11:19:22.741284+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: PS Portal Black - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: PS Portal Black - Редактирование",
+    "product_dir": "bitrix_export_output\\4177_PS Portal Black"
+  },
+  "stats": {
+    "field_count": 113,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 4
+  },
+  "fields": {
+    "autosave_id": "29e8bdcd78a8d65f47a0c6053d056a543",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "PS Portal Black",
+    "CODE": "ps-portal-black",
+    "SORT": "500",
+    "PROP[15][7658022]": "10572",
+    "PROP[15][7658023]": "10571",
+    "PROP[15][7658024]": "10573",
+    "PROP[15][7658025]": "10574",
+    "PROP[19][n0]": "",
+    "PROP[16][4177:16]": "Portal ",
+    "PROP[20][4177:20][VALUE]": "",
+    "PROP_20__4177_20__VALUE__TYPE_": "html",
+    "PROP_20__4177_20__VALUE__TEXT_": "PlayStation Portal Remote Player Black — это портативное устройство для удалённого доступа к играм с вашей консоли PS5 через домашнюю сеть Wi‑Fi. Оно позволяет запускать и играть в совместимые игры прямо на встроенном 8‑дюймовом дисплее, освобождая телевизор для других пользователей или создавая дополнительную игровую зону в доме. Для работы требуется PS5‑консоль и стабильное подключение к интернету. <br>\r\n PlayStation<br>\r\n +1<br>\r\n <br>\r\n Портативный плеер сохраняет элементы управления, знакомые по контроллеру DualSense®, включая адаптивные триггеры и тактильную обратную связь, обеспечивая удобство управления в играх. Устройство поддерживает потоковую передачу в разрешении Full HD (1080p) с частотой до 60 fps, что позволяет передавать изображение с консоли без значительных задержек. <br>\r\n PlayStation<br>\r\n <br>\r\nЦвет Black (Midnight Black) подчёркивает современный внешний вид устройства и гармонирует с остальной игровой экосистемой PlayStation.",
+    "PROP[21][4177:21][VALUE]": "",
+    "PROP_21__4177_21__VALUE__TYPE_": "html",
+    "PROP_21__4177_21__VALUE__TEXT_": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tPlayStation Portal Remote Player\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tBlack (Midnight Black)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Тип устройства</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tПортативный Remote Play‑плеер\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t8″ LCD, 1080p (Full HD), 60 fps\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Соединение</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWi‑Fi для подключения к PS5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Тактильная отдача</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tАдаптивные триггеры и тактильная обратная связь DualSense\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t3.5 мм аудио‑разъём\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Совместимость</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tPS5 Remote Play и облачное стриминг‑игры\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Питание</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенный аккумулятор\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>В комплекте</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tУстройство, USB‑кабель, документация\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8700654][VALUE][price]": "28990",
+    "PROP[78][8700654][VALUE][city]": "2350",
+    "PROP[78][8700654][VALUE][old_price]": "28990",
+    "PROP[78][8700655][VALUE][price]": "28990",
+    "PROP[78][8700655][VALUE][city]": "1372",
+    "PROP[78][8700655][VALUE][old_price]": "28990",
+    "PROP[78][8700656][VALUE][price]": "28990",
+    "PROP[78][8700656][VALUE][city]": "3182",
+    "PROP[78][8700656][VALUE][old_price]": "28990",
+    "PROP[78][8700657][VALUE][price]": "28990",
+    "PROP[78][8700657][VALUE][city]": "2752",
+    "PROP[78][8700657][VALUE][old_price]": "28990",
+    "PROP[78][8700658][VALUE][price]": "28990",
+    "PROP[78][8700658][VALUE][city]": "3054",
+    "PROP[78][8700658][VALUE][old_price]": "28990",
+    "PROP[78][8700659][VALUE][price]": "28990",
+    "PROP[78][8700659][VALUE][city]": "2314",
+    "PROP[78][8700659][VALUE][old_price]": "28990",
+    "PROP[78][8700660][VALUE][price]": "28990",
+    "PROP[78][8700660][VALUE][city]": "2345",
+    "PROP[78][8700660][VALUE][old_price]": "38990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Sony PlayStation Portal Black купить в Альметьевске | Магазин RBS",
+      "Sony PlayStation Portal Black купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Sony PlayStation Portal в черном цвете для удаленной игры на PS5 в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Sony PlayStation Portal в черном цвете для удаленной игры на PS5 в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Sony PlayStation Portal Black (Черный)",
+      "Sony PlayStation Portal Black (Черный)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Sony PlayStation Portal Black (Черный)",
+      "Sony PlayStation Portal Black (Черный)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "Sony PlayStation Portal Black | RBS Альметьевск",
+      "Sony PlayStation Portal Black | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Sony PlayStation Portal Black (Черный)",
+      "Sony PlayStation Portal Black (Черный)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "Sony PlayStation Portal Black | RBS Альметьевск",
+      "Sony PlayStation Portal Black | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "262",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "262",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "4177",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__4177_20__VALUE__TEXT_": {
+      "raw_html": "PlayStation Portal Remote Player Black — это портативное устройство для удалённого доступа к играм с вашей консоли PS5 через домашнюю сеть Wi‑Fi. Оно позволяет запускать и играть в совместимые игры прямо на встроенном 8‑дюймовом дисплее, освобождая телевизор для других пользователей или создавая дополнительную игровую зону в доме. Для работы требуется PS5‑консоль и стабильное подключение к интернету. <br>\r\n PlayStation<br>\r\n +1<br>\r\n <br>\r\n Портативный плеер сохраняет элементы управления, знакомые по контроллеру DualSense®, включая адаптивные триггеры и тактильную обратную связь, обеспечивая удобство управления в играх. Устройство поддерживает потоковую передачу в разрешении Full HD (1080p) с частотой до 60 fps, что позволяет передавать изображение с консоли без значительных задержек. <br>\r\n PlayStation<br>\r\n <br>\r\nЦвет Black (Midnight Black) подчёркивает современный внешний вид устройства и гармонирует с остальной игровой экосистемой PlayStation.",
+      "clean_text": "PlayStation Portal Remote Player Black — это портативное устройство для удалённого доступа к играм с вашей консоли PS5 через домашнюю сеть Wi‑Fi. Оно позволяет запускать и играть в совместимые игры прямо на встроенном 8‑дюймовом дисплее, освобождая телевизор для других пользователей или создавая дополнительную игровую зону в доме. Для работы требуется PS5‑консоль и стабильное подключение к интернету.\nPlayStation\n+1\nПортативный плеер сохраняет элементы управления, знакомые по контроллеру DualSense®, включая адаптивные триггеры и тактильную обратную связь, обеспечивая удобство управления в играх. Устройство поддерживает потоковую передачу в разрешении Full HD (1080p) с частотой до 60 fps, что позволяет передавать изображение с консоли без значительных задержек.\nPlayStation\nЦвет Black (Midnight Black) подчёркивает современный внешний вид устройства и гармонирует с остальной игровой экосистемой PlayStation."
+    },
+    "PROP_21__4177_21__VALUE__TEXT_": {
+      "raw_html": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tPlayStation Portal Remote Player\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tBlack (Midnight Black)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Тип устройства</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tПортативный Remote Play‑плеер\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t8″ LCD, 1080p (Full HD), 60 fps\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Соединение</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWi‑Fi для подключения к PS5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Тактильная отдача</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tАдаптивные триггеры и тактильная обратная связь DualSense\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t3.5 мм аудио‑разъём\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Совместимость</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tPS5 Remote Play и облачное стриминг‑игры\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Питание</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенный аккумулятор\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>В комплекте</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tУстройство, USB‑кабель, документация\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Модель\nPlayStation Portal Remote Player\nЦвет\nBlack (Midnight Black)\nТип устройства\nПортативный Remote Play‑плеер\nЭкран\n8″ LCD, 1080p (Full HD), 60 fps\nСоединение\nWi‑Fi для подключения к PS5\nТактильная отдача\nАдаптивные триггеры и тактильная обратная связь DualSense\nАудио\n3.5 мм аудио‑разъём\nСовместимость\nPS5 Remote Play и облачное стриминг‑игры\nПитание\nВстроенный аккумулятор\nВ комплекте\nУстройство, USB‑кабель, документация"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10572",
+          "name": "Sony-PlayStation-Portal-Remote-Player-Midnight-Black-2.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "39934",
+          "width": "1099",
+          "height": "523",
+          "input_name": "PROP[15][7658022]",
+          "real_url": "https://rbs-store.ru/upload/iblock/9ee/eua947yfet5gu6iztfr5x47sj3b3lntr.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/9ee/200_200_1/eua947yfet5gu6iztfr5x47sj3b3lntr.jpg"
+        },
+        {
+          "file_id": "10571",
+          "name": "Sony-PlayStation-Portal-Remote-Player-Midnight-Black-4.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "100443",
+          "width": "1780",
+          "height": "800",
+          "input_name": "PROP[15][7658023]",
+          "real_url": "https://rbs-store.ru/upload/iblock/93a/w7sf7571b72k74gmt0xw5h5zc9h82pqt.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/93a/200_200_1/w7sf7571b72k74gmt0xw5h5zc9h82pqt.jpg"
+        },
+        {
+          "file_id": "10573",
+          "name": "Sony-PlayStation-Portal-Remote-Player-Midnight-Black-3.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "101425",
+          "width": "2513",
+          "height": "1000",
+          "input_name": "PROP[15][7658024]",
+          "real_url": "https://rbs-store.ru/upload/iblock/8b7/nlo0ch4ghk4l99fjsw4lgptty0a0y3ll.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/8b7/200_200_1/nlo0ch4ghk4l99fjsw4lgptty0a0y3ll.jpg"
+        },
+        {
+          "file_id": "10574",
+          "name": "portativnaya_konsol_sony_playstation_portal_remote_player_midnight_black.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "367912",
+          "width": "2000",
+          "height": "734",
+          "input_name": "PROP[15][7658025]",
+          "real_url": "https://rbs-store.ru/upload/iblock/ea5/vkm43sz3tveb38xevnzs5o8ury3jqstu.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/ea5/200_200_1/vkm43sz3tveb38xevnzs5o8ury3jqstu.jpg"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10572",
+          "name": "Sony-PlayStation-Portal-Remote-Player-Midnight-Black-2.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "39934",
+          "width": "1099",
+          "height": "523",
+          "input_name": "PROP[15][7658022]",
+          "real_url": "https://rbs-store.ru/upload/iblock/9ee/eua947yfet5gu6iztfr5x47sj3b3lntr.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/9ee/200_200_1/eua947yfet5gu6iztfr5x47sj3b3lntr.jpg",
+          "local_path": "photos/tr_PROPERTY_15/001_Sony-PlayStation-Portal-Remote-Player-Midnight-Black-2.jpg"
+        },
+        {
+          "file_id": "10571",
+          "name": "Sony-PlayStation-Portal-Remote-Player-Midnight-Black-4.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "100443",
+          "width": "1780",
+          "height": "800",
+          "input_name": "PROP[15][7658023]",
+          "real_url": "https://rbs-store.ru/upload/iblock/93a/w7sf7571b72k74gmt0xw5h5zc9h82pqt.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/93a/200_200_1/w7sf7571b72k74gmt0xw5h5zc9h82pqt.jpg",
+          "local_path": "photos/tr_PROPERTY_15/002_Sony-PlayStation-Portal-Remote-Player-Midnight-Black-4.jpg"
+        },
+        {
+          "file_id": "10573",
+          "name": "Sony-PlayStation-Portal-Remote-Player-Midnight-Black-3.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "101425",
+          "width": "2513",
+          "height": "1000",
+          "input_name": "PROP[15][7658024]",
+          "real_url": "https://rbs-store.ru/upload/iblock/8b7/nlo0ch4ghk4l99fjsw4lgptty0a0y3ll.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/8b7/200_200_1/nlo0ch4ghk4l99fjsw4lgptty0a0y3ll.jpg",
+          "local_path": "photos/tr_PROPERTY_15/003_Sony-PlayStation-Portal-Remote-Player-Midnight-Black-3.jpg"
+        },
+        {
+          "file_id": "10574",
+          "name": "portativnaya_konsol_sony_playstation_portal_remote_player_midnight_black.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "367912",
+          "width": "2000",
+          "height": "734",
+          "input_name": "PROP[15][7658025]",
+          "real_url": "https://rbs-store.ru/upload/iblock/ea5/vkm43sz3tveb38xevnzs5o8ury3jqstu.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/ea5/200_200_1/vkm43sz3tveb38xevnzs5o8ury3jqstu.jpg",
+          "local_path": "photos/tr_PROPERTY_15/004_portativnaya_konsol_sony_playstation_portal_remote_player_midnight_black.jpg"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/9ee/eua947yfet5gu6iztfr5x47sj3b3lntr.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/9ee/eua947yfet5gu6iztfr5x47sj3b3lntr.jpg",
+      "name": "Sony-PlayStation-Portal-Remote-Player-Midnight-Black-2.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_Sony-PlayStation-Portal-Remote-Player-Midnight-Black-2.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/93a/w7sf7571b72k74gmt0xw5h5zc9h82pqt.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/93a/w7sf7571b72k74gmt0xw5h5zc9h82pqt.jpg",
+      "name": "Sony-PlayStation-Portal-Remote-Player-Midnight-Black-4.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_Sony-PlayStation-Portal-Remote-Player-Midnight-Black-4.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/8b7/nlo0ch4ghk4l99fjsw4lgptty0a0y3ll.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/8b7/nlo0ch4ghk4l99fjsw4lgptty0a0y3ll.jpg",
+      "name": "Sony-PlayStation-Portal-Remote-Player-Midnight-Black-3.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_Sony-PlayStation-Portal-Remote-Player-Midnight-Black-3.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/ea5/vkm43sz3tveb38xevnzs5o8ury3jqstu.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/ea5/vkm43sz3tveb38xevnzs5o8ury3jqstu.jpg",
+      "name": "portativnaya_konsol_sony_playstation_portal_remote_player_midnight_black.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_portativnaya_konsol_sony_playstation_portal_remote_player_midnight_black.jpg"
+    }
+  ],
+  "page_photo_candidates": []
+}

@@ -1,0 +1,288 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=3461&WF=Y&find_section_section=309&lang=ru&type=catalog",
+    "product_id": "3461",
+    "fetched_at": "2026-04-02T11:14:54.393917+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Apple Pencil USB-C - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Apple Pencil USB-C - Редактирование",
+    "product_dir": "bitrix_export_output\\3461_Apple Pencil USB-C"
+  },
+  "stats": {
+    "field_count": 119,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 1
+  },
+  "fields": {
+    "autosave_id": "27fbce99ca19f902f94ef8cbf5dd24e11",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Apple Pencil USB-C",
+    "CODE": "apple-pencil-usb-c",
+    "SORT": "500",
+    "PROP[15][7402121]": "10391",
+    "PROP[19][n0]": "",
+    "PROP[16][3461:16]": "Apple Pencil USB-C",
+    "PROP[20][3461:20][VALUE]": "",
+    "PROP_20__3461_20__VALUE__TYPE_": "html",
+    "PROP_20__3461_20__VALUE__TEXT_": "Apple Pencil (USB-C) — точность и удобство<br>\r\n <br>\r\n Apple Pencil (USB-C) — функциональный стилус для iPad с портом USB-C. Идеален для рисования, заметок, аннотирования документов и любых задач, требующих точного ввода.<br>\r\n <br>\r\n Ключевые особенности<br>\r\n • Точность и чувствительность: низкая задержка и поддержка наклона, что делает использование максимально естественным.<br>\r\n • Подключение и зарядка: через USB-C кабель, удобно использовать один кабель для iPad и стилуса.<br>\r\n • Магнитное крепление: прикрепляется к боковой стороне iPad для хранения и автоматического перехода в спящий режим.<br>\r\n • Совместимость: iPad с iPadOS 17.1.1 и новее, включая iPad Pro 11”, iPad Pro 12,9” (3-го поколения и новее), iPad Air (4-го поколения и новее), iPad mini (6-го поколения) и iPad (10-го поколения).",
+    "PROP[21][3461:21][VALUE]": "",
+    "PROP_21__3461_21__VALUE__TYPE_": "html",
+    "PROP_21__3461_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\tХарактеристика\r\n\t</td>\r\n\t<td>\r\n\t\tОписание\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМодель\r\n\t</td>\r\n\t<td>\r\n\t\tApple Pencil (USB-C)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tДизайн\r\n\t</td>\r\n\t<td>\r\n\t\tЭргономичный, матовый корпус\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t20,7 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tДлина\r\n\t</td>\r\n\t<td>\r\n\t\t166 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТолщина\r\n\t</td>\r\n\t<td>\r\n\t\t8,9 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСовместимость\r\n\t</td>\r\n\t<td>\r\n\t\tiPad с USB-C, iPadOS 17.1.1 и новее (iPad Pro 11\", iPad Pro 12,9\" 3-го поколения и новее, iPad Air 4-го поколения и новее, iPad mini 6-го поколения, iPad 10-го поколения)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПодключение\r\n\t</td>\r\n\t<td>\r\n\t\tUSB-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЗарядка\r\n\t</td>\r\n\t<td>\r\n\t\tЧерез USB-C кабель, магнитное крепление для хранения и спящего режима\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВремя работы\r\n\t</td>\r\n\t<td>\r\n\t\tДо 12 часов использования после полной зарядки\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЧувствительность к нажатию\r\n\t</td>\r\n\t<td>\r\n\t\tПоддержка более 4 000 уровней давления\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tНаклон/угол наклона\r\n\t</td>\r\n\t<td>\r\n\t\tДа, поддержка теней и эффектов при рисовании\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПрименение\r\n\t</td>\r\n\t<td>\r\n\t\tРисование, заметки, чертежи, работа с документами и графикой\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][3461:31]": "1442",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8704799][VALUE][price]": "10990",
+    "PROP[78][8704799][VALUE][city]": "",
+    "PROP[78][8704799][VALUE][old_price]": "",
+    "PROP[78][8704800][VALUE][price]": "13990",
+    "PROP[78][8704800][VALUE][city]": "2350",
+    "PROP[78][8704800][VALUE][old_price]": "13990",
+    "PROP[78][8704801][VALUE][price]": "13990",
+    "PROP[78][8704801][VALUE][city]": "1372",
+    "PROP[78][8704801][VALUE][old_price]": "13990",
+    "PROP[78][8704802][VALUE][price]": "13990",
+    "PROP[78][8704802][VALUE][city]": "3182",
+    "PROP[78][8704802][VALUE][old_price]": "13990",
+    "PROP[78][8704803][VALUE][price]": "13990",
+    "PROP[78][8704803][VALUE][city]": "2752",
+    "PROP[78][8704803][VALUE][old_price]": "13990",
+    "PROP[78][8704804][VALUE][price]": "13990",
+    "PROP[78][8704804][VALUE][city]": "3054",
+    "PROP[78][8704804][VALUE][old_price]": "13990",
+    "PROP[78][8704805][VALUE][price]": "10990",
+    "PROP[78][8704805][VALUE][city]": "2344",
+    "PROP[78][8704805][VALUE][old_price]": "13990",
+    "PROP[78][8704806][VALUE][price]": "13990",
+    "PROP[78][8704806][VALUE][city]": "2314",
+    "PROP[78][8704806][VALUE][old_price]": "13990",
+    "PROP[78][8704807][VALUE][price]": "10990",
+    "PROP[78][8704807][VALUE][city]": "2347",
+    "PROP[78][8704807][VALUE][old_price]": "13990",
+    "PROP[78][8704808][VALUE][price]": "13990",
+    "PROP[78][8704808][VALUE][city]": "2345",
+    "PROP[78][8704808][VALUE][old_price]": "23990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Apple Pencil USB-C купить в Альметьевске | Магазин RBS",
+      "Apple Pencil USB-C купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Apple Pencil с разъемом USB-C для iPad в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Apple Pencil с разъемом USB-C для iPad в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Apple Pencil USB-C",
+      "Apple Pencil USB-C"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple Pencil USB-C | RBS Альметьевск",
+      "Apple Pencil USB-C | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-pencil-usb-c-#ELEMENT_ID#",
+      "apple-pencil-usb-c-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple Pencil USB-C | RBS Альметьевск",
+      "Apple Pencil USB-C | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-pencil-usb-c-#ELEMENT_ID#",
+      "apple-pencil-usb-c-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "309",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "309",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "3461",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__3461_20__VALUE__TEXT_": {
+      "raw_html": "Apple Pencil (USB-C) — точность и удобство<br>\r\n <br>\r\n Apple Pencil (USB-C) — функциональный стилус для iPad с портом USB-C. Идеален для рисования, заметок, аннотирования документов и любых задач, требующих точного ввода.<br>\r\n <br>\r\n Ключевые особенности<br>\r\n • Точность и чувствительность: низкая задержка и поддержка наклона, что делает использование максимально естественным.<br>\r\n • Подключение и зарядка: через USB-C кабель, удобно использовать один кабель для iPad и стилуса.<br>\r\n • Магнитное крепление: прикрепляется к боковой стороне iPad для хранения и автоматического перехода в спящий режим.<br>\r\n • Совместимость: iPad с iPadOS 17.1.1 и новее, включая iPad Pro 11”, iPad Pro 12,9” (3-го поколения и новее), iPad Air (4-го поколения и новее), iPad mini (6-го поколения) и iPad (10-го поколения).",
+      "clean_text": "Apple Pencil (USB-C) — точность и удобство\nApple Pencil (USB-C) — функциональный стилус для iPad с портом USB-C. Идеален для рисования, заметок, аннотирования документов и любых задач, требующих точного ввода.\nКлючевые особенности\n• Точность и чувствительность: низкая задержка и поддержка наклона, что делает использование максимально естественным.\n• Подключение и зарядка: через USB-C кабель, удобно использовать один кабель для iPad и стилуса.\n• Магнитное крепление: прикрепляется к боковой стороне iPad для хранения и автоматического перехода в спящий режим.\n• Совместимость: iPad с iPadOS 17.1.1 и новее, включая iPad Pro 11”, iPad Pro 12,9” (3-го поколения и новее), iPad Air (4-го поколения и новее), iPad mini (6-го поколения) и iPad (10-го поколения)."
+    },
+    "PROP_21__3461_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\tХарактеристика\r\n\t</td>\r\n\t<td>\r\n\t\tОписание\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМодель\r\n\t</td>\r\n\t<td>\r\n\t\tApple Pencil (USB-C)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tДизайн\r\n\t</td>\r\n\t<td>\r\n\t\tЭргономичный, матовый корпус\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t20,7 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tДлина\r\n\t</td>\r\n\t<td>\r\n\t\t166 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТолщина\r\n\t</td>\r\n\t<td>\r\n\t\t8,9 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСовместимость\r\n\t</td>\r\n\t<td>\r\n\t\tiPad с USB-C, iPadOS 17.1.1 и новее (iPad Pro 11\", iPad Pro 12,9\" 3-го поколения и новее, iPad Air 4-го поколения и новее, iPad mini 6-го поколения, iPad 10-го поколения)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПодключение\r\n\t</td>\r\n\t<td>\r\n\t\tUSB-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЗарядка\r\n\t</td>\r\n\t<td>\r\n\t\tЧерез USB-C кабель, магнитное крепление для хранения и спящего режима\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВремя работы\r\n\t</td>\r\n\t<td>\r\n\t\tДо 12 часов использования после полной зарядки\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЧувствительность к нажатию\r\n\t</td>\r\n\t<td>\r\n\t\tПоддержка более 4 000 уровней давления\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tНаклон/угол наклона\r\n\t</td>\r\n\t<td>\r\n\t\tДа, поддержка теней и эффектов при рисовании\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПрименение\r\n\t</td>\r\n\t<td>\r\n\t\tРисование, заметки, чертежи, работа с документами и графикой\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Характеристика\nОписание\nМодель\nApple Pencil (USB-C)\nДизайн\nЭргономичный, матовый корпус\nВес\n20,7 г\nДлина\n166 мм\nТолщина\n8,9 мм\nСовместимость\niPad с USB-C, iPadOS 17.1.1 и новее (iPad Pro 11\", iPad Pro 12,9\" 3-го поколения и новее, iPad Air 4-го поколения и новее, iPad mini 6-го поколения, iPad 10-го поколения)\nПодключение\nUSB-C\nЗарядка\nЧерез USB-C кабель, магнитное крепление для хранения и спящего режима\nВремя работы\nДо 12 часов использования после полной зарядки\nЧувствительность к нажатию\nПоддержка более 4 000 уровней давления\nНаклон/угол наклона\nДа, поддержка теней и эффектов при рисовании\nПрименение\nРисование, заметки, чертежи, работа с документами и графикой"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10391",
+          "name": "45124383.png.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "4406",
+          "width": "1561",
+          "height": "1080",
+          "input_name": "PROP[15][7402121]",
+          "real_url": "https://rbs-store.ru/upload/iblock/822/jc68pum47ou1g1grtsv9c9mzr652ot8v.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/822/200_200_1/jc68pum47ou1g1grtsv9c9mzr652ot8v.webp"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10391",
+          "name": "45124383.png.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "4406",
+          "width": "1561",
+          "height": "1080",
+          "input_name": "PROP[15][7402121]",
+          "real_url": "https://rbs-store.ru/upload/iblock/822/jc68pum47ou1g1grtsv9c9mzr652ot8v.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/822/200_200_1/jc68pum47ou1g1grtsv9c9mzr652ot8v.webp",
+          "local_path": "photos/tr_PROPERTY_15/001_45124383.png.webp"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/822/jc68pum47ou1g1grtsv9c9mzr652ot8v.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/822/jc68pum47ou1g1grtsv9c9mzr652ot8v.webp",
+      "name": "45124383.png.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_45124383.png.webp"
+    }
+  ],
+  "page_photo_candidates": []
+}

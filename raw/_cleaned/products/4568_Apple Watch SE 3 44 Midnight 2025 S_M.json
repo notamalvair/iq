@@ -1,0 +1,294 @@
+{
+  "product_id": 4568,
+  "product_key": "4568_Apple Watch SE 3 44 Midnight 2025 S_M",
+  "name": "Apple Watch SE 3 44 Midnight 2025 S/M",
+  "code": "apple-watch-se-3-44-midnight-2025-s-m",
+  "active": true,
+  "sort": 500,
+  "description": "Apple Watch SE (3rd generation) 44 мм Midnight S/M, 2025\nСмарт-часы Apple с корпусом 44 мм в цвете Midnight. Retina-дисплей, уведомления, звонки и сообщения через iPhone. Отслеживание активности, шагов, калорий и пульса. Ремешок S/M для малого и среднего запястья. Водозащита для повседневного использования.",
+  "specifications_text": "Основные характеристики\nСерия: Watch SE 2025\nЦвет: Midnight\nЦиферблат: 44 мм\nРазмер ремешка: S/M (140-200 мм)\nОбщие\nДатчики: Оптический датчик сердечного ритма 2-го поколения / Компас / Всегда включённый высотомер / Гироскоп / Акселерометр / Датчик внешней освещённости / Siri / Обнаружение падения / Экстренные вызовы\nУведомления: Входящие/пропущенные вызовы / SMS / Почта / Календарь / Уровень заряда iPhone\nПроцессор\nМодель процессора: S8\nСвязь\nБеспроводная связь: Wi-Fi 802.11b/g/n (2,4/5 ГГц) / Bluetooth 5.3 / GPS / NFC\nДисплей\nТип дисплея: OLED LTPO с Always-On Retina\nСенсорный дисплей: Да\nЯркость: До 1000 кд/м²\nРазрешение: 368×448 пикс.\nСтекло: Ion-X",
+  "specifications": [
+    {
+      "section": "Основные характеристики",
+      "name": "Серия",
+      "value": "Watch SE 2025"
+    },
+    {
+      "section": "Основные характеристики",
+      "name": "Цвет",
+      "value": "Midnight"
+    },
+    {
+      "section": "Основные характеристики",
+      "name": "Циферблат",
+      "value": "44 мм"
+    },
+    {
+      "section": "Основные характеристики",
+      "name": "Размер ремешка",
+      "value": "S/M (140-200 мм)"
+    },
+    {
+      "section": "Общие",
+      "name": "Датчики",
+      "value": "Оптический датчик сердечного ритма 2-го поколения / Компас / Всегда включённый высотомер / Гироскоп / Акселерометр / Датчик внешней освещённости / Siri / Обнаружение падения / Экстренные вызовы"
+    },
+    {
+      "section": "Общие",
+      "name": "Уведомления",
+      "value": "Входящие/пропущенные вызовы / SMS / Почта / Календарь / Уровень заряда iPhone"
+    },
+    {
+      "section": "Процессор",
+      "name": "Модель процессора",
+      "value": "S8"
+    },
+    {
+      "section": "Связь",
+      "name": "Беспроводная связь",
+      "value": "Wi-Fi 802.11b/g/n (2,4/5 ГГц) / Bluetooth 5.3 / GPS / NFC"
+    },
+    {
+      "section": "Дисплей",
+      "name": "Тип дисплея",
+      "value": "OLED LTPO с Always-On Retina"
+    },
+    {
+      "section": "Дисплей",
+      "name": "Сенсорный дисплей",
+      "value": "Да"
+    },
+    {
+      "section": "Дисплей",
+      "name": "Яркость",
+      "value": "До 1000 кд/м²"
+    },
+    {
+      "section": "Дисплей",
+      "name": "Разрешение",
+      "value": "368×448 пикс."
+    },
+    {
+      "section": "Дисплей",
+      "name": "Стекло",
+      "value": "Ion-X"
+    }
+  ],
+  "category_path": [
+    "Электроника",
+    "Смартфоны",
+    "Apple",
+    "iPhone"
+  ],
+  "categories": [
+    "Электроника > Смартфоны > Apple > iPhone"
+  ],
+  "prices": [
+    {
+      "city_id": "2350",
+      "price": 31990,
+      "old_price": 38990
+    },
+    {
+      "city_id": "1372",
+      "price": 31990,
+      "old_price": 38990
+    },
+    {
+      "city_id": "3182",
+      "price": 31990,
+      "old_price": 38990
+    },
+    {
+      "city_id": "2752",
+      "price": 31990,
+      "old_price": 38990
+    },
+    {
+      "city_id": "3054",
+      "price": 31990,
+      "old_price": 38990
+    },
+    {
+      "city_id": "2314",
+      "price": 31990,
+      "old_price": 38990
+    }
+  ],
+  "relations": {
+    "property_29_id": null,
+    "property_31_id": null,
+    "property_30_ids": [],
+    "property_32_ids": []
+  },
+  "photos": [
+    "photos/tr_PROPERTY_15/001_8a92d7ef0ceb47b5a3eee8747db790fa.jpg",
+    "photos/tr_PROPERTY_15/002_dd4153a28d1b4e5689a51346377648ec.jpg",
+    "photos/tr_PROPERTY_15/003_c0572c78f93b4adeafb1e45045338eb1.jpg"
+  ],
+  "source": {
+    "product_json_path": "4568_Apple Watch SE 3 44 Midnight 2025 S_M\\etl\\product.json",
+    "page_html_path": "4568_Apple Watch SE 3 44 Midnight 2025 S_M\\raw\\page.html"
+  },
+  "woocommerce": {
+    "name": "Apple Watch SE 3 44 Midnight 2025 S/M",
+    "description": "Apple Watch SE (3rd generation) 44 мм Midnight S/M, 2025\nСмарт-часы Apple с корпусом 44 мм в цвете Midnight. Retina-дисплей, уведомления, звонки и сообщения через iPhone. Отслеживание активности, шагов, калорий и пульса. Ремешок S/M для малого и среднего запястья. Водозащита для повседневного использования.",
+    "short_description": "Apple Watch SE (3rd generation) 44 мм Midnight S/M, 2025",
+    "regular_price": "38990",
+    "sale_price": "31990",
+    "sku": "apple-watch-se-3-44-midnight-2025-s-m",
+    "stock_quantity": null,
+    "categories": [
+      "Электроника > Смартфоны > Apple > iPhone"
+    ],
+    "image": "photos/tr_PROPERTY_15/001_8a92d7ef0ceb47b5a3eee8747db790fa.jpg",
+    "gallery": [
+      "photos/tr_PROPERTY_15/002_dd4153a28d1b4e5689a51346377648ec.jpg",
+      "photos/tr_PROPERTY_15/003_c0572c78f93b4adeafb1e45045338eb1.jpg"
+    ],
+    "attributes": [
+      {
+        "name": "Серия",
+        "options": [
+          "Watch SE 2025"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 1
+      },
+      {
+        "name": "Цвет",
+        "options": [
+          "Midnight"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 2
+      },
+      {
+        "name": "Циферблат",
+        "options": [
+          "44 мм"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 3
+      },
+      {
+        "name": "Размер ремешка",
+        "options": [
+          "S/M (140-200 мм)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 4
+      },
+      {
+        "name": "Датчики",
+        "options": [
+          "Оптический датчик сердечного ритма 2-го поколения / Компас / Всегда включённый высотомер / Гироскоп / Акселерометр / Датчик внешней освещённости / Siri / Обнаружение падения / Экстренные вызовы"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 5
+      },
+      {
+        "name": "Уведомления",
+        "options": [
+          "Входящие/пропущенные вызовы / SMS / Почта / Календарь / Уровень заряда iPhone"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 6
+      },
+      {
+        "name": "Модель процессора",
+        "options": [
+          "S8"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 7
+      },
+      {
+        "name": "Беспроводная связь",
+        "options": [
+          "Wi-Fi 802.11b/g/n (2,4/5 ГГц) / Bluetooth 5.3 / GPS / NFC"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 8
+      },
+      {
+        "name": "Тип дисплея",
+        "options": [
+          "OLED LTPO с Always-On Retina"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 9
+      },
+      {
+        "name": "Сенсорный дисплей",
+        "options": [
+          "Да"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 10
+      },
+      {
+        "name": "Яркость",
+        "options": [
+          "До 1000 кд/м²"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 11
+      },
+      {
+        "name": "Разрешение",
+        "options": [
+          "368×448 пикс."
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 12
+      },
+      {
+        "name": "Стекло",
+        "options": [
+          "Ion-X"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 13
+      }
+    ],
+    "meta": [
+      {
+        "key": "source_product_id",
+        "value": 4568
+      },
+      {
+        "key": "product_key",
+        "value": "4568_Apple Watch SE 3 44 Midnight 2025 S_M"
+      },
+      {
+        "key": "source_product_json_path",
+        "value": "4568_Apple Watch SE 3 44 Midnight 2025 S_M\\etl\\product.json"
+      },
+      {
+        "key": "source_page_html_path",
+        "value": "4568_Apple Watch SE 3 44 Midnight 2025 S_M\\raw\\page.html"
+      }
+    ],
+    "tags": [],
+    "status": "publish",
+    "weight": null,
+    "length": null,
+    "width": null,
+    "height": null,
+    "mapping_source": "mapping.php"
+  }
+}

@@ -1,0 +1,360 @@
+{
+  "product_id": 4604,
+  "name": "Samsung S26 Ultra 16/1TB Cobalt Violet",
+  "code": "samsung-s26-ultra-16-1tb-cobalt-violet",
+  "active": true,
+  "sort": 500,
+  "product_key": "4604_Samsung S26 Ultra 16_1TB Cobalt Violet",
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4604&WF=Y&find_section_section=356&lang=ru&type=catalog",
+    "fetched_at": "2026-04-02T11:27:28.991549+00:00",
+    "raw_html_path": "raw/page.html",
+    "product_dir": "bitrix_export_output\\4604_Samsung S26 Ultra 16_1TB Cobalt Violet"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Samsung S26 Ultra 16/1TB Cobalt Violet - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Samsung S26 Ultra 16/1TB Cobalt Violet - Редактирование"
+  },
+  "sections": {
+    "section_ids": [
+      356
+    ],
+    "primary_section_id": 0,
+    "find_section_section": 356
+  },
+  "content": {
+    "preview_text": "",
+    "preview_text_type": "text",
+    "detail_text": "",
+    "detail_text_type": "text",
+    "marketing_html": "Samsung Galaxy S26 Ultra 16 GB /1TB Cobalt Violet — флагманский смартфон Samsung с большим 6.9″ дисплеем Dynamic AMOLED 2X с частотой обновления 120 Гц и высоким разрешением QHD+. Модель оснащена мощным процессором нового поколения, поддержкой 5G-связи и продвинутой системой камер с основным сенсором 200 МП для профессиональной фото- и видеосъёмки. Смартфон поддерживает стилус S Pen, имеет аккумулятор ёмкостью 5000 mAh с поддержкой быстрой проводной и беспроводной зарядки. Корпус защищён от воды и пыли по стандарту IP68. Работает на базе Android 16 с интерфейсом One UI 8.5.",
+    "marketing_text": "Samsung Galaxy S26 Ultra 16 GB /1TB Cobalt Violet — флагманский смартфон Samsung с большим 6.9″ дисплеем Dynamic AMOLED 2X с частотой обновления 120 Гц и высоким разрешением QHD+. Модель оснащена мощным процессором нового поколения, поддержкой 5G-связи и продвинутой системой камер с основным сенсором 200 МП для профессиональной фото- и видеосъёмки. Смартфон поддерживает стилус S Pen, имеет аккумулятор ёмкостью 5000 mAh с поддержкой быстрой проводной и беспроводной зарядки. Корпус защищён от воды и пыли по стандарту IP68. Работает на базе Android 16 с интерфейсом One UI 8.5.",
+    "specs_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tОсновные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\tМодель\r\n\t</td>\r\n\t<td>\r\n\t\tSamsung Galaxy S26 Ultra (2026)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет\r\n\t</td>\r\n\t<td>\r\n\t\tCobalt Violet (фиолетовый)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПамять\r\n\t</td>\r\n\t<td>\r\n\t\t16 GB RAM / 1TB ROM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tЭкран\r\n\t</td>\r\n\t<td>\r\n\t\tТип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\tDynamic AMOLED 2X, 120 Hz\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазмер и параметры\r\n\t</td>\r\n\t<td>\r\n\t\t6.9″, QHD+ 3200 × 1440\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tПроизводительность\r\n\t</td>\r\n\t<td>\r\n\t\tПроцессор\r\n\t</td>\r\n\t<td>\r\n\t\tSnapdragon 8 Elite Gen 5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tОперационная система\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid 16 / One UI 8.5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСвязь\r\n\t</td>\r\n\t<td>\r\n\t\t5G / Wi-Fi 7 / Bluetooth 5.4 / NFC / GPS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\tКамера\r\n\t</td>\r\n\t<td>\r\n\t\tОсновная камера\r\n\t</td>\r\n\t<td>\r\n\t\t200 MP (широк.) + 50 MP (перископ) + 12 MP (ультраширок.) + 10 MP (телефото)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tФронтальная камера\r\n\t</td>\r\n\t<td>\r\n\t\t12 MP\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tОсобенности\r\n\t</td>\r\n\t<td>\r\n\t\tOIS, лазерный автофокус, ночной режим, Space Zoom\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВидео\r\n\t</td>\r\n\t<td>\r\n\t\tЗапись до 8K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tБатарея\r\n\t</td>\r\n\t<td>\r\n\t\tЕмкость\r\n\t</td>\r\n\t<td>\r\n\t\t5000 mAh\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЗарядка\r\n\t</td>\r\n\t<td>\r\n\t\tБыстрая проводная / беспроводная / реверсивная\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tКорпус\r\n\t</td>\r\n\t<td>\r\n\t\tРазмеры\r\n\t</td>\r\n\t<td>\r\n\t\t163.4 × 78.1 × 8.6 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t≈233 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tДополнительно\r\n\t</td>\r\n\t<td>\r\n\t\tСтилус\r\n\t</td>\r\n\t<td>\r\n\t\tS Pen (встроенный)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЗащита\r\n\t</td>\r\n\t<td>\r\n\t\tIP68 (влаго- и пылезащита)\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "specs_text": "Основные характеристики\nМодель\nSamsung Galaxy S26 Ultra (2026)\nЦвет\nCobalt Violet (фиолетовый)\nПамять\n16 GB RAM / 1TB ROM\nЭкран\nТип дисплея\nDynamic AMOLED 2X, 120 Hz\nРазмер и параметры\n6.9″, QHD+ 3200 × 1440\nПроизводительность\nПроцессор\nSnapdragon 8 Elite Gen 5\nОперационная система\nAndroid 16 / One UI 8.5\nСвязь\n5G / Wi-Fi 7 / Bluetooth 5.4 / NFC / GPS\nКамера\nОсновная камера\n200 MP (широк.) + 50 MP (перископ) + 12 MP (ультраширок.) + 10 MP (телефото)\nФронтальная камера\n12 MP\nОсобенности\nOIS, лазерный автофокус, ночной режим, Space Zoom\nВидео\nЗапись до 8K\nБатарея\nЕмкость\n5000 mAh\nЗарядка\nБыстрая проводная / беспроводная / реверсивная\nКорпус\nРазмеры\n163.4 × 78.1 × 8.6 мм\nВес\n≈233 г\nДополнительно\nСтилус\nS Pen (встроенный)\nЗащита\nIP68 (влаго- и пылезащита)",
+    "spec_rows": [
+      {
+        "section": "Основные характеристики",
+        "name": "Модель",
+        "value": "Samsung Galaxy S26 Ultra (2026)"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "Цвет",
+        "value": "Cobalt Violet (фиолетовый)"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "Память",
+        "value": "16 GB RAM / 1TB ROM"
+      },
+      {
+        "section": "Экран",
+        "name": "Тип дисплея",
+        "value": "Dynamic AMOLED 2X, 120 Hz"
+      },
+      {
+        "section": "Экран",
+        "name": "Размер и параметры",
+        "value": "6.9″, QHD+ 3200 × 1440"
+      },
+      {
+        "section": "Производительность",
+        "name": "Процессор",
+        "value": "Snapdragon 8 Elite Gen 5"
+      },
+      {
+        "section": "Производительность",
+        "name": "Операционная система",
+        "value": "Android 16 / One UI 8.5"
+      },
+      {
+        "section": "Производительность",
+        "name": "Связь",
+        "value": "5G / Wi-Fi 7 / Bluetooth 5.4 / NFC / GPS"
+      },
+      {
+        "section": "Камера",
+        "name": "Основная камера",
+        "value": "200 MP (широк.) + 50 MP (перископ) + 12 MP (ультраширок.) + 10 MP (телефото)"
+      },
+      {
+        "section": "Камера",
+        "name": "Фронтальная камера",
+        "value": "12 MP"
+      },
+      {
+        "section": "Камера",
+        "name": "Особенности",
+        "value": "OIS, лазерный автофокус, ночной режим, Space Zoom"
+      },
+      {
+        "section": "Камера",
+        "name": "Видео",
+        "value": "Запись до 8K"
+      },
+      {
+        "section": "Батарея",
+        "name": "Емкость",
+        "value": "5000 mAh"
+      },
+      {
+        "section": "Батарея",
+        "name": "Зарядка",
+        "value": "Быстрая проводная / беспроводная / реверсивная"
+      },
+      {
+        "section": "Корпус",
+        "name": "Размеры",
+        "value": "163.4 × 78.1 × 8.6 мм"
+      },
+      {
+        "section": "Корпус",
+        "name": "Вес",
+        "value": "≈233 г"
+      },
+      {
+        "section": "Дополнительно",
+        "name": "Стилус",
+        "value": "S Pen (встроенный)"
+      },
+      {
+        "section": "Дополнительно",
+        "name": "Защита",
+        "value": "IP68 (влаго- и пылезащита)"
+      }
+    ]
+  },
+  "seo": {
+    "meta_title": "Samsung Galaxy S26 Ultra 16/1TB Cobalt Violet купить в Альметьевске | Магазин RBS",
+    "meta_keywords": null,
+    "meta_description": "Купить Samsung Galaxy S26 Ultra 16/1 ТБ в цвете Cobalt Violet (кобальтовый фиолетовый) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+    "page_title": "Samsung Galaxy S26 Ultra 16/1 ТБ Cobalt Violet (Кобальтовый фиолетовый)",
+    "tags": ""
+  },
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/411/nftsz5960be0q880uhh91l1ba0ldydrj.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/411/nftsz5960be0q880uhh91l1ba0ldydrj.jpg",
+      "name": "32508_big.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_32508_big.jpg"
+    }
+  ],
+  "photo_file_ids": [
+    10783
+  ],
+  "pricing": {
+    "offers": [
+      {
+        "row_key": "8733696",
+        "city_id": 2350,
+        "price": 139990,
+        "old_price": 160990,
+        "discount": 21000
+      },
+      {
+        "row_key": "8733697",
+        "city_id": 1372,
+        "price": 139990,
+        "old_price": 160990,
+        "discount": 21000
+      },
+      {
+        "row_key": "8733698",
+        "city_id": 3182,
+        "price": 139990,
+        "old_price": 160990,
+        "discount": 21000
+      },
+      {
+        "row_key": "8733699",
+        "city_id": 2752,
+        "price": 139990,
+        "old_price": 160990,
+        "discount": 21000
+      },
+      {
+        "row_key": "8733700",
+        "city_id": 3054,
+        "price": 139990,
+        "old_price": 160990,
+        "discount": 21000
+      },
+      {
+        "row_key": "8733701",
+        "city_id": 2314,
+        "price": 139990,
+        "old_price": 160990,
+        "discount": 21000
+      }
+    ],
+    "min_price": 139990,
+    "max_price": 139990,
+    "cities": [
+      1372,
+      2314,
+      2350,
+      2752,
+      3054,
+      3182
+    ]
+  },
+  "relations": {
+    "property_30_ids": [],
+    "property_32_ids": [],
+    "property_29_id": null,
+    "property_31_id": null
+  },
+  "flags": {
+    "property_18": [
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "properties": {
+    "html": {
+      "20": {
+        "type": "html",
+        "text": "Samsung Galaxy S26 Ultra 16 GB /1TB Cobalt Violet — флагманский смартфон Samsung с большим 6.9″ дисплеем Dynamic AMOLED 2X с частотой обновления 120 Гц и высоким разрешением QHD+. Модель оснащена мощным процессором нового поколения, поддержкой 5G-связи и продвинутой системой камер с основным сенсором 200 МП для профессиональной фото- и видеосъёмки. Смартфон поддерживает стилус S Pen, имеет аккумулятор ёмкостью 5000 mAh с поддержкой быстрой проводной и беспроводной зарядки. Корпус защищён от воды и пыли по стандарту IP68. Работает на базе Android 16 с интерфейсом One UI 8.5.",
+        "clean_text": "Samsung Galaxy S26 Ultra 16 GB /1TB Cobalt Violet — флагманский смартфон Samsung с большим 6.9″ дисплеем Dynamic AMOLED 2X с частотой обновления 120 Гц и высоким разрешением QHD+. Модель оснащена мощным процессором нового поколения, поддержкой 5G-связи и продвинутой системой камер с основным сенсором 200 МП для профессиональной фото- и видеосъёмки. Смартфон поддерживает стилус S Pen, имеет аккумулятор ёмкостью 5000 mAh с поддержкой быстрой проводной и беспроводной зарядки. Корпус защищён от воды и пыли по стандарту IP68. Работает на базе Android 16 с интерфейсом One UI 8.5."
+      },
+      "21": {
+        "type": "html",
+        "text": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tОсновные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\tМодель\r\n\t</td>\r\n\t<td>\r\n\t\tSamsung Galaxy S26 Ultra (2026)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет\r\n\t</td>\r\n\t<td>\r\n\t\tCobalt Violet (фиолетовый)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПамять\r\n\t</td>\r\n\t<td>\r\n\t\t16 GB RAM / 1TB ROM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tЭкран\r\n\t</td>\r\n\t<td>\r\n\t\tТип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\tDynamic AMOLED 2X, 120 Hz\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазмер и параметры\r\n\t</td>\r\n\t<td>\r\n\t\t6.9″, QHD+ 3200 × 1440\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tПроизводительность\r\n\t</td>\r\n\t<td>\r\n\t\tПроцессор\r\n\t</td>\r\n\t<td>\r\n\t\tSnapdragon 8 Elite Gen 5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tОперационная система\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid 16 / One UI 8.5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСвязь\r\n\t</td>\r\n\t<td>\r\n\t\t5G / Wi-Fi 7 / Bluetooth 5.4 / NFC / GPS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\tКамера\r\n\t</td>\r\n\t<td>\r\n\t\tОсновная камера\r\n\t</td>\r\n\t<td>\r\n\t\t200 MP (широк.) + 50 MP (перископ) + 12 MP (ультраширок.) + 10 MP (телефото)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tФронтальная камера\r\n\t</td>\r\n\t<td>\r\n\t\t12 MP\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tОсобенности\r\n\t</td>\r\n\t<td>\r\n\t\tOIS, лазерный автофокус, ночной режим, Space Zoom\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВидео\r\n\t</td>\r\n\t<td>\r\n\t\tЗапись до 8K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tБатарея\r\n\t</td>\r\n\t<td>\r\n\t\tЕмкость\r\n\t</td>\r\n\t<td>\r\n\t\t5000 mAh\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЗарядка\r\n\t</td>\r\n\t<td>\r\n\t\tБыстрая проводная / беспроводная / реверсивная\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tКорпус\r\n\t</td>\r\n\t<td>\r\n\t\tРазмеры\r\n\t</td>\r\n\t<td>\r\n\t\t163.4 × 78.1 × 8.6 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t≈233 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tДополнительно\r\n\t</td>\r\n\t<td>\r\n\t\tСтилус\r\n\t</td>\r\n\t<td>\r\n\t\tS Pen (встроенный)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЗащита\r\n\t</td>\r\n\t<td>\r\n\t\tIP68 (влаго- и пылезащита)\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+        "clean_text": "Основные характеристики\nМодель\nSamsung Galaxy S26 Ultra (2026)\nЦвет\nCobalt Violet (фиолетовый)\nПамять\n16 GB RAM / 1TB ROM\nЭкран\nТип дисплея\nDynamic AMOLED 2X, 120 Hz\nРазмер и параметры\n6.9″, QHD+ 3200 × 1440\nПроизводительность\nПроцессор\nSnapdragon 8 Elite Gen 5\nОперационная система\nAndroid 16 / One UI 8.5\nСвязь\n5G / Wi-Fi 7 / Bluetooth 5.4 / NFC / GPS\nКамера\nОсновная камера\n200 MP (широк.) + 50 MP (перископ) + 12 MP (ультраширок.) + 10 MP (телефото)\nФронтальная камера\n12 MP\nОсобенности\nOIS, лазерный автофокус, ночной режим, Space Zoom\nВидео\nЗапись до 8K\nБатарея\nЕмкость\n5000 mAh\nЗарядка\nБыстрая проводная / беспроводная / реверсивная\nКорпус\nРазмеры\n163.4 × 78.1 × 8.6 мм\nВес\n≈233 г\nДополнительно\nСтилус\nS Pen (встроенный)\nЗащита\nIP68 (влаго- и пылезащита)"
+      }
+    },
+    "generic": {
+      "16": [
+        "Samsung S26 Ultra 16/1TB Cobalt Violet"
+      ]
+    },
+    "raw_field_count": 107
+  },
+  "system_fields": {
+    "autosave_id": "24f5091d38263569b05fa5419915cfc2e",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Samsung Galaxy S26 Ultra 16/1TB Cobalt Violet купить в Альметьевске | Магазин RBS",
+      "Samsung Galaxy S26 Ultra 16/1TB Cobalt Violet купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Samsung Galaxy S26 Ultra 16/1 ТБ в цвете Cobalt Violet (кобальтовый фиолетовый) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Samsung Galaxy S26 Ultra 16/1 ТБ в цвете Cobalt Violet (кобальтовый фиолетовый) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Samsung Galaxy S26 Ultra 16/1 ТБ Cobalt Violet (Кобальтовый фиолетовый)",
+      "Samsung Galaxy S26 Ultra 16/1 ТБ Cobalt Violet (Кобальтовый фиолетовый)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Samsung Galaxy S26 Ultra Cobalt Violet 16/1TB | RBS Альметьевск",
+      "Samsung Galaxy S26 Ultra Cobalt Violet 16/1TB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "samsung-galaxy-s26-ultra-cobalt-violet-16-1tb-#ELEMENT_ID#",
+      "samsung-galaxy-s26-ultra-cobalt-violet-16-1tb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Samsung Galaxy S26 Ultra Cobalt Violet 16/1TB | RBS Альметьевск",
+      "Samsung Galaxy S26 Ultra Cobalt Violet 16/1TB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "samsung-galaxy-s26-ultra-cobalt-violet-16-1tb-#ELEMENT_ID#",
+      "samsung-galaxy-s26-ultra-cobalt-violet-16-1tb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "ck_TAGS": false,
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "TMP_ID": "0"
+  },
+  "summary": {
+    "photo_count": 1,
+    "price_count": 6,
+    "generic_property_count": 1,
+    "spec_row_count": 18
+  }
+}

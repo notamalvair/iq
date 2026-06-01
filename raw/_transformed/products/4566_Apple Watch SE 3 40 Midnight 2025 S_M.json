@@ -1,0 +1,435 @@
+{
+  "product_id": 4566,
+  "name": "Apple Watch SE 3 40 Midnight 2025 S/M",
+  "code": "apple-watch-se-3-40-midnight-2025-s-m",
+  "active": true,
+  "sort": 500,
+  "product_key": "4566_Apple Watch SE 3 40 Midnight 2025 S_M",
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4566&WF=Y&find_section_section=353&lang=ru&type=catalog",
+    "fetched_at": "2026-04-02T11:24:28.600893+00:00",
+    "raw_html_path": "raw/page.html",
+    "product_dir": "bitrix_export_output\\4566_Apple Watch SE 3 40 Midnight 2025 S_M"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Apple Watch SE 3 40 Midnight 2025 S/M - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Apple Watch SE 3 40 Midnight 2025 S/M - Редактирование"
+  },
+  "sections": {
+    "section_ids": [
+      353
+    ],
+    "primary_section_id": 0,
+    "find_section_section": 353
+  },
+  "content": {
+    "preview_text": "",
+    "preview_text_type": "text",
+    "detail_text": "",
+    "detail_text_type": "text",
+    "marketing_html": "Apple Watch SE (3rd generation) 40 мм Midnight S/M, 2025\r\nСмарт‑часы Apple с корпусом 40 мм в цвете Midnight. Retina‑дисплей, уведомления, звонки и сообщения через iPhone. Отслеживание активности, шагов, калорий и пульса. Ремешок S/M для малого и среднего запястья. Водозащита для повседневного использования.",
+    "marketing_text": "Apple Watch SE (3rd generation) 40 мм Midnight S/M, 2025\r\nСмарт‑часы Apple с корпусом 40 мм в цвете Midnight. Retina‑дисплей, уведомления, звонки и сообщения через iPhone. Отслеживание активности, шагов, калорий и пульса. Ремешок S/M для малого и среднего запястья. Водозащита для повседневного использования.",
+    "specs_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t Watch SE 2025\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Midnight\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Циферблат\r\n\t</td>\r\n\t<td>\r\n\t\t 40 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Размер ремешка\r\n\t</td>\r\n\t<td>\r\n\t\t S/M (130–180 мм)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Общие\r\n\t</td>\r\n\t<td>\r\n\t\t Датчики\r\n\t</td>\r\n\t<td>\r\n\t\t Оптический датчик сердечного ритма (2-го поколения) / Компас / Всегда включённый высотомер / Гироскоп / Акселерометр / Датчик внешней освещённости / Голосовой помощник (Siri) / Обнаружение падения / Экстренные вызовы\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Уведомления\r\n\t</td>\r\n\t<td>\r\n\t\t Входящие вызовы / Пропущенные вызовы / SMS / Электронная почта / События календаря / О нерегулярном ритме сердца\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Модель процессора\r\n\t</td>\r\n\t<td>\r\n\t\t S8\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Беспроводная сеть и сотовая связь\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi 802.11b/g/n (2,4 и 5 ГГц) / Bluetooth 5.3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t OLED LTPO с технологией Retina\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Сенсорный дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Яркость\r\n\t</td>\r\n\t<td>\r\n\t\t 1000 кд/м²\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 324×394 пикс\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стекло\r\n\t</td>\r\n\t<td>\r\n\t\t Ion-X\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Тип аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\t Li-Ion\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Время автономной работы\r\n\t</td>\r\n\t<td>\r\n\t\t До 18 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Поддержка беспроводной зарядки AirPower\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"9\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал ремешка\r\n\t</td>\r\n\t<td>\r\n\t\t Нейлон\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип застёжки\r\n\t</td>\r\n\t<td>\r\n\t\t Pin-and-tuck\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет корпуса\r\n\t</td>\r\n\t<td>\r\n\t\t Midnight\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Материал корпуса\r\n\t</td>\r\n\t<td>\r\n\t\t Алюминий\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Материал задней панели\r\n\t</td>\r\n\t<td>\r\n\t\t Композитный нейлон и сапфирное стекло\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Длина\r\n\t</td>\r\n\t<td>\r\n\t\t 40 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ширина\r\n\t</td>\r\n\t<td>\r\n\t\t 34 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Толщина\r\n\t</td>\r\n\t<td>\r\n\t\t 10,7 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t 26,4 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t Водонепроницаемость до 50 м\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t Кабель для зарядки с магнитным креплением\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Срок службы\r\n\t</td>\r\n\t<td>\r\n\t\t 12 мес\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "specs_text": "Основные характеристики\nСерия\nWatch SE 2025\nЦвет\nMidnight\nЦиферблат\n40 мм\nРазмер ремешка\nS/M (130–180 мм)\nОбщие\nДатчики\nОптический датчик сердечного ритма (2-го поколения) / Компас / Всегда включённый высотомер / Гироскоп / Акселерометр / Датчик внешней освещённости / Голосовой помощник (Siri) / Обнаружение падения / Экстренные вызовы\nУведомления\nВходящие вызовы / Пропущенные вызовы / SMS / Электронная почта / События календаря / О нерегулярном ритме сердца\nПроцессор\nМодель процессора\nS8\nСвязь\nБеспроводная сеть и сотовая связь\nWi-Fi 802.11b/g/n (2,4 и 5 ГГц) / Bluetooth 5.3\nДисплей\nТип дисплея\nOLED LTPO с технологией Retina\nСенсорный дисплей\nДа\nЯркость\n1000 кд/м²\nРазрешение\n324×394 пикс\nСтекло\nIon-X\nПитание\nТип аккумулятора\nLi-Ion\nВремя автономной работы\nДо 18 часов\nПоддержка беспроводной зарядки AirPower\nДа\nКорпус\nМатериал ремешка\nНейлон\nТип застёжки\nPin-and-tuck\nЦвет корпуса\nMidnight\nМатериал корпуса\nАлюминий\nМатериал задней панели\nКомпозитный нейлон и сапфирное стекло\nДлина\n40 мм\nШирина\n34 мм\nТолщина\n10,7 мм\nВес\n26,4 г\nДополнительно\nЗащита\nВодонепроницаемость до 50 м\nКомплектация\nВ комплекте\nКабель для зарядки с магнитным креплением\nЗаводские данные\nСтрана производителя\nКитай\nСрок службы\n12 мес",
+    "spec_rows": [
+      {
+        "section": "Основные характеристики",
+        "name": "Серия",
+        "value": "Watch SE 2025"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "Цвет",
+        "value": "Midnight"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "Циферблат",
+        "value": "40 мм"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "Размер ремешка",
+        "value": "S/M (130–180 мм)"
+      },
+      {
+        "section": "Общие",
+        "name": "Датчики",
+        "value": "Оптический датчик сердечного ритма (2-го поколения) / Компас / Всегда включённый высотомер / Гироскоп / Акселерометр / Датчик внешней освещённости / Голосовой помощник (Siri) / Обнаружение падения / Экстренные вызовы"
+      },
+      {
+        "section": "Общие",
+        "name": "Уведомления",
+        "value": "Входящие вызовы / Пропущенные вызовы / SMS / Электронная почта / События календаря / О нерегулярном ритме сердца"
+      },
+      {
+        "section": "Процессор",
+        "name": "Модель процессора",
+        "value": "S8"
+      },
+      {
+        "section": "Связь",
+        "name": "Беспроводная сеть и сотовая связь",
+        "value": "Wi-Fi 802.11b/g/n (2,4 и 5 ГГц) / Bluetooth 5.3"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Тип дисплея",
+        "value": "OLED LTPO с технологией Retina"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Сенсорный дисплей",
+        "value": "Да"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Яркость",
+        "value": "1000 кд/м²"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Разрешение",
+        "value": "324×394 пикс"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Стекло",
+        "value": "Ion-X"
+      },
+      {
+        "section": "Питание",
+        "name": "Тип аккумулятора",
+        "value": "Li-Ion"
+      },
+      {
+        "section": "Питание",
+        "name": "Время автономной работы",
+        "value": "До 18 часов"
+      },
+      {
+        "section": "Питание",
+        "name": "Поддержка беспроводной зарядки AirPower",
+        "value": "Да"
+      },
+      {
+        "section": "Корпус",
+        "name": "Материал ремешка",
+        "value": "Нейлон"
+      },
+      {
+        "section": "Корпус",
+        "name": "Тип застёжки",
+        "value": "Pin-and-tuck"
+      },
+      {
+        "section": "Корпус",
+        "name": "Цвет корпуса",
+        "value": "Midnight"
+      },
+      {
+        "section": "Корпус",
+        "name": "Материал корпуса",
+        "value": "Алюминий"
+      },
+      {
+        "section": "Корпус",
+        "name": "Материал задней панели",
+        "value": "Композитный нейлон и сапфирное стекло"
+      },
+      {
+        "section": "Корпус",
+        "name": "Длина",
+        "value": "40 мм"
+      },
+      {
+        "section": "Корпус",
+        "name": "Ширина",
+        "value": "34 мм"
+      },
+      {
+        "section": "Корпус",
+        "name": "Толщина",
+        "value": "10,7 мм"
+      },
+      {
+        "section": "Корпус",
+        "name": "Вес",
+        "value": "26,4 г"
+      },
+      {
+        "section": "Дополнительно",
+        "name": "Защита",
+        "value": "Водонепроницаемость до 50 м"
+      },
+      {
+        "section": "Комплектация",
+        "name": "В комплекте",
+        "value": "Кабель для зарядки с магнитным креплением"
+      },
+      {
+        "section": "Заводские данные",
+        "name": "Страна производителя",
+        "value": "Китай"
+      },
+      {
+        "section": "Заводские данные",
+        "name": "Срок службы",
+        "value": "12 мес"
+      }
+    ]
+  },
+  "seo": {
+    "meta_title": "Apple Watch SE 3 40mm GPS Midnight (Полночь) купить в Альметьевске | Магазин RBS",
+    "meta_keywords": null,
+    "meta_description": "Купить Apple Watch SE 3 (GPS) 40 мм в корпусе «Полночь» (Midnight) с ремешком Midnight в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+    "page_title": "Apple Watch SE 3 (GPS) 40 мм «Полночь» (Midnight) с ремешком Midnight S/M 2025",
+    "tags": ""
+  },
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/aca/zt4zns0awf3qiknim8nq2dfqj3gabxw3.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/aca/zt4zns0awf3qiknim8nq2dfqj3gabxw3.jpg",
+      "name": "8a92d7ef0ceb47b5a3eee8747db790fa.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_8a92d7ef0ceb47b5a3eee8747db790fa.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/dc7/4jpqck6evn2io4gxjdc9bhricma2n851.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/dc7/4jpqck6evn2io4gxjdc9bhricma2n851.jpg",
+      "name": "dd4153a28d1b4e5689a51346377648ec.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_dd4153a28d1b4e5689a51346377648ec.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/1ba/h7k5djgpesb8n0pixzxhkqi6fx196t7a.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/1ba/h7k5djgpesb8n0pixzxhkqi6fx196t7a.jpg",
+      "name": "c0572c78f93b4adeafb1e45045338eb1.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_c0572c78f93b4adeafb1e45045338eb1.jpg"
+    }
+  ],
+  "photo_file_ids": [
+    10733,
+    10734,
+    10735
+  ],
+  "pricing": {
+    "offers": [
+      {
+        "row_key": "8714102",
+        "city_id": 2350,
+        "price": 27990,
+        "old_price": 35990,
+        "discount": 8000
+      },
+      {
+        "row_key": "8714103",
+        "city_id": 1372,
+        "price": 27990,
+        "old_price": 35990,
+        "discount": 8000
+      },
+      {
+        "row_key": "8714104",
+        "city_id": 3182,
+        "price": 27990,
+        "old_price": 35990,
+        "discount": 8000
+      },
+      {
+        "row_key": "8714105",
+        "city_id": 2752,
+        "price": 27990,
+        "old_price": 35990,
+        "discount": 8000
+      },
+      {
+        "row_key": "8714106",
+        "city_id": 3054,
+        "price": 27990,
+        "old_price": 35990,
+        "discount": 8000
+      },
+      {
+        "row_key": "8714107",
+        "city_id": 2314,
+        "price": 27990,
+        "old_price": 35990,
+        "discount": 8000
+      }
+    ],
+    "min_price": 27990,
+    "max_price": 27990,
+    "cities": [
+      1372,
+      2314,
+      2350,
+      2752,
+      3054,
+      3182
+    ]
+  },
+  "relations": {
+    "property_30_ids": [],
+    "property_32_ids": [],
+    "property_29_id": null,
+    "property_31_id": null
+  },
+  "flags": {
+    "property_18": [
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "properties": {
+    "html": {
+      "20": {
+        "type": "html",
+        "text": "Apple Watch SE (3rd generation) 40 мм Midnight S/M, 2025\r\nСмарт‑часы Apple с корпусом 40 мм в цвете Midnight. Retina‑дисплей, уведомления, звонки и сообщения через iPhone. Отслеживание активности, шагов, калорий и пульса. Ремешок S/M для малого и среднего запястья. Водозащита для повседневного использования.",
+        "clean_text": "Apple Watch SE (3rd generation) 40 мм Midnight S/M, 2025\r\nСмарт‑часы Apple с корпусом 40 мм в цвете Midnight. Retina‑дисплей, уведомления, звонки и сообщения через iPhone. Отслеживание активности, шагов, калорий и пульса. Ремешок S/M для малого и среднего запястья. Водозащита для повседневного использования."
+      },
+      "21": {
+        "type": "html",
+        "text": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t Watch SE 2025\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Midnight\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Циферблат\r\n\t</td>\r\n\t<td>\r\n\t\t 40 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Размер ремешка\r\n\t</td>\r\n\t<td>\r\n\t\t S/M (130–180 мм)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Общие\r\n\t</td>\r\n\t<td>\r\n\t\t Датчики\r\n\t</td>\r\n\t<td>\r\n\t\t Оптический датчик сердечного ритма (2-го поколения) / Компас / Всегда включённый высотомер / Гироскоп / Акселерометр / Датчик внешней освещённости / Голосовой помощник (Siri) / Обнаружение падения / Экстренные вызовы\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Уведомления\r\n\t</td>\r\n\t<td>\r\n\t\t Входящие вызовы / Пропущенные вызовы / SMS / Электронная почта / События календаря / О нерегулярном ритме сердца\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Модель процессора\r\n\t</td>\r\n\t<td>\r\n\t\t S8\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Беспроводная сеть и сотовая связь\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi 802.11b/g/n (2,4 и 5 ГГц) / Bluetooth 5.3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t OLED LTPO с технологией Retina\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Сенсорный дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Яркость\r\n\t</td>\r\n\t<td>\r\n\t\t 1000 кд/м²\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 324×394 пикс\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стекло\r\n\t</td>\r\n\t<td>\r\n\t\t Ion-X\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Тип аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\t Li-Ion\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Время автономной работы\r\n\t</td>\r\n\t<td>\r\n\t\t До 18 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Поддержка беспроводной зарядки AirPower\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"9\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал ремешка\r\n\t</td>\r\n\t<td>\r\n\t\t Нейлон\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип застёжки\r\n\t</td>\r\n\t<td>\r\n\t\t Pin-and-tuck\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет корпуса\r\n\t</td>\r\n\t<td>\r\n\t\t Midnight\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Материал корпуса\r\n\t</td>\r\n\t<td>\r\n\t\t Алюминий\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Материал задней панели\r\n\t</td>\r\n\t<td>\r\n\t\t Композитный нейлон и сапфирное стекло\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Длина\r\n\t</td>\r\n\t<td>\r\n\t\t 40 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ширина\r\n\t</td>\r\n\t<td>\r\n\t\t 34 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Толщина\r\n\t</td>\r\n\t<td>\r\n\t\t 10,7 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t 26,4 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t Водонепроницаемость до 50 м\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t Кабель для зарядки с магнитным креплением\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Срок службы\r\n\t</td>\r\n\t<td>\r\n\t\t 12 мес\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+        "clean_text": "Основные характеристики\nСерия\nWatch SE 2025\nЦвет\nMidnight\nЦиферблат\n40 мм\nРазмер ремешка\nS/M (130–180 мм)\nОбщие\nДатчики\nОптический датчик сердечного ритма (2-го поколения) / Компас / Всегда включённый высотомер / Гироскоп / Акселерометр / Датчик внешней освещённости / Голосовой помощник (Siri) / Обнаружение падения / Экстренные вызовы\nУведомления\nВходящие вызовы / Пропущенные вызовы / SMS / Электронная почта / События календаря / О нерегулярном ритме сердца\nПроцессор\nМодель процессора\nS8\nСвязь\nБеспроводная сеть и сотовая связь\nWi-Fi 802.11b/g/n (2,4 и 5 ГГц) / Bluetooth 5.3\nДисплей\nТип дисплея\nOLED LTPO с технологией Retina\nСенсорный дисплей\nДа\nЯркость\n1000 кд/м²\nРазрешение\n324×394 пикс\nСтекло\nIon-X\nПитание\nТип аккумулятора\nLi-Ion\nВремя автономной работы\nДо 18 часов\nПоддержка беспроводной зарядки AirPower\nДа\nКорпус\nМатериал ремешка\nНейлон\nТип застёжки\nPin-and-tuck\nЦвет корпуса\nMidnight\nМатериал корпуса\nАлюминий\nМатериал задней панели\nКомпозитный нейлон и сапфирное стекло\nДлина\n40 мм\nШирина\n34 мм\nТолщина\n10,7 мм\nВес\n26,4 г\nДополнительно\nЗащита\nВодонепроницаемость до 50 м\nКомплектация\nВ комплекте\nКабель для зарядки с магнитным креплением\nЗаводские данные\nСтрана производителя\nКитай\nСрок службы\n12 мес"
+      }
+    },
+    "generic": {
+      "16": [
+        "Apple Watch SE 3 40 Midnight 2025 S/M"
+      ]
+    },
+    "raw_field_count": 109
+  },
+  "system_fields": {
+    "autosave_id": "201b4e553c05c5bc329de23f8915ed249",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Apple Watch SE 3 40mm GPS Midnight (Полночь) купить в Альметьевске | Магазин RBS",
+      "Apple Watch SE 3 40mm GPS Midnight (Полночь) купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Apple Watch SE 3 (GPS) 40 мм в корпусе «Полночь» (Midnight) с ремешком Midnight в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Apple Watch SE 3 (GPS) 40 мм в корпусе «Полночь» (Midnight) с ремешком Midnight в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Apple Watch SE 3 (GPS) 40 мм «Полночь» (Midnight) с ремешком Midnight S/M 2025",
+      "Apple Watch SE 3 (GPS) 40 мм «Полночь» (Midnight) с ремешком Midnight S/M 2025"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple Watch SE 3 40mm GPS Midnight | RBS Альметьевск",
+      "Apple Watch SE 3 40mm GPS Midnight | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-watch-se-3-40mm-gps-midnight-#ELEMENT_ID#",
+      "apple-watch-se-3-40mm-gps-midnight-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple Watch SE 3 40mm GPS Midnight | RBS Альметьевск",
+      "Apple Watch SE 3 40mm GPS Midnight | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-watch-se-3-40mm-gps-midnight-#ELEMENT_ID#",
+      "apple-watch-se-3-40mm-gps-midnight-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "ck_TAGS": false,
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "TMP_ID": "0"
+  },
+  "summary": {
+    "photo_count": 3,
+    "price_count": 6,
+    "generic_property_count": 1,
+    "spec_row_count": 29
+  }
+}

@@ -1,0 +1,405 @@
+{
+  "product_id": 4628,
+  "product_key": "4628_Xiaomi Note 15 8_256 Black",
+  "name": "Xiaomi Note 15 8/256 Black",
+  "code": "xiaomi-note-15-8-256-black",
+  "active": true,
+  "sort": 500,
+  "description": "Стильный и мощный смартфон с упором на производительность и автономность. Redmi Note 15 в классическом чёрном цвете - это универсальное решение для работы, развлечений и повседневного использования.\nБольшой AMOLED-дисплей с высокой частотой обновления обеспечивает яркое и плавное изображение - идеально для видео, игр и соцсетей. Модель получила производительный процессор, благодаря которому приложения запускаются быстро и работают стабильно даже при нагрузке.\nКонфигурация 8 ГБ оперативной памяти и 256 ГБ встроенного хранилища даёт запас мощности и пространства для любых задач - от многозадачности до хранения фото и видео. При необходимости память можно расширить.\nКамера на 108 МП позволяет получать детализированные снимки с хорошей резкостью, а ёмкий аккумулятор на 6000 мАч обеспечивает длительную работу без частой подзарядки.",
+  "specifications_text": "Основные характеристики\nМодель: Xiaomi Redmi Note 15\nЦвет: Black\nПамять: 8 ГБ ОЗУ / 256 ГБ ПЗУ\nSIM: Dual SIM\nДисплей\nДиагональ: 6.77\"\nТип дисплея: AMOLED\nРазрешение: 2392 × 1080 (FHD+)\nЧастота обновления: 120 Гц\nПроцессор\nЧипсет: MediaTek Helio G100-Ultra\nЯдер: 8\nЧастота: до 2.2 ГГц\nКамера\nОсновная: 108 МП + 2 МП\nФронтальная: 20 МП\nВидео: Full HD\nСвязь\nСеть: 4G LTE\nИнтерфейсы: Wi-Fi, Bluetooth 5.3, NFC\nАккумулятор\nЁмкость: 6000 мАч\nБыстрая зарядка: 33W\nКорпус\nВес: ~184 г\nЗащита: IP64 (пыле- и влагозащита)\nДополнительно\nОсобенности: Сканер отпечатка в экране, Face Unlock, microSD до 2 ТБ",
+  "specifications": [
+    {
+      "section": "Основные характеристики",
+      "name": "Модель",
+      "value": "Xiaomi Redmi Note 15"
+    },
+    {
+      "section": "Основные характеристики",
+      "name": "Цвет",
+      "value": "Black"
+    },
+    {
+      "section": "Основные характеристики",
+      "name": "Память",
+      "value": "8 ГБ ОЗУ / 256 ГБ ПЗУ"
+    },
+    {
+      "section": "Основные характеристики",
+      "name": "SIM",
+      "value": "Dual SIM"
+    },
+    {
+      "section": "Дисплей",
+      "name": "Диагональ",
+      "value": "6.77\""
+    },
+    {
+      "section": "Дисплей",
+      "name": "Тип дисплея",
+      "value": "AMOLED"
+    },
+    {
+      "section": "Дисплей",
+      "name": "Разрешение",
+      "value": "2392 × 1080 (FHD+)"
+    },
+    {
+      "section": "Дисплей",
+      "name": "Частота обновления",
+      "value": "120 Гц"
+    },
+    {
+      "section": "Процессор",
+      "name": "Чипсет",
+      "value": "MediaTek Helio G100-Ultra"
+    },
+    {
+      "section": "Процессор",
+      "name": "Ядер",
+      "value": "8"
+    },
+    {
+      "section": "Процессор",
+      "name": "Частота",
+      "value": "до 2.2 ГГц"
+    },
+    {
+      "section": "Камера",
+      "name": "Основная",
+      "value": "108 МП + 2 МП"
+    },
+    {
+      "section": "Камера",
+      "name": "Фронтальная",
+      "value": "20 МП"
+    },
+    {
+      "section": "Камера",
+      "name": "Видео",
+      "value": "Full HD"
+    },
+    {
+      "section": "Связь",
+      "name": "Сеть",
+      "value": "4G LTE"
+    },
+    {
+      "section": "Связь",
+      "name": "Интерфейсы",
+      "value": "Wi-Fi, Bluetooth 5.3, NFC"
+    },
+    {
+      "section": "Аккумулятор",
+      "name": "Ёмкость",
+      "value": "6000 мАч"
+    },
+    {
+      "section": "Аккумулятор",
+      "name": "Быстрая зарядка",
+      "value": "33W"
+    },
+    {
+      "section": "Корпус",
+      "name": "Вес",
+      "value": "~184 г"
+    },
+    {
+      "section": "Корпус",
+      "name": "Защита",
+      "value": "IP64 (пыле- и влагозащита)"
+    },
+    {
+      "section": "Дополнительно",
+      "name": "Особенности",
+      "value": "Сканер отпечатка в экране, Face Unlock, microSD до 2 ТБ"
+    }
+  ],
+  "category_path": [
+    "Электроника",
+    "Смартфоны",
+    "Xiaomi"
+  ],
+  "categories": [
+    "Электроника > Смартфоны > Xiaomi"
+  ],
+  "prices": [
+    {
+      "city_id": "2350",
+      "price": 18990,
+      "old_price": 18990
+    },
+    {
+      "city_id": "1372",
+      "price": 18990,
+      "old_price": 18990
+    },
+    {
+      "city_id": "3182",
+      "price": 18990,
+      "old_price": 18990
+    },
+    {
+      "city_id": "2752",
+      "price": 18990,
+      "old_price": 18990
+    },
+    {
+      "city_id": "3054",
+      "price": 18990,
+      "old_price": 18990
+    },
+    {
+      "city_id": "2314",
+      "price": 18990,
+      "old_price": 18990
+    }
+  ],
+  "relations": {
+    "property_29_id": null,
+    "property_31_id": null,
+    "property_30_ids": [],
+    "property_32_ids": []
+  },
+  "photos": [
+    "photos/tr_PROPERTY_15/001_9ab3124254e5a2b7f05f16890550a2f2c215662de1cede2daede85f055799db3.jpg.webp",
+    "photos/tr_PROPERTY_15/002_5ae289c686feec751fba84bed31a1cfe06f9392b55a90948191523eb7a0e71fe.jpg.webp",
+    "photos/tr_PROPERTY_15/003_dde6ce70a73821446fb296758c12b4a43e43f14459cd09a47068aa2df70e321f.jpg.webp"
+  ],
+  "source": {
+    "product_json_path": "4628_Xiaomi Note 15 8_256 Black\\etl\\product.json",
+    "page_html_path": "4628_Xiaomi Note 15 8_256 Black\\raw\\page.html"
+  },
+  "woocommerce": {
+    "name": "Xiaomi Note 15 8/256 Black",
+    "description": "Стильный и мощный смартфон с упором на производительность и автономность. Redmi Note 15 в классическом чёрном цвете - это универсальное решение для работы, развлечений и повседневного использования.\nБольшой AMOLED-дисплей с высокой частотой обновления обеспечивает яркое и плавное изображение - идеально для видео, игр и соцсетей. Модель получила производительный процессор, благодаря которому приложения запускаются быстро и работают стабильно даже при нагрузке.\nКонфигурация 8 ГБ оперативной памяти и 256 ГБ встроенного хранилища даёт запас мощности и пространства для любых задач - от многозадачности до хранения фото и видео. При необходимости память можно расширить.\nКамера на 108 МП позволяет получать детализированные снимки с хорошей резкостью, а ёмкий аккумулятор на 6000 мАч обеспечивает длительную работу без частой подзарядки.",
+    "short_description": "Стильный и мощный смартфон с упором на производительность и автономность. Redmi Note 15 в классическом чёрном цвете - это универсальное решение для работы, развлечений и повседневного использования.",
+    "regular_price": "18990",
+    "sale_price": null,
+    "sku": "xiaomi-note-15-8-256-black",
+    "stock_quantity": null,
+    "categories": [
+      "Электроника > Смартфоны > Xiaomi"
+    ],
+    "image": "photos/tr_PROPERTY_15/001_9ab3124254e5a2b7f05f16890550a2f2c215662de1cede2daede85f055799db3.jpg.webp",
+    "gallery": [
+      "photos/tr_PROPERTY_15/002_5ae289c686feec751fba84bed31a1cfe06f9392b55a90948191523eb7a0e71fe.jpg.webp",
+      "photos/tr_PROPERTY_15/003_dde6ce70a73821446fb296758c12b4a43e43f14459cd09a47068aa2df70e321f.jpg.webp"
+    ],
+    "attributes": [
+      {
+        "name": "Модель",
+        "options": [
+          "Xiaomi Redmi Note 15"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 1
+      },
+      {
+        "name": "Цвет",
+        "options": [
+          "Black"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 2
+      },
+      {
+        "name": "Память",
+        "options": [
+          "8 ГБ ОЗУ / 256 ГБ ПЗУ"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 3
+      },
+      {
+        "name": "SIM",
+        "options": [
+          "Dual SIM"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 4
+      },
+      {
+        "name": "Диагональ",
+        "options": [
+          "6.77\""
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 5
+      },
+      {
+        "name": "Тип дисплея",
+        "options": [
+          "AMOLED"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 6
+      },
+      {
+        "name": "Разрешение",
+        "options": [
+          "2392 × 1080 (FHD+)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 7
+      },
+      {
+        "name": "Частота обновления",
+        "options": [
+          "120 Гц"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 8
+      },
+      {
+        "name": "Чипсет",
+        "options": [
+          "MediaTek Helio G100-Ultra"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 9
+      },
+      {
+        "name": "Ядер",
+        "options": [
+          "8"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 10
+      },
+      {
+        "name": "Частота",
+        "options": [
+          "до 2.2 ГГц"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 11
+      },
+      {
+        "name": "Основная",
+        "options": [
+          "108 МП + 2 МП"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 12
+      },
+      {
+        "name": "Фронтальная",
+        "options": [
+          "20 МП"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 13
+      },
+      {
+        "name": "Видео",
+        "options": [
+          "Full HD"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 14
+      },
+      {
+        "name": "Сеть",
+        "options": [
+          "4G LTE"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 15
+      },
+      {
+        "name": "Интерфейсы",
+        "options": [
+          "Wi-Fi, Bluetooth 5.3, NFC"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 16
+      },
+      {
+        "name": "Ёмкость",
+        "options": [
+          "6000 мАч"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 17
+      },
+      {
+        "name": "Быстрая зарядка",
+        "options": [
+          "33W"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 18
+      },
+      {
+        "name": "Вес",
+        "options": [
+          "~184 г"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 19
+      },
+      {
+        "name": "Защита",
+        "options": [
+          "IP64 (пыле- и влагозащита)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 20
+      },
+      {
+        "name": "Особенности",
+        "options": [
+          "Сканер отпечатка в экране, Face Unlock, microSD до 2 ТБ"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 21
+      }
+    ],
+    "meta": [
+      {
+        "key": "source_product_id",
+        "value": 4628
+      },
+      {
+        "key": "product_key",
+        "value": "4628_Xiaomi Note 15 8_256 Black"
+      },
+      {
+        "key": "source_product_json_path",
+        "value": "4628_Xiaomi Note 15 8_256 Black\\etl\\product.json"
+      },
+      {
+        "key": "source_page_html_path",
+        "value": "4628_Xiaomi Note 15 8_256 Black\\raw\\page.html"
+      }
+    ],
+    "tags": [],
+    "status": "publish",
+    "weight": "~184 г",
+    "length": null,
+    "width": null,
+    "height": null,
+    "mapping_source": "mapping.php"
+  }
+}

@@ -1,0 +1,345 @@
+{
+  "product_id": 4589,
+  "product_key": "4589_Samsung S26 Plus 12_512 Black",
+  "name": "Samsung S26 Plus 12/512 Black",
+  "code": "samsung-s26-plus-12-512-black",
+  "active": true,
+  "sort": 500,
+  "description": "Флагманский смартфон Samsung с большим 6.7-дюймовым Dynamic AMOLED 2X дисплеем и частотой обновления 120 Гц. Оснащён мощным процессором нового поколения, поддержкой 5G-связи и тройной камерой для качественной фото- и видеосъёмки. Смартфон имеет аккумулятор 4900 mAh с быстрой зарядкой до 45 W, защиту от воды и пыли IP68 и работает на базе Android 16 с интерфейсом One UI 8.5.",
+  "specifications_text": "Основные характеристики\nМодель: Samsung Galaxy S26 Plus (2026)\nЦвет: Black\nПамять: 12 GB RAM / 512GB ROM\nЭкран\nТип дисплея: Dynamic AMOLED 2X, 120 Hz\nРазмер и параметры: 6.7\", QHD+ 3120 × 1440\nПроизводительность\nПроцессор: Snapdragon 8 Elite Gen 5 / Exynos 2600 (в зависимости от региона)\nОперационная система: Android 16, One UI 8.5\nСвязь: 5G / Wi-Fi 7 / Bluetooth 5.4 / NFC / GPS\nКамера\nОсновная камера: 50 MP (широк.) + 12 MP (ультраширок.) + 10 MP (телефото, 3× зум)\nФронтальная камера: 12 MP\nОсобенности: OIS, автофокус, ночной режим\nВидео: Запись до 8K\nБатарея\nЕмкость: 4900 mAh\nЗарядка: Быстрая проводная 45W / беспроводная / реверсивная\nКорпус\nРазмеры: 158.4 × 75.8 × 7.3 мм\nВес: ≈190 г\nДополнительно\nЗащита: IP68 (влаго- и пылезащита)",
+  "specifications": [
+    {
+      "section": "Основные характеристики",
+      "name": "Модель",
+      "value": "Samsung Galaxy S26 Plus (2026)"
+    },
+    {
+      "section": "Основные характеристики",
+      "name": "Цвет",
+      "value": "Black"
+    },
+    {
+      "section": "Основные характеристики",
+      "name": "Память",
+      "value": "12 GB RAM / 512GB ROM"
+    },
+    {
+      "section": "Экран",
+      "name": "Тип дисплея",
+      "value": "Dynamic AMOLED 2X, 120 Hz"
+    },
+    {
+      "section": "Экран",
+      "name": "Размер и параметры",
+      "value": "6.7\", QHD+ 3120 × 1440"
+    },
+    {
+      "section": "Производительность",
+      "name": "Процессор",
+      "value": "Snapdragon 8 Elite Gen 5 / Exynos 2600 (в зависимости от региона)"
+    },
+    {
+      "section": "Производительность",
+      "name": "Операционная система",
+      "value": "Android 16, One UI 8.5"
+    },
+    {
+      "section": "Производительность",
+      "name": "Связь",
+      "value": "5G / Wi-Fi 7 / Bluetooth 5.4 / NFC / GPS"
+    },
+    {
+      "section": "Камера",
+      "name": "Основная камера",
+      "value": "50 MP (широк.) + 12 MP (ультраширок.) + 10 MP (телефото, 3× зум)"
+    },
+    {
+      "section": "Камера",
+      "name": "Фронтальная камера",
+      "value": "12 MP"
+    },
+    {
+      "section": "Камера",
+      "name": "Особенности",
+      "value": "OIS, автофокус, ночной режим"
+    },
+    {
+      "section": "Камера",
+      "name": "Видео",
+      "value": "Запись до 8K"
+    },
+    {
+      "section": "Батарея",
+      "name": "Емкость",
+      "value": "4900 mAh"
+    },
+    {
+      "section": "Батарея",
+      "name": "Зарядка",
+      "value": "Быстрая проводная 45W / беспроводная / реверсивная"
+    },
+    {
+      "section": "Корпус",
+      "name": "Размеры",
+      "value": "158.4 × 75.8 × 7.3 мм"
+    },
+    {
+      "section": "Корпус",
+      "name": "Вес",
+      "value": "≈190 г"
+    },
+    {
+      "section": "Дополнительно",
+      "name": "Защита",
+      "value": "IP68 (влаго- и пылезащита)"
+    }
+  ],
+  "category_path": [
+    "Электроника",
+    "Смартфоны",
+    "Samsung",
+    "Galaxy"
+  ],
+  "categories": [
+    "Электроника > Смартфоны > Samsung > Galaxy"
+  ],
+  "prices": [
+    {
+      "city_id": "2350",
+      "price": 92990,
+      "old_price": 99990
+    },
+    {
+      "city_id": "1372",
+      "price": 92990,
+      "old_price": 99990
+    },
+    {
+      "city_id": "3182",
+      "price": 92990,
+      "old_price": 99990
+    },
+    {
+      "city_id": "2752",
+      "price": 92990,
+      "old_price": 99990
+    },
+    {
+      "city_id": "3054",
+      "price": 92990,
+      "old_price": 99990
+    },
+    {
+      "city_id": "2314",
+      "price": 92990,
+      "old_price": 99990
+    }
+  ],
+  "relations": {
+    "property_29_id": null,
+    "property_31_id": null,
+    "property_30_ids": [],
+    "property_32_ids": []
+  },
+  "photos": [
+    "photos/tr_PROPERTY_15/001_32473_big.jpg"
+  ],
+  "source": {
+    "product_json_path": "4589_Samsung S26 Plus 12_512 Black\\etl\\product.json",
+    "page_html_path": "4589_Samsung S26 Plus 12_512 Black\\raw\\page.html"
+  },
+  "woocommerce": {
+    "name": "Samsung S26 Plus 12/512 Black",
+    "description": "Флагманский смартфон Samsung с большим 6.7-дюймовым Dynamic AMOLED 2X дисплеем и частотой обновления 120 Гц. Оснащён мощным процессором нового поколения, поддержкой 5G-связи и тройной камерой для качественной фото- и видеосъёмки. Смартфон имеет аккумулятор 4900 mAh с быстрой зарядкой до 45 W, защиту от воды и пыли IP68 и работает на базе Android 16 с интерфейсом One UI 8.5.",
+    "short_description": "Флагманский смартфон Samsung с большим 6.7-дюймовым Dynamic AMOLED 2X дисплеем и частотой обновления 120 Гц. Оснащён мощным процессором нового поколения, поддержкой 5G-связи и тройной камерой для качественной фото- и видеосъёмки. Смартфон имеет аккумулятор 4900 mAh с быстрой зарядкой до 45 W, защиту от воды и пыли IP68 и работает на базе Android 16 с интерфейсом One UI 8.5.",
+    "regular_price": "99990",
+    "sale_price": "92990",
+    "sku": "samsung-s26-plus-12-512-black",
+    "stock_quantity": null,
+    "categories": [
+      "Электроника > Смартфоны > Samsung > Galaxy"
+    ],
+    "image": "photos/tr_PROPERTY_15/001_32473_big.jpg",
+    "gallery": [],
+    "attributes": [
+      {
+        "name": "Модель",
+        "options": [
+          "Samsung Galaxy S26 Plus (2026)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 1
+      },
+      {
+        "name": "Цвет",
+        "options": [
+          "Black"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 2
+      },
+      {
+        "name": "Память",
+        "options": [
+          "12 GB RAM / 512GB ROM"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 3
+      },
+      {
+        "name": "Тип дисплея",
+        "options": [
+          "Dynamic AMOLED 2X, 120 Hz"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 4
+      },
+      {
+        "name": "Размер и параметры",
+        "options": [
+          "6.7\", QHD+ 3120 × 1440"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 5
+      },
+      {
+        "name": "Процессор",
+        "options": [
+          "Snapdragon 8 Elite Gen 5 / Exynos 2600 (в зависимости от региона)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 6
+      },
+      {
+        "name": "Операционная система",
+        "options": [
+          "Android 16, One UI 8.5"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 7
+      },
+      {
+        "name": "Связь",
+        "options": [
+          "5G / Wi-Fi 7 / Bluetooth 5.4 / NFC / GPS"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 8
+      },
+      {
+        "name": "Основная камера",
+        "options": [
+          "50 MP (широк.) + 12 MP (ультраширок.) + 10 MP (телефото, 3× зум)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 9
+      },
+      {
+        "name": "Фронтальная камера",
+        "options": [
+          "12 MP"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 10
+      },
+      {
+        "name": "Особенности",
+        "options": [
+          "OIS, автофокус, ночной режим"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 11
+      },
+      {
+        "name": "Видео",
+        "options": [
+          "Запись до 8K"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 12
+      },
+      {
+        "name": "Емкость",
+        "options": [
+          "4900 mAh"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 13
+      },
+      {
+        "name": "Зарядка",
+        "options": [
+          "Быстрая проводная 45W / беспроводная / реверсивная"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 14
+      },
+      {
+        "name": "Размеры",
+        "options": [
+          "158.4 × 75.8 × 7.3 мм"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 15
+      },
+      {
+        "name": "Вес",
+        "options": [
+          "≈190 г"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 16
+      },
+      {
+        "name": "Защита",
+        "options": [
+          "IP68 (влаго- и пылезащита)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 17
+      }
+    ],
+    "meta": [
+      {
+        "key": "source_product_id",
+        "value": 4589
+      },
+      {
+        "key": "product_key",
+        "value": "4589_Samsung S26 Plus 12_512 Black"
+      },
+      {
+        "key": "source_product_json_path",
+        "value": "4589_Samsung S26 Plus 12_512 Black\\etl\\product.json"
+      },
+      {
+        "key": "source_page_html_path",
+        "value": "4589_Samsung S26 Plus 12_512 Black\\raw\\page.html"
+      }
+    ],
+    "tags": [],
+    "status": "publish",
+    "weight": "≈190 г",
+    "length": null,
+    "width": null,
+    "height": null,
+    "mapping_source": "mapping.php"
+  }
+}

@@ -1,0 +1,349 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4178&WF=Y&find_section_section=262&lang=ru&type=catalog",
+    "product_id": "4178",
+    "fetched_at": "2026-04-02T11:19:30.743909+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: PS Portal White - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: PS Portal White - Редактирование",
+    "product_dir": "bitrix_export_output\\4178_PS Portal White"
+  },
+  "stats": {
+    "field_count": 112,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 3
+  },
+  "fields": {
+    "autosave_id": "220edb480ab56c0c036b471c0dc27871e",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "PS Portal White",
+    "CODE": "ps-portal-white",
+    "SORT": "500",
+    "PROP[15][7658029]": "10575",
+    "PROP[15][7658030]": "10576",
+    "PROP[15][7658031]": "10577",
+    "PROP[19][n0]": "",
+    "PROP[16][4178:16]": "PS Portal White",
+    "PROP[20][4178:20][VALUE]": "",
+    "PROP_20__4178_20__VALUE__TYPE_": "html",
+    "PROP_20__4178_20__VALUE__TEXT_": "PlayStation Portal Remote Player White — портативное устройство для удалённого доступа к играм с игровой консоли PS5 через домашнюю сеть Wi‑Fi. Оно оснащено встроенными элементами управления, аналогичными контроллеру DualSense®, с адаптивными триггерами и тактильной обратной связью, что делает игровой процесс близким к оригинальному интерфейсу консоли. Для работы требуется консоль PS5 и стабильное подключение к интернету. <br>\r\n PlayStation<br>\r\n +1<br>\r\n <br>\r\n Устройство позволяет воспроизводить совместимые игры, установленные на PS5, на ярком 8‑дюймовом LCD‑экране в разрешении Full HD (1080p) с частотой до 60 fps. Такой формат позволяет играть без использования телевизора в любой комнате, где доступна домашняя сеть Wi‑Fi. <br>\r\n superwarehouse.com<br>\r\n <br>\r\n Цвет White обеспечивает сдержанный и универсальный внешний вид, гармонирующий с остальными аксессуарами PlayStation и бытовой техникой. <br>\r\nPlayStation",
+    "PROP[21][4178:21][VALUE]": "",
+    "PROP_21__4178_21__VALUE__TYPE_": "html",
+    "PROP_21__4178_21__VALUE__TEXT_": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tPlayStation Portal Remote Player\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWhite\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Тип устройства</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tПортативный Remote Play‑плеер для PS5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t8″ LCD, 1920×1080 (Full HD), до 60 fps\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Управление</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенные контроллеры с адаптивными триггерами и тактильной отдачей DualSense\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWi‑Fi для удалённого подключения к PS5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенные динамики, 3.5 мм аудио‑разъём\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Совместимость</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tPS5 Remote Play, потоковая игра через Wi‑Fi\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Питание</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенный аккумулятор\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Комплектация</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tPS Portal Remote Player, USB‑C кабель, документация\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8700661][VALUE][price]": "28990",
+    "PROP[78][8700661][VALUE][city]": "2350",
+    "PROP[78][8700661][VALUE][old_price]": "28990",
+    "PROP[78][8700662][VALUE][price]": "28990",
+    "PROP[78][8700662][VALUE][city]": "1372",
+    "PROP[78][8700662][VALUE][old_price]": "28990",
+    "PROP[78][8700663][VALUE][price]": "28990",
+    "PROP[78][8700663][VALUE][city]": "3182",
+    "PROP[78][8700663][VALUE][old_price]": "28990",
+    "PROP[78][8700664][VALUE][price]": "28990",
+    "PROP[78][8700664][VALUE][city]": "2752",
+    "PROP[78][8700664][VALUE][old_price]": "28990",
+    "PROP[78][8700665][VALUE][price]": "28990",
+    "PROP[78][8700665][VALUE][city]": "3054",
+    "PROP[78][8700665][VALUE][old_price]": "28990",
+    "PROP[78][8700666][VALUE][price]": "28990",
+    "PROP[78][8700666][VALUE][city]": "2314",
+    "PROP[78][8700666][VALUE][old_price]": "28990",
+    "PROP[78][8700667][VALUE][price]": "28990",
+    "PROP[78][8700667][VALUE][city]": "2345",
+    "PROP[78][8700667][VALUE][old_price]": "38990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Sony PlayStation Portal White купить в Альметьевске | Магазин RBS",
+      "Sony PlayStation Portal White купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Sony PlayStation Portal в белом цвете для удаленной игры на PS5 в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Sony PlayStation Portal в белом цвете для удаленной игры на PS5 в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Sony PlayStation Portal White (Белый)",
+      "Sony PlayStation Portal White (Белый)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Sony PlayStation Portal White | RBS Альметьевск",
+      "Sony PlayStation Portal White | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "sony-playstation-portal-white-#ELEMENT_ID#",
+      "sony-playstation-portal-white-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Sony PlayStation Portal White | RBS Альметьевск",
+      "Sony PlayStation Portal White | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "sony-playstation-portal-white-#ELEMENT_ID#",
+      "sony-playstation-portal-white-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "262",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "262",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "4178",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__4178_20__VALUE__TEXT_": {
+      "raw_html": "PlayStation Portal Remote Player White — портативное устройство для удалённого доступа к играм с игровой консоли PS5 через домашнюю сеть Wi‑Fi. Оно оснащено встроенными элементами управления, аналогичными контроллеру DualSense®, с адаптивными триггерами и тактильной обратной связью, что делает игровой процесс близким к оригинальному интерфейсу консоли. Для работы требуется консоль PS5 и стабильное подключение к интернету. <br>\r\n PlayStation<br>\r\n +1<br>\r\n <br>\r\n Устройство позволяет воспроизводить совместимые игры, установленные на PS5, на ярком 8‑дюймовом LCD‑экране в разрешении Full HD (1080p) с частотой до 60 fps. Такой формат позволяет играть без использования телевизора в любой комнате, где доступна домашняя сеть Wi‑Fi. <br>\r\n superwarehouse.com<br>\r\n <br>\r\n Цвет White обеспечивает сдержанный и универсальный внешний вид, гармонирующий с остальными аксессуарами PlayStation и бытовой техникой. <br>\r\nPlayStation",
+      "clean_text": "PlayStation Portal Remote Player White — портативное устройство для удалённого доступа к играм с игровой консоли PS5 через домашнюю сеть Wi‑Fi. Оно оснащено встроенными элементами управления, аналогичными контроллеру DualSense®, с адаптивными триггерами и тактильной обратной связью, что делает игровой процесс близким к оригинальному интерфейсу консоли. Для работы требуется консоль PS5 и стабильное подключение к интернету.\nPlayStation\n+1\nУстройство позволяет воспроизводить совместимые игры, установленные на PS5, на ярком 8‑дюймовом LCD‑экране в разрешении Full HD (1080p) с частотой до 60 fps. Такой формат позволяет играть без использования телевизора в любой комнате, где доступна домашняя сеть Wi‑Fi.\nsuperwarehouse.com\nЦвет White обеспечивает сдержанный и универсальный внешний вид, гармонирующий с остальными аксессуарами PlayStation и бытовой техникой.\nPlayStation"
+    },
+    "PROP_21__4178_21__VALUE__TEXT_": {
+      "raw_html": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tPlayStation Portal Remote Player\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWhite\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Тип устройства</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tПортативный Remote Play‑плеер для PS5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t8″ LCD, 1920×1080 (Full HD), до 60 fps\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Управление</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенные контроллеры с адаптивными триггерами и тактильной отдачей DualSense\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWi‑Fi для удалённого подключения к PS5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенные динамики, 3.5 мм аудио‑разъём\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Совместимость</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tPS5 Remote Play, потоковая игра через Wi‑Fi\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Питание</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tВстроенный аккумулятор\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Комплектация</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tPS Portal Remote Player, USB‑C кабель, документация\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Модель\nPlayStation Portal Remote Player\nЦвет\nWhite\nТип устройства\nПортативный Remote Play‑плеер для PS5\nЭкран\n8″ LCD, 1920×1080 (Full HD), до 60 fps\nУправление\nВстроенные контроллеры с адаптивными триггерами и тактильной отдачей DualSense\nСвязь\nWi‑Fi для удалённого подключения к PS5\nАудио\nВстроенные динамики, 3.5 мм аудио‑разъём\nСовместимость\nPS5 Remote Play, потоковая игра через Wi‑Fi\nПитание\nВстроенный аккумулятор\nКомплектация\nPS Portal Remote Player, USB‑C кабель, документация"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10575",
+          "name": "7b3d57da77c5464aba67154ad03a1ebf.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "83362",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7658029]",
+          "real_url": "https://rbs-store.ru/upload/iblock/51d/e4qe6v4hj8h6ewh71q81qyqc9y8tyxts.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/51d/200_200_1/e4qe6v4hj8h6ewh71q81qyqc9y8tyxts.jpg"
+        },
+        {
+          "file_id": "10576",
+          "name": "c94a32432c8847279ae1bcf1d6fbad80.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "40822",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7658030]",
+          "real_url": "https://rbs-store.ru/upload/iblock/bb5/q2g4r01dk6wmnac2o1l1zul0z9t51oar.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/bb5/200_200_1/q2g4r01dk6wmnac2o1l1zul0z9t51oar.jpg"
+        },
+        {
+          "file_id": "10577",
+          "name": "dde3d9cc7eb5485d8ddcc36fcf746cc6.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "57675",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7658031]",
+          "real_url": "https://rbs-store.ru/upload/iblock/d61/pj7se52qy8w4nv26tru8p9vmmrw7mu2b.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/d61/200_200_1/pj7se52qy8w4nv26tru8p9vmmrw7mu2b.jpg"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10575",
+          "name": "7b3d57da77c5464aba67154ad03a1ebf.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "83362",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7658029]",
+          "real_url": "https://rbs-store.ru/upload/iblock/51d/e4qe6v4hj8h6ewh71q81qyqc9y8tyxts.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/51d/200_200_1/e4qe6v4hj8h6ewh71q81qyqc9y8tyxts.jpg",
+          "local_path": "photos/tr_PROPERTY_15/001_7b3d57da77c5464aba67154ad03a1ebf.jpg"
+        },
+        {
+          "file_id": "10576",
+          "name": "c94a32432c8847279ae1bcf1d6fbad80.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "40822",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7658030]",
+          "real_url": "https://rbs-store.ru/upload/iblock/bb5/q2g4r01dk6wmnac2o1l1zul0z9t51oar.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/bb5/200_200_1/q2g4r01dk6wmnac2o1l1zul0z9t51oar.jpg",
+          "local_path": "photos/tr_PROPERTY_15/002_c94a32432c8847279ae1bcf1d6fbad80.jpg"
+        },
+        {
+          "file_id": "10577",
+          "name": "dde3d9cc7eb5485d8ddcc36fcf746cc6.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "57675",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7658031]",
+          "real_url": "https://rbs-store.ru/upload/iblock/d61/pj7se52qy8w4nv26tru8p9vmmrw7mu2b.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/d61/200_200_1/pj7se52qy8w4nv26tru8p9vmmrw7mu2b.jpg",
+          "local_path": "photos/tr_PROPERTY_15/003_dde3d9cc7eb5485d8ddcc36fcf746cc6.jpg"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/51d/e4qe6v4hj8h6ewh71q81qyqc9y8tyxts.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/51d/e4qe6v4hj8h6ewh71q81qyqc9y8tyxts.jpg",
+      "name": "7b3d57da77c5464aba67154ad03a1ebf.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_7b3d57da77c5464aba67154ad03a1ebf.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/bb5/q2g4r01dk6wmnac2o1l1zul0z9t51oar.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/bb5/q2g4r01dk6wmnac2o1l1zul0z9t51oar.jpg",
+      "name": "c94a32432c8847279ae1bcf1d6fbad80.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_c94a32432c8847279ae1bcf1d6fbad80.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/d61/pj7se52qy8w4nv26tru8p9vmmrw7mu2b.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/d61/pj7se52qy8w4nv26tru8p9vmmrw7mu2b.jpg",
+      "name": "dde3d9cc7eb5485d8ddcc36fcf746cc6.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_dde3d9cc7eb5485d8ddcc36fcf746cc6.jpg"
+    }
+  ],
+  "page_photo_candidates": []
+}

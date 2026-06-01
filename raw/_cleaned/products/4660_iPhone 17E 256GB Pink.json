@@ -1,0 +1,406 @@
+{
+  "product_id": 4660,
+  "product_key": "4660_iPhone 17E 256GB Pink",
+  "name": "iPhone 17E 256GB Pink",
+  "code": "iphone-17e-256gb-pink",
+  "active": true,
+  "sort": 500,
+  "description": "iPhone 17E в розовом цвете - это не просто смартфон, а яркий акцент в образе. Лёгкий, стильный и заметный, он сразу привлекает внимание и подчёркивает индивидуальность владельца.\nНежный розовый оттенок выглядит современно и дорого, отлично сочетается с любыми аксессуарами и выделяется среди классических цветов. Это выбор тех, кто хочет не просто телефон, а устройство с характером.\nПомимо внешнего вида, внутри - мощная и стабильная система. Смартфон быстро открывает приложения, не тормозит и легко справляется с повседневными задачами. Камера позволяет делать чёткие, насыщенные фотографии и снимать видео в высоком качестве.\nОбъём памяти 256 ГБ даёт полную свободу - можно хранить фото, видео и приложения без ограничений. А благодаря eSIM подключение происходит быстро и без лишних действий.\niPhone 17E Pink - когда техника становится частью стиля.",
+  "specifications_text": "Основные характеристики\nМодель: iPhone 17E\nЦвет: Pink\nПамять: 256 ГБ\nSIM: eSIM\nДисплей\nДиагональ: ~6.1\"\nТип дисплея: OLED\nРазрешение: ~2532 × 1170\nЧастота обновления: до 60 Гц\nПроцессор\nЧипсет: Apple A-серии (новое поколение)\nЯдер: 6\nПроизводительность: Плавная и быстрая работа системы\nКамера\nОсновная: 48 МП\nФронтальная: 12 МП\nВидео: 4K / Full HD\nСвязь\nСеть: 5G / 4G LTE\nИнтерфейсы: Wi-Fi, Bluetooth, NFC\nАккумулятор\nВремя работы: До 20 часов видео\nЗарядка: Быстрая + беспроводная\nКорпус\nМатериал: Алюминий + стекло\nЗащита: IP67/IP68\nДополнительно\nОсобенности: Face ID, eSIM, стереодинамики, iOS",
+  "specifications": [
+    {
+      "section": "Основные характеристики",
+      "name": "Модель",
+      "value": "iPhone 17E"
+    },
+    {
+      "section": "Основные характеристики",
+      "name": "Цвет",
+      "value": "Pink"
+    },
+    {
+      "section": "Основные характеристики",
+      "name": "Память",
+      "value": "256 ГБ"
+    },
+    {
+      "section": "Основные характеристики",
+      "name": "SIM",
+      "value": "eSIM"
+    },
+    {
+      "section": "Дисплей",
+      "name": "Диагональ",
+      "value": "~6.1\""
+    },
+    {
+      "section": "Дисплей",
+      "name": "Тип дисплея",
+      "value": "OLED"
+    },
+    {
+      "section": "Дисплей",
+      "name": "Разрешение",
+      "value": "~2532 × 1170"
+    },
+    {
+      "section": "Дисплей",
+      "name": "Частота обновления",
+      "value": "до 60 Гц"
+    },
+    {
+      "section": "Процессор",
+      "name": "Чипсет",
+      "value": "Apple A-серии (новое поколение)"
+    },
+    {
+      "section": "Процессор",
+      "name": "Ядер",
+      "value": "6"
+    },
+    {
+      "section": "Процессор",
+      "name": "Производительность",
+      "value": "Плавная и быстрая работа системы"
+    },
+    {
+      "section": "Камера",
+      "name": "Основная",
+      "value": "48 МП"
+    },
+    {
+      "section": "Камера",
+      "name": "Фронтальная",
+      "value": "12 МП"
+    },
+    {
+      "section": "Камера",
+      "name": "Видео",
+      "value": "4K / Full HD"
+    },
+    {
+      "section": "Связь",
+      "name": "Сеть",
+      "value": "5G / 4G LTE"
+    },
+    {
+      "section": "Связь",
+      "name": "Интерфейсы",
+      "value": "Wi-Fi, Bluetooth, NFC"
+    },
+    {
+      "section": "Аккумулятор",
+      "name": "Время работы",
+      "value": "До 20 часов видео"
+    },
+    {
+      "section": "Аккумулятор",
+      "name": "Зарядка",
+      "value": "Быстрая + беспроводная"
+    },
+    {
+      "section": "Корпус",
+      "name": "Материал",
+      "value": "Алюминий + стекло"
+    },
+    {
+      "section": "Корпус",
+      "name": "Защита",
+      "value": "IP67/IP68"
+    },
+    {
+      "section": "Дополнительно",
+      "name": "Особенности",
+      "value": "Face ID, eSIM, стереодинамики, iOS"
+    }
+  ],
+  "category_path": [
+    "Электроника",
+    "Смартфоны",
+    "Apple",
+    "iPhone"
+  ],
+  "categories": [
+    "Электроника > Смартфоны > Apple > iPhone"
+  ],
+  "prices": [
+    {
+      "city_id": "2350",
+      "price": 62990,
+      "old_price": 79990
+    },
+    {
+      "city_id": "1372",
+      "price": 62990,
+      "old_price": 79990
+    },
+    {
+      "city_id": "3182",
+      "price": 62990,
+      "old_price": 79990
+    },
+    {
+      "city_id": "2752",
+      "price": 62990,
+      "old_price": 79990
+    },
+    {
+      "city_id": "3054",
+      "price": 62990,
+      "old_price": 79990
+    },
+    {
+      "city_id": "2314",
+      "price": 62990,
+      "old_price": 79990
+    }
+  ],
+  "relations": {
+    "property_29_id": null,
+    "property_31_id": null,
+    "property_30_ids": [],
+    "property_32_ids": []
+  },
+  "photos": [
+    "photos/tr_PROPERTY_15/001_w2lwanhk51gey5428tuq7tmrktjo0szp.jpeg",
+    "photos/tr_PROPERTY_15/002_yhaogecupyruhstzsaed1zl23lu3veva.jpeg",
+    "photos/tr_PROPERTY_15/003_rnlhncu1tm9xwp0fi51d97559rxe2mlt.jpeg"
+  ],
+  "source": {
+    "product_json_path": "4660_iPhone 17E 256GB Pink\\etl\\product.json",
+    "page_html_path": "4660_iPhone 17E 256GB Pink\\raw\\page.html"
+  },
+  "woocommerce": {
+    "name": "iPhone 17E 256GB Pink",
+    "description": "iPhone 17E в розовом цвете - это не просто смартфон, а яркий акцент в образе. Лёгкий, стильный и заметный, он сразу привлекает внимание и подчёркивает индивидуальность владельца.\nНежный розовый оттенок выглядит современно и дорого, отлично сочетается с любыми аксессуарами и выделяется среди классических цветов. Это выбор тех, кто хочет не просто телефон, а устройство с характером.\nПомимо внешнего вида, внутри - мощная и стабильная система. Смартфон быстро открывает приложения, не тормозит и легко справляется с повседневными задачами. Камера позволяет делать чёткие, насыщенные фотографии и снимать видео в высоком качестве.\nОбъём памяти 256 ГБ даёт полную свободу - можно хранить фото, видео и приложения без ограничений. А благодаря eSIM подключение происходит быстро и без лишних действий.\niPhone 17E Pink - когда техника становится частью стиля.",
+    "short_description": "iPhone 17E в розовом цвете - это не просто смартфон, а яркий акцент в образе. Лёгкий, стильный и заметный, он сразу привлекает внимание и подчёркивает индивидуальность владельца.",
+    "regular_price": "79990",
+    "sale_price": "62990",
+    "sku": "iphone-17e-256gb-pink",
+    "stock_quantity": null,
+    "categories": [
+      "Электроника > Смартфоны > Apple > iPhone"
+    ],
+    "image": "photos/tr_PROPERTY_15/001_w2lwanhk51gey5428tuq7tmrktjo0szp.jpeg",
+    "gallery": [
+      "photos/tr_PROPERTY_15/002_yhaogecupyruhstzsaed1zl23lu3veva.jpeg",
+      "photos/tr_PROPERTY_15/003_rnlhncu1tm9xwp0fi51d97559rxe2mlt.jpeg"
+    ],
+    "attributes": [
+      {
+        "name": "Модель",
+        "options": [
+          "iPhone 17E"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 1
+      },
+      {
+        "name": "Цвет",
+        "options": [
+          "Pink"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 2
+      },
+      {
+        "name": "Память",
+        "options": [
+          "256 ГБ"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 3
+      },
+      {
+        "name": "SIM",
+        "options": [
+          "eSIM"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 4
+      },
+      {
+        "name": "Диагональ",
+        "options": [
+          "~6.1\""
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 5
+      },
+      {
+        "name": "Тип дисплея",
+        "options": [
+          "OLED"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 6
+      },
+      {
+        "name": "Разрешение",
+        "options": [
+          "~2532 × 1170"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 7
+      },
+      {
+        "name": "Частота обновления",
+        "options": [
+          "до 60 Гц"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 8
+      },
+      {
+        "name": "Чипсет",
+        "options": [
+          "Apple A-серии (новое поколение)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 9
+      },
+      {
+        "name": "Ядер",
+        "options": [
+          "6"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 10
+      },
+      {
+        "name": "Производительность",
+        "options": [
+          "Плавная и быстрая работа системы"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 11
+      },
+      {
+        "name": "Основная",
+        "options": [
+          "48 МП"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 12
+      },
+      {
+        "name": "Фронтальная",
+        "options": [
+          "12 МП"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 13
+      },
+      {
+        "name": "Видео",
+        "options": [
+          "4K / Full HD"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 14
+      },
+      {
+        "name": "Сеть",
+        "options": [
+          "5G / 4G LTE"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 15
+      },
+      {
+        "name": "Интерфейсы",
+        "options": [
+          "Wi-Fi, Bluetooth, NFC"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 16
+      },
+      {
+        "name": "Время работы",
+        "options": [
+          "До 20 часов видео"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 17
+      },
+      {
+        "name": "Зарядка",
+        "options": [
+          "Быстрая + беспроводная"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 18
+      },
+      {
+        "name": "Материал",
+        "options": [
+          "Алюминий + стекло"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 19
+      },
+      {
+        "name": "Защита",
+        "options": [
+          "IP67/IP68"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 20
+      },
+      {
+        "name": "Особенности",
+        "options": [
+          "Face ID, eSIM, стереодинамики, iOS"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 21
+      }
+    ],
+    "meta": [
+      {
+        "key": "source_product_id",
+        "value": 4660
+      },
+      {
+        "key": "product_key",
+        "value": "4660_iPhone 17E 256GB Pink"
+      },
+      {
+        "key": "source_product_json_path",
+        "value": "4660_iPhone 17E 256GB Pink\\etl\\product.json"
+      },
+      {
+        "key": "source_page_html_path",
+        "value": "4660_iPhone 17E 256GB Pink\\raw\\page.html"
+      }
+    ],
+    "tags": [],
+    "status": "publish",
+    "weight": null,
+    "length": null,
+    "width": null,
+    "height": null,
+    "mapping_source": "mapping.php"
+  }
+}

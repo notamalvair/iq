@@ -1,0 +1,332 @@
+{
+  "name": "Samsung Galaxy A56 8/256Gb Global Pink",
+  "description": "AI, который делает жизнь проще\nЗачем тратить время на рутину, если смартфон может всё сделать за вас? Samsung активно прокачивает искусственный интеллект, и Galaxy A56 5G - яркое тому подтверждение. AI-фишки тут на каждом шагу: смартфон сам настраивает систему под ваш стиль использования, оптимизирует заряд, чтобы батарея жила дольше, и даже помогает в съёмке. Да-да, теперь вы можете сделать крутой кадр даже в спешке, ведь AI всё подправит, улучшит и сделает так, будто снимал профи.\nКамеры творят магию\nВ A-серии камеры всегда были хорошими, но в A56 их вывели на новый уровень. Основной сенсор на 50 МП с оптической стабилизацией делает чёткие снимки даже на бегу. Вспомните, как обычно выходят фото с движущимися объектами - размазанные силуэты, словно из фильма ужасов. Здесь такого не будет! AI подтянет детализацию, добавит чёткости и вытянет цвета, даже если вы снимаете в ночном клубе или на закате. А фронталка? 12 МП и умные алгоритмы, которые сглаживают кожу, убирают шумы и подстраивают освещение, чтобы селфи выглядели естественно, а не как пластмассовая маска.\nХочется листать бесконечно\n6,7 дюймов, FHD+, Super AMOLED и 120 Гц - просто идеальный дисплей. Гладкий, яркий, с глубокими цветами и мгновенным откликом. Скроллить соцсети? Легко. Смотреть видео? Картинка шикарная. Играть? Плавность на высшем уровне. А если добавить сюда стереодинамики с Dolby Atmos, то можно забыть про наушники и наслаждаться объёмным звуком прямо со смартфона.\nФирменная безопасность Samsung\nSamsung знает, как защитить ваши данные: Knox блокирует любые попытки взлома, а Secure Folder хранит личные файлы и приложения под дополнительной защитой. Но безопасность тут не только программная! Смартфон получил IP67, а значит, ему не страшны брызги, дождь и даже случайное падение в воду. Батарея тоже не подведёт - 5000 мАч с быстрой зарядкой 25 Вт обеспечат надёжную работу целый день. Galaxy A56 5G это когда AI делает жизнь проще, а смартфон остаётся мощным, надёжным и удобным.",
+  "short_description": "AI, который делает жизнь проще",
+  "regular_price": "36990",
+  "sale_price": "33990",
+  "sku": "samsung-galaxy-a56-8-256gb-global-pink",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Смартфоны > Samsung > Galaxy"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-14 в 03.38.24.png",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_Снимок экрана 2025-04-14 в 03.38.27.png",
+    "photos/tr_PROPERTY_15/003_Снимок экрана 2025-04-14 в 03.38.30.png",
+    "photos/tr_PROPERTY_15/004_Снимок экрана 2025-04-14 в 03.38.32.png",
+    "photos/tr_PROPERTY_15/005_Снимок экрана 2025-04-14 в 03.38.35.png",
+    "photos/tr_PROPERTY_15/006_Снимок экрана 2025-04-14 в 03.38.38.png",
+    "photos/tr_PROPERTY_15/007_Снимок экрана 2025-04-14 в 03.38.43.png",
+    "photos/tr_PROPERTY_15/008_Снимок экрана 2025-04-14 в 03.38.48.png"
+  ],
+  "attributes": [
+    {
+      "name": "Серия",
+      "options": [
+        "Samsung Galaxy A56"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Память",
+      "options": [
+        "256 ГБ"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "«Розовый»"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Процессор",
+      "options": [
+        "Snapdragon 6 Gen 3 4 nm"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Диагональ",
+      "options": [
+        "6.7"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Разрешение",
+      "options": [
+        "2340×1080"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Плотность пикселей на дюйм",
+      "options": [
+        "393 пикс/дюйм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Тип дисплея",
+      "options": [
+        "super AMOLED"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Разрешение камеры",
+      "options": [
+        "50 Мп + 8 Мп + 5 Мп"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Тип объектива",
+      "options": [
+        "Основной / Сверхширокоугольный / Телефото"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Диафрагма",
+      "options": [
+        "Основная камера - F/1.8, Сверхширокоугольная - F/2.2, Телефонно - F/2.4"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Стабилизация изображения",
+      "options": [
+        "Оптическая стабилизация изображения"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Функции камеры",
+      "options": [
+        "автофокусировка, замедленная съемка, оптическая стабилизация, основная камера, фронтальная камера"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Стандарт связи",
+      "options": [
+        "2G, 3G, 4G LTE, 5G"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Беспроводные интерфейсы",
+      "options": [
+        "Bluetooth, NFC, Wi-Fi"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Стандарт Wi-Fi",
+      "options": [
+        "802.11a"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Поддержка NFC",
+      "options": [
+        "Есть"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    },
+    {
+      "name": "Емкость аккумулятора",
+      "options": [
+        "5000 мА⋅ч"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 18
+    },
+    {
+      "name": "Зарядка",
+      "options": [
+        "От сети / От компьютера"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 19
+    },
+    {
+      "name": "Воспроизведение видео",
+      "options": [
+        "До 29 часов"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 20
+    },
+    {
+      "name": "Функции зарядки",
+      "options": [
+        "быстрая зарядка"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 21
+    },
+    {
+      "name": "Аккумулятор",
+      "options": [
+        "несъёмный"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 22
+    },
+    {
+      "name": "Материал",
+      "options": [
+        "пластик"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 23
+    },
+    {
+      "name": "Высота",
+      "options": [
+        "162,9 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 24
+    },
+    {
+      "name": "Ширина",
+      "options": [
+        "78,2 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 25
+    },
+    {
+      "name": "Толщина",
+      "options": [
+        "7,4 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 26
+    },
+    {
+      "name": "Вес",
+      "options": [
+        "195 г"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 27
+    },
+    {
+      "name": "Датчики",
+      "options": [
+        "акселерометр\nG-сенсор\nгироскоп\nгеомагнетический\nфункция распознания по лицу"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 28
+    },
+    {
+      "name": "В комплекте",
+      "options": [
+        "USB кабель; Инструкция; Ключ-скрепка;"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 29
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 2622
+    },
+    {
+      "key": "product_key",
+      "value": "2622_Samsung Galaxy A56 8_256Gb Global Pink"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "2622_Samsung Galaxy A56 8_256Gb Global Pink\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "2622_Samsung Galaxy A56 8_256Gb Global Pink\\raw\\page.html"
+    },
+    {
+      "key": "property_29_id",
+      "value": 45
+    },
+    {
+      "key": "property_31_id",
+      "value": 1418
+    },
+    {
+      "key": "property_30_ids",
+      "value": [
+        2618
+      ]
+    },
+    {
+      "key": "property_32_ids",
+      "value": [
+        2619,
+        2620,
+        2621
+      ]
+    }
+  ],
+  "tags": [],
+  "status": "draft",
+  "weight": "195 г",
+  "length": null,
+  "width": "78,2 мм",
+  "height": "162,9 мм",
+  "mapping_source": "mapping.php"
+}

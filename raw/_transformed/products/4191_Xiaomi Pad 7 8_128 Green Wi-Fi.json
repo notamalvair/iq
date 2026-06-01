@@ -1,0 +1,373 @@
+{
+  "product_id": 4191,
+  "name": "Xiaomi Pad 7 8/128 Green Wi-Fi",
+  "code": "xiaomi-pad-7-8-128-green-wi-fi",
+  "active": true,
+  "sort": 500,
+  "product_key": "4191_Xiaomi Pad 7 8_128 Green Wi-Fi",
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4191&WF=Y&find_section_section=334&lang=ru&type=catalog",
+    "fetched_at": "2026-04-02T11:19:59.605748+00:00",
+    "raw_html_path": "raw/page.html",
+    "product_dir": "bitrix_export_output\\4191_Xiaomi Pad 7 8_128 Green Wi-Fi"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Xiaomi Pad 7 8/128 Green Wi-Fi - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Xiaomi Pad 7 8/128 Green Wi-Fi - Редактирование"
+  },
+  "sections": {
+    "section_ids": [
+      334
+    ],
+    "primary_section_id": 0,
+    "find_section_section": 334
+  },
+  "content": {
+    "preview_text": "",
+    "preview_text_type": "text",
+    "detail_text": "",
+    "detail_text_type": "text",
+    "marketing_html": "Xiaomi Pad 7 в зелёном цвете с 8 ГБ оперативной памяти и 128 ГБ встроенной памяти — это универсальный планшет для повседневных задач, мультимедиа и работы с приложениями. Он оборудован 11,2-дюймовым IPS-экраном с разрешением 3200×2136 пикс. и высокой частотой обновления 144 Гц, что делает изображения чёткими, а прокрутку — плавной и отзывчивой.<br>\r\n <br>\r\n Планшет работает на Qualcomm Snapdragon 7+ Gen 3 — энергоэффективной восьмиядерной платформе, обеспечивающей достаточную мощность для игр, просмотра видео и многозадачности. Сочетание 8 ГБ RAM и 128 ГБ внутренней памяти подходит для хранения фото, видео, приложений и других файлов без необходимости расширения памяти.<br>\r\n <br>\r\n Фотосъёмка реализована через 13 Мп основную камеру и 8 Мп фронтальную, что подходит для видеозвонков и фото в высоком разрешении. Планшет поддерживает запись видео до 4K. Беспроводные возможности включают Wi-Fi 6E и Bluetooth 5.4, а звук воспроизводится через четыре стереодинамика, обеспечивая насыщенное звучание.<br>\r\n <br>\r\nДля автономной работы устройство оснащено аккумулятором 8850 мА·ч с поддержкой 45 Вт быстрой зарядки, что позволяет быстро восстановить заряд.",
+    "marketing_text": "Xiaomi Pad 7 в зелёном цвете с 8 ГБ оперативной памяти и 128 ГБ встроенной памяти — это универсальный планшет для повседневных задач, мультимедиа и работы с приложениями. Он оборудован 11,2-дюймовым IPS-экраном с разрешением 3200×2136 пикс. и высокой частотой обновления 144 Гц, что делает изображения чёткими, а прокрутку — плавной и отзывчивой.\nПланшет работает на Qualcomm Snapdragon 7+ Gen 3 — энергоэффективной восьмиядерной платформе, обеспечивающей достаточную мощность для игр, просмотра видео и многозадачности. Сочетание 8 ГБ RAM и 128 ГБ внутренней памяти подходит для хранения фото, видео, приложений и других файлов без необходимости расширения памяти.\nФотосъёмка реализована через 13 Мп основную камеру и 8 Мп фронтальную, что подходит для видеозвонков и фото в высоком разрешении. Планшет поддерживает запись видео до 4K. Беспроводные возможности включают Wi-Fi 6E и Bluetooth 5.4, а звук воспроизводится через четыре стереодинамика, обеспечивая насыщенное звучание.\nДля автономной работы устройство оснащено аккумулятором 8850 мА·ч с поддержкой 45 Вт быстрой зарядки, что позволяет быстро восстановить заряд.",
+    "specs_html": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tXiaomi Pad 7\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tGreen\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t8 ГБ RAM / 128 ГБ встроенной памяти\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Операционная система</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid 15 с HyperOS 2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t11.2″ IPS, 3200×2136, 144 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tQualcomm Snapdragon 7+ Gen 3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Графика</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAdreno 732\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Основная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t13 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Фронтальная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t8 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Видео</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tЗапись до 4K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWi-Fi 6E, Bluetooth 5.4\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t4 стереодинамика\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аккумулятор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t8850 мА·ч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Зарядка</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t45 W быстрая зарядка\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Защита корпуса</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tНет специализированной защиты\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Габариты</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈251.2 × 173.4 × 6.2 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Вес</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈500 г\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "specs_text": "Модель\nXiaomi Pad 7\nЦвет\nGreen\nПамять\n8 ГБ RAM / 128 ГБ встроенной памяти\nОперационная система\nAndroid 15 с HyperOS 2\nЭкран\n11.2″ IPS, 3200×2136, 144 Гц\nПроцессор\nQualcomm Snapdragon 7+ Gen 3\nГрафика\nAdreno 732\nОсновная камера\n13 Мп\nФронтальная камера\n8 Мп\nВидео\nЗапись до 4K\nСвязь\nWi-Fi 6E, Bluetooth 5.4\nАудио\n4 стереодинамика\nАккумулятор\n8850 мА·ч\nЗарядка\n45 W быстрая зарядка\nЗащита корпуса\nНет специализированной защиты\nГабариты\n≈251.2 × 173.4 × 6.2 мм\nВес\n≈500 г",
+    "spec_rows": [
+      {
+        "section": "",
+        "name": "Модель",
+        "value": "Xiaomi Pad 7"
+      },
+      {
+        "section": "",
+        "name": "Цвет",
+        "value": "Green"
+      },
+      {
+        "section": "",
+        "name": "Память",
+        "value": "8 ГБ RAM / 128 ГБ встроенной памяти"
+      },
+      {
+        "section": "",
+        "name": "Операционная система",
+        "value": "Android 15 с HyperOS 2"
+      },
+      {
+        "section": "",
+        "name": "Экран",
+        "value": "11.2″ IPS, 3200×2136, 144 Гц"
+      },
+      {
+        "section": "",
+        "name": "Процессор",
+        "value": "Qualcomm Snapdragon 7+ Gen 3"
+      },
+      {
+        "section": "",
+        "name": "Графика",
+        "value": "Adreno 732"
+      },
+      {
+        "section": "",
+        "name": "Основная камера",
+        "value": "13 Мп"
+      },
+      {
+        "section": "",
+        "name": "Фронтальная камера",
+        "value": "8 Мп"
+      },
+      {
+        "section": "",
+        "name": "Видео",
+        "value": "Запись до 4K"
+      },
+      {
+        "section": "",
+        "name": "Связь",
+        "value": "Wi-Fi 6E, Bluetooth 5.4"
+      },
+      {
+        "section": "",
+        "name": "Аудио",
+        "value": "4 стереодинамика"
+      },
+      {
+        "section": "",
+        "name": "Аккумулятор",
+        "value": "8850 мА·ч"
+      },
+      {
+        "section": "",
+        "name": "Зарядка",
+        "value": "45 W быстрая зарядка"
+      },
+      {
+        "section": "",
+        "name": "Защита корпуса",
+        "value": "Нет специализированной защиты"
+      },
+      {
+        "section": "",
+        "name": "Габариты",
+        "value": "≈251.2 × 173.4 × 6.2 мм"
+      },
+      {
+        "section": "",
+        "name": "Вес",
+        "value": "≈500 г"
+      }
+    ]
+  },
+  "seo": {
+    "meta_title": "Xiaomi Pad 7 8/128GB Green Wi-Fi купить в Альметьевске | Магазин RBS",
+    "meta_keywords": null,
+    "meta_description": "Купить Xiaomi Pad 7 8/128 ГБ в зеленом цвете (Wi-Fi) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+    "page_title": "Xiaomi Pad 7 8/128 ГБ Green Wi-Fi (Зеленый)",
+    "tags": ""
+  },
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/64a/h1mel85oztdxb8l3kjyvl9naaetzqams.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/64a/h1mel85oztdxb8l3kjyvl9naaetzqams.webp",
+      "name": "8f28183f04d04df6935dd91e552d38f706ba98749ac4c19157913bdeb4c9149d.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_8f28183f04d04df6935dd91e552d38f706ba98749ac4c19157913bdeb4c9149d.jpg.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/8e6/ggbkm6f0mj63fl0hv2650j9934fek7qn.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/8e6/ggbkm6f0mj63fl0hv2650j9934fek7qn.webp",
+      "name": "fdd16151c7b5d9fc9ed7fd5d2192d944d8817116b10686c05dec7f24b2084a61.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_fdd16151c7b5d9fc9ed7fd5d2192d944d8817116b10686c05dec7f24b2084a61.jpg.webp"
+    }
+  ],
+  "photo_file_ids": [
+    10585,
+    10586
+  ],
+  "pricing": {
+    "offers": [
+      {
+        "row_key": "8700703",
+        "city_id": 2350,
+        "price": 29990,
+        "old_price": 29990,
+        "discount": 0
+      },
+      {
+        "row_key": "8700704",
+        "city_id": 1372,
+        "price": 29990,
+        "old_price": 29990,
+        "discount": 0
+      },
+      {
+        "row_key": "8700705",
+        "city_id": 2752,
+        "price": 29990,
+        "old_price": 29990,
+        "discount": 0
+      },
+      {
+        "row_key": "8700706",
+        "city_id": 3054,
+        "price": 29990,
+        "old_price": 29990,
+        "discount": 0
+      },
+      {
+        "row_key": "8700707",
+        "city_id": 3182,
+        "price": 29990,
+        "old_price": 29990,
+        "discount": 0
+      },
+      {
+        "row_key": "8700708",
+        "city_id": 2314,
+        "price": 29990,
+        "old_price": 29990,
+        "discount": 0
+      },
+      {
+        "row_key": "8700709",
+        "city_id": 2345,
+        "price": 29990,
+        "old_price": 39990,
+        "discount": 10000
+      }
+    ],
+    "min_price": 29990,
+    "max_price": 29990,
+    "cities": [
+      1372,
+      2314,
+      2345,
+      2350,
+      2752,
+      3054,
+      3182
+    ]
+  },
+  "relations": {
+    "property_30_ids": [],
+    "property_32_ids": [],
+    "property_29_id": null,
+    "property_31_id": null
+  },
+  "flags": {
+    "property_18": [
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "properties": {
+    "html": {
+      "20": {
+        "type": "html",
+        "text": "Xiaomi Pad 7 в зелёном цвете с 8 ГБ оперативной памяти и 128 ГБ встроенной памяти — это универсальный планшет для повседневных задач, мультимедиа и работы с приложениями. Он оборудован 11,2-дюймовым IPS-экраном с разрешением 3200×2136 пикс. и высокой частотой обновления 144 Гц, что делает изображения чёткими, а прокрутку — плавной и отзывчивой.<br>\r\n <br>\r\n Планшет работает на Qualcomm Snapdragon 7+ Gen 3 — энергоэффективной восьмиядерной платформе, обеспечивающей достаточную мощность для игр, просмотра видео и многозадачности. Сочетание 8 ГБ RAM и 128 ГБ внутренней памяти подходит для хранения фото, видео, приложений и других файлов без необходимости расширения памяти.<br>\r\n <br>\r\n Фотосъёмка реализована через 13 Мп основную камеру и 8 Мп фронтальную, что подходит для видеозвонков и фото в высоком разрешении. Планшет поддерживает запись видео до 4K. Беспроводные возможности включают Wi-Fi 6E и Bluetooth 5.4, а звук воспроизводится через четыре стереодинамика, обеспечивая насыщенное звучание.<br>\r\n <br>\r\nДля автономной работы устройство оснащено аккумулятором 8850 мА·ч с поддержкой 45 Вт быстрой зарядки, что позволяет быстро восстановить заряд.",
+        "clean_text": "Xiaomi Pad 7 в зелёном цвете с 8 ГБ оперативной памяти и 128 ГБ встроенной памяти — это универсальный планшет для повседневных задач, мультимедиа и работы с приложениями. Он оборудован 11,2-дюймовым IPS-экраном с разрешением 3200×2136 пикс. и высокой частотой обновления 144 Гц, что делает изображения чёткими, а прокрутку — плавной и отзывчивой.\nПланшет работает на Qualcomm Snapdragon 7+ Gen 3 — энергоэффективной восьмиядерной платформе, обеспечивающей достаточную мощность для игр, просмотра видео и многозадачности. Сочетание 8 ГБ RAM и 128 ГБ внутренней памяти подходит для хранения фото, видео, приложений и других файлов без необходимости расширения памяти.\nФотосъёмка реализована через 13 Мп основную камеру и 8 Мп фронтальную, что подходит для видеозвонков и фото в высоком разрешении. Планшет поддерживает запись видео до 4K. Беспроводные возможности включают Wi-Fi 6E и Bluetooth 5.4, а звук воспроизводится через четыре стереодинамика, обеспечивая насыщенное звучание.\nДля автономной работы устройство оснащено аккумулятором 8850 мА·ч с поддержкой 45 Вт быстрой зарядки, что позволяет быстро восстановить заряд."
+      },
+      "21": {
+        "type": "html",
+        "text": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tXiaomi Pad 7\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tGreen\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t8 ГБ RAM / 128 ГБ встроенной памяти\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Операционная система</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid 15 с HyperOS 2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Экран</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t11.2″ IPS, 3200×2136, 144 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tQualcomm Snapdragon 7+ Gen 3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Графика</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAdreno 732\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Основная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t13 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Фронтальная камера</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t8 Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Видео</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tЗапись до 4K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Связь</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWi-Fi 6E, Bluetooth 5.4\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аудио</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t4 стереодинамика\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Аккумулятор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t8850 мА·ч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Зарядка</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t45 W быстрая зарядка\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Защита корпуса</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tНет специализированной защиты\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Габариты</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈251.2 × 173.4 × 6.2 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Вес</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t≈500 г\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+        "clean_text": "Модель\nXiaomi Pad 7\nЦвет\nGreen\nПамять\n8 ГБ RAM / 128 ГБ встроенной памяти\nОперационная система\nAndroid 15 с HyperOS 2\nЭкран\n11.2″ IPS, 3200×2136, 144 Гц\nПроцессор\nQualcomm Snapdragon 7+ Gen 3\nГрафика\nAdreno 732\nОсновная камера\n13 Мп\nФронтальная камера\n8 Мп\nВидео\nЗапись до 4K\nСвязь\nWi-Fi 6E, Bluetooth 5.4\nАудио\n4 стереодинамика\nАккумулятор\n8850 мА·ч\nЗарядка\n45 W быстрая зарядка\nЗащита корпуса\nНет специализированной защиты\nГабариты\n≈251.2 × 173.4 × 6.2 мм\nВес\n≈500 г"
+      }
+    },
+    "generic": {
+      "16": [
+        "Xiaomi Pad 7 8/128 Green Wi-Fi"
+      ]
+    },
+    "raw_field_count": 111
+  },
+  "system_fields": {
+    "autosave_id": "289189fb74d0ad3dcd680db529ac3a2cb",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Xiaomi Pad 7 8/128GB Green Wi-Fi купить в Альметьевске | Магазин RBS",
+      "Xiaomi Pad 7 8/128GB Green Wi-Fi купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Xiaomi Pad 7 8/128 ГБ в зеленом цвете (Wi-Fi) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Xiaomi Pad 7 8/128 ГБ в зеленом цвете (Wi-Fi) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Xiaomi Pad 7 8/128 ГБ Green Wi-Fi (Зеленый)",
+      "Xiaomi Pad 7 8/128 ГБ Green Wi-Fi (Зеленый)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Xiaomi Pad 7 Green 8/128GB Wi-Fi | RBS Альметьевск",
+      "Xiaomi Pad 7 Green 8/128GB Wi-Fi | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "xiaomi-pad-7-green-8-128gb-wifi-#ELEMENT_ID#",
+      "xiaomi-pad-7-green-8-128gb-wifi-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Xiaomi Pad 7 Green 8/128GB Wi-Fi | RBS Альметьевск",
+      "Xiaomi Pad 7 Green 8/128GB Wi-Fi | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "xiaomi-pad-7-green-8-128gb-wifi-#ELEMENT_ID#",
+      "xiaomi-pad-7-green-8-128gb-wifi-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "ck_TAGS": false,
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "TMP_ID": "0"
+  },
+  "summary": {
+    "photo_count": 2,
+    "price_count": 7,
+    "generic_property_count": 1,
+    "spec_row_count": 17
+  }
+}

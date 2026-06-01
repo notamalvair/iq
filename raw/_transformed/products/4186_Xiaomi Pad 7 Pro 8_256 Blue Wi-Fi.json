@@ -1,0 +1,363 @@
+{
+  "product_id": 4186,
+  "name": "Xiaomi Pad 7 Pro 8/256 Blue Wi-Fi",
+  "code": "xiaomi-pad-7-pro-8-256-blue-wi-fi",
+  "active": true,
+  "sort": 500,
+  "product_key": "4186_Xiaomi Pad 7 Pro 8_256 Blue Wi-Fi",
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4186&WF=Y&find_section_section=333&lang=ru&type=catalog",
+    "fetched_at": "2026-04-02T11:19:34.835313+00:00",
+    "raw_html_path": "raw/page.html",
+    "product_dir": "bitrix_export_output\\4186_Xiaomi Pad 7 Pro 8_256 Blue Wi-Fi"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Xiaomi Pad 7 Pro 8/256 Blue Wi-Fi - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Xiaomi Pad 7 Pro 8/256 Blue Wi-Fi - Редактирование"
+  },
+  "sections": {
+    "section_ids": [
+      333
+    ],
+    "primary_section_id": 0,
+    "find_section_section": 333
+  },
+  "content": {
+    "preview_text": "",
+    "preview_text_type": "text",
+    "detail_text": "",
+    "detail_text_type": "text",
+    "marketing_html": "Xiaomi Pad 7 Pro — производительный планшет с большим дисплеем и флагманской аппаратной платформой, ориентированный на мультимедиа, работу и игры. Устройство оснащено 11,2-дюймовым экраном с высоким разрешением и частотой обновления 144 Гц, что обеспечивает плавную прокрутку и чёткое изображение при просмотре видео и работе с интерфейсом.<br>\r\n <br>\r\n Планшет работает на процессоре Snapdragon 8s Gen 3, который подходит для ресурсоёмких приложений, многозадачности и современных игр. Объём оперативной памяти 8 ГБ в сочетании с накопителем на 256 ГБ позволяет комфортно хранить данные и запускать несколько приложений одновременно.<br>\r\n <br>\r\nXiaomi Pad 7 Pro оснащён основной камерой на 50 Мп и фронтальной камерой на 32 Мп, что удобно для видеосвязи, онлайн-обучения и съёмки контента. За автономность отвечает аккумулятор ёмкостью 8850 мА·ч с поддержкой быстрой зарядки мощностью 67 Вт. Модель поддерживает Wi-Fi 7 и Bluetooth 5.4, а аудиосистема с четырьмя стереодинамиками обеспечивает объёмный звук.",
+    "marketing_text": "Xiaomi Pad 7 Pro — производительный планшет с большим дисплеем и флагманской аппаратной платформой, ориентированный на мультимедиа, работу и игры. Устройство оснащено 11,2-дюймовым экраном с высоким разрешением и частотой обновления 144 Гц, что обеспечивает плавную прокрутку и чёткое изображение при просмотре видео и работе с интерфейсом.\nПланшет работает на процессоре Snapdragon 8s Gen 3, который подходит для ресурсоёмких приложений, многозадачности и современных игр. Объём оперативной памяти 8 ГБ в сочетании с накопителем на 256 ГБ позволяет комфортно хранить данные и запускать несколько приложений одновременно.\nXiaomi Pad 7 Pro оснащён основной камерой на 50 Мп и фронтальной камерой на 32 Мп, что удобно для видеосвязи, онлайн-обучения и съёмки контента. За автономность отвечает аккумулятор ёмкостью 8850 мА·ч с поддержкой быстрой зарядки мощностью 67 Вт. Модель поддерживает Wi-Fi 7 и Bluetooth 5.4, а аудиосистема с четырьмя стереодинамиками обеспечивает объёмный звук.",
+    "specs_html": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td><strong>Модель</strong></td>\r\n\t<td>Xiaomi Pad 7 Pro</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Цвет</strong></td>\r\n\t<td>Blue</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Память</strong></td>\r\n\t<td>8 ГБ RAM / 256 ГБ встроенной памяти</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Операционная система</strong></td>\r\n\t<td>Android 14 с Xiaomi HyperOS</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Экран</strong></td>\r\n\t<td>11.2″ IPS, 3200×2136, 144 Гц</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Процессор</strong></td>\r\n\t<td>Qualcomm Snapdragon 8s Gen 3</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Графика</strong></td>\r\n\t<td>Adreno 735</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Основная камера</strong></td>\r\n\t<td>50 Мп</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Фронтальная камера</strong></td>\r\n\t<td>32 Мп</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Видео</strong></td>\r\n\t<td>Запись до 4K</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Связь</strong></td>\r\n\t<td>Wi-Fi 7, Bluetooth 5.4</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Аудио</strong></td>\r\n\t<td>4 стереодинамика</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Аккумулятор</strong></td>\r\n\t<td>8850 мА·ч</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Зарядка</strong></td>\r\n\t<td>67 W быстрая зарядка</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Защита корпуса</strong></td>\r\n\t<td>Отсутствует</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Габариты</strong></td>\r\n\t<td>≈251.2 × 173.4 × 6.5 мм</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Вес</strong></td>\r\n\t<td>≈500 г</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "specs_text": "Модель\nXiaomi Pad 7 Pro\nЦвет\nBlue\nПамять\n8 ГБ RAM / 256 ГБ встроенной памяти\nОперационная система\nAndroid 14 с Xiaomi HyperOS\nЭкран\n11.2″ IPS, 3200×2136, 144 Гц\nПроцессор\nQualcomm Snapdragon 8s Gen 3\nГрафика\nAdreno 735\nОсновная камера\n50 Мп\nФронтальная камера\n32 Мп\nВидео\nЗапись до 4K\nСвязь\nWi-Fi 7, Bluetooth 5.4\nАудио\n4 стереодинамика\nАккумулятор\n8850 мА·ч\nЗарядка\n67 W быстрая зарядка\nЗащита корпуса\nОтсутствует\nГабариты\n≈251.2 × 173.4 × 6.5 мм\nВес\n≈500 г",
+    "spec_rows": [
+      {
+        "section": "",
+        "name": "Модель",
+        "value": "Xiaomi Pad 7 Pro"
+      },
+      {
+        "section": "",
+        "name": "Цвет",
+        "value": "Blue"
+      },
+      {
+        "section": "",
+        "name": "Память",
+        "value": "8 ГБ RAM / 256 ГБ встроенной памяти"
+      },
+      {
+        "section": "",
+        "name": "Операционная система",
+        "value": "Android 14 с Xiaomi HyperOS"
+      },
+      {
+        "section": "",
+        "name": "Экран",
+        "value": "11.2″ IPS, 3200×2136, 144 Гц"
+      },
+      {
+        "section": "",
+        "name": "Процессор",
+        "value": "Qualcomm Snapdragon 8s Gen 3"
+      },
+      {
+        "section": "",
+        "name": "Графика",
+        "value": "Adreno 735"
+      },
+      {
+        "section": "",
+        "name": "Основная камера",
+        "value": "50 Мп"
+      },
+      {
+        "section": "",
+        "name": "Фронтальная камера",
+        "value": "32 Мп"
+      },
+      {
+        "section": "",
+        "name": "Видео",
+        "value": "Запись до 4K"
+      },
+      {
+        "section": "",
+        "name": "Связь",
+        "value": "Wi-Fi 7, Bluetooth 5.4"
+      },
+      {
+        "section": "",
+        "name": "Аудио",
+        "value": "4 стереодинамика"
+      },
+      {
+        "section": "",
+        "name": "Аккумулятор",
+        "value": "8850 мА·ч"
+      },
+      {
+        "section": "",
+        "name": "Зарядка",
+        "value": "67 W быстрая зарядка"
+      },
+      {
+        "section": "",
+        "name": "Защита корпуса",
+        "value": "Отсутствует"
+      },
+      {
+        "section": "",
+        "name": "Габариты",
+        "value": "≈251.2 × 173.4 × 6.5 мм"
+      },
+      {
+        "section": "",
+        "name": "Вес",
+        "value": "≈500 г"
+      }
+    ]
+  },
+  "seo": {
+    "meta_title": "Xiaomi Pad 7 Pro 8/256GB Blue Wi-Fi купить в Альметьевске | Магазин RBS",
+    "meta_keywords": null,
+    "meta_description": "Купить Xiaomi Pad 7 Pro 8/256 ГБ в синем цвете (Wi-Fi) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+    "page_title": "Xiaomi Pad 7 Pro 8/256 ГБ Blue Wi-Fi (Синий)",
+    "tags": ""
+  },
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/a6a/v4q295ygl9qc3xwhfie3l7acmq88bf79.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/a6a/v4q295ygl9qc3xwhfie3l7acmq88bf79.jpg",
+      "name": "616d96f0614e4549a643ae9e2087d35b.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_616d96f0614e4549a643ae9e2087d35b.jpg"
+    }
+  ],
+  "photo_file_ids": [
+    10579
+  ],
+  "pricing": {
+    "offers": [
+      {
+        "row_key": "8700668",
+        "city_id": 2350,
+        "price": 42990,
+        "old_price": 42990,
+        "discount": 0
+      },
+      {
+        "row_key": "8700669",
+        "city_id": 1372,
+        "price": 42990,
+        "old_price": 42990,
+        "discount": 0
+      },
+      {
+        "row_key": "8700670",
+        "city_id": 2752,
+        "price": 42990,
+        "old_price": 42990,
+        "discount": 0
+      },
+      {
+        "row_key": "8700671",
+        "city_id": 3054,
+        "price": 42990,
+        "old_price": 42990,
+        "discount": 0
+      },
+      {
+        "row_key": "8700672",
+        "city_id": 3182,
+        "price": 42990,
+        "old_price": 42990,
+        "discount": 0
+      },
+      {
+        "row_key": "8700673",
+        "city_id": 2314,
+        "price": 42990,
+        "old_price": 42990,
+        "discount": 0
+      },
+      {
+        "row_key": "8700674",
+        "city_id": 2345,
+        "price": 42990,
+        "old_price": 52990,
+        "discount": 10000
+      }
+    ],
+    "min_price": 42990,
+    "max_price": 42990,
+    "cities": [
+      1372,
+      2314,
+      2345,
+      2350,
+      2752,
+      3054,
+      3182
+    ]
+  },
+  "relations": {
+    "property_30_ids": [],
+    "property_32_ids": [],
+    "property_29_id": null,
+    "property_31_id": null
+  },
+  "flags": {
+    "property_18": [
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "properties": {
+    "html": {
+      "20": {
+        "type": "html",
+        "text": "Xiaomi Pad 7 Pro — производительный планшет с большим дисплеем и флагманской аппаратной платформой, ориентированный на мультимедиа, работу и игры. Устройство оснащено 11,2-дюймовым экраном с высоким разрешением и частотой обновления 144 Гц, что обеспечивает плавную прокрутку и чёткое изображение при просмотре видео и работе с интерфейсом.<br>\r\n <br>\r\n Планшет работает на процессоре Snapdragon 8s Gen 3, который подходит для ресурсоёмких приложений, многозадачности и современных игр. Объём оперативной памяти 8 ГБ в сочетании с накопителем на 256 ГБ позволяет комфортно хранить данные и запускать несколько приложений одновременно.<br>\r\n <br>\r\nXiaomi Pad 7 Pro оснащён основной камерой на 50 Мп и фронтальной камерой на 32 Мп, что удобно для видеосвязи, онлайн-обучения и съёмки контента. За автономность отвечает аккумулятор ёмкостью 8850 мА·ч с поддержкой быстрой зарядки мощностью 67 Вт. Модель поддерживает Wi-Fi 7 и Bluetooth 5.4, а аудиосистема с четырьмя стереодинамиками обеспечивает объёмный звук.",
+        "clean_text": "Xiaomi Pad 7 Pro — производительный планшет с большим дисплеем и флагманской аппаратной платформой, ориентированный на мультимедиа, работу и игры. Устройство оснащено 11,2-дюймовым экраном с высоким разрешением и частотой обновления 144 Гц, что обеспечивает плавную прокрутку и чёткое изображение при просмотре видео и работе с интерфейсом.\nПланшет работает на процессоре Snapdragon 8s Gen 3, который подходит для ресурсоёмких приложений, многозадачности и современных игр. Объём оперативной памяти 8 ГБ в сочетании с накопителем на 256 ГБ позволяет комфортно хранить данные и запускать несколько приложений одновременно.\nXiaomi Pad 7 Pro оснащён основной камерой на 50 Мп и фронтальной камерой на 32 Мп, что удобно для видеосвязи, онлайн-обучения и съёмки контента. За автономность отвечает аккумулятор ёмкостью 8850 мА·ч с поддержкой быстрой зарядки мощностью 67 Вт. Модель поддерживает Wi-Fi 7 и Bluetooth 5.4, а аудиосистема с четырьмя стереодинамиками обеспечивает объёмный звук."
+      },
+      "21": {
+        "type": "html",
+        "text": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td><strong>Модель</strong></td>\r\n\t<td>Xiaomi Pad 7 Pro</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Цвет</strong></td>\r\n\t<td>Blue</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Память</strong></td>\r\n\t<td>8 ГБ RAM / 256 ГБ встроенной памяти</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Операционная система</strong></td>\r\n\t<td>Android 14 с Xiaomi HyperOS</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Экран</strong></td>\r\n\t<td>11.2″ IPS, 3200×2136, 144 Гц</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Процессор</strong></td>\r\n\t<td>Qualcomm Snapdragon 8s Gen 3</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Графика</strong></td>\r\n\t<td>Adreno 735</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Основная камера</strong></td>\r\n\t<td>50 Мп</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Фронтальная камера</strong></td>\r\n\t<td>32 Мп</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Видео</strong></td>\r\n\t<td>Запись до 4K</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Связь</strong></td>\r\n\t<td>Wi-Fi 7, Bluetooth 5.4</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Аудио</strong></td>\r\n\t<td>4 стереодинамика</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Аккумулятор</strong></td>\r\n\t<td>8850 мА·ч</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Зарядка</strong></td>\r\n\t<td>67 W быстрая зарядка</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Защита корпуса</strong></td>\r\n\t<td>Отсутствует</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Габариты</strong></td>\r\n\t<td>≈251.2 × 173.4 × 6.5 мм</td>\r\n</tr>\r\n<tr>\r\n\t<td><strong>Вес</strong></td>\r\n\t<td>≈500 г</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+        "clean_text": "Модель\nXiaomi Pad 7 Pro\nЦвет\nBlue\nПамять\n8 ГБ RAM / 256 ГБ встроенной памяти\nОперационная система\nAndroid 14 с Xiaomi HyperOS\nЭкран\n11.2″ IPS, 3200×2136, 144 Гц\nПроцессор\nQualcomm Snapdragon 8s Gen 3\nГрафика\nAdreno 735\nОсновная камера\n50 Мп\nФронтальная камера\n32 Мп\nВидео\nЗапись до 4K\nСвязь\nWi-Fi 7, Bluetooth 5.4\nАудио\n4 стереодинамика\nАккумулятор\n8850 мА·ч\nЗарядка\n67 W быстрая зарядка\nЗащита корпуса\nОтсутствует\nГабариты\n≈251.2 × 173.4 × 6.5 мм\nВес\n≈500 г"
+      }
+    },
+    "generic": {
+      "16": [
+        "Xiaomi Pad 7 Pro 8/256 Blue Wi-Fi"
+      ]
+    },
+    "raw_field_count": 110
+  },
+  "system_fields": {
+    "autosave_id": "2084dad23d3df3b344fe06c08f05f3658",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Xiaomi Pad 7 Pro 8/256GB Blue Wi-Fi купить в Альметьевске | Магазин RBS",
+      "Xiaomi Pad 7 Pro 8/256GB Blue Wi-Fi купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Xiaomi Pad 7 Pro 8/256 ГБ в синем цвете (Wi-Fi) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Xiaomi Pad 7 Pro 8/256 ГБ в синем цвете (Wi-Fi) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Xiaomi Pad 7 Pro 8/256 ГБ Blue Wi-Fi (Синий)",
+      "Xiaomi Pad 7 Pro 8/256 ГБ Blue Wi-Fi (Синий)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Xiaomi Pad 7 Pro Blue 8/256GB Wi-Fi | RBS Альметьевск",
+      "Xiaomi Pad 7 Pro Blue 8/256GB Wi-Fi | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "xiaomi-pad-7-pro-blue-8-256gb-wifi-#ELEMENT_ID#",
+      "xiaomi-pad-7-pro-blue-8-256gb-wifi-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Xiaomi Pad 7 Pro Blue 8/256GB Wi-Fi | RBS Альметьевск",
+      "Xiaomi Pad 7 Pro Blue 8/256GB Wi-Fi | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "xiaomi-pad-7-pro-blue-8-256gb-wifi-#ELEMENT_ID#",
+      "xiaomi-pad-7-pro-blue-8-256gb-wifi-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "ck_TAGS": false,
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "TMP_ID": "0"
+  },
+  "summary": {
+    "photo_count": 1,
+    "price_count": 7,
+    "generic_property_count": 1,
+    "spec_row_count": 17
+  }
+}

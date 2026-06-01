@@ -1,0 +1,500 @@
+{
+  "name": "iPhone 17 256gb Black",
+  "description": "Смартфон Apple iPhone 17 256 ГБ, еSIM,- это современное и функциональное устройство, которое станет незаменимым помощником в повседневной жизни.\nДизайн и материалы\nСмартфон выполнен в элегантном цвете шалфей, корпус изготовлен из прочного алюминия и стекла. Экран Super Retina XDR 6.3″ с рекордной яркостью 3000 нит и сверхпрочное стекло Ceramic Shield 2 обеспечивают комфорт при использовании на солнце.\nПроизводительность и камеры\nApple iPhone 17 оснащен новым чипом A19, который обеспечивает быструю и плавную работу, а также поддержку Apple Intelligence для повседневных задач. Смартфон оснащен 48 Мп Fusion системой и 18 Мп фронтальной камерой с Center Stage, которая позволяет делать профессиональные видео в 4K 60 fps Dolby Vision и снимать макро-фото.\nАккумулятор и зарядка\nЗаряда батареи хватает на целый день, а быстрая зарядка дает до 8 часов видео всего за 10 минут. Смартфон поддерживает беспроводную и быструю зарядку.\nУдобство и управление\nСмартфон оснащен Action кнопкой для быстрого доступа к переводу, камере и беззвучному режиму, а также функцией Dynamic Island, которая отображает важные события и уведомления прямо на экране.\nПамять и операционная система\niPhone 17 имеет 256 ГБ памяти, что позволяет хранить большое количество фотографий, видео и файлов. Версия ОС на начало продаж - iOS 26.\nНавигационные системы и стандарты\nСмартфон поддерживает GPS, ГЛОНАСС, BeiDou, Galileo, QZSS, iBeacon, NavlC и другие навигационные системы. Версия Bluetooth - 6.0, Wi-Fi - 802.11be.\nЗащита и стандарты\nСмартфон имеет степень защиты IP68 и разблокировку по лицу.\nВ комплекте с iPhone 17 идет зарядный кабель USB-C (1 м), документация.",
+  "short_description": "Смартфон Apple iPhone 17 256 ГБ, еSIM,- это современное и функциональное устройство, которое станет незаменимым помощником в повседневной жизни.",
+  "regular_price": "179990",
+  "sale_price": "159990",
+  "sku": "iphone-17-256gb-black",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Смартфоны > Apple > iPhone"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_40105334.jpg.webp",
+  "gallery": [],
+  "attributes": [
+    {
+      "name": "Серия",
+      "options": [
+        "iPhone 17"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Память",
+      "options": [
+        "256ГБ"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "«Black»"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Процессор",
+      "options": [
+        "A19 Bionic"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Диагональ",
+      "options": [
+        "6,3"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Разрешение",
+      "options": [
+        "2622x1206"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Яркость",
+      "options": [
+        "3000 нит"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Контрастность",
+      "options": [
+        "2 000 000:1"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Плотность пикселей на дюйм",
+      "options": [
+        "460 пикс/дюйм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Тип дисплея",
+      "options": [
+        "OLED Super Retina XDR с технологией ProMotion"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Технологии дисплея",
+      "options": [
+        "True Tone"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Разрешение камеры",
+      "options": [
+        "48 Мп + 18 Мп"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Тип объектива",
+      "options": [
+        "Dual Fusion"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Диафрагма",
+      "options": [
+        "Основной объектив: 48 Мп и диафрагмой ƒ/1.6. Сверхширокоугольный объектив с разрешением 48 Мп и диафрагмой ƒ/2,2."
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Стабилизация изображения",
+      "options": [
+        "оснащён функцией оптической стабилизации изображения со сдвигом матрицы для основной камеры Fusion 48 МП."
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Зум (фото)",
+      "options": [
+        "1x, 2x, 5x."
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Количество линз",
+      "options": [
+        "Антибликовое покрытие линз (Fusion)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    },
+    {
+      "name": "Защита объектива",
+      "options": [
+        "Сапфировое стекло"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 18
+    },
+    {
+      "name": "Функции камеры",
+      "options": [
+        "Вспышка True Tone / Режим «Портрет» / Функция Smart HDR 5 / Панорамная съёмка/Camera Control / Center Stage/Режим двойной съёмки"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 19
+    },
+    {
+      "name": "Разрешение видео",
+      "options": [
+        "3840×2160 пикселей (UltraHD, 4K Dolby Vision)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 20
+    },
+    {
+      "name": "Разрешение замедленного видео",
+      "options": [
+        "Замедленное видео со стабилизацией"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 21
+    },
+    {
+      "name": "Зум (видео)",
+      "options": [
+        "основная камера: 48 Мп + 48 Мп (двойная), диафрагма сверхширокоугольной - ƒ/2.2, широкоугольной - ƒ/1.78;\nоптический зум: 0,5×, 1×, 2×;\nцифровой зум: до 10×;\nразрешение видеосъёмки: 3840 × 2160 (UltraHD, 4K Dolby Vision);\nчастота кадров видеосъёмки 4K: 24, 25, 30, 60, 100, 120;\nчастота кадров видеосъёмки FullHD: 25, 30, 60, 120, 240."
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 22
+    },
+    {
+      "name": "Функции видео",
+      "options": [
+        "Запись макровидео, в том числе замедленная съемка и таймлапс / Функция QuickTake / Снижение уровня шума от ветра / Аудио микс"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 23
+    },
+    {
+      "name": "Разрешение фронтальной камеры",
+      "options": [
+        "18 Мп"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 24
+    },
+    {
+      "name": "Диафрагма фронтальной камеры",
+      "options": [
+        "ƒ/1.9"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 25
+    },
+    {
+      "name": "Разрешение видео фронтальной камеры",
+      "options": [
+        "3840×2160 (UltraHD, 4K)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 26
+    },
+    {
+      "name": "Функции фронтальной камеры",
+      "options": [
+        "поддерживает функции Center Stage и Dual Capture"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 27
+    },
+    {
+      "name": "Сотовая и беспроводная сеть",
+      "options": [
+        "2G, 3G, 4G LTE, 5G Bluetooth, NFC, Wi-Fi"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 28
+    },
+    {
+      "name": "Навигация",
+      "options": [
+        "BeiDou, GPS, Galileo, QZSS, iBeacon, ГЛОНАСС, NavlC"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 29
+    },
+    {
+      "name": "Разъём",
+      "options": [
+        "USB Type-C"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 30
+    },
+    {
+      "name": "SIM-карта",
+      "options": [
+        "Esim"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 31
+    },
+    {
+      "name": "Тип аккумулятора",
+      "options": [
+        "Li-Ion"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 32
+    },
+    {
+      "name": "Зарядка",
+      "options": [
+        "От сети / От компьютера / Беспроводная"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 33
+    },
+    {
+      "name": "Воспроизведение видео",
+      "options": [
+        "30 ч"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 34
+    },
+    {
+      "name": "Просмотр видео в режиме стриминга",
+      "options": [
+        "До 27 часов"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 35
+    },
+    {
+      "name": "Воспроизведение аудио",
+      "options": [
+        "До 80 часов"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 36
+    },
+    {
+      "name": "Материал",
+      "options": [
+        "Алюминий"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 37
+    },
+    {
+      "name": "Высота",
+      "options": [
+        "149.6"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 38
+    },
+    {
+      "name": "Ширина",
+      "options": [
+        "71.5 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 39
+    },
+    {
+      "name": "Толщина",
+      "options": [
+        "7.95"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 40
+    },
+    {
+      "name": "Вес",
+      "options": [
+        "177 г"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 41
+    },
+    {
+      "name": "Поддержка MagSafe",
+      "options": [
+        "Да"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 42
+    },
+    {
+      "name": "Тип разблокировки",
+      "options": [
+        "Face ID"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 43
+    },
+    {
+      "name": "Кнопка Action",
+      "options": [
+        "Да"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 44
+    },
+    {
+      "name": "Датчики",
+      "options": [
+        "Трёхосевой гироскоп / Акселерометр / Барометр / Датчик приближения"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 45
+    },
+    {
+      "name": "Защита от воды",
+      "options": [
+        "До 30 минут при погружении до 6 метров"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 46
+    },
+    {
+      "name": "Доп. возможности",
+      "options": [
+        "Apple Pay / Siri / Экстренный вызов SOS через спутник"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 47
+    },
+    {
+      "name": "Страна производителя",
+      "options": [
+        "Китай"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 48
+    },
+    {
+      "name": "Гарантия, мес",
+      "options": [
+        "12"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 49
+    },
+    {
+      "name": "Срок службы, мес",
+      "options": [
+        "12"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 50
+    },
+    {
+      "name": "В комплекте",
+      "options": [
+        "Кабель USB-С (1 м)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 51
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 3313
+    },
+    {
+      "key": "product_key",
+      "value": "3313_iPhone 17 256gb Black"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "3313_iPhone 17 256gb Black\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "3313_iPhone 17 256gb Black\\raw\\page.html"
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": "177 г",
+  "length": null,
+  "width": "71.5 мм",
+  "height": "149.6",
+  "mapping_source": "mapping.php"
+}

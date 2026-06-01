@@ -1,0 +1,291 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=3337&WF=Y&find_section_section=300&lang=ru&type=catalog",
+    "product_id": "3337",
+    "fetched_at": "2026-04-02T11:12:24.226891+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: iPhone 17 Pro Max 256gb Silver - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: iPhone 17 Pro Max 256gb Silver - Редактирование",
+    "product_dir": "bitrix_export_output\\3337_iPhone 17 Pro Max 256gb Silver"
+  },
+  "stats": {
+    "field_count": 122,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 1
+  },
+  "fields": {
+    "autosave_id": "209e4de881b048f8819bd29f5bfb98dce",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "iPhone 17 Pro Max 256gb Silver",
+    "CODE": "iphone-17-pro-max-256gb-silver",
+    "SORT": "500",
+    "PROP[15][6237470]": "10297",
+    "PROP[19][n0]": "",
+    "PROP[16][3337:16]": "iPhone 17 Pro Max 256gb Silver",
+    "PROP[20][3337:20][VALUE]": "",
+    "PROP_20__3337_20__VALUE__TYPE_": "html",
+    "PROP_20__3337_20__VALUE__TEXT_": "<br>\r\n<h3>iPhone 17 Pro Max — впечатляет с первого взгляда</h3>\r\n Новый iPhone 17 Pro Max создан, чтобы впечатлять с первого взгляда и влюблять с первого прикосновения. Это не просто смартфон — это инструмент, который раскрывает ваш творческий и профессиональный потенциал.\r\n<h3>Новый, стильный, притягательный дизайн</h3>\r\n Монолитный алюминиевый корпус — невероятно лёгкий, прочный и премиальный на ощупь.<br>\r\n Керамическая защита нового поколения — царапины и трещины остаются в прошлом.<br>\r\n Лучшие дисплеи Apple: 6,9″ Super Retina XDR — ярче, чётче, живее, с частотой до 120 Гц для максимально плавного изображения.\r\n<h3>Камеры для тех, кто видит больше</h3>\r\n<ul style=\"width: 912px;\">\r\n\t<li>Система из трёх 48 МП камер — профессиональная съёмка при любом освещении.</li>\r\n\t<li>Рекордный зум на iPhone — до 200 мм фокусного расстояния.</li>\r\n\t<li>Режим «Clean Up» — уберите лишних людей и объекты с фото в один тап.</li>\r\n\t<li>18 МП фронтальная камера — умно подстраивается под компанию друзей, чтобы все поместились в кадр.</li>\r\n</ul>\r\n<h3>Голливуд у вас в руках</h3>\r\n ProRes RAW и Dolby Vision 4K 120 fps — создавайте видео не хуже, чем в кино.<br>\r\n Поддержка профессиональных форматов и синхронизация с продвинутыми студийными решениями.<br>\r\n Идеальная стабилизация и насыщенные цвета — картинка всегда как из блокбастера.\r\n<h3>Мощность, которая вдохновляет</h3>\r\n Новый чип A19 Pro — самый быстрый iPhone в истории.<br>\r\n Инновационная система охлаждения — производительность не падает даже при максимальных нагрузках.<br>\r\n Игры, монтаж видео, работа с фото — легко и молниеносно.\r\n<h3>Автономность без компромиссов</h3>\r\n Новый внутренний дизайн позволил увеличить батарею.<br>\r\n iPhone 17 Pro Max работает на 4 часа дольше, чем iPhone 15 Pro Max.<br>\r\n Готов к вашему ритму: от бесконечных звонков и съёмок до ночного кино.\r\n<h3>Apple Intelligence — умный помощник внутри</h3>\r\n<ul style=\"width: 912px;\">\r\n\t<li>Перевод текста на лету.</li>\r\n\t<li>Генерация изображений.</li>\r\n\t<li>Умные селфи и авторамки в звонках и видео.</li>\r\n</ul>\r\n<h3>Больше, чем смартфон</h3>\r\n iPhone 17 Pro Max — это стиль, эмоции и технологии будущего, уместившиеся в вашей ладони.<br>",
+    "PROP[21][3337:21][VALUE]": "",
+    "PROP_21__3337_21__VALUE__TYPE_": "html",
+    "PROP_21__3337_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t iPhone 17 Pro Max\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 256 ГБ (доступны версии на 512 ГБ, 1 ТБ и 2 ТБ)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Cosmic Orange, Deep Blue, Silver\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t A19 Pro (6-ядерный CPU, 6-ядерный GPU, 16-ядерный Neural Engine)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"7\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t 6,9 дюйма\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 2868×1320 пикселей\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Яркость\r\n\t</td>\r\n\t<td>\r\n\t\t 3000 нит (пиковая на улице), 1600 нит (HDR), 1000 нит (типичная)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Контрастность\r\n\t</td>\r\n\t<td>\r\n\t\t 2 000 000:1\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Плотность пикселей\r\n\t</td>\r\n\t<td>\r\n\t\t 460 ppi\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t Super Retina XDR OLED, ProMotion (адаптивная частота обновления до 120 Гц), Always-On Display\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t Ceramic Shield 2 (устойчивость к царапинам в 3 раза выше)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"10\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Основная камера\r\n\t</td>\r\n\t<td>\r\n\t\t 48 МП (ƒ/1.78, 24 мм, оптическая стабилизация)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Сверхширокоугольная камера\r\n\t</td>\r\n\t<td>\r\n\t\t 48 МП (ƒ/2.2, 13 мм, 120°)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Телефото камера\r\n\t</td>\r\n\t<td>\r\n\t\t 48 МП (ƒ/2.8, 100 мм, 4x оптический зум, 8x оптический зум)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зум\r\n\t</td>\r\n\t<td>\r\n\t\t Оптический: 0.5x, 1x, 2x, 4x, 8x; Цифровой: до 40x\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Фронтальная камера\r\n\t</td>\r\n\t<td>\r\n\t\t 18 МП Center Stage (ƒ/1.9)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Видеосъемка\r\n\t</td>\r\n\t<td>\r\n\t\t 4K Dolby Vision до 120 fps, ProRes RAW, Apple Log 2, Genlock\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции камеры\r\n\t</td>\r\n\t<td>\r\n\t\t Ночной режим, Deep Fusion, Smart HDR 5, портретный режим, кинематографический режим\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t LiDAR сканер, запись пространственного видео\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Одновременная съемка\r\n\t</td>\r\n\t<td>\r\n\t\t Dual Capture (одновременная запись на переднюю и заднюю камеры)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стабилизация\r\n\t</td>\r\n\t<td>\r\n\t\t Оптическая стабилизация изображения со сдвигом матрицы\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Связь и подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Сотовая связь\r\n\t</td>\r\n\t<td>\r\n\t\t 5G (sub-6 GHz и mmWave), Gigabit LTE, UMTS/HSPA+, GSM/EDGE\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Беспроводная связь\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi 7, Bluetooth 6.0, Ultra Wideband, Thread, NFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Навигация\r\n\t</td>\r\n\t<td>\r\n\t\t GPS (L1, L5), ГЛОНАСС, Galileo, QZSS, BeiDou, NavIC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разъем\r\n\t</td>\r\n\t<td>\r\n\t\t USB-C (USB 3.2 Gen 2, 10 Гбит/с)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Аккумулятор\r\n\t</td>\r\n\t<td>\r\n\t\t 5088 мАч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Время работы\r\n\t</td>\r\n\t<td>\r\n\t\t До 39 часов воспроизведения видео\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t MagSafe (до 15 Вт), Qi2 (до 15 Вт), быстрая проводная зарядка (до 50% за 20 минут с адаптером 40 Вт)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал\r\n\t</td>\r\n\t<td>\r\n\t\t Алюминиевый монокок (Unibody Enclosure)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t IP68 (до 6 метров в течение 30 минут)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t 233 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Толщина\r\n\t</td>\r\n\t<td>\r\n\t\t 8,75 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Система охлаждения с паровой камерой\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"6\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Операционная система\r\n\t</td>\r\n\t<td>\r\n\t\t iOS 26\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Безопасность\r\n\t</td>\r\n\t<td>\r\n\t\t Face ID, Emergency SOS via satellite, Crash Detection\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Датчики\r\n\t</td>\r\n\t<td>\r\n\t\t Лидар, акселерометр, гироскоп, барометр, датчик приближения\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Специальные возможности\r\n\t</td>\r\n\t<td>\r\n\t\t Roadside Assistance via satellite, Find My via satellite\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Совместимость\r\n\t</td>\r\n\t<td>\r\n\t\t MagSafe, аксессуары с поддержкой Thread\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t Кабель USB-C (1 м)\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8733344][VALUE][price]": "102990",
+    "PROP[78][8733344][VALUE][city]": "2350",
+    "PROP[78][8733344][VALUE][old_price]": "135990",
+    "PROP[78][8733345][VALUE][price]": "102990",
+    "PROP[78][8733345][VALUE][city]": "1372",
+    "PROP[78][8733345][VALUE][old_price]": "135990",
+    "PROP[78][8733346][VALUE][price]": "102990",
+    "PROP[78][8733346][VALUE][city]": "3182",
+    "PROP[78][8733346][VALUE][old_price]": "135990",
+    "PROP[78][8733347][VALUE][price]": "102990",
+    "PROP[78][8733347][VALUE][city]": "2752",
+    "PROP[78][8733347][VALUE][old_price]": "135990",
+    "PROP[78][8733348][VALUE][price]": "102990",
+    "PROP[78][8733348][VALUE][city]": "3054",
+    "PROP[78][8733348][VALUE][old_price]": "135990",
+    "PROP[78][8733349][VALUE][price]": "115000",
+    "PROP[78][8733349][VALUE][city]": "2345",
+    "PROP[78][8733349][VALUE][old_price]": "125000",
+    "PROP[78][8733350][VALUE][price]": "159000",
+    "PROP[78][8733350][VALUE][city]": "3319",
+    "PROP[78][8733350][VALUE][old_price]": "290990",
+    "PROP[78][8733351][VALUE][price]": "102990",
+    "PROP[78][8733351][VALUE][city]": "2314",
+    "PROP[78][8733351][VALUE][old_price]": "135990",
+    "PROP[78][8733352][VALUE][price]": "104990",
+    "PROP[78][8733352][VALUE][city]": "2344",
+    "PROP[78][8733352][VALUE][old_price]": "290990",
+    "PROP[78][8733353][VALUE][price]": "104990",
+    "PROP[78][8733353][VALUE][city]": "2347",
+    "PROP[78][8733353][VALUE][old_price]": "290990",
+    "PROP[78][8733354][VALUE][price]": "127990",
+    "PROP[78][8733354][VALUE][city]": "2349",
+    "PROP[78][8733354][VALUE][old_price]": "138990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Apple iPhone 17 Pro Max 256GB Silver купить в Альметьевске | Магазин RBS",
+      "Apple iPhone 17 Pro Max 256GB Silver купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Apple iPhone 17 Pro Max 256 ГБ в серебристом цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Apple iPhone 17 Pro Max 256 ГБ в серебристом цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Apple iPhone 17 Pro Max 256 ГБ Silver (Серебристый)",
+      "Apple iPhone 17 Pro Max 256 ГБ Silver (Серебристый)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple iPhone 17 Pro Max Silver 256GB | RBS Альметьевск",
+      "Apple iPhone 17 Pro Max Silver 256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-iphone-17-pro-max-silver-256gb-#ELEMENT_ID#",
+      "apple-iphone-17-pro-max-silver-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple iPhone 17 Pro Max Silver 256GB | RBS Альметьевск",
+      "Apple iPhone 17 Pro Max Silver 256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-iphone-17-pro-max-silver-256gb-#ELEMENT_ID#",
+      "apple-iphone-17-pro-max-silver-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "300",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "300",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "3337",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__3337_20__VALUE__TEXT_": {
+      "raw_html": "<br>\r\n<h3>iPhone 17 Pro Max — впечатляет с первого взгляда</h3>\r\n Новый iPhone 17 Pro Max создан, чтобы впечатлять с первого взгляда и влюблять с первого прикосновения. Это не просто смартфон — это инструмент, который раскрывает ваш творческий и профессиональный потенциал.\r\n<h3>Новый, стильный, притягательный дизайн</h3>\r\n Монолитный алюминиевый корпус — невероятно лёгкий, прочный и премиальный на ощупь.<br>\r\n Керамическая защита нового поколения — царапины и трещины остаются в прошлом.<br>\r\n Лучшие дисплеи Apple: 6,9″ Super Retina XDR — ярче, чётче, живее, с частотой до 120 Гц для максимально плавного изображения.\r\n<h3>Камеры для тех, кто видит больше</h3>\r\n<ul style=\"width: 912px;\">\r\n\t<li>Система из трёх 48 МП камер — профессиональная съёмка при любом освещении.</li>\r\n\t<li>Рекордный зум на iPhone — до 200 мм фокусного расстояния.</li>\r\n\t<li>Режим «Clean Up» — уберите лишних людей и объекты с фото в один тап.</li>\r\n\t<li>18 МП фронтальная камера — умно подстраивается под компанию друзей, чтобы все поместились в кадр.</li>\r\n</ul>\r\n<h3>Голливуд у вас в руках</h3>\r\n ProRes RAW и Dolby Vision 4K 120 fps — создавайте видео не хуже, чем в кино.<br>\r\n Поддержка профессиональных форматов и синхронизация с продвинутыми студийными решениями.<br>\r\n Идеальная стабилизация и насыщенные цвета — картинка всегда как из блокбастера.\r\n<h3>Мощность, которая вдохновляет</h3>\r\n Новый чип A19 Pro — самый быстрый iPhone в истории.<br>\r\n Инновационная система охлаждения — производительность не падает даже при максимальных нагрузках.<br>\r\n Игры, монтаж видео, работа с фото — легко и молниеносно.\r\n<h3>Автономность без компромиссов</h3>\r\n Новый внутренний дизайн позволил увеличить батарею.<br>\r\n iPhone 17 Pro Max работает на 4 часа дольше, чем iPhone 15 Pro Max.<br>\r\n Готов к вашему ритму: от бесконечных звонков и съёмок до ночного кино.\r\n<h3>Apple Intelligence — умный помощник внутри</h3>\r\n<ul style=\"width: 912px;\">\r\n\t<li>Перевод текста на лету.</li>\r\n\t<li>Генерация изображений.</li>\r\n\t<li>Умные селфи и авторамки в звонках и видео.</li>\r\n</ul>\r\n<h3>Больше, чем смартфон</h3>\r\n iPhone 17 Pro Max — это стиль, эмоции и технологии будущего, уместившиеся в вашей ладони.<br>",
+      "clean_text": "iPhone 17 Pro Max — впечатляет с первого взгляда\nНовый iPhone 17 Pro Max создан, чтобы впечатлять с первого взгляда и влюблять с первого прикосновения. Это не просто смартфон — это инструмент, который раскрывает ваш творческий и профессиональный потенциал.\nНовый, стильный, притягательный дизайн\nМонолитный алюминиевый корпус — невероятно лёгкий, прочный и премиальный на ощупь.\nКерамическая защита нового поколения — царапины и трещины остаются в прошлом.\nЛучшие дисплеи Apple: 6,9″ Super Retina XDR — ярче, чётче, живее, с частотой до 120 Гц для максимально плавного изображения.\nКамеры для тех, кто видит больше\nСистема из трёх 48 МП камер — профессиональная съёмка при любом освещении.\nРекордный зум на iPhone — до 200 мм фокусного расстояния.\nРежим «Clean Up» — уберите лишних людей и объекты с фото в один тап.\n18 МП фронтальная камера — умно подстраивается под компанию друзей, чтобы все поместились в кадр.\nГолливуд у вас в руках\nProRes RAW и Dolby Vision 4K 120 fps — создавайте видео не хуже, чем в кино.\nПоддержка профессиональных форматов и синхронизация с продвинутыми студийными решениями.\nИдеальная стабилизация и насыщенные цвета — картинка всегда как из блокбастера.\nМощность, которая вдохновляет\nНовый чип A19 Pro — самый быстрый iPhone в истории.\nИнновационная система охлаждения — производительность не падает даже при максимальных нагрузках.\nИгры, монтаж видео, работа с фото — легко и молниеносно.\nАвтономность без компромиссов\nНовый внутренний дизайн позволил увеличить батарею.\niPhone 17 Pro Max работает на 4 часа дольше, чем iPhone 15 Pro Max.\nГотов к вашему ритму: от бесконечных звонков и съёмок до ночного кино.\nApple Intelligence — умный помощник внутри\nПеревод текста на лету.\nГенерация изображений.\nУмные селфи и авторамки в звонках и видео.\nБольше, чем смартфон\niPhone 17 Pro Max — это стиль, эмоции и технологии будущего, уместившиеся в вашей ладони."
+    },
+    "PROP_21__3337_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t iPhone 17 Pro Max\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 256 ГБ (доступны версии на 512 ГБ, 1 ТБ и 2 ТБ)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Cosmic Orange, Deep Blue, Silver\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t A19 Pro (6-ядерный CPU, 6-ядерный GPU, 16-ядерный Neural Engine)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"7\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t 6,9 дюйма\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 2868×1320 пикселей\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Яркость\r\n\t</td>\r\n\t<td>\r\n\t\t 3000 нит (пиковая на улице), 1600 нит (HDR), 1000 нит (типичная)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Контрастность\r\n\t</td>\r\n\t<td>\r\n\t\t 2 000 000:1\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Плотность пикселей\r\n\t</td>\r\n\t<td>\r\n\t\t 460 ppi\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t Super Retina XDR OLED, ProMotion (адаптивная частота обновления до 120 Гц), Always-On Display\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t Ceramic Shield 2 (устойчивость к царапинам в 3 раза выше)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"10\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Основная камера\r\n\t</td>\r\n\t<td>\r\n\t\t 48 МП (ƒ/1.78, 24 мм, оптическая стабилизация)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Сверхширокоугольная камера\r\n\t</td>\r\n\t<td>\r\n\t\t 48 МП (ƒ/2.2, 13 мм, 120°)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Телефото камера\r\n\t</td>\r\n\t<td>\r\n\t\t 48 МП (ƒ/2.8, 100 мм, 4x оптический зум, 8x оптический зум)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зум\r\n\t</td>\r\n\t<td>\r\n\t\t Оптический: 0.5x, 1x, 2x, 4x, 8x; Цифровой: до 40x\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Фронтальная камера\r\n\t</td>\r\n\t<td>\r\n\t\t 18 МП Center Stage (ƒ/1.9)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Видеосъемка\r\n\t</td>\r\n\t<td>\r\n\t\t 4K Dolby Vision до 120 fps, ProRes RAW, Apple Log 2, Genlock\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции камеры\r\n\t</td>\r\n\t<td>\r\n\t\t Ночной режим, Deep Fusion, Smart HDR 5, портретный режим, кинематографический режим\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t LiDAR сканер, запись пространственного видео\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Одновременная съемка\r\n\t</td>\r\n\t<td>\r\n\t\t Dual Capture (одновременная запись на переднюю и заднюю камеры)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стабилизация\r\n\t</td>\r\n\t<td>\r\n\t\t Оптическая стабилизация изображения со сдвигом матрицы\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Связь и подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Сотовая связь\r\n\t</td>\r\n\t<td>\r\n\t\t 5G (sub-6 GHz и mmWave), Gigabit LTE, UMTS/HSPA+, GSM/EDGE\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Беспроводная связь\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi 7, Bluetooth 6.0, Ultra Wideband, Thread, NFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Навигация\r\n\t</td>\r\n\t<td>\r\n\t\t GPS (L1, L5), ГЛОНАСС, Galileo, QZSS, BeiDou, NavIC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разъем\r\n\t</td>\r\n\t<td>\r\n\t\t USB-C (USB 3.2 Gen 2, 10 Гбит/с)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Аккумулятор\r\n\t</td>\r\n\t<td>\r\n\t\t 5088 мАч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Время работы\r\n\t</td>\r\n\t<td>\r\n\t\t До 39 часов воспроизведения видео\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t MagSafe (до 15 Вт), Qi2 (до 15 Вт), быстрая проводная зарядка (до 50% за 20 минут с адаптером 40 Вт)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал\r\n\t</td>\r\n\t<td>\r\n\t\t Алюминиевый монокок (Unibody Enclosure)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t IP68 (до 6 метров в течение 30 минут)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t 233 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Толщина\r\n\t</td>\r\n\t<td>\r\n\t\t 8,75 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Система охлаждения с паровой камерой\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"6\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Операционная система\r\n\t</td>\r\n\t<td>\r\n\t\t iOS 26\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Безопасность\r\n\t</td>\r\n\t<td>\r\n\t\t Face ID, Emergency SOS via satellite, Crash Detection\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Датчики\r\n\t</td>\r\n\t<td>\r\n\t\t Лидар, акселерометр, гироскоп, барометр, датчик приближения\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Специальные возможности\r\n\t</td>\r\n\t<td>\r\n\t\t Roadside Assistance via satellite, Find My via satellite\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Совместимость\r\n\t</td>\r\n\t<td>\r\n\t\t MagSafe, аксессуары с поддержкой Thread\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t Кабель USB-C (1 м)\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nСерия\niPhone 17 Pro Max\nПамять\n256 ГБ (доступны версии на 512 ГБ, 1 ТБ и 2 ТБ)\nЦвет\nCosmic Orange, Deep Blue, Silver\nПроцессор\nПроцессор\nA19 Pro (6-ядерный CPU, 6-ядерный GPU, 16-ядерный Neural Engine)\nДисплей\nДиагональ\n6,9 дюйма\nРазрешение\n2868×1320 пикселей\nЯркость\n3000 нит (пиковая на улице), 1600 нит (HDR), 1000 нит (типичная)\nКонтрастность\n2 000 000:1\nПлотность пикселей\n460 ppi\nТип дисплея\nSuper Retina XDR OLED, ProMotion (адаптивная частота обновления до 120 Гц), Always-On Display\nЗащита\nCeramic Shield 2 (устойчивость к царапинам в 3 раза выше)\nКамера\nОсновная камера\n48 МП (ƒ/1.78, 24 мм, оптическая стабилизация)\nСверхширокоугольная камера\n48 МП (ƒ/2.2, 13 мм, 120°)\nТелефото камера\n48 МП (ƒ/2.8, 100 мм, 4x оптический зум, 8x оптический зум)\nЗум\nОптический: 0.5x, 1x, 2x, 4x, 8x; Цифровой: до 40x\nФронтальная камера\n18 МП Center Stage (ƒ/1.9)\nВидеосъемка\n4K Dolby Vision до 120 fps, ProRes RAW, Apple Log 2, Genlock\nФункции камеры\nНочной режим, Deep Fusion, Smart HDR 5, портретный режим, кинематографический режим\nДополнительно\nLiDAR сканер, запись пространственного видео\nОдновременная съемка\nDual Capture (одновременная запись на переднюю и заднюю камеры)\nСтабилизация\nОптическая стабилизация изображения со сдвигом матрицы\nСвязь и подключение\nСотовая связь\n5G (sub-6 GHz и mmWave), Gigabit LTE, UMTS/HSPA+, GSM/EDGE\nБеспроводная связь\nWi-Fi 7, Bluetooth 6.0, Ultra Wideband, Thread, NFC\nНавигация\nGPS (L1, L5), ГЛОНАСС, Galileo, QZSS, BeiDou, NavIC\nРазъем\nUSB-C (USB 3.2 Gen 2, 10 Гбит/с)\nПитание\nАккумулятор\n5088 мАч\nВремя работы\nДо 39 часов воспроизведения видео\nЗарядка\nMagSafe (до 15 Вт), Qi2 (до 15 Вт), быстрая проводная зарядка (до 50% за 20 минут с адаптером 40 Вт)\nКорпус\nМатериал\nАлюминиевый монокок (Unibody Enclosure)\nЗащита\nIP68 (до 6 метров в течение 30 минут)\nВес\n233 г\nТолщина\n8,75 мм\nОсобенности\nСистема охлаждения с паровой камерой\nДополнительно\nОперационная система\niOS 26\nБезопасность\nFace ID, Emergency SOS via satellite, Crash Detection\nДатчики\nЛидар, акселерометр, гироскоп, барометр, датчик приближения\nСпециальные возможности\nRoadside Assistance via satellite, Find My via satellite\nСовместимость\nMagSafe, аксессуары с поддержкой Thread\nКомплектация\nКабель USB-C (1 м)"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10297",
+          "name": "15155274.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "7776",
+          "width": "800",
+          "height": "800",
+          "input_name": "PROP[15][6237470]",
+          "real_url": "https://rbs-store.ru/upload/iblock/ea2/kvytbfuizo40gegvy9i513p1g1i5xba7.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/ea2/200_200_1/kvytbfuizo40gegvy9i513p1g1i5xba7.webp"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10297",
+          "name": "15155274.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "7776",
+          "width": "800",
+          "height": "800",
+          "input_name": "PROP[15][6237470]",
+          "real_url": "https://rbs-store.ru/upload/iblock/ea2/kvytbfuizo40gegvy9i513p1g1i5xba7.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/ea2/200_200_1/kvytbfuizo40gegvy9i513p1g1i5xba7.webp",
+          "local_path": "photos/tr_PROPERTY_15/001_15155274.jpg.webp"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/ea2/kvytbfuizo40gegvy9i513p1g1i5xba7.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/ea2/kvytbfuizo40gegvy9i513p1g1i5xba7.webp",
+      "name": "15155274.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_15155274.jpg.webp"
+    }
+  ],
+  "page_photo_candidates": []
+}

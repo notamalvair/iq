@@ -1,0 +1,580 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=2734&WF=Y&find_section_section=270&lang=ru&type=catalog",
+    "product_id": "2734",
+    "fetched_at": "2026-04-02T10:29:54.858758+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Беспроводные наушники Marshall Minor IV, черный - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Беспроводные наушники Marshall Minor IV, черный - Редактирование",
+    "product_dir": "bitrix_export_output\\2734_Беспроводные наушники Marshall Minor IV_ черный"
+  },
+  "stats": {
+    "field_count": 139,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 9
+  },
+  "fields": {
+    "autosave_id": "2b8c063894f6f1546ee70eb6e75bd4b85",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Беспроводные наушники Marshall Minor IV, черный",
+    "CODE": "besprovodnye-naushniki-marshall-minor-iv-chernyy",
+    "SORT": "489",
+    "PROP[15][3842443]": "9328",
+    "PROP[15][3842444]": "9329",
+    "PROP[15][3842445]": "9330",
+    "PROP[15][3842446]": "9331",
+    "PROP[15][3842447]": "9332",
+    "PROP[15][3842448]": "9333",
+    "PROP[15][3842449]": "9334",
+    "PROP[15][3842450]": "9335",
+    "PROP[15][3842451]": "9336",
+    "PROP[19][n0]": "",
+    "PROP[16][2734:16]": "Беспроводные наушники Marshall Minor IV, черный",
+    "PROP[20][2734:20][VALUE]": "",
+    "PROP_20__2734_20__VALUE__TYPE_": "html",
+    "PROP_20__2734_20__VALUE__TEXT_": "<p>\r\n\t Фирменный звук Marshall\r\n</p>\r\n<p>\r\n\t Фирменный звук Marshall всегда занимает центральное место в наших продуктах, и Minor IV не исключение. Эти наушники акустически настроены, чтобы обеспечить искусно сбалансированный звук , привлекающий внимание. Даже если вы устали от прослушивания музыки, их превосходное качество связи и функция гарнитуры поможет с легкостью отвечать на входящие звонки и вести телефонные переговоры.&nbsp;\r\n</p>\r\n<p>\r\n\t 30+ часов беспроводного воспроизведения<br>\r\n</p>\r\n<p>\r\n\t Эти наушники обеспечивают до 7 часов беспроводного воспроизведения единовременно. В сочетании с портативным зарядным футляром они могут обеспечить вам в общей сложности 30+ часов. Просто вставьте наушники в футляр, если вам нужен дополнительный заряд.\r\n</p>\r\n<p>\r\n\t Созданы для комфорта\r\n</p>\r\n<p>\r\n\t У Marshall Minor 4 обновился дизайн наушника и ножки, расположенными под углом для обеспечения более точной посадки внутри ушного канала. Они также водонепроницаемы, поэтому музыка не прерывается во время дождя.\r\n</p>\r\n<p>\r\n\t Настройка звука\r\n</p>\r\n<p>\r\n\t Оба наушника Minor IV являются сенсорными, поэтому вы можете использовать любой из них для управления музыкой и телефонными звонками. При извлечении и установке наушника также запускается функция автоматической паузы и воспроизведения.<br>\r\n</p>\r\n<p>\r\n\t Срок службы\r\n</p>\r\n<p>\r\n\t Встроенная функция сохранения заряда батареи позволяет снизить скорость старения аккумулятора. Загрузка наших обновлений по воздуху (OTA) означает, что ваши наушники всегда будут иметь новейшее программное обеспечение, чтобы вы могли использовать их дольше в течение длительного времени.\r\n</p>\r\n<p>\r\n\t Поддержка Bluetooth LE AUDIO\r\n</p>\r\n<p>\r\n\t Эта перспективная технология обеспечит более высокое качество звука, увеличив при этом дальность потоковой передачи и улучшив синхронизацию звука.\r\n</p>\r\n<p>\r\n\t 90% пластика - переработанный\r\n</p>\r\n<p>\r\n\t Наушники Minor 4 на 42% состоят из пластика. Почти весь используемый пластик, если быть точным, 90%, сделан из переработанного пластика из любимых продуктов, таких как компакт-диски, стиральные машины и электрические велосипеды.\r\n</p>",
+    "PROP[21][2734:21][VALUE]": "",
+    "PROP_21__2734_21__VALUE__TYPE_": "html",
+    "PROP_21__2734_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Тип наушников\r\n\t</td>\r\n\t<td>\r\n\t\t Вставные\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t True Wireless<br>\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Акустическое оформление\r\n\t</td>\r\n\t<td>\r\n\t\t Закрытые\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип\r\n\t</td>\r\n\t<td>\r\n\t\t Динамические\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Беспроводное подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Версия Bluetooth\r\n\t</td>\r\n\t<td>\r\n\t\t 5.3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Быстрая зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t Да<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Время работы (воспроизведение), ч\r\n\t</td>\r\n\t<td>\r\n\t\t 7\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Звук\r\n\t</td>\r\n\t<td>\r\n\t\t Диапазон воспроизводимых частот<br>\r\n\t</td>\r\n\t<td>\r\n\t\t 20 - 20000 Гц<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Чувствительность<br>\r\n\t</td>\r\n\t<td>\r\n\t\t 93 дБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Материал<br>\r\n\t</td>\r\n\t<td>\r\n\t\t Пластик\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t 7 гр\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t<ul>\r\n\t\t\t<li>кабель USB-C</li>\r\n\t\t\t<li>зарядный футляр</li>\r\n\t\t</ul>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      false,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][2734:31]": "1427",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8698294][VALUE][price]": "11990",
+    "PROP[78][8698294][VALUE][city]": "1372",
+    "PROP[78][8698294][VALUE][old_price]": "11990",
+    "PROP[78][8698295][VALUE][price]": "11990",
+    "PROP[78][8698295][VALUE][city]": "2314",
+    "PROP[78][8698295][VALUE][old_price]": "11990",
+    "PROP[78][8698296][VALUE][price]": "9990",
+    "PROP[78][8698296][VALUE][city]": "2315",
+    "PROP[78][8698296][VALUE][old_price]": "14990",
+    "PROP[78][8698297][VALUE][price]": "10990",
+    "PROP[78][8698297][VALUE][city]": "2346",
+    "PROP[78][8698297][VALUE][old_price]": "14990",
+    "PROP[78][8698298][VALUE][price]": "11990",
+    "PROP[78][8698298][VALUE][city]": "2752",
+    "PROP[78][8698298][VALUE][old_price]": "11990",
+    "PROP[78][8698299][VALUE][price]": "9990",
+    "PROP[78][8698299][VALUE][city]": "2349",
+    "PROP[78][8698299][VALUE][old_price]": "14990",
+    "PROP[78][8698300][VALUE][price]": "9990",
+    "PROP[78][8698300][VALUE][city]": "2347",
+    "PROP[78][8698300][VALUE][old_price]": "14990",
+    "PROP[78][8698301][VALUE][price]": "9990",
+    "PROP[78][8698301][VALUE][city]": "2344",
+    "PROP[78][8698301][VALUE][old_price]": "14990",
+    "PROP[78][8698302][VALUE][price]": "11990",
+    "PROP[78][8698302][VALUE][city]": "3054",
+    "PROP[78][8698302][VALUE][old_price]": "11990",
+    "PROP[78][8698303][VALUE][price]": "11990",
+    "PROP[78][8698303][VALUE][city]": "3182",
+    "PROP[78][8698303][VALUE][old_price]": "11990",
+    "PROP[78][8698304][VALUE][price]": "9990",
+    "PROP[78][8698304][VALUE][city]": "3012",
+    "PROP[78][8698304][VALUE][old_price]": "14990",
+    "PROP[78][8698305][VALUE][price]": "9990",
+    "PROP[78][8698305][VALUE][city]": "3108",
+    "PROP[78][8698305][VALUE][old_price]": "14990",
+    "PROP[78][8698306][VALUE][price]": "11990",
+    "PROP[78][8698306][VALUE][city]": "2350",
+    "PROP[78][8698306][VALUE][old_price]": "11990",
+    "PROP[78][8698307][VALUE][price]": "9990",
+    "PROP[78][8698307][VALUE][city]": "3319",
+    "PROP[78][8698307][VALUE][old_price]": "14990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Беспроводные наушники Marshall Minor IV Black купить в Альметьевске | Магазин RBS",
+      "Беспроводные наушники Marshall Minor IV Black купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить беспроводные наушники Marshall Minor IV в черном цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить беспроводные наушники Marshall Minor IV в черном цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Marshall Minor IV Black (Черный)",
+      "Marshall Minor IV Black (Черный)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Marshall Minor IV Black | RBS Альметьевск",
+      "Marshall Minor IV Black | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "marshall-minor-iv-black-#ELEMENT_ID#",
+      "marshall-minor-iv-black-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Marshall Minor IV Black | RBS Альметьевск",
+      "Marshall Minor IV Black | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "marshall-minor-iv-black-#ELEMENT_ID#",
+      "marshall-minor-iv-black-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "270",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "270",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "2734",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__2734_20__VALUE__TEXT_": {
+      "raw_html": "<p>\r\n\t Фирменный звук Marshall\r\n</p>\r\n<p>\r\n\t Фирменный звук Marshall всегда занимает центральное место в наших продуктах, и Minor IV не исключение. Эти наушники акустически настроены, чтобы обеспечить искусно сбалансированный звук , привлекающий внимание. Даже если вы устали от прослушивания музыки, их превосходное качество связи и функция гарнитуры поможет с легкостью отвечать на входящие звонки и вести телефонные переговоры.&nbsp;\r\n</p>\r\n<p>\r\n\t 30+ часов беспроводного воспроизведения<br>\r\n</p>\r\n<p>\r\n\t Эти наушники обеспечивают до 7 часов беспроводного воспроизведения единовременно. В сочетании с портативным зарядным футляром они могут обеспечить вам в общей сложности 30+ часов. Просто вставьте наушники в футляр, если вам нужен дополнительный заряд.\r\n</p>\r\n<p>\r\n\t Созданы для комфорта\r\n</p>\r\n<p>\r\n\t У Marshall Minor 4 обновился дизайн наушника и ножки, расположенными под углом для обеспечения более точной посадки внутри ушного канала. Они также водонепроницаемы, поэтому музыка не прерывается во время дождя.\r\n</p>\r\n<p>\r\n\t Настройка звука\r\n</p>\r\n<p>\r\n\t Оба наушника Minor IV являются сенсорными, поэтому вы можете использовать любой из них для управления музыкой и телефонными звонками. При извлечении и установке наушника также запускается функция автоматической паузы и воспроизведения.<br>\r\n</p>\r\n<p>\r\n\t Срок службы\r\n</p>\r\n<p>\r\n\t Встроенная функция сохранения заряда батареи позволяет снизить скорость старения аккумулятора. Загрузка наших обновлений по воздуху (OTA) означает, что ваши наушники всегда будут иметь новейшее программное обеспечение, чтобы вы могли использовать их дольше в течение длительного времени.\r\n</p>\r\n<p>\r\n\t Поддержка Bluetooth LE AUDIO\r\n</p>\r\n<p>\r\n\t Эта перспективная технология обеспечит более высокое качество звука, увеличив при этом дальность потоковой передачи и улучшив синхронизацию звука.\r\n</p>\r\n<p>\r\n\t 90% пластика - переработанный\r\n</p>\r\n<p>\r\n\t Наушники Minor 4 на 42% состоят из пластика. Почти весь используемый пластик, если быть точным, 90%, сделан из переработанного пластика из любимых продуктов, таких как компакт-диски, стиральные машины и электрические велосипеды.\r\n</p>",
+      "clean_text": "Фирменный звук Marshall\nФирменный звук Marshall всегда занимает центральное место в наших продуктах, и Minor IV не исключение. Эти наушники акустически настроены, чтобы обеспечить искусно сбалансированный звук , привлекающий внимание. Даже если вы устали от прослушивания музыки, их превосходное качество связи и функция гарнитуры поможет с легкостью отвечать на входящие звонки и вести телефонные переговоры.\n30+ часов беспроводного воспроизведения\nЭти наушники обеспечивают до 7 часов беспроводного воспроизведения единовременно. В сочетании с портативным зарядным футляром они могут обеспечить вам в общей сложности 30+ часов. Просто вставьте наушники в футляр, если вам нужен дополнительный заряд.\nСозданы для комфорта\nУ Marshall Minor 4 обновился дизайн наушника и ножки, расположенными под углом для обеспечения более точной посадки внутри ушного канала. Они также водонепроницаемы, поэтому музыка не прерывается во время дождя.\nНастройка звука\nОба наушника Minor IV являются сенсорными, поэтому вы можете использовать любой из них для управления музыкой и телефонными звонками. При извлечении и установке наушника также запускается функция автоматической паузы и воспроизведения.\nСрок службы\nВстроенная функция сохранения заряда батареи позволяет снизить скорость старения аккумулятора. Загрузка наших обновлений по воздуху (OTA) означает, что ваши наушники всегда будут иметь новейшее программное обеспечение, чтобы вы могли использовать их дольше в течение длительного времени.\nПоддержка Bluetooth LE AUDIO\nЭта перспективная технология обеспечит более высокое качество звука, увеличив при этом дальность потоковой передачи и улучшив синхронизацию звука.\n90% пластика - переработанный\nНаушники Minor 4 на 42% состоят из пластика. Почти весь используемый пластик, если быть точным, 90%, сделан из переработанного пластика из любимых продуктов, таких как компакт-диски, стиральные машины и электрические велосипеды."
+    },
+    "PROP_21__2734_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Тип наушников\r\n\t</td>\r\n\t<td>\r\n\t\t Вставные\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t True Wireless<br>\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Акустическое оформление\r\n\t</td>\r\n\t<td>\r\n\t\t Закрытые\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип\r\n\t</td>\r\n\t<td>\r\n\t\t Динамические\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Беспроводное подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Версия Bluetooth\r\n\t</td>\r\n\t<td>\r\n\t\t 5.3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Быстрая зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t Да<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Время работы (воспроизведение), ч\r\n\t</td>\r\n\t<td>\r\n\t\t 7\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Звук\r\n\t</td>\r\n\t<td>\r\n\t\t Диапазон воспроизводимых частот<br>\r\n\t</td>\r\n\t<td>\r\n\t\t 20 - 20000 Гц<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Чувствительность<br>\r\n\t</td>\r\n\t<td>\r\n\t\t 93 дБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Материал<br>\r\n\t</td>\r\n\t<td>\r\n\t\t Пластик\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t 7 гр\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t<ul>\r\n\t\t\t<li>кабель USB-C</li>\r\n\t\t\t<li>зарядный футляр</li>\r\n\t\t</ul>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Заводские данные\r\n\t</td>\r\n\t<td>\r\n\t\t Страна производителя\r\n\t</td>\r\n\t<td>\r\n\t\t Китай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Гарантия, мес\r\n\t</td>\r\n\t<td>\r\n\t\t 12\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nТип наушников\nВставные\nTrue Wireless\nДа\nАкустическое оформление\nЗакрытые\nТип\nДинамические\nПодключение\nБеспроводное подключение\nBluetooth\nВерсия Bluetooth\n5.3\nПитание\nБыстрая зарядка\nДа\nВремя работы (воспроизведение), ч\n7\nЗвук\nДиапазон воспроизводимых частот\n20 - 20000 Гц\nЧувствительность\n93 дБ\nДополнительно\nМатериал\nПластик\nВес\n7 гр\nВ комплекте\nкабель USB-C\nзарядный футляр\nЗаводские данные\nСтрана производителя\nКитай\nГарантия, мес\n12"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "9328",
+          "name": "Снимок экрана 2025-04-17 в 22.29.51.png",
+          "description": "",
+          "type": "image/png",
+          "size": "263415",
+          "width": "812",
+          "height": "596",
+          "input_name": "PROP[15][3842443]",
+          "real_url": "https://rbs-store.ru/upload/iblock/e9e/ze322q5h67xvzfwmmbnslu2bypt9zpmo.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/e9e/200_200_1/ze322q5h67xvzfwmmbnslu2bypt9zpmo.png"
+        },
+        {
+          "file_id": "9329",
+          "name": "Снимок экрана 2025-04-17 в 22.29.54.png",
+          "description": "",
+          "type": "image/png",
+          "size": "185954",
+          "width": "812",
+          "height": "596",
+          "input_name": "PROP[15][3842444]",
+          "real_url": "https://rbs-store.ru/upload/iblock/2d4/1co3xxxz7n1lvx47myd3qo74v6ff31kj.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/2d4/200_200_1/1co3xxxz7n1lvx47myd3qo74v6ff31kj.png"
+        },
+        {
+          "file_id": "9330",
+          "name": "Снимок экрана 2025-04-17 в 22.29.56.png",
+          "description": "",
+          "type": "image/png",
+          "size": "159362",
+          "width": "812",
+          "height": "596",
+          "input_name": "PROP[15][3842445]",
+          "real_url": "https://rbs-store.ru/upload/iblock/131/86a0a048bo0bqzry79eeh0ntjlr1pf26.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/131/200_200_1/86a0a048bo0bqzry79eeh0ntjlr1pf26.png"
+        },
+        {
+          "file_id": "9331",
+          "name": "Снимок экрана 2025-04-17 в 22.29.59.png",
+          "description": "",
+          "type": "image/png",
+          "size": "64278",
+          "width": "812",
+          "height": "596",
+          "input_name": "PROP[15][3842446]",
+          "real_url": "https://rbs-store.ru/upload/iblock/205/f6r3n1njje1lrx2gxd0m042q5qkvc4s3.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/205/200_200_1/f6r3n1njje1lrx2gxd0m042q5qkvc4s3.png"
+        },
+        {
+          "file_id": "9332",
+          "name": "Снимок экрана 2025-04-17 в 22.30.09.png",
+          "description": "",
+          "type": "image/png",
+          "size": "270315",
+          "width": "812",
+          "height": "654",
+          "input_name": "PROP[15][3842447]",
+          "real_url": "https://rbs-store.ru/upload/iblock/b51/vgbu1jwdgs7ydh8jmmvimxc9wm72bk4g.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/b51/200_200_1/vgbu1jwdgs7ydh8jmmvimxc9wm72bk4g.png"
+        },
+        {
+          "file_id": "9333",
+          "name": "Снимок экрана 2025-04-17 в 22.30.18.png",
+          "description": "",
+          "type": "image/png",
+          "size": "313272",
+          "width": "812",
+          "height": "654",
+          "input_name": "PROP[15][3842448]",
+          "real_url": "https://rbs-store.ru/upload/iblock/d07/r472jk8ariwnz3a7lx2uefy3q9kxmzj2.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/d07/200_200_1/r472jk8ariwnz3a7lx2uefy3q9kxmzj2.png"
+        },
+        {
+          "file_id": "9334",
+          "name": "Снимок экрана 2025-04-17 в 22.30.21.png",
+          "description": "",
+          "type": "image/png",
+          "size": "85517",
+          "width": "812",
+          "height": "654",
+          "input_name": "PROP[15][3842449]",
+          "real_url": "https://rbs-store.ru/upload/iblock/8eb/lhzqs1px3n9rp04xxm3sznz1lky5uvw6.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/8eb/200_200_1/lhzqs1px3n9rp04xxm3sznz1lky5uvw6.png"
+        },
+        {
+          "file_id": "9335",
+          "name": "Снимок экрана 2025-04-17 в 22.30.27.png",
+          "description": "",
+          "type": "image/png",
+          "size": "67869",
+          "width": "812",
+          "height": "654",
+          "input_name": "PROP[15][3842450]",
+          "real_url": "https://rbs-store.ru/upload/iblock/590/cq0kye3x0is2r88u4xx79qkv901ac4vk.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/590/200_200_1/cq0kye3x0is2r88u4xx79qkv901ac4vk.png"
+        },
+        {
+          "file_id": "9336",
+          "name": "Снимок экрана 2025-04-17 в 22.30.36.png",
+          "description": "",
+          "type": "image/png",
+          "size": "163912",
+          "width": "836",
+          "height": "654",
+          "input_name": "PROP[15][3842451]",
+          "real_url": "https://rbs-store.ru/upload/iblock/cdc/b9cce7i85wu044w2sasnoj4mkp6vwad1.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/cdc/200_200_1/b9cce7i85wu044w2sasnoj4mkp6vwad1.png"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "9328",
+          "name": "Снимок экрана 2025-04-17 в 22.29.51.png",
+          "description": "",
+          "type": "image/png",
+          "size": "263415",
+          "width": "812",
+          "height": "596",
+          "input_name": "PROP[15][3842443]",
+          "real_url": "https://rbs-store.ru/upload/iblock/e9e/ze322q5h67xvzfwmmbnslu2bypt9zpmo.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/e9e/200_200_1/ze322q5h67xvzfwmmbnslu2bypt9zpmo.png",
+          "local_path": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-17 в 22.29.51.png"
+        },
+        {
+          "file_id": "9329",
+          "name": "Снимок экрана 2025-04-17 в 22.29.54.png",
+          "description": "",
+          "type": "image/png",
+          "size": "185954",
+          "width": "812",
+          "height": "596",
+          "input_name": "PROP[15][3842444]",
+          "real_url": "https://rbs-store.ru/upload/iblock/2d4/1co3xxxz7n1lvx47myd3qo74v6ff31kj.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/2d4/200_200_1/1co3xxxz7n1lvx47myd3qo74v6ff31kj.png",
+          "local_path": "photos/tr_PROPERTY_15/002_Снимок экрана 2025-04-17 в 22.29.54.png"
+        },
+        {
+          "file_id": "9330",
+          "name": "Снимок экрана 2025-04-17 в 22.29.56.png",
+          "description": "",
+          "type": "image/png",
+          "size": "159362",
+          "width": "812",
+          "height": "596",
+          "input_name": "PROP[15][3842445]",
+          "real_url": "https://rbs-store.ru/upload/iblock/131/86a0a048bo0bqzry79eeh0ntjlr1pf26.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/131/200_200_1/86a0a048bo0bqzry79eeh0ntjlr1pf26.png",
+          "local_path": "photos/tr_PROPERTY_15/003_Снимок экрана 2025-04-17 в 22.29.56.png"
+        },
+        {
+          "file_id": "9331",
+          "name": "Снимок экрана 2025-04-17 в 22.29.59.png",
+          "description": "",
+          "type": "image/png",
+          "size": "64278",
+          "width": "812",
+          "height": "596",
+          "input_name": "PROP[15][3842446]",
+          "real_url": "https://rbs-store.ru/upload/iblock/205/f6r3n1njje1lrx2gxd0m042q5qkvc4s3.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/205/200_200_1/f6r3n1njje1lrx2gxd0m042q5qkvc4s3.png",
+          "local_path": "photos/tr_PROPERTY_15/004_Снимок экрана 2025-04-17 в 22.29.59.png"
+        },
+        {
+          "file_id": "9332",
+          "name": "Снимок экрана 2025-04-17 в 22.30.09.png",
+          "description": "",
+          "type": "image/png",
+          "size": "270315",
+          "width": "812",
+          "height": "654",
+          "input_name": "PROP[15][3842447]",
+          "real_url": "https://rbs-store.ru/upload/iblock/b51/vgbu1jwdgs7ydh8jmmvimxc9wm72bk4g.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/b51/200_200_1/vgbu1jwdgs7ydh8jmmvimxc9wm72bk4g.png",
+          "local_path": "photos/tr_PROPERTY_15/005_Снимок экрана 2025-04-17 в 22.30.09.png"
+        },
+        {
+          "file_id": "9333",
+          "name": "Снимок экрана 2025-04-17 в 22.30.18.png",
+          "description": "",
+          "type": "image/png",
+          "size": "313272",
+          "width": "812",
+          "height": "654",
+          "input_name": "PROP[15][3842448]",
+          "real_url": "https://rbs-store.ru/upload/iblock/d07/r472jk8ariwnz3a7lx2uefy3q9kxmzj2.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/d07/200_200_1/r472jk8ariwnz3a7lx2uefy3q9kxmzj2.png",
+          "local_path": "photos/tr_PROPERTY_15/006_Снимок экрана 2025-04-17 в 22.30.18.png"
+        },
+        {
+          "file_id": "9334",
+          "name": "Снимок экрана 2025-04-17 в 22.30.21.png",
+          "description": "",
+          "type": "image/png",
+          "size": "85517",
+          "width": "812",
+          "height": "654",
+          "input_name": "PROP[15][3842449]",
+          "real_url": "https://rbs-store.ru/upload/iblock/8eb/lhzqs1px3n9rp04xxm3sznz1lky5uvw6.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/8eb/200_200_1/lhzqs1px3n9rp04xxm3sznz1lky5uvw6.png",
+          "local_path": "photos/tr_PROPERTY_15/007_Снимок экрана 2025-04-17 в 22.30.21.png"
+        },
+        {
+          "file_id": "9335",
+          "name": "Снимок экрана 2025-04-17 в 22.30.27.png",
+          "description": "",
+          "type": "image/png",
+          "size": "67869",
+          "width": "812",
+          "height": "654",
+          "input_name": "PROP[15][3842450]",
+          "real_url": "https://rbs-store.ru/upload/iblock/590/cq0kye3x0is2r88u4xx79qkv901ac4vk.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/590/200_200_1/cq0kye3x0is2r88u4xx79qkv901ac4vk.png",
+          "local_path": "photos/tr_PROPERTY_15/008_Снимок экрана 2025-04-17 в 22.30.27.png"
+        },
+        {
+          "file_id": "9336",
+          "name": "Снимок экрана 2025-04-17 в 22.30.36.png",
+          "description": "",
+          "type": "image/png",
+          "size": "163912",
+          "width": "836",
+          "height": "654",
+          "input_name": "PROP[15][3842451]",
+          "real_url": "https://rbs-store.ru/upload/iblock/cdc/b9cce7i85wu044w2sasnoj4mkp6vwad1.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/cdc/200_200_1/b9cce7i85wu044w2sasnoj4mkp6vwad1.png",
+          "local_path": "photos/tr_PROPERTY_15/009_Снимок экрана 2025-04-17 в 22.30.36.png"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/e9e/ze322q5h67xvzfwmmbnslu2bypt9zpmo.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/e9e/ze322q5h67xvzfwmmbnslu2bypt9zpmo.png",
+      "name": "Снимок экрана 2025-04-17 в 22.29.51.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-17 в 22.29.51.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/2d4/1co3xxxz7n1lvx47myd3qo74v6ff31kj.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/2d4/1co3xxxz7n1lvx47myd3qo74v6ff31kj.png",
+      "name": "Снимок экрана 2025-04-17 в 22.29.54.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_Снимок экрана 2025-04-17 в 22.29.54.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/131/86a0a048bo0bqzry79eeh0ntjlr1pf26.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/131/86a0a048bo0bqzry79eeh0ntjlr1pf26.png",
+      "name": "Снимок экрана 2025-04-17 в 22.29.56.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_Снимок экрана 2025-04-17 в 22.29.56.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/205/f6r3n1njje1lrx2gxd0m042q5qkvc4s3.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/205/f6r3n1njje1lrx2gxd0m042q5qkvc4s3.png",
+      "name": "Снимок экрана 2025-04-17 в 22.29.59.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_Снимок экрана 2025-04-17 в 22.29.59.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/b51/vgbu1jwdgs7ydh8jmmvimxc9wm72bk4g.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/b51/vgbu1jwdgs7ydh8jmmvimxc9wm72bk4g.png",
+      "name": "Снимок экрана 2025-04-17 в 22.30.09.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/005_Снимок экрана 2025-04-17 в 22.30.09.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/d07/r472jk8ariwnz3a7lx2uefy3q9kxmzj2.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/d07/r472jk8ariwnz3a7lx2uefy3q9kxmzj2.png",
+      "name": "Снимок экрана 2025-04-17 в 22.30.18.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/006_Снимок экрана 2025-04-17 в 22.30.18.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/8eb/lhzqs1px3n9rp04xxm3sznz1lky5uvw6.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/8eb/lhzqs1px3n9rp04xxm3sznz1lky5uvw6.png",
+      "name": "Снимок экрана 2025-04-17 в 22.30.21.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/007_Снимок экрана 2025-04-17 в 22.30.21.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/590/cq0kye3x0is2r88u4xx79qkv901ac4vk.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/590/cq0kye3x0is2r88u4xx79qkv901ac4vk.png",
+      "name": "Снимок экрана 2025-04-17 в 22.30.27.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/008_Снимок экрана 2025-04-17 в 22.30.27.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/cdc/b9cce7i85wu044w2sasnoj4mkp6vwad1.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/cdc/b9cce7i85wu044w2sasnoj4mkp6vwad1.png",
+      "name": "Снимок экрана 2025-04-17 в 22.30.36.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/009_Снимок экрана 2025-04-17 в 22.30.36.png"
+    }
+  ],
+  "page_photo_candidates": []
+}

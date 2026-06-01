@@ -1,0 +1,171 @@
+{
+  "name": "AirTag",
+  "description": "Apple AirTag - надежный трекер для ваших вещей\nApple AirTag - компактное устройство для отслеживания личных предметов. С ним вы всегда будете знать местоположение ключей, сумки, рюкзака или других вещей прямо на вашем iPhone или iPad через приложение «Локатор». AirTag оснащён современными технологиями, включая Bluetooth, NFC и Ultra-Wideband (UWB) для точного позиционирования.\nКлючевые особенности:\n• Точное отслеживание: с помощью чипа U1 и технологии Ultra-Wideband (UWB) для устройств iPhone 11 и новее.\n• Простота использования: мгновенное подключение к iPhone или iPad, настройка за секунды.\n• Защита от воды и пыли: IP67 - погружение до 1 метра на 30 минут.\n• Долгая работа: сменная батарейка CR2032 обеспечивает до 12 месяцев работы.\n• Функции безопасности: уведомления о неизвестных AirTag поблизости и возможность воспроизведения звука для поиска.",
+  "short_description": "Apple AirTag - надежный трекер для ваших вещей",
+  "regular_price": "4490",
+  "sale_price": null,
+  "sku": "airtag",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Смартфоны > Apple > iPhone"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_42664542.png.webp",
+  "gallery": [],
+  "attributes": [
+    {
+      "name": "Характеристика",
+      "options": [
+        "Описание"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Модель",
+      "options": [
+        "Apple AirTag"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "Белый (White)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Размеры",
+      "options": [
+        "Диаметр: 31,9 мм; Толщина: 8 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Вес",
+      "options": [
+        "11 г"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Материалы",
+      "options": [
+        "Лицевая сторона: глянцевый пластик с логотипом Apple; Задняя крышка: нержавеющая сталь"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Питание",
+      "options": [
+        "Сменная батарейка CR2032 (до 12 месяцев работы)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Подключение",
+      "options": [
+        "Bluetooth LE, NFC"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Технология定位",
+      "options": [
+        "Ultra-Wideband (UWB) с чипом U1"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Совместимость",
+      "options": [
+        "iPhone с iOS 14.5 и выше, iPad с iPadOS 14.5 и выше"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Приложение",
+      "options": [
+        "Локатор (Find My)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Защита",
+      "options": [
+        "IP67 - пыль и вода (погружение до 1 м на 30 минут)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Функции безопасности",
+      "options": [
+        "Оповещения при обнаружении неизвестного AirTag; воспроизведение звука для поиска"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Комплектация",
+      "options": [
+        "AirTag, батарейка CR2032, документация"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 3463
+    },
+    {
+      "key": "product_key",
+      "value": "3463_AirTag"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "3463_AirTag\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "3463_AirTag\\raw\\page.html"
+    },
+    {
+      "key": "property_31_id",
+      "value": 1442
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": "11 г",
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

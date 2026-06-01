@@ -1,0 +1,180 @@
+{
+  "name": "Apple Pencil 2 gen",
+  "description": "Apple Pencil 2 (Gen 2) - точность, удобство и скорость\nКлючевые преимущества\nApple Pencil 2-го поколения - идеальный инструмент для рисования, заметок и работы с iPad. Он сочетает точность, быстрый отклик и удобное управление, подходя как для творчества, так и для учебы или работы с документами.\nДизайн и комфорт\n• Эргономичный матовый корпус, приятный на ощупь и удобный для длительного использования.\n• Лёгкий: вес всего 20,7 г, идеально сбалансирован для рисования и письма.\n• Магнитное крепление к iPad для удобного хранения и беспроводной зарядки.\nФункции и технологии\n• Высокая чувствительность к нажатию - поддержка более 4 000 уровней давления для точного ввода.\n• Определение наклона - позволяет создавать тени и эффекты при рисовании.\n• Двойное касание (Double-Tap) - быстрое переключение между инструментами в поддерживаемых приложениях.\n• Полная совместимость с современными функциями iPadOS для заметок, черчения и графики.\nЗарядка и совместимость\n• Беспроводная зарядка через магнитное крепление на iPad.\n• Полная зарядка занимает 15-20 минут, что обеспечивает до 12 часов использования.\n• Совместимость с iPad Pro 11”, iPad Pro 12,9” (3-го поколения и новее), iPad Air (4-го поколения и новее).",
+  "short_description": "Apple Pencil 2 (Gen 2) - точность, удобство и скорость",
+  "regular_price": "11990",
+  "sale_price": null,
+  "sku": "apple-pencil-2-gen",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Планшеты > Apple > iPad"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_45124383.png.webp",
+  "gallery": [],
+  "attributes": [
+    {
+      "name": "Характеристика",
+      "options": [
+        "Описание"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Модель",
+      "options": [
+        "Apple Pencil 2 (Gen 2)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Дизайн",
+      "options": [
+        "Матовый, эргономичный, сбалансированный"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Вес",
+      "options": [
+        "20,7 г"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Длина",
+      "options": [
+        "166 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Толщина",
+      "options": [
+        "8,9 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Совместимость",
+      "options": [
+        "iPad Pro 11\", iPad Pro 12,9\" (3-го поколения и новее), iPad Air (4-го поколения и новее)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Зарядка",
+      "options": [
+        "Беспроводная через магнитное крепление на iPad"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Время полной зарядки",
+      "options": [
+        "15-20 минут"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Время работы",
+      "options": [
+        "До 12 часов непрерывного использования"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Чувствительность к нажатию",
+      "options": [
+        "Более 4 000 уровней давления"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Наклон/угол наклона",
+      "options": [
+        "Да, поддержка теней и эффектов при рисовании"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Двойное касание (Double-Tap)",
+      "options": [
+        "Да, переключение между инструментами в поддерживаемых приложениях"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Хранение",
+      "options": [
+        "Магнитное крепление на iPad"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Применение",
+      "options": [
+        "Рисование, заметки, чертежи, графика, работа с документами"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 3460
+    },
+    {
+      "key": "product_key",
+      "value": "3460_Apple Pencil 2 gen"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "3460_Apple Pencil 2 gen\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "3460_Apple Pencil 2 gen\\raw\\page.html"
+    },
+    {
+      "key": "property_31_id",
+      "value": 1442
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": "20,7 г",
+  "length": "166 мм",
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

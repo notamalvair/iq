@@ -1,0 +1,346 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4626&WF=Y&find_section_section=357&lang=ru&type=catalog",
+    "product_id": "4626",
+    "fetched_at": "2026-04-02T11:27:45.116414+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Samsung Galaxy A26 128 White Arabic - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Samsung Galaxy A26 128 White Arabic - Редактирование",
+    "product_dir": "bitrix_export_output\\4626_Samsung Galaxy A26 128 White Arabic"
+  },
+  "stats": {
+    "field_count": 109,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 3
+  },
+  "fields": {
+    "autosave_id": "2d4ed7713a3e42ade9330dcec76552ae8",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Samsung Galaxy A26 128 White Arabic",
+    "CODE": "samsung-galaxy-a26-128-white-arabic",
+    "SORT": "500",
+    "PROP[15][8717314]": "10790",
+    "PROP[15][8717315]": "10791",
+    "PROP[15][8717316]": "10792",
+    "PROP[19][n0]": "",
+    "PROP[16][4626:16]": "Samsung Galaxy A26 128 White Arabic",
+    "PROP[20][4626:20][VALUE]": "",
+    "PROP_20__4626_20__VALUE__TYPE_": "html",
+    "PROP_20__4626_20__VALUE__TEXT_": "Стильный смартфон в элегантном белом цвете, который сочетает современный внешний вид и практичность на каждый день. Samsung A26 отлично подойдёт для работы, общения и развлечений, обеспечивая стабильную и комфортную работу без лишних переплат.<br>\r\n <br>\r\n Белый корпус выглядит аккуратно и свежо, подчёркивая минималистичный дизайн устройства. Большой дисплей с чётким изображением делает просмотр контента, соцсетей и видео максимально удобным.<br>\r\n <br>\r\nКонфигурация 6 ГБ оперативной памяти и 128 ГБ встроенного хранилища позволяет быстро переключаться между приложениями и хранить всё необходимое без ограничений. Ёмкий аккумулятор обеспечивает длительную автономную работу, а камера позволяет делать качественные снимки в повседневной жизни.",
+    "PROP[21][4626:21][VALUE]": "",
+    "PROP_21__4626_21__VALUE__TYPE_": "html",
+    "PROP_21__4626_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Модель\r\n\t</td>\r\n\t<td>\r\n\t\t Samsung Galaxy A26\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t White\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 6 ГБ ОЗУ / 128 ГБ ПЗУ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Версия\r\n\t</td>\r\n\t<td>\r\n\t\t Arabic\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t 6.5\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t PLS LCD\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t Full HD+\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота обновления\r\n\t</td>\r\n\t<td>\r\n\t\t 90 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Чипсет\r\n\t</td>\r\n\t<td>\r\n\t\t Exynos\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ядер\r\n\t</td>\r\n\t<td>\r\n\t\t 8\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота\r\n\t</td>\r\n\t<td>\r\n\t\t до 2.4 ГГц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Основная\r\n\t</td>\r\n\t<td>\r\n\t\t 50 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Широкоугольная, макро\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Фронтальная\r\n\t</td>\r\n\t<td>\r\n\t\t 13 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Сеть\r\n\t</td>\r\n\t<td>\r\n\t\t 4G LTE\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Интерфейсы\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi, Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Аккумулятор\r\n\t</td>\r\n\t<td>\r\n\t\t Ёмкость\r\n\t</td>\r\n\t<td>\r\n\t\t 5000 мАч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Быстрая зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал\r\n\t</td>\r\n\t<td>\r\n\t\t Пластик\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t ~200 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Сканер отпечатка пальца, Face Unlock\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8719167][VALUE][price]": "18990",
+    "PROP[78][8719167][VALUE][city]": "2350",
+    "PROP[78][8719167][VALUE][old_price]": "18990",
+    "PROP[78][8719168][VALUE][price]": "18990",
+    "PROP[78][8719168][VALUE][city]": "1372",
+    "PROP[78][8719168][VALUE][old_price]": "18990",
+    "PROP[78][8719169][VALUE][price]": "18990",
+    "PROP[78][8719169][VALUE][city]": "3182",
+    "PROP[78][8719169][VALUE][old_price]": "18990",
+    "PROP[78][8719170][VALUE][price]": "18990",
+    "PROP[78][8719170][VALUE][city]": "2752",
+    "PROP[78][8719170][VALUE][old_price]": "18990",
+    "PROP[78][8719171][VALUE][price]": "18990",
+    "PROP[78][8719171][VALUE][city]": "3054",
+    "PROP[78][8719171][VALUE][old_price]": "18990",
+    "PROP[78][8719172][VALUE][price]": "18990",
+    "PROP[78][8719172][VALUE][city]": "2314",
+    "PROP[78][8719172][VALUE][old_price]": "18990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Samsung Galaxy A26 128GB Arabic White (Арабский белый) купить в Альметьевске | RBS",
+      "Samsung Galaxy A26 128GB Arabic White (Арабский белый) купить в Альметьевске | RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Samsung Galaxy A26 128 ГБ в цвете Arabic White (Арабский белый) в магазине RBS в Альметьевске. Стильный белый корпус, 128 ГБ памяти. Гарантия.",
+      "Купить Samsung Galaxy A26 128 ГБ в цвете Arabic White (Арабский белый) в магазине RBS в Альметьевске. Стильный белый корпус, 128 ГБ памяти. Гарантия."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Samsung Galaxy A26 128 ГБ Arabic White (Арабский белый)",
+      "Samsung Galaxy A26 128 ГБ Arabic White (Арабский белый)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Samsung Galaxy A26 Arabic White 128GB | RBS Альметьевск",
+      "Samsung Galaxy A26 Arabic White 128GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "samsung-galaxy-a26-arabic-white-#ELEMENT_ID#",
+      "samsung-galaxy-a26-arabic-white-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Samsung Galaxy A26 Arabic White 128GB | RBS Альметьевск",
+      "Samsung Galaxy A26 Arabic White 128GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "samsung-galaxy-a26-arabic-white-#ELEMENT_ID#",
+      "samsung-galaxy-a26-arabic-white-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "357",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "357",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "4626",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__4626_20__VALUE__TEXT_": {
+      "raw_html": "Стильный смартфон в элегантном белом цвете, который сочетает современный внешний вид и практичность на каждый день. Samsung A26 отлично подойдёт для работы, общения и развлечений, обеспечивая стабильную и комфортную работу без лишних переплат.<br>\r\n <br>\r\n Белый корпус выглядит аккуратно и свежо, подчёркивая минималистичный дизайн устройства. Большой дисплей с чётким изображением делает просмотр контента, соцсетей и видео максимально удобным.<br>\r\n <br>\r\nКонфигурация 6 ГБ оперативной памяти и 128 ГБ встроенного хранилища позволяет быстро переключаться между приложениями и хранить всё необходимое без ограничений. Ёмкий аккумулятор обеспечивает длительную автономную работу, а камера позволяет делать качественные снимки в повседневной жизни.",
+      "clean_text": "Стильный смартфон в элегантном белом цвете, который сочетает современный внешний вид и практичность на каждый день. Samsung A26 отлично подойдёт для работы, общения и развлечений, обеспечивая стабильную и комфортную работу без лишних переплат.\nБелый корпус выглядит аккуратно и свежо, подчёркивая минималистичный дизайн устройства. Большой дисплей с чётким изображением делает просмотр контента, соцсетей и видео максимально удобным.\nКонфигурация 6 ГБ оперативной памяти и 128 ГБ встроенного хранилища позволяет быстро переключаться между приложениями и хранить всё необходимое без ограничений. Ёмкий аккумулятор обеспечивает длительную автономную работу, а камера позволяет делать качественные снимки в повседневной жизни."
+    },
+    "PROP_21__4626_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Модель\r\n\t</td>\r\n\t<td>\r\n\t\t Samsung Galaxy A26\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t White\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 6 ГБ ОЗУ / 128 ГБ ПЗУ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Версия\r\n\t</td>\r\n\t<td>\r\n\t\t Arabic\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t 6.5\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t PLS LCD\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t Full HD+\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота обновления\r\n\t</td>\r\n\t<td>\r\n\t\t 90 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Чипсет\r\n\t</td>\r\n\t<td>\r\n\t\t Exynos\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ядер\r\n\t</td>\r\n\t<td>\r\n\t\t 8\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота\r\n\t</td>\r\n\t<td>\r\n\t\t до 2.4 ГГц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Основная\r\n\t</td>\r\n\t<td>\r\n\t\t 50 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Широкоугольная, макро\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Фронтальная\r\n\t</td>\r\n\t<td>\r\n\t\t 13 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Сеть\r\n\t</td>\r\n\t<td>\r\n\t\t 4G LTE\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Интерфейсы\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi, Bluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Аккумулятор\r\n\t</td>\r\n\t<td>\r\n\t\t Ёмкость\r\n\t</td>\r\n\t<td>\r\n\t\t 5000 мАч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Быстрая зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t Да\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал\r\n\t</td>\r\n\t<td>\r\n\t\t Пластик\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t ~200 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Сканер отпечатка пальца, Face Unlock\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nМодель\nSamsung Galaxy A26\nЦвет\nWhite\nПамять\n6 ГБ ОЗУ / 128 ГБ ПЗУ\nВерсия\nArabic\nДисплей\nДиагональ\n6.5\"\nТип дисплея\nPLS LCD\nРазрешение\nFull HD+\nЧастота обновления\n90 Гц\nПроцессор\nЧипсет\nExynos\nЯдер\n8\nЧастота\nдо 2.4 ГГц\nКамера\nОсновная\n50 МП\nДополнительно\nШирокоугольная, макро\nФронтальная\n13 МП\nСвязь\nСеть\n4G LTE\nИнтерфейсы\nWi-Fi, Bluetooth\nАккумулятор\nЁмкость\n5000 мАч\nБыстрая зарядка\nДа\nКорпус\nМатериал\nПластик\nВес\n~200 г\nДополнительно\nОсобенности\nСканер отпечатка пальца, Face Unlock"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10790",
+          "name": "4b898539d6c5d59f074182fdcd9e2f0824d0ebb75fd081cd7cd26f69d2a95341.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "67992",
+          "width": "1952",
+          "height": "2000",
+          "input_name": "PROP[15][8717314]",
+          "real_url": "https://rbs-store.ru/upload/iblock/4e2/9553ytlg3uciccgryxdiys2gy04y8xtm.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/4e2/200_200_1/9553ytlg3uciccgryxdiys2gy04y8xtm.webp"
+        },
+        {
+          "file_id": "10791",
+          "name": "fdd8dc605d1b1b94c4cf2ac298c93d12d1bdb672bb68bac21ff9b1535da3d77d.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "49078",
+          "width": "2000",
+          "height": "1999",
+          "input_name": "PROP[15][8717315]",
+          "real_url": "https://rbs-store.ru/upload/iblock/1a4/qed7dbe6tiy82g2hcmict1busk7fiqjl.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/1a4/200_200_1/qed7dbe6tiy82g2hcmict1busk7fiqjl.webp"
+        },
+        {
+          "file_id": "10792",
+          "name": "fd09482c52c90a0ab178a986d9e0e8d6500dbc67ecab03ae401e5640b5547838.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "39954",
+          "width": "2000",
+          "height": "2000",
+          "input_name": "PROP[15][8717316]",
+          "real_url": "https://rbs-store.ru/upload/iblock/378/lzlapcgwh6b16xqsp39m9qsj7courn51.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/378/200_200_1/lzlapcgwh6b16xqsp39m9qsj7courn51.webp"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10790",
+          "name": "4b898539d6c5d59f074182fdcd9e2f0824d0ebb75fd081cd7cd26f69d2a95341.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "67992",
+          "width": "1952",
+          "height": "2000",
+          "input_name": "PROP[15][8717314]",
+          "real_url": "https://rbs-store.ru/upload/iblock/4e2/9553ytlg3uciccgryxdiys2gy04y8xtm.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/4e2/200_200_1/9553ytlg3uciccgryxdiys2gy04y8xtm.webp",
+          "local_path": "photos/tr_PROPERTY_15/001_4b898539d6c5d59f074182fdcd9e2f0824d0ebb75fd081cd7cd26f69d2a95341.jpg.webp"
+        },
+        {
+          "file_id": "10791",
+          "name": "fdd8dc605d1b1b94c4cf2ac298c93d12d1bdb672bb68bac21ff9b1535da3d77d.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "49078",
+          "width": "2000",
+          "height": "1999",
+          "input_name": "PROP[15][8717315]",
+          "real_url": "https://rbs-store.ru/upload/iblock/1a4/qed7dbe6tiy82g2hcmict1busk7fiqjl.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/1a4/200_200_1/qed7dbe6tiy82g2hcmict1busk7fiqjl.webp",
+          "local_path": "photos/tr_PROPERTY_15/002_fdd8dc605d1b1b94c4cf2ac298c93d12d1bdb672bb68bac21ff9b1535da3d77d.jpg.webp"
+        },
+        {
+          "file_id": "10792",
+          "name": "fd09482c52c90a0ab178a986d9e0e8d6500dbc67ecab03ae401e5640b5547838.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "39954",
+          "width": "2000",
+          "height": "2000",
+          "input_name": "PROP[15][8717316]",
+          "real_url": "https://rbs-store.ru/upload/iblock/378/lzlapcgwh6b16xqsp39m9qsj7courn51.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/378/200_200_1/lzlapcgwh6b16xqsp39m9qsj7courn51.webp",
+          "local_path": "photos/tr_PROPERTY_15/003_fd09482c52c90a0ab178a986d9e0e8d6500dbc67ecab03ae401e5640b5547838.jpg.webp"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/4e2/9553ytlg3uciccgryxdiys2gy04y8xtm.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/4e2/9553ytlg3uciccgryxdiys2gy04y8xtm.webp",
+      "name": "4b898539d6c5d59f074182fdcd9e2f0824d0ebb75fd081cd7cd26f69d2a95341.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_4b898539d6c5d59f074182fdcd9e2f0824d0ebb75fd081cd7cd26f69d2a95341.jpg.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/1a4/qed7dbe6tiy82g2hcmict1busk7fiqjl.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/1a4/qed7dbe6tiy82g2hcmict1busk7fiqjl.webp",
+      "name": "fdd8dc605d1b1b94c4cf2ac298c93d12d1bdb672bb68bac21ff9b1535da3d77d.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_fdd8dc605d1b1b94c4cf2ac298c93d12d1bdb672bb68bac21ff9b1535da3d77d.jpg.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/378/lzlapcgwh6b16xqsp39m9qsj7courn51.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/378/lzlapcgwh6b16xqsp39m9qsj7courn51.webp",
+      "name": "fd09482c52c90a0ab178a986d9e0e8d6500dbc67ecab03ae401e5640b5547838.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_fd09482c52c90a0ab178a986d9e0e8d6500dbc67ecab03ae401e5640b5547838.jpg.webp"
+    }
+  ],
+  "page_photo_candidates": []
+}

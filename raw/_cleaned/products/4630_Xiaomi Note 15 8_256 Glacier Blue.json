@@ -1,0 +1,405 @@
+{
+  "product_id": 4630,
+  "product_key": "4630_Xiaomi Note 15 8_256 Glacier Blue",
+  "name": "Xiaomi Note 15 8/256 Glacier Blue",
+  "code": "xiaomi-note-15-8-256-glacier-blue",
+  "active": true,
+  "sort": 500,
+  "description": "Современный смартфон с акцентом на стиль и производительность. Redmi Note 15 в цвете Glacier Blue - это свежий, лёгкий оттенок, который подчёркивает технологичность устройства и выделяет его среди классических решений.\nБольшой AMOLED-дисплей с частотой обновления 120 Гц обеспечивает яркую, насыщенную и максимально плавную картинку - комфортно как для просмотра видео, так и для игр или повседневного использования.\nКонфигурация 8 ГБ оперативной памяти и 256 ГБ хранилища даёт уверенную производительность и большой запас памяти для приложений, фото и видео. Смартфон легко справляется с многозадачностью и повседневными нагрузками.\nОсновная камера высокого разрешения позволяет делать чёткие и детализированные снимки, а аккумулятор ёмкостью более 5500 мАч обеспечивает длительную автономную работу без частой подзарядки.",
+  "specifications_text": "Основные характеристики\nМодель: Xiaomi Redmi Note 15\nЦвет: Glacier Blue\nПамять: 8 ГБ ОЗУ / 256 ГБ ПЗУ\nSIM: Dual SIM\nДисплей\nДиагональ: 6.77\"\nТип дисплея: AMOLED\nРазрешение: 2392 × 1080 (FHD+)\nЧастота обновления: 120 Гц\nПроцессор\nЧипсет: MediaTek Helio G100-Ultra\nЯдер: 8\nЧастота: до 2.2 ГГц\nКамера\nОсновная: 108 МП + 2 МП\nФронтальная: 20 МП\nВидео: Full HD / 4K\nСвязь\nСеть: 4G / 5G\nИнтерфейсы: Wi-Fi, Bluetooth, NFC\nАккумулятор\nЁмкость: 5520 мАч\nБыстрая зарядка: 33W\nКорпус\nВес: ~178 г\nЗащита: IP54/IP64 (в зависимости от версии)\nДополнительно\nОсобенности: Сканер отпечатка в экране, Face Unlock, стереодинамики, IR-порт",
+  "specifications": [
+    {
+      "section": "Основные характеристики",
+      "name": "Модель",
+      "value": "Xiaomi Redmi Note 15"
+    },
+    {
+      "section": "Основные характеристики",
+      "name": "Цвет",
+      "value": "Glacier Blue"
+    },
+    {
+      "section": "Основные характеристики",
+      "name": "Память",
+      "value": "8 ГБ ОЗУ / 256 ГБ ПЗУ"
+    },
+    {
+      "section": "Основные характеристики",
+      "name": "SIM",
+      "value": "Dual SIM"
+    },
+    {
+      "section": "Дисплей",
+      "name": "Диагональ",
+      "value": "6.77\""
+    },
+    {
+      "section": "Дисплей",
+      "name": "Тип дисплея",
+      "value": "AMOLED"
+    },
+    {
+      "section": "Дисплей",
+      "name": "Разрешение",
+      "value": "2392 × 1080 (FHD+)"
+    },
+    {
+      "section": "Дисплей",
+      "name": "Частота обновления",
+      "value": "120 Гц"
+    },
+    {
+      "section": "Процессор",
+      "name": "Чипсет",
+      "value": "MediaTek Helio G100-Ultra"
+    },
+    {
+      "section": "Процессор",
+      "name": "Ядер",
+      "value": "8"
+    },
+    {
+      "section": "Процессор",
+      "name": "Частота",
+      "value": "до 2.2 ГГц"
+    },
+    {
+      "section": "Камера",
+      "name": "Основная",
+      "value": "108 МП + 2 МП"
+    },
+    {
+      "section": "Камера",
+      "name": "Фронтальная",
+      "value": "20 МП"
+    },
+    {
+      "section": "Камера",
+      "name": "Видео",
+      "value": "Full HD / 4K"
+    },
+    {
+      "section": "Связь",
+      "name": "Сеть",
+      "value": "4G / 5G"
+    },
+    {
+      "section": "Связь",
+      "name": "Интерфейсы",
+      "value": "Wi-Fi, Bluetooth, NFC"
+    },
+    {
+      "section": "Аккумулятор",
+      "name": "Ёмкость",
+      "value": "5520 мАч"
+    },
+    {
+      "section": "Аккумулятор",
+      "name": "Быстрая зарядка",
+      "value": "33W"
+    },
+    {
+      "section": "Корпус",
+      "name": "Вес",
+      "value": "~178 г"
+    },
+    {
+      "section": "Корпус",
+      "name": "Защита",
+      "value": "IP54/IP64 (в зависимости от версии)"
+    },
+    {
+      "section": "Дополнительно",
+      "name": "Особенности",
+      "value": "Сканер отпечатка в экране, Face Unlock, стереодинамики, IR-порт"
+    }
+  ],
+  "category_path": [
+    "Электроника",
+    "Смартфоны",
+    "Xiaomi"
+  ],
+  "categories": [
+    "Электроника > Смартфоны > Xiaomi"
+  ],
+  "prices": [
+    {
+      "city_id": "2350",
+      "price": 18990,
+      "old_price": 18990
+    },
+    {
+      "city_id": "1372",
+      "price": 18990,
+      "old_price": 18990
+    },
+    {
+      "city_id": "3182",
+      "price": 18990,
+      "old_price": 18990
+    },
+    {
+      "city_id": "2752",
+      "price": 18990,
+      "old_price": 18990
+    },
+    {
+      "city_id": "3054",
+      "price": 18990,
+      "old_price": 18990
+    },
+    {
+      "city_id": "2314",
+      "price": 18990,
+      "old_price": 18990
+    }
+  ],
+  "relations": {
+    "property_29_id": null,
+    "property_31_id": null,
+    "property_30_ids": [],
+    "property_32_ids": []
+  },
+  "photos": [
+    "photos/tr_PROPERTY_15/001_9b5dd0cc0ee01105383cb3ba7d841ed99ab28fa7002dbd67f10bafc03dba5f07.jpg.webp",
+    "photos/tr_PROPERTY_15/002_7f052922658faae75bcba1ec7d0cefa75d0bb568ca7e7ec68c205edb5f28174c.jpg.webp",
+    "photos/tr_PROPERTY_15/003_7a41ff0d15d3218871b8bf89d8f4e0a656e675662f36b09ea38a65a203d8099a.jpg.webp"
+  ],
+  "source": {
+    "product_json_path": "4630_Xiaomi Note 15 8_256 Glacier Blue\\etl\\product.json",
+    "page_html_path": "4630_Xiaomi Note 15 8_256 Glacier Blue\\raw\\page.html"
+  },
+  "woocommerce": {
+    "name": "Xiaomi Note 15 8/256 Glacier Blue",
+    "description": "Современный смартфон с акцентом на стиль и производительность. Redmi Note 15 в цвете Glacier Blue - это свежий, лёгкий оттенок, который подчёркивает технологичность устройства и выделяет его среди классических решений.\nБольшой AMOLED-дисплей с частотой обновления 120 Гц обеспечивает яркую, насыщенную и максимально плавную картинку - комфортно как для просмотра видео, так и для игр или повседневного использования.\nКонфигурация 8 ГБ оперативной памяти и 256 ГБ хранилища даёт уверенную производительность и большой запас памяти для приложений, фото и видео. Смартфон легко справляется с многозадачностью и повседневными нагрузками.\nОсновная камера высокого разрешения позволяет делать чёткие и детализированные снимки, а аккумулятор ёмкостью более 5500 мАч обеспечивает длительную автономную работу без частой подзарядки.",
+    "short_description": "Современный смартфон с акцентом на стиль и производительность. Redmi Note 15 в цвете Glacier Blue - это свежий, лёгкий оттенок, который подчёркивает технологичность устройства и выделяет его среди классических решений.",
+    "regular_price": "18990",
+    "sale_price": null,
+    "sku": "xiaomi-note-15-8-256-glacier-blue",
+    "stock_quantity": null,
+    "categories": [
+      "Электроника > Смартфоны > Xiaomi"
+    ],
+    "image": "photos/tr_PROPERTY_15/001_9b5dd0cc0ee01105383cb3ba7d841ed99ab28fa7002dbd67f10bafc03dba5f07.jpg.webp",
+    "gallery": [
+      "photos/tr_PROPERTY_15/002_7f052922658faae75bcba1ec7d0cefa75d0bb568ca7e7ec68c205edb5f28174c.jpg.webp",
+      "photos/tr_PROPERTY_15/003_7a41ff0d15d3218871b8bf89d8f4e0a656e675662f36b09ea38a65a203d8099a.jpg.webp"
+    ],
+    "attributes": [
+      {
+        "name": "Модель",
+        "options": [
+          "Xiaomi Redmi Note 15"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 1
+      },
+      {
+        "name": "Цвет",
+        "options": [
+          "Glacier Blue"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 2
+      },
+      {
+        "name": "Память",
+        "options": [
+          "8 ГБ ОЗУ / 256 ГБ ПЗУ"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 3
+      },
+      {
+        "name": "SIM",
+        "options": [
+          "Dual SIM"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 4
+      },
+      {
+        "name": "Диагональ",
+        "options": [
+          "6.77\""
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 5
+      },
+      {
+        "name": "Тип дисплея",
+        "options": [
+          "AMOLED"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 6
+      },
+      {
+        "name": "Разрешение",
+        "options": [
+          "2392 × 1080 (FHD+)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 7
+      },
+      {
+        "name": "Частота обновления",
+        "options": [
+          "120 Гц"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 8
+      },
+      {
+        "name": "Чипсет",
+        "options": [
+          "MediaTek Helio G100-Ultra"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 9
+      },
+      {
+        "name": "Ядер",
+        "options": [
+          "8"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 10
+      },
+      {
+        "name": "Частота",
+        "options": [
+          "до 2.2 ГГц"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 11
+      },
+      {
+        "name": "Основная",
+        "options": [
+          "108 МП + 2 МП"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 12
+      },
+      {
+        "name": "Фронтальная",
+        "options": [
+          "20 МП"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 13
+      },
+      {
+        "name": "Видео",
+        "options": [
+          "Full HD / 4K"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 14
+      },
+      {
+        "name": "Сеть",
+        "options": [
+          "4G / 5G"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 15
+      },
+      {
+        "name": "Интерфейсы",
+        "options": [
+          "Wi-Fi, Bluetooth, NFC"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 16
+      },
+      {
+        "name": "Ёмкость",
+        "options": [
+          "5520 мАч"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 17
+      },
+      {
+        "name": "Быстрая зарядка",
+        "options": [
+          "33W"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 18
+      },
+      {
+        "name": "Вес",
+        "options": [
+          "~178 г"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 19
+      },
+      {
+        "name": "Защита",
+        "options": [
+          "IP54/IP64 (в зависимости от версии)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 20
+      },
+      {
+        "name": "Особенности",
+        "options": [
+          "Сканер отпечатка в экране, Face Unlock, стереодинамики, IR-порт"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 21
+      }
+    ],
+    "meta": [
+      {
+        "key": "source_product_id",
+        "value": 4630
+      },
+      {
+        "key": "product_key",
+        "value": "4630_Xiaomi Note 15 8_256 Glacier Blue"
+      },
+      {
+        "key": "source_product_json_path",
+        "value": "4630_Xiaomi Note 15 8_256 Glacier Blue\\etl\\product.json"
+      },
+      {
+        "key": "source_page_html_path",
+        "value": "4630_Xiaomi Note 15 8_256 Glacier Blue\\raw\\page.html"
+      }
+    ],
+    "tags": [],
+    "status": "publish",
+    "weight": "~178 г",
+    "length": null,
+    "width": null,
+    "height": null,
+    "mapping_source": "mapping.php"
+  }
+}

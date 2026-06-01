@@ -1,0 +1,498 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=3456&WF=Y&find_section_section=308&lang=ru&type=catalog",
+    "product_id": "3456",
+    "fetched_at": "2026-04-02T11:14:42.350974+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: AirPods Pro 3 - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: AirPods Pro 3 - Редактирование",
+    "product_dir": "bitrix_export_output\\3456_AirPods Pro 3"
+  },
+  "stats": {
+    "field_count": 125,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 7
+  },
+  "fields": {
+    "autosave_id": "2a45a45aded2234a447d81a449ee03225",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "AirPods Pro 3",
+    "CODE": "airpods-pro-3",
+    "SORT": "500",
+    "PROP[15][7400967]": "10380",
+    "PROP[15][7400968]": "10381",
+    "PROP[15][7400969]": "10383",
+    "PROP[15][7400970]": "10384",
+    "PROP[15][7400971]": "10385",
+    "PROP[15][7400972]": "10386",
+    "PROP[15][7400973]": "10387",
+    "PROP[19][n0]": "",
+    "PROP[16][3456:16]": "AirPods Pro 3",
+    "PROP[20][3456:20][VALUE]": "",
+    "PROP_20__3456_20__VALUE__TYPE_": "html",
+    "PROP_20__3456_20__VALUE__TEXT_": "Apple AirPods Pro 3 — качественный звук и полный контроль<br>\r\n <br>\r\n Ключевые преимущества<br>\r\n <br>\r\n AirPods Pro 3 — обновлённые наушники с активным шумоподавлением (ANC) и пространственным звуком, обеспечивающие чистое и реалистичное воспроизведение музыки, подкастов и звонков. Наушники сочетают комфорт, современный дизайн и передовые технологии.<br>\r\n <br>\r\n Дизайн и комфорт<br>\r\n • Компактные вакуумные наушники с силиконовыми амбушюрами для плотной посадки.<br>\r\n • Лёгкие и эргономичные: каждый наушник весит около 5,3 г, корпус кейса — 51,3 г.<br>\r\n • Новая форма амбушюр улучшает герметичность и эффективность шумоподавления.<br>\r\n <br>\r\n Звук и технологии<br>\r\n • Активное шумоподавление (ANC) блокирует внешние шумы.<br>\r\n • Прозрачный режим позволяет слышать окружающий мир без снятия наушников.<br>\r\n • Пространственный звук с динамическим отслеживанием головы (Spatial Audio) создаёт эффект 3D-звука.<br>\r\n • Адаптивный эквалайзер автоматически подстраивает звук под форму уха.<br>\r\n <br>\r\n Производительность и автономность<br>\r\n • Чип Apple H2 обеспечивает стабильное соединение, быстрый отклик и оптимизацию энергопотребления.<br>\r\n • Время работы наушников до 6 часов с включённым ANC, до 30 часов с кейсом.<br>\r\n • Быстрая зарядка: 5 минут зарядки обеспечивают до 1 часа воспроизведения.<br>\r\n • Поддержка беспроводной зарядки MagSafe, Qi и через USB-C.<br>\r\n <br>\r\n Связь и совместимость<br>\r\n • Подключение через Bluetooth 5.3 к iPhone, iPad, Mac и Apple Watch.<br>\r\n • Синхронизация между устройствами Apple через iCloud.<br>\r\n • Автоматическое переключение между устройствами без переподключения.<br>\r\n <br>\r\n Надёжность и защита<br>\r\n • Влагозащита IPX4 — устойчивость к поту и дождю.<br>\r\n • Прочный кейс защищает наушники от ударов и повреждений.<br>\r\n <br>\r\n Для кого AirPods Pro 3<br>\r\n • Для тех, кто ценит комфорт и качественный звук при прослушивании музыки и звонках.<br>\r\n • Для любителей фильмов и игр с 3D-звуком.<br>\r\n • Для активных пользователей, которым важны функции шумоподавления и прозрачного режима.",
+    "PROP[21][3456:21][VALUE]": "",
+    "PROP_21__3456_21__VALUE__TYPE_": "html",
+    "PROP_21__3456_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\tХарактеристика\r\n\t</td>\r\n\t<td>\r\n\t\tОписание\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМодель\r\n\t</td>\r\n\t<td>\r\n\t\tAirPods Pro 3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТип наушников\r\n\t</td>\r\n\t<td>\r\n\t\tВакуумные, внутриканальные\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес наушника\r\n\t</td>\r\n\t<td>\r\n\t\t5,3 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес кейса\r\n\t</td>\r\n\t<td>\r\n\t\t51,3 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tАктивное шумоподавление (ANC)\r\n\t</td>\r\n\t<td>\r\n\t\tДа, нового поколения\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПрозрачный режим\r\n\t</td>\r\n\t<td>\r\n\t\tДа, для слышимости окружающей среды\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПространственный звук (Spatial Audio)\r\n\t</td>\r\n\t<td>\r\n\t\tДа, с динамическим отслеживанием головы\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tАдаптивный эквалайзер\r\n\t</td>\r\n\t<td>\r\n\t\tАвтоматическая подстройка под форму уха\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЧип\r\n\t</td>\r\n\t<td>\r\n\t\tApple H2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВремя работы наушников\r\n\t</td>\r\n\t<td>\r\n\t\tДо 6 часов с включённым ANC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВремя работы с кейсом\r\n\t</td>\r\n\t<td>\r\n\t\tДо 30 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tБыстрая зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t5 минут → до 1 часа воспроизведения\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПоддержка зарядки\r\n\t</td>\r\n\t<td>\r\n\t\tБеспроводная MagSafe, Qi и USB-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tBluetooth\r\n\t</td>\r\n\t<td>\r\n\t\tВерсия 5.3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСовместимость\r\n\t</td>\r\n\t<td>\r\n\t\tiPhone, iPad, Mac, Apple Watch; автоматическое переключение через iCloud\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВлагозащита\r\n\t</td>\r\n\t<td>\r\n\t\tIPX4 (пот, дождь)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПрочность\r\n\t</td>\r\n\t<td>\r\n\t\tПрочный кейс защищает наушники от ударов и повреждений\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tКомплектация\r\n\t</td>\r\n\t<td>\r\n\t\tНаушники, зарядный кейс, кабель USB-C\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][3456:31]": "1442",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8727317][VALUE][price]": "34990",
+    "PROP[78][8727317][VALUE][city]": "",
+    "PROP[78][8727317][VALUE][old_price]": "",
+    "PROP[78][8727318][VALUE][price]": "25990",
+    "PROP[78][8727318][VALUE][city]": "2350",
+    "PROP[78][8727318][VALUE][old_price]": "27990",
+    "PROP[78][8727319][VALUE][price]": "25990",
+    "PROP[78][8727319][VALUE][city]": "1372",
+    "PROP[78][8727319][VALUE][old_price]": "27990",
+    "PROP[78][8727320][VALUE][price]": "25990",
+    "PROP[78][8727320][VALUE][city]": "3182",
+    "PROP[78][8727320][VALUE][old_price]": "27990",
+    "PROP[78][8727321][VALUE][price]": "25990",
+    "PROP[78][8727321][VALUE][city]": "2752",
+    "PROP[78][8727321][VALUE][old_price]": "27990",
+    "PROP[78][8727322][VALUE][price]": "25990",
+    "PROP[78][8727322][VALUE][city]": "3054",
+    "PROP[78][8727322][VALUE][old_price]": "27990",
+    "PROP[78][8727323][VALUE][price]": "34990",
+    "PROP[78][8727323][VALUE][city]": "2344",
+    "PROP[78][8727323][VALUE][old_price]": "45990",
+    "PROP[78][8727324][VALUE][price]": "25990",
+    "PROP[78][8727324][VALUE][city]": "2314",
+    "PROP[78][8727324][VALUE][old_price]": "27990",
+    "PROP[78][8727325][VALUE][price]": "34990",
+    "PROP[78][8727325][VALUE][city]": "2347",
+    "PROP[78][8727325][VALUE][old_price]": "45990",
+    "PROP[78][8727326][VALUE][price]": "20490",
+    "PROP[78][8727326][VALUE][city]": "2345",
+    "PROP[78][8727326][VALUE][old_price]": "37990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Apple AirPods Pro 3 купить в Альметьевске | Магазин RBS",
+      "Apple AirPods Pro 3 купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Apple AirPods Pro 3 в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование. Беспроводные наушники с активным шумоподавлением.",
+      "Купить Apple AirPods Pro 3 в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование. Беспроводные наушники с активным шумоподавлением."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Apple AirPods Pro 3",
+      "Apple AirPods Pro 3"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple AirPods Pro 3 | RBS Альметьевск",
+      "Apple AirPods Pro 3 | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-airpods-pro-3-#ELEMENT_ID#",
+      "apple-airpods-pro-3-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple AirPods Pro 3 | RBS Альметьевск",
+      "Apple AirPods Pro 3 | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-airpods-pro-3-#ELEMENT_ID#",
+      "apple-airpods-pro-3-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "308",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "308",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "3456",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__3456_20__VALUE__TEXT_": {
+      "raw_html": "Apple AirPods Pro 3 — качественный звук и полный контроль<br>\r\n <br>\r\n Ключевые преимущества<br>\r\n <br>\r\n AirPods Pro 3 — обновлённые наушники с активным шумоподавлением (ANC) и пространственным звуком, обеспечивающие чистое и реалистичное воспроизведение музыки, подкастов и звонков. Наушники сочетают комфорт, современный дизайн и передовые технологии.<br>\r\n <br>\r\n Дизайн и комфорт<br>\r\n • Компактные вакуумные наушники с силиконовыми амбушюрами для плотной посадки.<br>\r\n • Лёгкие и эргономичные: каждый наушник весит около 5,3 г, корпус кейса — 51,3 г.<br>\r\n • Новая форма амбушюр улучшает герметичность и эффективность шумоподавления.<br>\r\n <br>\r\n Звук и технологии<br>\r\n • Активное шумоподавление (ANC) блокирует внешние шумы.<br>\r\n • Прозрачный режим позволяет слышать окружающий мир без снятия наушников.<br>\r\n • Пространственный звук с динамическим отслеживанием головы (Spatial Audio) создаёт эффект 3D-звука.<br>\r\n • Адаптивный эквалайзер автоматически подстраивает звук под форму уха.<br>\r\n <br>\r\n Производительность и автономность<br>\r\n • Чип Apple H2 обеспечивает стабильное соединение, быстрый отклик и оптимизацию энергопотребления.<br>\r\n • Время работы наушников до 6 часов с включённым ANC, до 30 часов с кейсом.<br>\r\n • Быстрая зарядка: 5 минут зарядки обеспечивают до 1 часа воспроизведения.<br>\r\n • Поддержка беспроводной зарядки MagSafe, Qi и через USB-C.<br>\r\n <br>\r\n Связь и совместимость<br>\r\n • Подключение через Bluetooth 5.3 к iPhone, iPad, Mac и Apple Watch.<br>\r\n • Синхронизация между устройствами Apple через iCloud.<br>\r\n • Автоматическое переключение между устройствами без переподключения.<br>\r\n <br>\r\n Надёжность и защита<br>\r\n • Влагозащита IPX4 — устойчивость к поту и дождю.<br>\r\n • Прочный кейс защищает наушники от ударов и повреждений.<br>\r\n <br>\r\n Для кого AirPods Pro 3<br>\r\n • Для тех, кто ценит комфорт и качественный звук при прослушивании музыки и звонках.<br>\r\n • Для любителей фильмов и игр с 3D-звуком.<br>\r\n • Для активных пользователей, которым важны функции шумоподавления и прозрачного режима.",
+      "clean_text": "Apple AirPods Pro 3 — качественный звук и полный контроль\nКлючевые преимущества\nAirPods Pro 3 — обновлённые наушники с активным шумоподавлением (ANC) и пространственным звуком, обеспечивающие чистое и реалистичное воспроизведение музыки, подкастов и звонков. Наушники сочетают комфорт, современный дизайн и передовые технологии.\nДизайн и комфорт\n• Компактные вакуумные наушники с силиконовыми амбушюрами для плотной посадки.\n• Лёгкие и эргономичные: каждый наушник весит около 5,3 г, корпус кейса — 51,3 г.\n• Новая форма амбушюр улучшает герметичность и эффективность шумоподавления.\nЗвук и технологии\n• Активное шумоподавление (ANC) блокирует внешние шумы.\n• Прозрачный режим позволяет слышать окружающий мир без снятия наушников.\n• Пространственный звук с динамическим отслеживанием головы (Spatial Audio) создаёт эффект 3D-звука.\n• Адаптивный эквалайзер автоматически подстраивает звук под форму уха.\nПроизводительность и автономность\n• Чип Apple H2 обеспечивает стабильное соединение, быстрый отклик и оптимизацию энергопотребления.\n• Время работы наушников до 6 часов с включённым ANC, до 30 часов с кейсом.\n• Быстрая зарядка: 5 минут зарядки обеспечивают до 1 часа воспроизведения.\n• Поддержка беспроводной зарядки MagSafe, Qi и через USB-C.\nСвязь и совместимость\n• Подключение через Bluetooth 5.3 к iPhone, iPad, Mac и Apple Watch.\n• Синхронизация между устройствами Apple через iCloud.\n• Автоматическое переключение между устройствами без переподключения.\nНадёжность и защита\n• Влагозащита IPX4 — устойчивость к поту и дождю.\n• Прочный кейс защищает наушники от ударов и повреждений.\nДля кого AirPods Pro 3\n• Для тех, кто ценит комфорт и качественный звук при прослушивании музыки и звонках.\n• Для любителей фильмов и игр с 3D-звуком.\n• Для активных пользователей, которым важны функции шумоподавления и прозрачного режима."
+    },
+    "PROP_21__3456_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\tХарактеристика\r\n\t</td>\r\n\t<td>\r\n\t\tОписание\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМодель\r\n\t</td>\r\n\t<td>\r\n\t\tAirPods Pro 3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТип наушников\r\n\t</td>\r\n\t<td>\r\n\t\tВакуумные, внутриканальные\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес наушника\r\n\t</td>\r\n\t<td>\r\n\t\t5,3 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес кейса\r\n\t</td>\r\n\t<td>\r\n\t\t51,3 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tАктивное шумоподавление (ANC)\r\n\t</td>\r\n\t<td>\r\n\t\tДа, нового поколения\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПрозрачный режим\r\n\t</td>\r\n\t<td>\r\n\t\tДа, для слышимости окружающей среды\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПространственный звук (Spatial Audio)\r\n\t</td>\r\n\t<td>\r\n\t\tДа, с динамическим отслеживанием головы\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tАдаптивный эквалайзер\r\n\t</td>\r\n\t<td>\r\n\t\tАвтоматическая подстройка под форму уха\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЧип\r\n\t</td>\r\n\t<td>\r\n\t\tApple H2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВремя работы наушников\r\n\t</td>\r\n\t<td>\r\n\t\tДо 6 часов с включённым ANC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВремя работы с кейсом\r\n\t</td>\r\n\t<td>\r\n\t\tДо 30 часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tБыстрая зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t5 минут → до 1 часа воспроизведения\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПоддержка зарядки\r\n\t</td>\r\n\t<td>\r\n\t\tБеспроводная MagSafe, Qi и USB-C\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tBluetooth\r\n\t</td>\r\n\t<td>\r\n\t\tВерсия 5.3\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСовместимость\r\n\t</td>\r\n\t<td>\r\n\t\tiPhone, iPad, Mac, Apple Watch; автоматическое переключение через iCloud\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВлагозащита\r\n\t</td>\r\n\t<td>\r\n\t\tIPX4 (пот, дождь)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПрочность\r\n\t</td>\r\n\t<td>\r\n\t\tПрочный кейс защищает наушники от ударов и повреждений\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tКомплектация\r\n\t</td>\r\n\t<td>\r\n\t\tНаушники, зарядный кейс, кабель USB-C\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Характеристика\nОписание\nМодель\nAirPods Pro 3\nТип наушников\nВакуумные, внутриканальные\nВес наушника\n5,3 г\nВес кейса\n51,3 г\nАктивное шумоподавление (ANC)\nДа, нового поколения\nПрозрачный режим\nДа, для слышимости окружающей среды\nПространственный звук (Spatial Audio)\nДа, с динамическим отслеживанием головы\nАдаптивный эквалайзер\nАвтоматическая подстройка под форму уха\nЧип\nApple H2\nВремя работы наушников\nДо 6 часов с включённым ANC\nВремя работы с кейсом\nДо 30 часов\nБыстрая зарядка\n5 минут → до 1 часа воспроизведения\nПоддержка зарядки\nБеспроводная MagSafe, Qi и USB-C\nBluetooth\nВерсия 5.3\nСовместимость\niPhone, iPad, Mac, Apple Watch; автоматическое переключение через iCloud\nВлагозащита\nIPX4 (пот, дождь)\nПрочность\nПрочный кейс защищает наушники от ударов и повреждений\nКомплектация\nНаушники, зарядный кейс, кабель USB-C"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10380",
+          "name": "1vklxgkx4s26vrs8g8p75rvfv8vmw0lj.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "100567",
+          "width": "800",
+          "height": "800",
+          "input_name": "PROP[15][7400967]",
+          "real_url": "https://rbs-store.ru/upload/iblock/438/2yiooupgtxmpbkr7hxuy68wrkpo3jivs.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/438/200_200_1/2yiooupgtxmpbkr7hxuy68wrkpo3jivs.jpg"
+        },
+        {
+          "file_id": "10381",
+          "name": "xqe28k5iti3pywa8jixigb68w5km3wb7.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "121151",
+          "width": "736",
+          "height": "800",
+          "input_name": "PROP[15][7400968]",
+          "real_url": "https://rbs-store.ru/upload/iblock/9e5/0e4921rv8p1klz8tnuh26getwqpsm9sq.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/9e5/200_200_1/0e4921rv8p1klz8tnuh26getwqpsm9sq.jpg"
+        },
+        {
+          "file_id": "10383",
+          "name": "nno2mj487uujkw50amim2vockrun5gdc.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "86482",
+          "width": "800",
+          "height": "800",
+          "input_name": "PROP[15][7400969]",
+          "real_url": "https://rbs-store.ru/upload/iblock/56e/4cdk0itov5vofc933d29wmidw3bkp1y3.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/56e/200_200_1/4cdk0itov5vofc933d29wmidw3bkp1y3.jpg"
+        },
+        {
+          "file_id": "10384",
+          "name": "2k455v2d1u08bssn8d62tlkfug50445p.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "69518",
+          "width": "800",
+          "height": "800",
+          "input_name": "PROP[15][7400970]",
+          "real_url": "https://rbs-store.ru/upload/iblock/cec/zwqsxsigks7j5d5e1gy3e32r7xwxt7nw.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/cec/200_200_1/zwqsxsigks7j5d5e1gy3e32r7xwxt7nw.jpg"
+        },
+        {
+          "file_id": "10385",
+          "name": "czlnr8w6ymjk0nswfwey5fuhxl0i88dj.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "105313",
+          "width": "800",
+          "height": "800",
+          "input_name": "PROP[15][7400971]",
+          "real_url": "https://rbs-store.ru/upload/iblock/419/xmgighkxutygb6gltlanacnfzabam49k.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/419/200_200_1/xmgighkxutygb6gltlanacnfzabam49k.jpg"
+        },
+        {
+          "file_id": "10386",
+          "name": "0l0jf8zwmmxc8reueygcemwj1f8pukbf.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "116942",
+          "width": "800",
+          "height": "800",
+          "input_name": "PROP[15][7400972]",
+          "real_url": "https://rbs-store.ru/upload/iblock/618/d2d8wfpms1lk3apwoikvl8z8a781btlx.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/618/200_200_1/d2d8wfpms1lk3apwoikvl8z8a781btlx.jpg"
+        },
+        {
+          "file_id": "10387",
+          "name": "zgloutnnqshyynwrqeizso68g5d3kd64.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "120576",
+          "width": "800",
+          "height": "800",
+          "input_name": "PROP[15][7400973]",
+          "real_url": "https://rbs-store.ru/upload/iblock/f18/q3x19v5clbl5h2lrs7lah1e79wbcbely.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/f18/200_200_1/q3x19v5clbl5h2lrs7lah1e79wbcbely.jpg"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10380",
+          "name": "1vklxgkx4s26vrs8g8p75rvfv8vmw0lj.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "100567",
+          "width": "800",
+          "height": "800",
+          "input_name": "PROP[15][7400967]",
+          "real_url": "https://rbs-store.ru/upload/iblock/438/2yiooupgtxmpbkr7hxuy68wrkpo3jivs.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/438/200_200_1/2yiooupgtxmpbkr7hxuy68wrkpo3jivs.jpg",
+          "local_path": "photos/tr_PROPERTY_15/001_1vklxgkx4s26vrs8g8p75rvfv8vmw0lj.jpg"
+        },
+        {
+          "file_id": "10381",
+          "name": "xqe28k5iti3pywa8jixigb68w5km3wb7.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "121151",
+          "width": "736",
+          "height": "800",
+          "input_name": "PROP[15][7400968]",
+          "real_url": "https://rbs-store.ru/upload/iblock/9e5/0e4921rv8p1klz8tnuh26getwqpsm9sq.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/9e5/200_200_1/0e4921rv8p1klz8tnuh26getwqpsm9sq.jpg",
+          "local_path": "photos/tr_PROPERTY_15/002_xqe28k5iti3pywa8jixigb68w5km3wb7.jpg"
+        },
+        {
+          "file_id": "10383",
+          "name": "nno2mj487uujkw50amim2vockrun5gdc.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "86482",
+          "width": "800",
+          "height": "800",
+          "input_name": "PROP[15][7400969]",
+          "real_url": "https://rbs-store.ru/upload/iblock/56e/4cdk0itov5vofc933d29wmidw3bkp1y3.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/56e/200_200_1/4cdk0itov5vofc933d29wmidw3bkp1y3.jpg",
+          "local_path": "photos/tr_PROPERTY_15/003_nno2mj487uujkw50amim2vockrun5gdc.jpg"
+        },
+        {
+          "file_id": "10384",
+          "name": "2k455v2d1u08bssn8d62tlkfug50445p.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "69518",
+          "width": "800",
+          "height": "800",
+          "input_name": "PROP[15][7400970]",
+          "real_url": "https://rbs-store.ru/upload/iblock/cec/zwqsxsigks7j5d5e1gy3e32r7xwxt7nw.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/cec/200_200_1/zwqsxsigks7j5d5e1gy3e32r7xwxt7nw.jpg",
+          "local_path": "photos/tr_PROPERTY_15/004_2k455v2d1u08bssn8d62tlkfug50445p.jpg"
+        },
+        {
+          "file_id": "10385",
+          "name": "czlnr8w6ymjk0nswfwey5fuhxl0i88dj.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "105313",
+          "width": "800",
+          "height": "800",
+          "input_name": "PROP[15][7400971]",
+          "real_url": "https://rbs-store.ru/upload/iblock/419/xmgighkxutygb6gltlanacnfzabam49k.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/419/200_200_1/xmgighkxutygb6gltlanacnfzabam49k.jpg",
+          "local_path": "photos/tr_PROPERTY_15/005_czlnr8w6ymjk0nswfwey5fuhxl0i88dj.jpg"
+        },
+        {
+          "file_id": "10386",
+          "name": "0l0jf8zwmmxc8reueygcemwj1f8pukbf.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "116942",
+          "width": "800",
+          "height": "800",
+          "input_name": "PROP[15][7400972]",
+          "real_url": "https://rbs-store.ru/upload/iblock/618/d2d8wfpms1lk3apwoikvl8z8a781btlx.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/618/200_200_1/d2d8wfpms1lk3apwoikvl8z8a781btlx.jpg",
+          "local_path": "photos/tr_PROPERTY_15/006_0l0jf8zwmmxc8reueygcemwj1f8pukbf.jpg"
+        },
+        {
+          "file_id": "10387",
+          "name": "zgloutnnqshyynwrqeizso68g5d3kd64.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "120576",
+          "width": "800",
+          "height": "800",
+          "input_name": "PROP[15][7400973]",
+          "real_url": "https://rbs-store.ru/upload/iblock/f18/q3x19v5clbl5h2lrs7lah1e79wbcbely.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/f18/200_200_1/q3x19v5clbl5h2lrs7lah1e79wbcbely.jpg",
+          "local_path": "photos/tr_PROPERTY_15/007_zgloutnnqshyynwrqeizso68g5d3kd64.jpg"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/438/2yiooupgtxmpbkr7hxuy68wrkpo3jivs.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/438/2yiooupgtxmpbkr7hxuy68wrkpo3jivs.jpg",
+      "name": "1vklxgkx4s26vrs8g8p75rvfv8vmw0lj.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_1vklxgkx4s26vrs8g8p75rvfv8vmw0lj.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/9e5/0e4921rv8p1klz8tnuh26getwqpsm9sq.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/9e5/0e4921rv8p1klz8tnuh26getwqpsm9sq.jpg",
+      "name": "xqe28k5iti3pywa8jixigb68w5km3wb7.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_xqe28k5iti3pywa8jixigb68w5km3wb7.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/56e/4cdk0itov5vofc933d29wmidw3bkp1y3.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/56e/4cdk0itov5vofc933d29wmidw3bkp1y3.jpg",
+      "name": "nno2mj487uujkw50amim2vockrun5gdc.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_nno2mj487uujkw50amim2vockrun5gdc.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/cec/zwqsxsigks7j5d5e1gy3e32r7xwxt7nw.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/cec/zwqsxsigks7j5d5e1gy3e32r7xwxt7nw.jpg",
+      "name": "2k455v2d1u08bssn8d62tlkfug50445p.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_2k455v2d1u08bssn8d62tlkfug50445p.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/419/xmgighkxutygb6gltlanacnfzabam49k.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/419/xmgighkxutygb6gltlanacnfzabam49k.jpg",
+      "name": "czlnr8w6ymjk0nswfwey5fuhxl0i88dj.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/005_czlnr8w6ymjk0nswfwey5fuhxl0i88dj.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/618/d2d8wfpms1lk3apwoikvl8z8a781btlx.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/618/d2d8wfpms1lk3apwoikvl8z8a781btlx.jpg",
+      "name": "0l0jf8zwmmxc8reueygcemwj1f8pukbf.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/006_0l0jf8zwmmxc8reueygcemwj1f8pukbf.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/f18/q3x19v5clbl5h2lrs7lah1e79wbcbely.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/f18/q3x19v5clbl5h2lrs7lah1e79wbcbely.jpg",
+      "name": "zgloutnnqshyynwrqeizso68g5d3kd64.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/007_zgloutnnqshyynwrqeizso68g5d3kd64.jpg"
+    }
+  ],
+  "page_photo_candidates": []
+}

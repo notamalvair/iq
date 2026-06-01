@@ -1,0 +1,395 @@
+{
+  "product_id": 4630,
+  "name": "Xiaomi Note 15 8/256 Glacier Blue",
+  "code": "xiaomi-note-15-8-256-glacier-blue",
+  "active": true,
+  "sort": 500,
+  "product_key": "4630_Xiaomi Note 15 8_256 Glacier Blue",
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4630&WF=Y&find_section_section=359&lang=ru&type=catalog",
+    "fetched_at": "2026-04-02T11:28:17.278587+00:00",
+    "raw_html_path": "raw/page.html",
+    "product_dir": "bitrix_export_output\\4630_Xiaomi Note 15 8_256 Glacier Blue"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Xiaomi Note 15 8/256 Glacier Blue - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Xiaomi Note 15 8/256 Glacier Blue - Редактирование"
+  },
+  "sections": {
+    "section_ids": [
+      359
+    ],
+    "primary_section_id": 0,
+    "find_section_section": 359
+  },
+  "content": {
+    "preview_text": "",
+    "preview_text_type": "text",
+    "detail_text": "",
+    "detail_text_type": "text",
+    "marketing_html": "Современный смартфон с акцентом на стиль и производительность. Redmi Note 15 в цвете Glacier Blue — это свежий, лёгкий оттенок, который подчёркивает технологичность устройства и выделяет его среди классических решений.<br>\r\n <br>\r\n Большой AMOLED-дисплей с частотой обновления 120 Гц обеспечивает яркую, насыщенную и максимально плавную картинку — комфортно как для просмотра видео, так и для игр или повседневного использования.&nbsp;<br>\r\n <br>\r\n Конфигурация 8 ГБ оперативной памяти и 256 ГБ хранилища даёт уверенную производительность и большой запас памяти для приложений, фото и видео. Смартфон легко справляется с многозадачностью и повседневными нагрузками.&nbsp;<br>\r\n <br>\r\nОсновная камера высокого разрешения позволяет делать чёткие и детализированные снимки, а аккумулятор ёмкостью более 5500 мАч обеспечивает длительную автономную работу без частой подзарядки.",
+    "marketing_text": "Современный смартфон с акцентом на стиль и производительность. Redmi Note 15 в цвете Glacier Blue — это свежий, лёгкий оттенок, который подчёркивает технологичность устройства и выделяет его среди классических решений.\nБольшой AMOLED-дисплей с частотой обновления 120 Гц обеспечивает яркую, насыщенную и максимально плавную картинку — комфортно как для просмотра видео, так и для игр или повседневного использования.\nКонфигурация 8 ГБ оперативной памяти и 256 ГБ хранилища даёт уверенную производительность и большой запас памяти для приложений, фото и видео. Смартфон легко справляется с многозадачностью и повседневными нагрузками.\nОсновная камера высокого разрешения позволяет делать чёткие и детализированные снимки, а аккумулятор ёмкостью более 5500 мАч обеспечивает длительную автономную работу без частой подзарядки.",
+    "specs_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Модель\r\n\t</td>\r\n\t<td>\r\n\t\t Xiaomi Redmi Note 15\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Glacier Blue\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 8 ГБ ОЗУ / 256 ГБ ПЗУ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t SIM\r\n\t</td>\r\n\t<td>\r\n\t\t Dual SIM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t 6.77\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t AMOLED\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 2392 × 1080 (FHD+)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота обновления\r\n\t</td>\r\n\t<td>\r\n\t\t 120 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Чипсет\r\n\t</td>\r\n\t<td>\r\n\t\t MediaTek Helio G100-Ultra\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ядер\r\n\t</td>\r\n\t<td>\r\n\t\t 8\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота\r\n\t</td>\r\n\t<td>\r\n\t\t до 2.2 ГГц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Основная\r\n\t</td>\r\n\t<td>\r\n\t\t 108 МП + 2 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Фронтальная\r\n\t</td>\r\n\t<td>\r\n\t\t 20 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Видео\r\n\t</td>\r\n\t<td>\r\n\t\t Full HD / 4K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Сеть\r\n\t</td>\r\n\t<td>\r\n\t\t 4G / 5G\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Интерфейсы\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi, Bluetooth, NFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Аккумулятор\r\n\t</td>\r\n\t<td>\r\n\t\t Ёмкость\r\n\t</td>\r\n\t<td>\r\n\t\t 5520 мАч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Быстрая зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t 33W\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t ~178 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t IP54/IP64 (в зависимости от версии)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Сканер отпечатка в экране, Face Unlock, стереодинамики, IR-порт\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "specs_text": "Основные характеристики\nМодель\nXiaomi Redmi Note 15\nЦвет\nGlacier Blue\nПамять\n8 ГБ ОЗУ / 256 ГБ ПЗУ\nSIM\nDual SIM\nДисплей\nДиагональ\n6.77\"\nТип дисплея\nAMOLED\nРазрешение\n2392 × 1080 (FHD+)\nЧастота обновления\n120 Гц\nПроцессор\nЧипсет\nMediaTek Helio G100-Ultra\nЯдер\n8\nЧастота\nдо 2.2 ГГц\nКамера\nОсновная\n108 МП + 2 МП\nФронтальная\n20 МП\nВидео\nFull HD / 4K\nСвязь\nСеть\n4G / 5G\nИнтерфейсы\nWi-Fi, Bluetooth, NFC\nАккумулятор\nЁмкость\n5520 мАч\nБыстрая зарядка\n33W\nКорпус\nВес\n~178 г\nЗащита\nIP54/IP64 (в зависимости от версии)\nДополнительно\nОсобенности\nСканер отпечатка в экране, Face Unlock, стереодинамики, IR-порт",
+    "spec_rows": [
+      {
+        "section": "Основные характеристики",
+        "name": "Модель",
+        "value": "Xiaomi Redmi Note 15"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "Цвет",
+        "value": "Glacier Blue"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "Память",
+        "value": "8 ГБ ОЗУ / 256 ГБ ПЗУ"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "SIM",
+        "value": "Dual SIM"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Диагональ",
+        "value": "6.77\""
+      },
+      {
+        "section": "Дисплей",
+        "name": "Тип дисплея",
+        "value": "AMOLED"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Разрешение",
+        "value": "2392 × 1080 (FHD+)"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Частота обновления",
+        "value": "120 Гц"
+      },
+      {
+        "section": "Процессор",
+        "name": "Чипсет",
+        "value": "MediaTek Helio G100-Ultra"
+      },
+      {
+        "section": "Процессор",
+        "name": "Ядер",
+        "value": "8"
+      },
+      {
+        "section": "Процессор",
+        "name": "Частота",
+        "value": "до 2.2 ГГц"
+      },
+      {
+        "section": "Камера",
+        "name": "Основная",
+        "value": "108 МП + 2 МП"
+      },
+      {
+        "section": "Камера",
+        "name": "Фронтальная",
+        "value": "20 МП"
+      },
+      {
+        "section": "Камера",
+        "name": "Видео",
+        "value": "Full HD / 4K"
+      },
+      {
+        "section": "Связь",
+        "name": "Сеть",
+        "value": "4G / 5G"
+      },
+      {
+        "section": "Связь",
+        "name": "Интерфейсы",
+        "value": "Wi-Fi, Bluetooth, NFC"
+      },
+      {
+        "section": "Аккумулятор",
+        "name": "Ёмкость",
+        "value": "5520 мАч"
+      },
+      {
+        "section": "Аккумулятор",
+        "name": "Быстрая зарядка",
+        "value": "33W"
+      },
+      {
+        "section": "Корпус",
+        "name": "Вес",
+        "value": "~178 г"
+      },
+      {
+        "section": "Корпус",
+        "name": "Защита",
+        "value": "IP54/IP64 (в зависимости от версии)"
+      },
+      {
+        "section": "Дополнительно",
+        "name": "Особенности",
+        "value": "Сканер отпечатка в экране, Face Unlock, стереодинамики, IR-порт"
+      }
+    ]
+  },
+  "seo": {
+    "meta_title": "Xiaomi Note 15 8/256GB Glacier Blue купить в Альметьевске | Магазин RBS",
+    "meta_keywords": null,
+    "meta_description": "Купить Xiaomi Note 15 8/256 ГБ в цвете Glacier Blue (ледниковый голубой) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+    "page_title": "Xiaomi Note 15 8/256 ГБ Glacier Blue (Ледниковый голубой)",
+    "tags": ""
+  },
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/7fe/mlw7anw0ltplfqivscr9a4z4a6ej41xc.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/7fe/mlw7anw0ltplfqivscr9a4z4a6ej41xc.webp",
+      "name": "9b5dd0cc0ee01105383cb3ba7d841ed99ab28fa7002dbd67f10bafc03dba5f07.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_9b5dd0cc0ee01105383cb3ba7d841ed99ab28fa7002dbd67f10bafc03dba5f07.jpg.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/ccb/ju7fl8tr03136rdl30vxj7u6hhqa1ctl.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/ccb/ju7fl8tr03136rdl30vxj7u6hhqa1ctl.webp",
+      "name": "7f052922658faae75bcba1ec7d0cefa75d0bb568ca7e7ec68c205edb5f28174c.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_7f052922658faae75bcba1ec7d0cefa75d0bb568ca7e7ec68c205edb5f28174c.jpg.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/7e7/hml0vgz1zruiwp5xm5001eyr6iq1a5vx.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/7e7/hml0vgz1zruiwp5xm5001eyr6iq1a5vx.webp",
+      "name": "7a41ff0d15d3218871b8bf89d8f4e0a656e675662f36b09ea38a65a203d8099a.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_7a41ff0d15d3218871b8bf89d8f4e0a656e675662f36b09ea38a65a203d8099a.jpg.webp"
+    }
+  ],
+  "photo_file_ids": [
+    10802,
+    10803,
+    10804
+  ],
+  "pricing": {
+    "offers": [
+      {
+        "row_key": "8719191",
+        "city_id": 2350,
+        "price": 18990,
+        "old_price": 18990,
+        "discount": 0
+      },
+      {
+        "row_key": "8719192",
+        "city_id": 1372,
+        "price": 18990,
+        "old_price": 18990,
+        "discount": 0
+      },
+      {
+        "row_key": "8719193",
+        "city_id": 3182,
+        "price": 18990,
+        "old_price": 18990,
+        "discount": 0
+      },
+      {
+        "row_key": "8719194",
+        "city_id": 2752,
+        "price": 18990,
+        "old_price": 18990,
+        "discount": 0
+      },
+      {
+        "row_key": "8719195",
+        "city_id": 3054,
+        "price": 18990,
+        "old_price": 18990,
+        "discount": 0
+      },
+      {
+        "row_key": "8719196",
+        "city_id": 2314,
+        "price": 18990,
+        "old_price": 18990,
+        "discount": 0
+      }
+    ],
+    "min_price": 18990,
+    "max_price": 18990,
+    "cities": [
+      1372,
+      2314,
+      2350,
+      2752,
+      3054,
+      3182
+    ]
+  },
+  "relations": {
+    "property_30_ids": [],
+    "property_32_ids": [],
+    "property_29_id": null,
+    "property_31_id": null
+  },
+  "flags": {
+    "property_18": [
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "properties": {
+    "html": {
+      "20": {
+        "type": "html",
+        "text": "Современный смартфон с акцентом на стиль и производительность. Redmi Note 15 в цвете Glacier Blue — это свежий, лёгкий оттенок, который подчёркивает технологичность устройства и выделяет его среди классических решений.<br>\r\n <br>\r\n Большой AMOLED-дисплей с частотой обновления 120 Гц обеспечивает яркую, насыщенную и максимально плавную картинку — комфортно как для просмотра видео, так и для игр или повседневного использования.&nbsp;<br>\r\n <br>\r\n Конфигурация 8 ГБ оперативной памяти и 256 ГБ хранилища даёт уверенную производительность и большой запас памяти для приложений, фото и видео. Смартфон легко справляется с многозадачностью и повседневными нагрузками.&nbsp;<br>\r\n <br>\r\nОсновная камера высокого разрешения позволяет делать чёткие и детализированные снимки, а аккумулятор ёмкостью более 5500 мАч обеспечивает длительную автономную работу без частой подзарядки.",
+        "clean_text": "Современный смартфон с акцентом на стиль и производительность. Redmi Note 15 в цвете Glacier Blue — это свежий, лёгкий оттенок, который подчёркивает технологичность устройства и выделяет его среди классических решений.\nБольшой AMOLED-дисплей с частотой обновления 120 Гц обеспечивает яркую, насыщенную и максимально плавную картинку — комфортно как для просмотра видео, так и для игр или повседневного использования.\nКонфигурация 8 ГБ оперативной памяти и 256 ГБ хранилища даёт уверенную производительность и большой запас памяти для приложений, фото и видео. Смартфон легко справляется с многозадачностью и повседневными нагрузками.\nОсновная камера высокого разрешения позволяет делать чёткие и детализированные снимки, а аккумулятор ёмкостью более 5500 мАч обеспечивает длительную автономную работу без частой подзарядки."
+      },
+      "21": {
+        "type": "html",
+        "text": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Модель\r\n\t</td>\r\n\t<td>\r\n\t\t Xiaomi Redmi Note 15\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Glacier Blue\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 8 ГБ ОЗУ / 256 ГБ ПЗУ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t SIM\r\n\t</td>\r\n\t<td>\r\n\t\t Dual SIM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t 6.77\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t AMOLED\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 2392 × 1080 (FHD+)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота обновления\r\n\t</td>\r\n\t<td>\r\n\t\t 120 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Чипсет\r\n\t</td>\r\n\t<td>\r\n\t\t MediaTek Helio G100-Ultra\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ядер\r\n\t</td>\r\n\t<td>\r\n\t\t 8\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота\r\n\t</td>\r\n\t<td>\r\n\t\t до 2.2 ГГц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Основная\r\n\t</td>\r\n\t<td>\r\n\t\t 108 МП + 2 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Фронтальная\r\n\t</td>\r\n\t<td>\r\n\t\t 20 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Видео\r\n\t</td>\r\n\t<td>\r\n\t\t Full HD / 4K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Сеть\r\n\t</td>\r\n\t<td>\r\n\t\t 4G / 5G\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Интерфейсы\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi, Bluetooth, NFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Аккумулятор\r\n\t</td>\r\n\t<td>\r\n\t\t Ёмкость\r\n\t</td>\r\n\t<td>\r\n\t\t 5520 мАч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Быстрая зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t 33W\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t ~178 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t IP54/IP64 (в зависимости от версии)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Сканер отпечатка в экране, Face Unlock, стереодинамики, IR-порт\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+        "clean_text": "Основные характеристики\nМодель\nXiaomi Redmi Note 15\nЦвет\nGlacier Blue\nПамять\n8 ГБ ОЗУ / 256 ГБ ПЗУ\nSIM\nDual SIM\nДисплей\nДиагональ\n6.77\"\nТип дисплея\nAMOLED\nРазрешение\n2392 × 1080 (FHD+)\nЧастота обновления\n120 Гц\nПроцессор\nЧипсет\nMediaTek Helio G100-Ultra\nЯдер\n8\nЧастота\nдо 2.2 ГГц\nКамера\nОсновная\n108 МП + 2 МП\nФронтальная\n20 МП\nВидео\nFull HD / 4K\nСвязь\nСеть\n4G / 5G\nИнтерфейсы\nWi-Fi, Bluetooth, NFC\nАккумулятор\nЁмкость\n5520 мАч\nБыстрая зарядка\n33W\nКорпус\nВес\n~178 г\nЗащита\nIP54/IP64 (в зависимости от версии)\nДополнительно\nОсобенности\nСканер отпечатка в экране, Face Unlock, стереодинамики, IR-порт"
+      }
+    },
+    "generic": {
+      "16": [
+        "Xiaomi Note 15 8/256 Glacier Blue"
+      ]
+    },
+    "raw_field_count": 109
+  },
+  "system_fields": {
+    "autosave_id": "24b42bbf1c4ed9d318ff16c6794d2a589",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Xiaomi Note 15 8/256GB Glacier Blue купить в Альметьевске | Магазин RBS",
+      "Xiaomi Note 15 8/256GB Glacier Blue купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Xiaomi Note 15 8/256 ГБ в цвете Glacier Blue (ледниковый голубой) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Xiaomi Note 15 8/256 ГБ в цвете Glacier Blue (ледниковый голубой) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Xiaomi Note 15 8/256 ГБ Glacier Blue (Ледниковый голубой)",
+      "Xiaomi Note 15 8/256 ГБ Glacier Blue (Ледниковый голубой)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Xiaomi Note 15 Glacier Blue 8/256GB | RBS Альметьевск",
+      "Xiaomi Note 15 Glacier Blue 8/256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "xiaomi-note-15-glacier-blue-#ELEMENT_ID#",
+      "xiaomi-note-15-glacier-blue-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Xiaomi Note 15 Glacier Blue 8/256GB | RBS Альметьевск",
+      "Xiaomi Note 15 Glacier Blue 8/256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "xiaomi-note-15-glacier-blue-detail-#ELEMENT_ID#",
+      "xiaomi-note-15-glacier-blue-detail-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "ck_TAGS": false,
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "TMP_ID": "0"
+  },
+  "summary": {
+    "photo_count": 3,
+    "price_count": 6,
+    "generic_property_count": 1,
+    "spec_row_count": 21
+  }
+}

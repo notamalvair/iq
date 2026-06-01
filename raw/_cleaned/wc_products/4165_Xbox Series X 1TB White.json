@@ -1,0 +1,185 @@
+{
+  "name": "Xbox Series X 1TB White",
+  "description": "Xbox Series X 1TB White - стационарная игровая консоль нового поколения, предназначенная для запуска современных игр с высокой производительностью и стабильной графикой. Устройство ориентировано на работу с разрешением до 4K и поддерживает повышенную частоту кадров, что обеспечивает плавный игровой процесс.\nКонсоль оснащена высокоскоростным твердотельным накопителем объёмом 1 ТБ, который сокращает время загрузки игр и ускоряет работу системы. Аппаратная платформа построена на базе процессора и графического ускорителя с архитектурой AMD, оптимизированных для современных игровых задач.\nXbox Series X поддерживает цифровые и физические носители, совместима с играми предыдущих поколений Xbox и интегрируется с онлайн-сервисами экосистемы Microsoft. Белое цветовое исполнение корпуса придаёт устройству сдержанный и универсальный внешний вид, подходящий для различных интерьеров.",
+  "short_description": "Xbox Series X 1TB White - стационарная игровая консоль нового поколения, предназначенная для запуска современных игр с высокой производительностью и стабильной графикой. Устройство ориентировано на работу с разрешением до 4K и поддерживает повышенную частоту кадров, что обеспечивает плавный игровой процесс.",
+  "regular_price": "79990",
+  "sale_price": "65990",
+  "sku": "xbox-series-x-1tb-white",
+  "stock_quantity": null,
+  "categories": [
+    "Игры > Игровые консоли > Xbox"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_22c8f2203a304c5c87a58be07503ab1c.jpg",
+  "gallery": [],
+  "attributes": [
+    {
+      "name": "Модель",
+      "options": [
+        "Xbox Series X"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "White"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Тип устройства",
+      "options": [
+        "Игровая консоль"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Процессор",
+      "options": [
+        "8-ядерный AMD Zen 2"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Графический процессор",
+      "options": [
+        "AMD RDNA 2"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Оперативная память",
+      "options": [
+        "16 ГБ GDDR6"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Встроенный накопитель",
+      "options": [
+        "1 ТБ SSD"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Разрешение",
+      "options": [
+        "До 4K"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Частота кадров",
+      "options": [
+        "До 120 кадров/с"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Поддержка HDR",
+      "options": [
+        "HDR10"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Оптический привод",
+      "options": [
+        "Ultra HD Blu-ray"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Сетевые возможности",
+      "options": [
+        "Ethernet, Wi-Fi"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Беспроводные интерфейсы",
+      "options": [
+        "Bluetooth"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Порты",
+      "options": [
+        "HDMI, USB"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Совместимость",
+      "options": [
+        "Игры Xbox One, Xbox 360 и оригинального Xbox"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Комплектация",
+      "options": [
+        "Консоль Xbox Series X, беспроводной контроллер, кабель питания, кабель HDMI"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 4165
+    },
+    {
+      "key": "product_key",
+      "value": "4165_Xbox Series X 1TB White"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "4165_Xbox Series X 1TB White\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "4165_Xbox Series X 1TB White\\raw\\page.html"
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": null,
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

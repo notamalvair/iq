@@ -1,0 +1,359 @@
+{
+  "product_id": 4599,
+  "product_key": "4599_Samsung S26 Ultra 12_512 Blue",
+  "name": "Samsung S26 Ultra 12/512 Blue",
+  "code": "samsung-s26-ultra-12-512-blue",
+  "active": true,
+  "sort": 500,
+  "description": "Samsung Galaxy S26 Ultra 12 GB / 512GB Blue - флагманский смартфон Samsung с большим 6.9″ дисплеем Dynamic AMOLED 2X с частотой обновления 120 Гц и высоким разрешением QHD+. Модель оснащена мощным процессором нового поколения, поддержкой 5G-связи и продвинутой системой камер с основным сенсором 200 МП для профессиональной фото- и видеосъёмки. Смартфон поддерживает стилус S Pen, имеет аккумулятор 5000 mAh с поддержкой быстрой проводной и беспроводной зарядки. Корпус защищён от воды и пыли по стандарту IP68. Работает на базе Android 16 с интерфейсом One UI 8.5.",
+  "specifications_text": "Основные характеристики\nМодель: Samsung Galaxy S26 Ultra (2026)\nЦвет: Blue (синий)\nПамять: 12 GB RAM / 512GB ROM\nЭкран\nТип дисплея: Dynamic AMOLED 2X, 120 Hz\nРазмер и параметры: 6.9″, QHD+ 3200 × 1440\nПроизводительность\nПроцессор: Snapdragon 8 Elite Gen 5\nОперационная система: Android 16 / One UI 8.5\nСвязь: 5G / Wi-Fi 7 / Bluetooth 5.4 / NFC / GPS\nКамера\nОсновная камера: 200 MP (широк.) + 50 MP (перископ) + 12 MP (ультраширок.) + 10 MP (телефото)\nФронтальная камера: 12 MP\nОсобенности: OIS, лазерный автофокус, ночной режим, Space Zoom\nВидео: Запись до 8K\nБатарея\nЕмкость: 5000 mAh\nЗарядка: Быстрая проводная / беспроводная / реверсивная\nКорпус\nРазмеры: 163.4 × 78.1 × 8.6 мм\nВес: ≈233 г\nДополнительно\nСтилус: S Pen (встроенный)\nЗащита: IP68 (влаго- и пылезащита)",
+  "specifications": [
+    {
+      "section": "Основные характеристики",
+      "name": "Модель",
+      "value": "Samsung Galaxy S26 Ultra (2026)"
+    },
+    {
+      "section": "Основные характеристики",
+      "name": "Цвет",
+      "value": "Blue (синий)"
+    },
+    {
+      "section": "Основные характеристики",
+      "name": "Память",
+      "value": "12 GB RAM / 512GB ROM"
+    },
+    {
+      "section": "Экран",
+      "name": "Тип дисплея",
+      "value": "Dynamic AMOLED 2X, 120 Hz"
+    },
+    {
+      "section": "Экран",
+      "name": "Размер и параметры",
+      "value": "6.9″, QHD+ 3200 × 1440"
+    },
+    {
+      "section": "Производительность",
+      "name": "Процессор",
+      "value": "Snapdragon 8 Elite Gen 5"
+    },
+    {
+      "section": "Производительность",
+      "name": "Операционная система",
+      "value": "Android 16 / One UI 8.5"
+    },
+    {
+      "section": "Производительность",
+      "name": "Связь",
+      "value": "5G / Wi-Fi 7 / Bluetooth 5.4 / NFC / GPS"
+    },
+    {
+      "section": "Камера",
+      "name": "Основная камера",
+      "value": "200 MP (широк.) + 50 MP (перископ) + 12 MP (ультраширок.) + 10 MP (телефото)"
+    },
+    {
+      "section": "Камера",
+      "name": "Фронтальная камера",
+      "value": "12 MP"
+    },
+    {
+      "section": "Камера",
+      "name": "Особенности",
+      "value": "OIS, лазерный автофокус, ночной режим, Space Zoom"
+    },
+    {
+      "section": "Камера",
+      "name": "Видео",
+      "value": "Запись до 8K"
+    },
+    {
+      "section": "Батарея",
+      "name": "Емкость",
+      "value": "5000 mAh"
+    },
+    {
+      "section": "Батарея",
+      "name": "Зарядка",
+      "value": "Быстрая проводная / беспроводная / реверсивная"
+    },
+    {
+      "section": "Корпус",
+      "name": "Размеры",
+      "value": "163.4 × 78.1 × 8.6 мм"
+    },
+    {
+      "section": "Корпус",
+      "name": "Вес",
+      "value": "≈233 г"
+    },
+    {
+      "section": "Дополнительно",
+      "name": "Стилус",
+      "value": "S Pen (встроенный)"
+    },
+    {
+      "section": "Дополнительно",
+      "name": "Защита",
+      "value": "IP68 (влаго- и пылезащита)"
+    }
+  ],
+  "category_path": [
+    "Электроника",
+    "Смартфоны",
+    "Samsung",
+    "Galaxy"
+  ],
+  "categories": [
+    "Электроника > Смартфоны > Samsung > Galaxy"
+  ],
+  "prices": [
+    {
+      "city_id": "2350",
+      "price": 109990,
+      "old_price": 119990
+    },
+    {
+      "city_id": "1372",
+      "price": 109990,
+      "old_price": 119990
+    },
+    {
+      "city_id": "3182",
+      "price": 109990,
+      "old_price": 119990
+    },
+    {
+      "city_id": "2752",
+      "price": 109990,
+      "old_price": 119990
+    },
+    {
+      "city_id": "3054",
+      "price": 109990,
+      "old_price": 119990
+    },
+    {
+      "city_id": "2314",
+      "price": 109990,
+      "old_price": 119990
+    }
+  ],
+  "relations": {
+    "property_29_id": null,
+    "property_31_id": null,
+    "property_30_ids": [],
+    "property_32_ids": []
+  },
+  "photos": [
+    "photos/tr_PROPERTY_15/001_52009.970.webp"
+  ],
+  "source": {
+    "product_json_path": "4599_Samsung S26 Ultra 12_512 Blue\\etl\\product.json",
+    "page_html_path": "4599_Samsung S26 Ultra 12_512 Blue\\raw\\page.html"
+  },
+  "woocommerce": {
+    "name": "Samsung S26 Ultra 12/512 Blue",
+    "description": "Samsung Galaxy S26 Ultra 12 GB / 512GB Blue - флагманский смартфон Samsung с большим 6.9″ дисплеем Dynamic AMOLED 2X с частотой обновления 120 Гц и высоким разрешением QHD+. Модель оснащена мощным процессором нового поколения, поддержкой 5G-связи и продвинутой системой камер с основным сенсором 200 МП для профессиональной фото- и видеосъёмки. Смартфон поддерживает стилус S Pen, имеет аккумулятор 5000 mAh с поддержкой быстрой проводной и беспроводной зарядки. Корпус защищён от воды и пыли по стандарту IP68. Работает на базе Android 16 с интерфейсом One UI 8.5.",
+    "short_description": "Samsung Galaxy S26 Ultra 12 GB / 512GB Blue - флагманский смартфон Samsung с большим 6.9″ дисплеем Dynamic AMOLED 2X с частотой обновления 120 Гц и высоким разрешением QHD+. Модель оснащена мощным процессором нового поколения, поддержкой 5G-связи и продвинутой системой камер с основным сенсором 200 МП для профессиональной фото- и видеосъёмки. Смартфон поддерживает стилус S Pen, имеет аккумулятор 5000 mAh с поддержкой быстрой проводной и беспроводной зарядки. Корпус защищён от воды и пыли по стандарту IP68. Работает на базе Android 16 с интерфейсом One UI 8.5.",
+    "regular_price": "119990",
+    "sale_price": "109990",
+    "sku": "samsung-s26-ultra-12-512-blue",
+    "stock_quantity": null,
+    "categories": [
+      "Электроника > Смартфоны > Samsung > Galaxy"
+    ],
+    "image": "photos/tr_PROPERTY_15/001_52009.970.webp",
+    "gallery": [],
+    "attributes": [
+      {
+        "name": "Модель",
+        "options": [
+          "Samsung Galaxy S26 Ultra (2026)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 1
+      },
+      {
+        "name": "Цвет",
+        "options": [
+          "Blue (синий)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 2
+      },
+      {
+        "name": "Память",
+        "options": [
+          "12 GB RAM / 512GB ROM"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 3
+      },
+      {
+        "name": "Тип дисплея",
+        "options": [
+          "Dynamic AMOLED 2X, 120 Hz"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 4
+      },
+      {
+        "name": "Размер и параметры",
+        "options": [
+          "6.9″, QHD+ 3200 × 1440"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 5
+      },
+      {
+        "name": "Процессор",
+        "options": [
+          "Snapdragon 8 Elite Gen 5"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 6
+      },
+      {
+        "name": "Операционная система",
+        "options": [
+          "Android 16 / One UI 8.5"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 7
+      },
+      {
+        "name": "Связь",
+        "options": [
+          "5G / Wi-Fi 7 / Bluetooth 5.4 / NFC / GPS"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 8
+      },
+      {
+        "name": "Основная камера",
+        "options": [
+          "200 MP (широк.) + 50 MP (перископ) + 12 MP (ультраширок.) + 10 MP (телефото)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 9
+      },
+      {
+        "name": "Фронтальная камера",
+        "options": [
+          "12 MP"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 10
+      },
+      {
+        "name": "Особенности",
+        "options": [
+          "OIS, лазерный автофокус, ночной режим, Space Zoom"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 11
+      },
+      {
+        "name": "Видео",
+        "options": [
+          "Запись до 8K"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 12
+      },
+      {
+        "name": "Емкость",
+        "options": [
+          "5000 mAh"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 13
+      },
+      {
+        "name": "Зарядка",
+        "options": [
+          "Быстрая проводная / беспроводная / реверсивная"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 14
+      },
+      {
+        "name": "Размеры",
+        "options": [
+          "163.4 × 78.1 × 8.6 мм"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 15
+      },
+      {
+        "name": "Вес",
+        "options": [
+          "≈233 г"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 16
+      },
+      {
+        "name": "Стилус",
+        "options": [
+          "S Pen (встроенный)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 17
+      },
+      {
+        "name": "Защита",
+        "options": [
+          "IP68 (влаго- и пылезащита)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 18
+      }
+    ],
+    "meta": [
+      {
+        "key": "source_product_id",
+        "value": 4599
+      },
+      {
+        "key": "product_key",
+        "value": "4599_Samsung S26 Ultra 12_512 Blue"
+      },
+      {
+        "key": "source_product_json_path",
+        "value": "4599_Samsung S26 Ultra 12_512 Blue\\etl\\product.json"
+      },
+      {
+        "key": "source_page_html_path",
+        "value": "4599_Samsung S26 Ultra 12_512 Blue\\raw\\page.html"
+      }
+    ],
+    "tags": [],
+    "status": "publish",
+    "weight": "≈233 г",
+    "length": null,
+    "width": null,
+    "height": null,
+    "mapping_source": "mapping.php"
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "name": "AirPods Pro 3",
+  "description": "Apple AirPods Pro 3 - качественный звук и полный контроль\nКлючевые преимущества\nAirPods Pro 3 - обновлённые наушники с активным шумоподавлением (ANC) и пространственным звуком, обеспечивающие чистое и реалистичное воспроизведение музыки, подкастов и звонков. Наушники сочетают комфорт, современный дизайн и передовые технологии.\nДизайн и комфорт\n• Компактные вакуумные наушники с силиконовыми амбушюрами для плотной посадки.\n• Лёгкие и эргономичные: каждый наушник весит около 5,3 г, корпус кейса - 51,3 г.\n• Новая форма амбушюр улучшает герметичность и эффективность шумоподавления.\nЗвук и технологии\n• Активное шумоподавление (ANC) блокирует внешние шумы.\n• Прозрачный режим позволяет слышать окружающий мир без снятия наушников.\n• Пространственный звук с динамическим отслеживанием головы (Spatial Audio) создаёт эффект 3D-звука.\n• Адаптивный эквалайзер автоматически подстраивает звук под форму уха.\nПроизводительность и автономность\n• Чип Apple H2 обеспечивает стабильное соединение, быстрый отклик и оптимизацию энергопотребления.\n• Время работы наушников до 6 часов с включённым ANC, до 30 часов с кейсом.\n• Быстрая зарядка: 5 минут зарядки обеспечивают до 1 часа воспроизведения.\n• Поддержка беспроводной зарядки MagSafe, Qi и через USB-C.\nСвязь и совместимость\n• Подключение через Bluetooth 5.3 к iPhone, iPad, Mac и Apple Watch.\n• Синхронизация между устройствами Apple через iCloud.\n• Автоматическое переключение между устройствами без переподключения.\nНадёжность и защита\n• Влагозащита IPX4 - устойчивость к поту и дождю.\n• Прочный кейс защищает наушники от ударов и повреждений.\nДля кого AirPods Pro 3\n• Для тех, кто ценит комфорт и качественный звук при прослушивании музыки и звонках.\n• Для любителей фильмов и игр с 3D-звуком.\n• Для активных пользователей, которым важны функции шумоподавления и прозрачного режима.",
+  "short_description": "Apple AirPods Pro 3 - качественный звук и полный контроль",
+  "regular_price": "34990",
+  "sale_price": null,
+  "sku": "airpods-pro-3",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Смартфоны > Apple > iPhone"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_1vklxgkx4s26vrs8g8p75rvfv8vmw0lj.jpg",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_xqe28k5iti3pywa8jixigb68w5km3wb7.jpg",
+    "photos/tr_PROPERTY_15/003_nno2mj487uujkw50amim2vockrun5gdc.jpg",
+    "photos/tr_PROPERTY_15/004_2k455v2d1u08bssn8d62tlkfug50445p.jpg",
+    "photos/tr_PROPERTY_15/005_czlnr8w6ymjk0nswfwey5fuhxl0i88dj.jpg",
+    "photos/tr_PROPERTY_15/006_0l0jf8zwmmxc8reueygcemwj1f8pukbf.jpg",
+    "photos/tr_PROPERTY_15/007_zgloutnnqshyynwrqeizso68g5d3kd64.jpg"
+  ],
+  "attributes": [
+    {
+      "name": "Характеристика",
+      "options": [
+        "Описание"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Модель",
+      "options": [
+        "AirPods Pro 3"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Тип наушников",
+      "options": [
+        "Вакуумные, внутриканальные"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Вес наушника",
+      "options": [
+        "5,3 г"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Вес кейса",
+      "options": [
+        "51,3 г"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Активное шумоподавление (ANC)",
+      "options": [
+        "Да, нового поколения"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Прозрачный режим",
+      "options": [
+        "Да, для слышимости окружающей среды"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Пространственный звук (Spatial Audio)",
+      "options": [
+        "Да, с динамическим отслеживанием головы"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Адаптивный эквалайзер",
+      "options": [
+        "Автоматическая подстройка под форму уха"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Чип",
+      "options": [
+        "Apple H2"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Время работы наушников",
+      "options": [
+        "До 6 часов с включённым ANC"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Время работы с кейсом",
+      "options": [
+        "До 30 часов"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Быстрая зарядка",
+      "options": [
+        "5 минут → до 1 часа воспроизведения"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Поддержка зарядки",
+      "options": [
+        "Беспроводная MagSafe, Qi и USB-C"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Bluetooth",
+      "options": [
+        "Версия 5.3"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Совместимость",
+      "options": [
+        "iPhone, iPad, Mac, Apple Watch; автоматическое переключение через iCloud"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Влагозащита",
+      "options": [
+        "IPX4 (пот, дождь)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    },
+    {
+      "name": "Прочность",
+      "options": [
+        "Прочный кейс защищает наушники от ударов и повреждений"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 18
+    },
+    {
+      "name": "Комплектация",
+      "options": [
+        "Наушники, зарядный кейс, кабель USB-C"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 19
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 3456
+    },
+    {
+      "key": "product_key",
+      "value": "3456_AirPods Pro 3"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "3456_AirPods Pro 3\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "3456_AirPods Pro 3\\raw\\page.html"
+    },
+    {
+      "key": "property_31_id",
+      "value": 1442
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": null,
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

@@ -1,0 +1,463 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=3464&WF=Y&find_section_section=310&lang=ru&type=catalog",
+    "product_id": "3464",
+    "fetched_at": "2026-04-02T11:15:19.667301+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Очиститель воздуха Dyson Purifier PH05 White/Gold (Белый/Золотой) - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Очиститель воздуха Dyson Purifier PH05 White/Gold (Белый/Золотой) - Редактирование",
+    "product_dir": "bitrix_export_output\\3464_Очиститель воздуха Dyson Purifier PH05 White_Gold _Белый_Золотой"
+  },
+  "stats": {
+    "field_count": 124,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 6
+  },
+  "fields": {
+    "autosave_id": "287ae882836d11e9e6f38f3a6006e3897",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Очиститель воздуха Dyson Purifier PH05 White/Gold (Белый/Золотой)",
+    "CODE": "ochistitel-vozdukha-dyson-purifier-ph05-white-gold-belyy-zolotoy",
+    "SORT": "500",
+    "PROP[15][7402162]": "10505",
+    "PROP[15][7657675]": "10506",
+    "PROP[15][7657676]": "10507",
+    "PROP[15][7657677]": "10508",
+    "PROP[15][7657678]": "10509",
+    "PROP[15][7657679]": "10510",
+    "PROP[19][n0]": "",
+    "PROP[16][3464:16]": "Очиститель воздуха Dyson Purifier PH05 White/Gold (Белый/Золотой)",
+    "PROP[20][3464:20][VALUE]": "",
+    "PROP_20__3464_20__VALUE__TYPE_": "html",
+    "PROP_20__3464_20__VALUE__TEXT_": "<p>\r\n\t Очиститель воздуха Dyson PH05 White/Gold — это многофункциональное устройство, которое сочетает в себе очистку, увлажнение и охлаждение воздуха для создания комфортного микроклимата в помещении. Современный дизайн в бело-золотом исполнении гармонично вписывается в интерьер и подчёркивает премиальный характер модели.\r\n</p>\r\n<p>\r\n\t Устройство эффективно улавливает мельчайшие частицы пыли, аллергены и другие загрязнения, помогая поддерживать чистоту воздуха в доме или офисе. Функция увлажнения способствует оптимальному уровню влажности, что особенно важно в отопительный сезон и в помещениях с сухим воздухом.\r\n</p>\r\n<p>\r\n\t Очиститель автоматически анализирует состояние воздуха и подбирает оптимальный режим работы, обеспечивая стабильную и тихую работу без лишних настроек. Управление возможно как с корпуса устройства, так и дистанционно, что делает использование максимально удобным.\r\n</p>\r\n<p>\r\n\t Dyson PH05 White/Gold подойдёт для ежедневного применения и станет надёжным решением для тех, кто ценит здоровье, комфорт и современный подход к качеству воздуха.<span id=\"bx-cursor-node\"> </span>\r\n</p>",
+    "PROP[21][3464:21][VALUE]": "",
+    "PROP_21__3464_21__VALUE__TYPE_": "html",
+    "PROP_21__3464_21__VALUE__TEXT_": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n <strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t Dyson PH05 Humidify+Cool\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n <strong>Цветовое исполнение</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t White/Gold\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n <strong>Тип устройства</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t Очиститель и увлажнитель воздуха с функцией вентилятора\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n <strong>Рекомендуемая площадь помещения</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t До 81 м²\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n <strong>Система фильтрации</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t HEPA-фильтр, угольный фильтр для улавливания газов и запахов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n <strong>Функции</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t Очистка воздуха, увлажнение, охлаждение, автоматический режим, ночной режим\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n <strong>Управление</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t Мобильное приложение Dyson Link, пульт дистанционного управления\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n <strong>Технология распределения воздуха</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t Air Multiplier™ для равномерного воздушного потока\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n <strong>Контроль качества воздуха</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t Встроенные датчики для анализа загрязнений и влажности\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n <strong>Безопасность и защита</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t Удаление пыли, аллергенов и микрочастиц, поддержание оптимальной влажности\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n <strong>Габариты (Ш × Г × В)</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t 220 × 155 × 923 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n <strong>Вес</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t 8,2 кг\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n <strong>Комплектация</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t Очиститель Dyson PH05, пульт ДУ, документация\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8700459][VALUE][price]": "52990",
+    "PROP[78][8700459][VALUE][city]": "",
+    "PROP[78][8700459][VALUE][old_price]": "",
+    "PROP[78][8700460][VALUE][price]": "89990",
+    "PROP[78][8700460][VALUE][city]": "2350",
+    "PROP[78][8700460][VALUE][old_price]": "89990",
+    "PROP[78][8700461][VALUE][price]": "89990",
+    "PROP[78][8700461][VALUE][city]": "1372",
+    "PROP[78][8700461][VALUE][old_price]": "89990",
+    "PROP[78][8700462][VALUE][price]": "89990",
+    "PROP[78][8700462][VALUE][city]": "3182",
+    "PROP[78][8700462][VALUE][old_price]": "89990",
+    "PROP[78][8700463][VALUE][price]": "89990",
+    "PROP[78][8700463][VALUE][city]": "2752",
+    "PROP[78][8700463][VALUE][old_price]": "89990",
+    "PROP[78][8700464][VALUE][price]": "89990",
+    "PROP[78][8700464][VALUE][city]": "3054",
+    "PROP[78][8700464][VALUE][old_price]": "89990",
+    "PROP[78][8700465][VALUE][price]": "52990",
+    "PROP[78][8700465][VALUE][city]": "2344",
+    "PROP[78][8700465][VALUE][old_price]": "64990",
+    "PROP[78][8700466][VALUE][price]": "89990",
+    "PROP[78][8700466][VALUE][city]": "2314",
+    "PROP[78][8700466][VALUE][old_price]": "89990",
+    "PROP[78][8700467][VALUE][price]": "52990",
+    "PROP[78][8700467][VALUE][city]": "2347",
+    "PROP[78][8700467][VALUE][old_price]": "64990",
+    "PROP[78][8700468][VALUE][price]": "89990",
+    "PROP[78][8700468][VALUE][city]": "2345",
+    "PROP[78][8700468][VALUE][old_price]": "99990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Очиститель воздуха Dyson Purifier PH05 White Gold купить в Альметьевске | Магазин RBS",
+      "Очиститель воздуха Dyson Purifier PH05 White Gold купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить очиститель воздуха Dyson Purifier PH05 в цвете White/Gold (белый/золотой) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить очиститель воздуха Dyson Purifier PH05 в цвете White/Gold (белый/золотой) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Dyson Purifier PH05 White / Gold (Белый / Золотой)",
+      "Dyson Purifier PH05 White / Gold (Белый / Золотой)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Dyson Purifier PH05 White Gold | RBS Альметьевск",
+      "Dyson Purifier PH05 White Gold | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "dyson-purifier-ph05-white-gold-#ELEMENT_ID#",
+      "dyson-purifier-ph05-white-gold-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Dyson Purifier PH05 White Gold | RBS Альметьевск",
+      "Dyson Purifier PH05 White Gold | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "dyson-purifier-ph05-white-gold-#ELEMENT_ID#",
+      "dyson-purifier-ph05-white-gold-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "310",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "310",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "3464",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__3464_20__VALUE__TEXT_": {
+      "raw_html": "<p>\r\n\t Очиститель воздуха Dyson PH05 White/Gold — это многофункциональное устройство, которое сочетает в себе очистку, увлажнение и охлаждение воздуха для создания комфортного микроклимата в помещении. Современный дизайн в бело-золотом исполнении гармонично вписывается в интерьер и подчёркивает премиальный характер модели.\r\n</p>\r\n<p>\r\n\t Устройство эффективно улавливает мельчайшие частицы пыли, аллергены и другие загрязнения, помогая поддерживать чистоту воздуха в доме или офисе. Функция увлажнения способствует оптимальному уровню влажности, что особенно важно в отопительный сезон и в помещениях с сухим воздухом.\r\n</p>\r\n<p>\r\n\t Очиститель автоматически анализирует состояние воздуха и подбирает оптимальный режим работы, обеспечивая стабильную и тихую работу без лишних настроек. Управление возможно как с корпуса устройства, так и дистанционно, что делает использование максимально удобным.\r\n</p>\r\n<p>\r\n\t Dyson PH05 White/Gold подойдёт для ежедневного применения и станет надёжным решением для тех, кто ценит здоровье, комфорт и современный подход к качеству воздуха.<span id=\"bx-cursor-node\"> </span>\r\n</p>",
+      "clean_text": "Очиститель воздуха Dyson PH05 White/Gold — это многофункциональное устройство, которое сочетает в себе очистку, увлажнение и охлаждение воздуха для создания комфортного микроклимата в помещении. Современный дизайн в бело-золотом исполнении гармонично вписывается в интерьер и подчёркивает премиальный характер модели.\nУстройство эффективно улавливает мельчайшие частицы пыли, аллергены и другие загрязнения, помогая поддерживать чистоту воздуха в доме или офисе. Функция увлажнения способствует оптимальному уровню влажности, что особенно важно в отопительный сезон и в помещениях с сухим воздухом.\nОчиститель автоматически анализирует состояние воздуха и подбирает оптимальный режим работы, обеспечивая стабильную и тихую работу без лишних настроек. Управление возможно как с корпуса устройства, так и дистанционно, что делает использование максимально удобным.\nDyson PH05 White/Gold подойдёт для ежедневного применения и станет надёжным решением для тех, кто ценит здоровье, комфорт и современный подход к качеству воздуха."
+    },
+    "PROP_21__3464_21__VALUE__TEXT_": {
+      "raw_html": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n <strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t Dyson PH05 Humidify+Cool\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n <strong>Цветовое исполнение</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t White/Gold\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n <strong>Тип устройства</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t Очиститель и увлажнитель воздуха с функцией вентилятора\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n <strong>Рекомендуемая площадь помещения</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t До 81 м²\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n <strong>Система фильтрации</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t HEPA-фильтр, угольный фильтр для улавливания газов и запахов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n <strong>Функции</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t Очистка воздуха, увлажнение, охлаждение, автоматический режим, ночной режим\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n <strong>Управление</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t Мобильное приложение Dyson Link, пульт дистанционного управления\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n <strong>Технология распределения воздуха</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t Air Multiplier™ для равномерного воздушного потока\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n <strong>Контроль качества воздуха</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t Встроенные датчики для анализа загрязнений и влажности\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n <strong>Безопасность и защита</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t Удаление пыли, аллергенов и микрочастиц, поддержание оптимальной влажности\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n <strong>Габариты (Ш × Г × В)</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t 220 × 155 × 923 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n <strong>Вес</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t 8,2 кг\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n <strong>Комплектация</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t Очиститель Dyson PH05, пульт ДУ, документация\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Модель\nDyson PH05 Humidify+Cool\nЦветовое исполнение\nWhite/Gold\nТип устройства\nОчиститель и увлажнитель воздуха с функцией вентилятора\nРекомендуемая площадь помещения\nДо 81 м²\nСистема фильтрации\nHEPA-фильтр, угольный фильтр для улавливания газов и запахов\nФункции\nОчистка воздуха, увлажнение, охлаждение, автоматический режим, ночной режим\nУправление\nМобильное приложение Dyson Link, пульт дистанционного управления\nТехнология распределения воздуха\nAir Multiplier™ для равномерного воздушного потока\nКонтроль качества воздуха\nВстроенные датчики для анализа загрязнений и влажности\nБезопасность и защита\nУдаление пыли, аллергенов и микрочастиц, поддержание оптимальной влажности\nГабариты (Ш × Г × В)\n220 × 155 × 923 мм\nВес\n8,2 кг\nКомплектация\nОчиститель Dyson PH05, пульт ДУ, документация"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10505",
+          "name": "482ovc2dnik3f708eod77xudrkeubzj3.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "405500",
+          "width": "1024",
+          "height": "1024",
+          "input_name": "PROP[15][7402162]",
+          "real_url": "https://rbs-store.ru/upload/iblock/d7d/v051oozx377b17p7wq9azd4ex75ozx12.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/d7d/200_200_1/v051oozx377b17p7wq9azd4ex75ozx12.jpg"
+        },
+        {
+          "file_id": "10506",
+          "name": "n9bu7l33dnale08r9eta7tyqyajylnhe.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "280350",
+          "width": "1024",
+          "height": "1024",
+          "input_name": "PROP[15][7657675]",
+          "real_url": "https://rbs-store.ru/upload/iblock/c5d/4xftwsyfk523aek1qq7qn4bbbia50edc.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/c5d/200_200_1/4xftwsyfk523aek1qq7qn4bbbia50edc.jpg"
+        },
+        {
+          "file_id": "10507",
+          "name": "w1x927rrw5tsoo30k0fycg9v6cuu9nuj.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "1489032",
+          "width": "4016",
+          "height": "4016",
+          "input_name": "PROP[15][7657676]",
+          "real_url": "https://rbs-store.ru/upload/iblock/c85/duysgq8l2wdpk7oi1e101o9iax4p4sgp.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/c85/200_200_1/duysgq8l2wdpk7oi1e101o9iax4p4sgp.jpg"
+        },
+        {
+          "file_id": "10508",
+          "name": "3qj4z314bmw560qhx9d87yap0jcidt4v.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "660415",
+          "width": "1620",
+          "height": "1079",
+          "input_name": "PROP[15][7657677]",
+          "real_url": "https://rbs-store.ru/upload/iblock/85a/435xa50898g67ody4j4ct93pi7i3fak3.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/85a/200_200_1/435xa50898g67ody4j4ct93pi7i3fak3.jpg"
+        },
+        {
+          "file_id": "10509",
+          "name": "pn79pydjrrwhpnbsm3jt6kt6i64l2e96.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "537045",
+          "width": "1620",
+          "height": "1080",
+          "input_name": "PROP[15][7657678]",
+          "real_url": "https://rbs-store.ru/upload/iblock/2c2/31x9mc75rm9numfe1jdvkzeb5t2f2yym.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/2c2/200_200_1/31x9mc75rm9numfe1jdvkzeb5t2f2yym.jpg"
+        },
+        {
+          "file_id": "10510",
+          "name": "lk58o6sa1vyxn3gpzyxex94valgb9c5r.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "611482",
+          "width": "1620",
+          "height": "1080",
+          "input_name": "PROP[15][7657679]",
+          "real_url": "https://rbs-store.ru/upload/iblock/206/ezvu72mdm1qud00q1cl68uhd18i1su38.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/206/200_200_1/ezvu72mdm1qud00q1cl68uhd18i1su38.jpg"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10505",
+          "name": "482ovc2dnik3f708eod77xudrkeubzj3.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "405500",
+          "width": "1024",
+          "height": "1024",
+          "input_name": "PROP[15][7402162]",
+          "real_url": "https://rbs-store.ru/upload/iblock/d7d/v051oozx377b17p7wq9azd4ex75ozx12.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/d7d/200_200_1/v051oozx377b17p7wq9azd4ex75ozx12.jpg",
+          "local_path": "photos/tr_PROPERTY_15/001_482ovc2dnik3f708eod77xudrkeubzj3.jpg"
+        },
+        {
+          "file_id": "10506",
+          "name": "n9bu7l33dnale08r9eta7tyqyajylnhe.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "280350",
+          "width": "1024",
+          "height": "1024",
+          "input_name": "PROP[15][7657675]",
+          "real_url": "https://rbs-store.ru/upload/iblock/c5d/4xftwsyfk523aek1qq7qn4bbbia50edc.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/c5d/200_200_1/4xftwsyfk523aek1qq7qn4bbbia50edc.jpg",
+          "local_path": "photos/tr_PROPERTY_15/002_n9bu7l33dnale08r9eta7tyqyajylnhe.jpg"
+        },
+        {
+          "file_id": "10507",
+          "name": "w1x927rrw5tsoo30k0fycg9v6cuu9nuj.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "1489032",
+          "width": "4016",
+          "height": "4016",
+          "input_name": "PROP[15][7657676]",
+          "real_url": "https://rbs-store.ru/upload/iblock/c85/duysgq8l2wdpk7oi1e101o9iax4p4sgp.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/c85/200_200_1/duysgq8l2wdpk7oi1e101o9iax4p4sgp.jpg",
+          "local_path": "photos/tr_PROPERTY_15/003_w1x927rrw5tsoo30k0fycg9v6cuu9nuj.jpg"
+        },
+        {
+          "file_id": "10508",
+          "name": "3qj4z314bmw560qhx9d87yap0jcidt4v.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "660415",
+          "width": "1620",
+          "height": "1079",
+          "input_name": "PROP[15][7657677]",
+          "real_url": "https://rbs-store.ru/upload/iblock/85a/435xa50898g67ody4j4ct93pi7i3fak3.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/85a/200_200_1/435xa50898g67ody4j4ct93pi7i3fak3.jpg",
+          "local_path": "photos/tr_PROPERTY_15/004_3qj4z314bmw560qhx9d87yap0jcidt4v.jpg"
+        },
+        {
+          "file_id": "10509",
+          "name": "pn79pydjrrwhpnbsm3jt6kt6i64l2e96.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "537045",
+          "width": "1620",
+          "height": "1080",
+          "input_name": "PROP[15][7657678]",
+          "real_url": "https://rbs-store.ru/upload/iblock/2c2/31x9mc75rm9numfe1jdvkzeb5t2f2yym.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/2c2/200_200_1/31x9mc75rm9numfe1jdvkzeb5t2f2yym.jpg",
+          "local_path": "photos/tr_PROPERTY_15/005_pn79pydjrrwhpnbsm3jt6kt6i64l2e96.jpg"
+        },
+        {
+          "file_id": "10510",
+          "name": "lk58o6sa1vyxn3gpzyxex94valgb9c5r.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "611482",
+          "width": "1620",
+          "height": "1080",
+          "input_name": "PROP[15][7657679]",
+          "real_url": "https://rbs-store.ru/upload/iblock/206/ezvu72mdm1qud00q1cl68uhd18i1su38.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/206/200_200_1/ezvu72mdm1qud00q1cl68uhd18i1su38.jpg",
+          "local_path": "photos/tr_PROPERTY_15/006_lk58o6sa1vyxn3gpzyxex94valgb9c5r.jpg"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/d7d/v051oozx377b17p7wq9azd4ex75ozx12.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/d7d/v051oozx377b17p7wq9azd4ex75ozx12.jpg",
+      "name": "482ovc2dnik3f708eod77xudrkeubzj3.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_482ovc2dnik3f708eod77xudrkeubzj3.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/c5d/4xftwsyfk523aek1qq7qn4bbbia50edc.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/c5d/4xftwsyfk523aek1qq7qn4bbbia50edc.jpg",
+      "name": "n9bu7l33dnale08r9eta7tyqyajylnhe.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_n9bu7l33dnale08r9eta7tyqyajylnhe.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/c85/duysgq8l2wdpk7oi1e101o9iax4p4sgp.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/c85/duysgq8l2wdpk7oi1e101o9iax4p4sgp.jpg",
+      "name": "w1x927rrw5tsoo30k0fycg9v6cuu9nuj.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_w1x927rrw5tsoo30k0fycg9v6cuu9nuj.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/85a/435xa50898g67ody4j4ct93pi7i3fak3.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/85a/435xa50898g67ody4j4ct93pi7i3fak3.jpg",
+      "name": "3qj4z314bmw560qhx9d87yap0jcidt4v.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_3qj4z314bmw560qhx9d87yap0jcidt4v.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/2c2/31x9mc75rm9numfe1jdvkzeb5t2f2yym.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/2c2/31x9mc75rm9numfe1jdvkzeb5t2f2yym.jpg",
+      "name": "pn79pydjrrwhpnbsm3jt6kt6i64l2e96.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/005_pn79pydjrrwhpnbsm3jt6kt6i64l2e96.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/206/ezvu72mdm1qud00q1cl68uhd18i1su38.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/206/ezvu72mdm1qud00q1cl68uhd18i1su38.jpg",
+      "name": "lk58o6sa1vyxn3gpzyxex94valgb9c5r.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/006_lk58o6sa1vyxn3gpzyxex94valgb9c5r.jpg"
+    }
+  ],
+  "page_photo_candidates": []
+}

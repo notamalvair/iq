@@ -1,0 +1,233 @@
+{
+  "name": "Samsung Galaxy A17 128 ГБ Light Blue",
+  "description": "Лёгкий, стильный и удобный смартфон для повседневного использования. Samsung A17 в цвете Light Blue - это свежий и современный вариант, который выделяется аккуратным внешним видом и универсальностью.\nБольшой экран с чёткой и насыщенной картинкой отлично подходит для просмотра видео, общения и работы с приложениями. Благодаря частоте обновления 90 Гц изображение выглядит плавным и приятным для глаз. ￼\nКонфигурация 4 ГБ оперативной памяти и 128 ГБ встроенного хранилища обеспечивает стабильную работу системы и достаточно места для всех необходимых файлов. При необходимости память можно расширить с помощью карты microSD. ￼\nОсновная камера позволяет делать детализированные снимки, а фронтальная отлично справляется с селфи и видеозвонками. Ёмкий аккумулятор на 5000 мАч даёт возможность пользоваться смартфоном в течение всего дня без частой подзарядки.",
+  "short_description": "Лёгкий, стильный и удобный смартфон для повседневного использования. Samsung A17 в цвете Light Blue - это свежий и современный вариант, который выделяется аккуратным внешним видом и универсальностью.",
+  "regular_price": "12990",
+  "sale_price": null,
+  "sku": "samsung-galaxy-a17-128-gb-light-blue",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Смартфоны > Samsung > Galaxy"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_81c62ecfef9123154da86bb6667123b27515dfbe12386798386827ecccc6e6b5.jpg.webp",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_2f6e99ae3d35e76e8f60976205d78c25d40b294178ae97176a28fa1499f97c05.jpg.webp",
+    "photos/tr_PROPERTY_15/003_7efab1584deeb3929b998416beb5dbcbde06ff66ff155da4b1945fbbdf47f50b.jpg.webp"
+  ],
+  "attributes": [
+    {
+      "name": "Модель",
+      "options": [
+        "Samsung Galaxy A17"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "Light Blue"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Память",
+      "options": [
+        "4 ГБ ОЗУ / 128 ГБ ПЗУ"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "SIM",
+      "options": [
+        "Dual SIM"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Диагональ",
+      "options": [
+        "6.7\""
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Тип дисплея",
+      "options": [
+        "Super AMOLED"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Разрешение",
+      "options": [
+        "2340 × 1080 (Full HD+)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Частота обновления",
+      "options": [
+        "90 Гц"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Чипсет",
+      "options": [
+        "Helio G99"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Ядер",
+      "options": [
+        "8"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Частота",
+      "options": [
+        "до 2.2 ГГц"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Основная",
+      "options": [
+        "50 МП + 5 МП + 2 МП"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Фронтальная",
+      "options": [
+        "13 МП"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Видео",
+      "options": [
+        "Full HD"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Сеть",
+      "options": [
+        "4G LTE"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Интерфейсы",
+      "options": [
+        "Wi-Fi, Bluetooth 5.3"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Ёмкость",
+      "options": [
+        "5000 мАч"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    },
+    {
+      "name": "Быстрая зарядка",
+      "options": [
+        "25W"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 18
+    },
+    {
+      "name": "Вес",
+      "options": [
+        "~190 г"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 19
+    },
+    {
+      "name": "Защита",
+      "options": [
+        "IP54 (защита от брызг)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 20
+    },
+    {
+      "name": "Особенности",
+      "options": [
+        "Сканер отпечатка пальца, Face Unlock, microSD до 2 ТБ"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 21
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 4627
+    },
+    {
+      "key": "product_key",
+      "value": "4627_Samsung Galaxy A17 128 ГБ Light Blue"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "4627_Samsung Galaxy A17 128 ГБ Light Blue\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "4627_Samsung Galaxy A17 128 ГБ Light Blue\\raw\\page.html"
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": "~190 г",
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

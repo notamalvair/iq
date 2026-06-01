@@ -1,0 +1,47 @@
+{
+  "name": "Геймпад DualSense",
+  "description": "Погружайтесь в уникальный игровой опыт с контроллером DualSense, флагманом технологий интерактивного управления. Этот революционный контроллер не просто инструмент - это ваше окно в захватывающий виртуальный мир, где каждое действие ощущается по-новому.",
+  "short_description": "Погружайтесь в уникальный игровой опыт с контроллером DualSense, флагманом технологий интерактивного управления. Этот революционный контроллер не просто инструмент - это ваше окно в захватывающий виртуальный мир, где каждое действие ощущается по-новому.",
+  "regular_price": "8990",
+  "sale_price": "6990",
+  "sku": "geympad-dualsense",
+  "stock_quantity": null,
+  "categories": [
+    "Игры > Аксессуары для консолей > Геймпады"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_optimize _80_.webp",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_optimize _79_.webp",
+    "photos/tr_PROPERTY_15/003_optimize _78_.webp"
+  ],
+  "attributes": [],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 3224
+    },
+    {
+      "key": "product_key",
+      "value": "3224_Геймпад DualSense"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "3224_Геймпад DualSense\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "3224_Геймпад DualSense\\raw\\page.html"
+    },
+    {
+      "key": "property_31_id",
+      "value": 1442
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": null,
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

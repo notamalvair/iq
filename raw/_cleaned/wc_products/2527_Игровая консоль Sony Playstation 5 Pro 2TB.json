@@ -1,0 +1,130 @@
+{
+  "name": "Игровая консоль Sony Playstation 5 Pro 2TB",
+  "description": "Непревзойденная производительность нового поколения\nИгровая консоль Sony PlayStation 5 Pro - это настоящий прорыв в мире гейминга. Благодаря кастомному 8-ядерному процессору Zen 2 с тактовой частотой 3.85 ГГц и 16 потоками, это устройство обеспечивает безупречную производительность для самых требовательных игр. Плавный геймплей на частоте до 120 кадров в секунду и поддержка 4K-графики создают невероятный игровой опыт. Благодаря этой мощности, PS5 Pro обеспечивает динамические сцены и высокодетализированные миры, которые выглядят впечатляюще реалистично.",
+  "short_description": "Непревзойденная производительность нового поколения",
+  "regular_price": "79990",
+  "sale_price": "69990",
+  "sku": "igrovaya-konsol-sony-playstation-5-pro",
+  "stock_quantity": null,
+  "categories": [
+    "Игры > Игровые консоли > Sony PlayStation"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-07 в 02.37.25.png",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_Снимок экрана 2025-04-07 в 02.36.43.png",
+    "photos/tr_PROPERTY_15/003_Снимок экрана 2025-04-07 в 02.37.03.png",
+    "photos/tr_PROPERTY_15/004_Снимок экрана 2025-04-07 в 02.37.13.png"
+  ],
+  "attributes": [
+    {
+      "name": "Цвет",
+      "options": [
+        "Белый"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Рекомендуемый возраст",
+      "options": [
+        "12+"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Подсветка и индикация",
+      "options": [
+        "Да"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Встроенная память",
+      "options": [
+        "2 Тб"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Дополнительные функции",
+      "options": [
+        "Процессор: AMD Ryzen Zen 2 x86-64. Производительность системы: 3500 МГц. Графический процессор: AMD RDNA 3. Тип оперативной памяти: GDDR6/256-бит. VRR со спецификацией HDMI версии 2. Поддержка телевизоров 8K. Поддержка 3D."
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Встроенный динамик",
+      "options": [
+        "Да"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Индикация включения",
+      "options": [
+        "Да"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Страна производителя",
+      "options": [
+        "Китай"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Гарантия, мес",
+      "options": [
+        "12"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 2527
+    },
+    {
+      "key": "product_key",
+      "value": "2527_Игровая консоль Sony Playstation 5 Pro 2TB"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "2527_Игровая консоль Sony Playstation 5 Pro 2TB\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "2527_Игровая консоль Sony Playstation 5 Pro 2TB\\raw\\page.html"
+    },
+    {
+      "key": "property_31_id",
+      "value": 1445
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": null,
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

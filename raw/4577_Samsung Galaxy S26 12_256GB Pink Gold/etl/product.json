@@ -1,0 +1,272 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4577&WF=Y&find_section_section=354&lang=ru&type=catalog",
+    "product_id": "4577",
+    "fetched_at": "2026-04-02T11:25:37.027325+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Samsung Galaxy S26 12/256GB Pink Gold - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Samsung Galaxy S26 12/256GB Pink Gold - Редактирование",
+    "product_dir": "bitrix_export_output\\4577_Samsung Galaxy S26 12_256GB Pink Gold"
+  },
+  "stats": {
+    "field_count": 107,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 1
+  },
+  "fields": {
+    "autosave_id": "22938143d7a622161a754dc4a134c5240",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Samsung Galaxy S26 12/256GB Pink Gold",
+    "CODE": "samsung-galaxy-s26-12-256gb-pink-gold",
+    "SORT": "500",
+    "PROP[15][8709461]": "10757",
+    "PROP[19][n0]": "",
+    "PROP[16][4577:16]": "Samsung Galaxy S26 12/256GB Pink Gold",
+    "PROP[20][4577:20][VALUE]": "",
+    "PROP_20__4577_20__VALUE__TYPE_": "html",
+    "PROP_20__4577_20__VALUE__TEXT_": "Samsung Galaxy S26 12 GB / 256 GB Pink Gold\r\nФлагманский смартфон Samsung Galaxy S26 в цвете Pink Gold с 12 GB оперативной памяти и 256 GB встроенного хранилища. Оснащён ярким 6,3″ Dynamic AMOLED 2X дисплеем с частотой обновления 120 Hz, мощным процессором и поддержкой 5G‑связи. Тройная основная камера (50 МП + 12 МП + 10 МП) обеспечивает качественные фото и видео, а фронтальная камера 12 МП — отличные селфи. Смартфон защищён от воды и пыли по стандарту IP68, поддерживает быструю проводную и беспроводную зарядку и работает на базе Android 16 с интерфейсом One UI.",
+    "PROP[21][4577:21][VALUE]": "",
+    "PROP_21__4577_21__VALUE__TYPE_": "html",
+    "PROP_21__4577_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tОсновные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\tМодель\r\n\t</td>\r\n\t<td>\r\n\t\tSamsung Galaxy S26 (2026)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет\r\n\t</td>\r\n\t<td>\r\n\t\tPink Gold (розовое золото)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПамять\r\n\t</td>\r\n\t<td>\r\n\t\t12 GB RAM / 256 GB ROM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tЭкран\r\n\t</td>\r\n\t<td>\r\n\t\tТип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\tDynamic AMOLED 2X, 120 Hz\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазмер и параметры\r\n\t</td>\r\n\t<td>\r\n\t\t6.3″, FHD+ 2340×1080\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tПроизводительность\r\n\t</td>\r\n\t<td>\r\n\t\tПроцессор\r\n\t</td>\r\n\t<td>\r\n\t\tSnapdragon 8 Elite Gen 5 / Exynos 2600 (в зависимости от региона)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tОперационная система\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid 16 / One UI 8.5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСвязь\r\n\t</td>\r\n\t<td>\r\n\t\t5G / Wi‑Fi / Bluetooth / NFC / GPS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\tКамера\r\n\t</td>\r\n\t<td>\r\n\t\tОсновная камера\r\n\t</td>\r\n\t<td>\r\n\t\t50 MP (широк.) + 12 MP (ультраширок.) + 10 MP (телефото)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tФронтальная камера\r\n\t</td>\r\n\t<td>\r\n\t\t12 MP\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tОсобенности\r\n\t</td>\r\n\t<td>\r\n\t\tOIS, автофокус, ночной режим\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВидео\r\n\t</td>\r\n\t<td>\r\n\t\tЗапись до 8K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tБатарея\r\n\t</td>\r\n\t<td>\r\n\t\tЕмкость\r\n\t</td>\r\n\t<td>\r\n\t\t≈4300 mAh\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЗарядка\r\n\t</td>\r\n\t<td>\r\n\t\tБыстрая проводная и беспроводная\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tКорпус\r\n\t</td>\r\n\t<td>\r\n\t\tРазмеры\r\n\t</td>\r\n\t<td>\r\n\t\t149.6 × 71.7 × 7.2 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t≈167 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tДополнительно\r\n\t</td>\r\n\t<td>\r\n\t\tЗащита\r\n\t</td>\r\n\t<td>\r\n\t\tIP68 (влаго‑ и пылезащита)\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8733540][VALUE][price]": "71990",
+    "PROP[78][8733540][VALUE][city]": "2350",
+    "PROP[78][8733540][VALUE][old_price]": "79990",
+    "PROP[78][8733541][VALUE][price]": "71990",
+    "PROP[78][8733541][VALUE][city]": "1372",
+    "PROP[78][8733541][VALUE][old_price]": "79990",
+    "PROP[78][8733542][VALUE][price]": "71990",
+    "PROP[78][8733542][VALUE][city]": "3182",
+    "PROP[78][8733542][VALUE][old_price]": "79990",
+    "PROP[78][8733543][VALUE][price]": "71990",
+    "PROP[78][8733543][VALUE][city]": "2752",
+    "PROP[78][8733543][VALUE][old_price]": "79990",
+    "PROP[78][8733544][VALUE][price]": "71990",
+    "PROP[78][8733544][VALUE][city]": "3054",
+    "PROP[78][8733544][VALUE][old_price]": "79990",
+    "PROP[78][8733545][VALUE][price]": "71990",
+    "PROP[78][8733545][VALUE][city]": "2314",
+    "PROP[78][8733545][VALUE][old_price]": "79990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Samsung Galaxy S26 5G 12/256GB Pink Gold (Розовое золото) купить в Альметьевске | Магазин RBS",
+      "Samsung Galaxy S26 5G 12/256GB Pink Gold (Розовое золото) купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Samsung Galaxy S26 5G 12/256 ГБ в цвете Pink Gold (розовое золото) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Samsung Galaxy S26 5G 12/256 ГБ в цвете Pink Gold (розовое золото) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Samsung Galaxy S26 5G 12/256 ГБ Pink Gold (Розовое золото)",
+      "Samsung Galaxy S26 5G 12/256 ГБ Pink Gold (Розовое золото)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Samsung Galaxy S26 5G Pink Gold 12/256GB | RBS Альметьевск",
+      "Samsung Galaxy S26 5G Pink Gold 12/256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "samsung-galaxy-s26-5g-pink-gold-12-256gb-#ELEMENT_ID#",
+      "samsung-galaxy-s26-5g-pink-gold-12-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Samsung Galaxy S26 5G Pink Gold 12/256GB | RBS Альметьевск",
+      "Samsung Galaxy S26 5G Pink Gold 12/256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "samsung-galaxy-s26-5g-pink-gold-12-256gb-#ELEMENT_ID#",
+      "samsung-galaxy-s26-5g-pink-gold-12-256gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "354",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "354",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "4577",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_21__4577_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tОсновные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\tМодель\r\n\t</td>\r\n\t<td>\r\n\t\tSamsung Galaxy S26 (2026)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет\r\n\t</td>\r\n\t<td>\r\n\t\tPink Gold (розовое золото)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tПамять\r\n\t</td>\r\n\t<td>\r\n\t\t12 GB RAM / 256 GB ROM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tЭкран\r\n\t</td>\r\n\t<td>\r\n\t\tТип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\tDynamic AMOLED 2X, 120 Hz\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазмер и параметры\r\n\t</td>\r\n\t<td>\r\n\t\t6.3″, FHD+ 2340×1080\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tПроизводительность\r\n\t</td>\r\n\t<td>\r\n\t\tПроцессор\r\n\t</td>\r\n\t<td>\r\n\t\tSnapdragon 8 Elite Gen 5 / Exynos 2600 (в зависимости от региона)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tОперационная система\r\n\t</td>\r\n\t<td>\r\n\t\tAndroid 16 / One UI 8.5\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСвязь\r\n\t</td>\r\n\t<td>\r\n\t\t5G / Wi‑Fi / Bluetooth / NFC / GPS\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\tКамера\r\n\t</td>\r\n\t<td>\r\n\t\tОсновная камера\r\n\t</td>\r\n\t<td>\r\n\t\t50 MP (широк.) + 12 MP (ультраширок.) + 10 MP (телефото)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tФронтальная камера\r\n\t</td>\r\n\t<td>\r\n\t\t12 MP\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tОсобенности\r\n\t</td>\r\n\t<td>\r\n\t\tOIS, автофокус, ночной режим\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВидео\r\n\t</td>\r\n\t<td>\r\n\t\tЗапись до 8K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tБатарея\r\n\t</td>\r\n\t<td>\r\n\t\tЕмкость\r\n\t</td>\r\n\t<td>\r\n\t\t≈4300 mAh\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЗарядка\r\n\t</td>\r\n\t<td>\r\n\t\tБыстрая проводная и беспроводная\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tКорпус\r\n\t</td>\r\n\t<td>\r\n\t\tРазмеры\r\n\t</td>\r\n\t<td>\r\n\t\t149.6 × 71.7 × 7.2 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t≈167 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tДополнительно\r\n\t</td>\r\n\t<td>\r\n\t\tЗащита\r\n\t</td>\r\n\t<td>\r\n\t\tIP68 (влаго‑ и пылезащита)\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nМодель\nSamsung Galaxy S26 (2026)\nЦвет\nPink Gold (розовое золото)\nПамять\n12 GB RAM / 256 GB ROM\nЭкран\nТип дисплея\nDynamic AMOLED 2X, 120 Hz\nРазмер и параметры\n6.3″, FHD+ 2340×1080\nПроизводительность\nПроцессор\nSnapdragon 8 Elite Gen 5 / Exynos 2600 (в зависимости от региона)\nОперационная система\nAndroid 16 / One UI 8.5\nСвязь\n5G / Wi‑Fi / Bluetooth / NFC / GPS\nКамера\nОсновная камера\n50 MP (широк.) + 12 MP (ультраширок.) + 10 MP (телефото)\nФронтальная камера\n12 MP\nОсобенности\nOIS, автофокус, ночной режим\nВидео\nЗапись до 8K\nБатарея\nЕмкость\n≈4300 mAh\nЗарядка\nБыстрая проводная и беспроводная\nКорпус\nРазмеры\n149.6 × 71.7 × 7.2 мм\nВес\n≈167 г\nДополнительно\nЗащита\nIP68 (влаго‑ и пылезащита)"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10757",
+          "name": "au_galaxy_s26_s942_578622_sm_s942bzdfats_550887613.png",
+          "description": "",
+          "type": "image/png",
+          "size": "143049",
+          "width": "334",
+          "height": "400",
+          "input_name": "PROP[15][8709461]",
+          "real_url": "https://rbs-store.ru/upload/iblock/b22/7y155r17tnpvguj7ts9sbsunr60n6eod.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/b22/200_200_1/7y155r17tnpvguj7ts9sbsunr60n6eod.png"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10757",
+          "name": "au_galaxy_s26_s942_578622_sm_s942bzdfats_550887613.png",
+          "description": "",
+          "type": "image/png",
+          "size": "143049",
+          "width": "334",
+          "height": "400",
+          "input_name": "PROP[15][8709461]",
+          "real_url": "https://rbs-store.ru/upload/iblock/b22/7y155r17tnpvguj7ts9sbsunr60n6eod.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/b22/200_200_1/7y155r17tnpvguj7ts9sbsunr60n6eod.png",
+          "local_path": "photos/tr_PROPERTY_15/001_au_galaxy_s26_s942_578622_sm_s942bzdfats_550887613.png"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/b22/7y155r17tnpvguj7ts9sbsunr60n6eod.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/b22/7y155r17tnpvguj7ts9sbsunr60n6eod.png",
+      "name": "au_galaxy_s26_s942_578622_sm_s942bzdfats_550887613.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_au_galaxy_s26_s942_578622_sm_s942bzdfats_550887613.png"
+    }
+  ],
+  "page_photo_candidates": []
+}

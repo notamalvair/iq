@@ -1,0 +1,400 @@
+{
+  "product_id": 4163,
+  "product_key": "4163_Nothing Phone 2 12_512GB White",
+  "name": "Nothing Phone 2 12/512GB White",
+  "code": "nothing-phone-2-12-512gb-white",
+  "active": true,
+  "sort": 500,
+  "description": "Nothing Phone 2 16/512 White - смартфон с современными техническими характеристиками и сдержанным дизайном. Устройство оснащено OLED-дисплеем с высокой детализацией и плавной частотой обновления, что обеспечивает комфортное взаимодействие с интерфейсом и просмотр мультимедийного контента.\nМодель работает на базе процессора Snapdragon 8+ Gen 1 и укомплектована 16 ГБ оперативной памяти, что позволяет стабильно выполнять повседневные задачи, а также запускать ресурсоёмкие приложения. Встроенный накопитель объёмом 512 ГБ предоставляет достаточно пространства для хранения данных без необходимости использования внешних носителей.\nОсновной фотомодуль с двумя сенсорами по 50 Мп предназначен для съёмки фото и видео при различных условиях освещения. Фронтальная камера подходит для видеосвязи и съёмки автопортретов. Смартфон поддерживает актуальные стандарты беспроводной связи, включая 5G, и оснащён аккумулятором, рассчитанным на продолжительное использование в течение дня.\nNothing Phone 2 функционирует под управлением Android с фирменной оболочкой Nothing OS и подойдёт пользователям, которым важны производительность, объём памяти и нейтральное цветовое исполнение корпуса.",
+  "specifications_text": "Модель: Nothing Phone 2\nЦвет: White\nОперативная память: 16 ГБ\nВстроенная память: 512 ГБ\nОперационная система: Android с оболочкой Nothing OS\nЭкран: 6.7″ OLED, 2412 × 1080, частота обновления до 120 Гц\nПроцессор: Qualcomm Snapdragon 8+ Gen 1\nГрафический процессор: Adreno 730\nОсновная камера: 50 Мп + 50 Мп\nФронтальная камера: 32 Мп\nВидео: Запись видео до 4K\nСвязь: 5G, LTE, Wi-Fi, Bluetooth\nНавигация: GPS, ГЛОНАСС\nБеспроводные интерфейсы: NFC\nАудио: Стереодинамики\nАккумулятор: 4700 мА·ч\nЗарядка: Быстрая и беспроводная зарядка\nЗащита корпуса: IP54\nГабариты: 162.1 × 76.4 × 8.6 мм\nВес: ≈201 г",
+  "specifications": [
+    {
+      "section": "",
+      "name": "Модель",
+      "value": "Nothing Phone 2"
+    },
+    {
+      "section": "",
+      "name": "Цвет",
+      "value": "White"
+    },
+    {
+      "section": "",
+      "name": "Оперативная память",
+      "value": "16 ГБ"
+    },
+    {
+      "section": "",
+      "name": "Встроенная память",
+      "value": "512 ГБ"
+    },
+    {
+      "section": "",
+      "name": "Операционная система",
+      "value": "Android с оболочкой Nothing OS"
+    },
+    {
+      "section": "",
+      "name": "Экран",
+      "value": "6.7″ OLED, 2412 × 1080, частота обновления до 120 Гц"
+    },
+    {
+      "section": "",
+      "name": "Процессор",
+      "value": "Qualcomm Snapdragon 8+ Gen 1"
+    },
+    {
+      "section": "",
+      "name": "Графический процессор",
+      "value": "Adreno 730"
+    },
+    {
+      "section": "",
+      "name": "Основная камера",
+      "value": "50 Мп + 50 Мп"
+    },
+    {
+      "section": "",
+      "name": "Фронтальная камера",
+      "value": "32 Мп"
+    },
+    {
+      "section": "",
+      "name": "Видео",
+      "value": "Запись видео до 4K"
+    },
+    {
+      "section": "",
+      "name": "Связь",
+      "value": "5G, LTE, Wi-Fi, Bluetooth"
+    },
+    {
+      "section": "",
+      "name": "Навигация",
+      "value": "GPS, ГЛОНАСС"
+    },
+    {
+      "section": "",
+      "name": "Беспроводные интерфейсы",
+      "value": "NFC"
+    },
+    {
+      "section": "",
+      "name": "Аудио",
+      "value": "Стереодинамики"
+    },
+    {
+      "section": "",
+      "name": "Аккумулятор",
+      "value": "4700 мА·ч"
+    },
+    {
+      "section": "",
+      "name": "Зарядка",
+      "value": "Быстрая и беспроводная зарядка"
+    },
+    {
+      "section": "",
+      "name": "Защита корпуса",
+      "value": "IP54"
+    },
+    {
+      "section": "",
+      "name": "Габариты",
+      "value": "162.1 × 76.4 × 8.6 мм"
+    },
+    {
+      "section": "",
+      "name": "Вес",
+      "value": "≈201 г"
+    }
+  ],
+  "category_path": [
+    "Электроника",
+    "Смартфоны",
+    "Nothing"
+  ],
+  "categories": [
+    "Электроника > Смартфоны > Nothing"
+  ],
+  "prices": [
+    {
+      "city_id": "2350",
+      "price": 59990,
+      "old_price": 69990
+    },
+    {
+      "city_id": "1372",
+      "price": 59990,
+      "old_price": 69990
+    },
+    {
+      "city_id": "3182",
+      "price": 59990,
+      "old_price": 69990
+    },
+    {
+      "city_id": "2752",
+      "price": 59990,
+      "old_price": 69990
+    },
+    {
+      "city_id": "3054",
+      "price": 59990,
+      "old_price": 69990
+    },
+    {
+      "city_id": "2314",
+      "price": 59990,
+      "old_price": 69990
+    },
+    {
+      "city_id": "2345",
+      "price": 59990,
+      "old_price": 69990
+    }
+  ],
+  "relations": {
+    "property_29_id": null,
+    "property_31_id": null,
+    "property_30_ids": [],
+    "property_32_ids": []
+  },
+  "photos": [
+    "photos/tr_PROPERTY_15/001_10825.970.webp",
+    "photos/tr_PROPERTY_15/002_20054.970.webp",
+    "photos/tr_PROPERTY_15/003_20056.970.webp",
+    "photos/tr_PROPERTY_15/004_20055.970.webp",
+    "photos/tr_PROPERTY_15/005_20057.970.webp"
+  ],
+  "source": {
+    "product_json_path": "4163_Nothing Phone 2 12_512GB White\\etl\\product.json",
+    "page_html_path": "4163_Nothing Phone 2 12_512GB White\\raw\\page.html"
+  },
+  "woocommerce": {
+    "name": "Nothing Phone 2 12/512GB White",
+    "description": "Nothing Phone 2 16/512 White - смартфон с современными техническими характеристиками и сдержанным дизайном. Устройство оснащено OLED-дисплеем с высокой детализацией и плавной частотой обновления, что обеспечивает комфортное взаимодействие с интерфейсом и просмотр мультимедийного контента.\nМодель работает на базе процессора Snapdragon 8+ Gen 1 и укомплектована 16 ГБ оперативной памяти, что позволяет стабильно выполнять повседневные задачи, а также запускать ресурсоёмкие приложения. Встроенный накопитель объёмом 512 ГБ предоставляет достаточно пространства для хранения данных без необходимости использования внешних носителей.\nОсновной фотомодуль с двумя сенсорами по 50 Мп предназначен для съёмки фото и видео при различных условиях освещения. Фронтальная камера подходит для видеосвязи и съёмки автопортретов. Смартфон поддерживает актуальные стандарты беспроводной связи, включая 5G, и оснащён аккумулятором, рассчитанным на продолжительное использование в течение дня.\nNothing Phone 2 функционирует под управлением Android с фирменной оболочкой Nothing OS и подойдёт пользователям, которым важны производительность, объём памяти и нейтральное цветовое исполнение корпуса.",
+    "short_description": "Nothing Phone 2 16/512 White - смартфон с современными техническими характеристиками и сдержанным дизайном. Устройство оснащено OLED-дисплеем с высокой детализацией и плавной частотой обновления, что обеспечивает комфортное взаимодействие с интерфейсом и просмотр мультимедийного контента.",
+    "regular_price": "69990",
+    "sale_price": "59990",
+    "sku": "nothing-phone-2-12-512gb-white",
+    "stock_quantity": null,
+    "categories": [
+      "Электроника > Смартфоны > Nothing"
+    ],
+    "image": "photos/tr_PROPERTY_15/001_10825.970.webp",
+    "gallery": [
+      "photos/tr_PROPERTY_15/002_20054.970.webp",
+      "photos/tr_PROPERTY_15/003_20056.970.webp",
+      "photos/tr_PROPERTY_15/004_20055.970.webp",
+      "photos/tr_PROPERTY_15/005_20057.970.webp"
+    ],
+    "attributes": [
+      {
+        "name": "Модель",
+        "options": [
+          "Nothing Phone 2"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 1
+      },
+      {
+        "name": "Цвет",
+        "options": [
+          "White"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 2
+      },
+      {
+        "name": "Оперативная память",
+        "options": [
+          "16 ГБ"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 3
+      },
+      {
+        "name": "Встроенная память",
+        "options": [
+          "512 ГБ"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 4
+      },
+      {
+        "name": "Операционная система",
+        "options": [
+          "Android с оболочкой Nothing OS"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 5
+      },
+      {
+        "name": "Экран",
+        "options": [
+          "6.7″ OLED, 2412 × 1080, частота обновления до 120 Гц"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 6
+      },
+      {
+        "name": "Процессор",
+        "options": [
+          "Qualcomm Snapdragon 8+ Gen 1"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 7
+      },
+      {
+        "name": "Графический процессор",
+        "options": [
+          "Adreno 730"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 8
+      },
+      {
+        "name": "Основная камера",
+        "options": [
+          "50 Мп + 50 Мп"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 9
+      },
+      {
+        "name": "Фронтальная камера",
+        "options": [
+          "32 Мп"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 10
+      },
+      {
+        "name": "Видео",
+        "options": [
+          "Запись видео до 4K"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 11
+      },
+      {
+        "name": "Связь",
+        "options": [
+          "5G, LTE, Wi-Fi, Bluetooth"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 12
+      },
+      {
+        "name": "Навигация",
+        "options": [
+          "GPS, ГЛОНАСС"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 13
+      },
+      {
+        "name": "Беспроводные интерфейсы",
+        "options": [
+          "NFC"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 14
+      },
+      {
+        "name": "Аудио",
+        "options": [
+          "Стереодинамики"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 15
+      },
+      {
+        "name": "Аккумулятор",
+        "options": [
+          "4700 мА·ч"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 16
+      },
+      {
+        "name": "Зарядка",
+        "options": [
+          "Быстрая и беспроводная зарядка"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 17
+      },
+      {
+        "name": "Защита корпуса",
+        "options": [
+          "IP54"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 18
+      },
+      {
+        "name": "Габариты",
+        "options": [
+          "162.1 × 76.4 × 8.6 мм"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 19
+      },
+      {
+        "name": "Вес",
+        "options": [
+          "≈201 г"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 20
+      }
+    ],
+    "meta": [
+      {
+        "key": "source_product_id",
+        "value": 4163
+      },
+      {
+        "key": "product_key",
+        "value": "4163_Nothing Phone 2 12_512GB White"
+      },
+      {
+        "key": "source_product_json_path",
+        "value": "4163_Nothing Phone 2 12_512GB White\\etl\\product.json"
+      },
+      {
+        "key": "source_page_html_path",
+        "value": "4163_Nothing Phone 2 12_512GB White\\raw\\page.html"
+      }
+    ],
+    "tags": [],
+    "status": "publish",
+    "weight": "≈201 г",
+    "length": null,
+    "width": null,
+    "height": null,
+    "mapping_source": "mapping.php"
+  }
+}

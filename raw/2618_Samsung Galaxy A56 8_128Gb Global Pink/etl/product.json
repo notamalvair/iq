@@ -1,0 +1,552 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=2618&WF=Y&find_section_section=261&lang=ru&type=catalog",
+    "product_id": "2618",
+    "fetched_at": "2026-04-02T10:11:36.645679+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Samsung Galaxy A56 8/128Gb Global Pink - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Samsung Galaxy A56 8/128Gb Global Pink - Редактирование",
+    "product_dir": "bitrix_export_output\\2618_Samsung Galaxy A56 8_128Gb Global Pink"
+  },
+  "stats": {
+    "field_count": 145,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 8
+  },
+  "fields": {
+    "autosave_id": "24841cb145c76f3a31911e9fa711f3c42",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Samsung Galaxy A56 8/128Gb Global Pink",
+    "CODE": "samsung-galaxy-a56-8-128gb-global-pink",
+    "SORT": "362",
+    "PROP[15][3824300]": "8729",
+    "PROP[15][3824301]": "8730",
+    "PROP[15][3824302]": "8731",
+    "PROP[15][3824303]": "8732",
+    "PROP[15][3824304]": "8733",
+    "PROP[15][3824305]": "8734",
+    "PROP[15][3824306]": "8735",
+    "PROP[15][3824307]": "8736",
+    "PROP[19][n0]": "",
+    "PROP[16][2618:16]": "Samsung Galaxy A56 8/128Gb Global Pink",
+    "PROP[20][2618:20][VALUE]": "",
+    "PROP_20__2618_20__VALUE__TYPE_": "html",
+    "PROP_20__2618_20__VALUE__TEXT_": "<h3>AI, который делает жизнь проще</h3>\r\n<p>\r\n\t Зачем тратить время на рутину, если смартфон может всё сделать за вас? Samsung активно прокачивает искусственный интеллект, и Galaxy A56 5G – яркое тому подтверждение. AI-фишки тут на каждом шагу: смартфон сам настраивает систему под ваш стиль использования, оптимизирует заряд, чтобы батарея жила дольше, и даже помогает в съёмке. Да-да, теперь вы можете сделать крутой кадр даже в спешке, ведь AI всё подправит, улучшит и сделает так, будто снимал профи.\r\n</p>\r\n<h3>Камеры творят магию</h3>\r\n<p>\r\n\t В A-серии камеры всегда были хорошими, но в A56 их вывели на новый уровень. Основной сенсор на 50 МП с оптической стабилизацией делает чёткие снимки даже на бегу. Вспомните, как обычно выходят фото с движущимися объектами – размазанные силуэты, словно из фильма ужасов. Здесь такого не будет! AI подтянет детализацию, добавит чёткости и вытянет цвета, даже если вы снимаете в ночном клубе или на закате. А фронталка? 12 МП и умные алгоритмы, которые сглаживают кожу, убирают шумы и подстраивают освещение, чтобы селфи выглядели естественно, а не как пластмассовая маска.\r\n</p>\r\n<h3>Хочется листать бесконечно</h3>\r\n<p>\r\n\t 6,7 дюймов, FHD+, Super AMOLED и 120 Гц – просто идеальный дисплей. Гладкий, яркий, с глубокими цветами и мгновенным откликом. Скроллить соцсети? Легко. Смотреть видео? Картинка шикарная. Играть? Плавность на высшем уровне. А если добавить сюда стереодинамики с Dolby Atmos, то можно забыть про наушники и наслаждаться объёмным звуком прямо со смартфона.\r\n</p>\r\n<h3>Фирменная безопасность Samsung</h3>\r\n<p>\r\n\t Samsung знает, как защитить ваши данные: Knox блокирует любые попытки взлома, а Secure Folder хранит личные файлы и приложения под дополнительной защитой. Но безопасность тут не только программная! Смартфон получил IP67, а значит, ему не страшны брызги, дождь и даже случайное падение в воду. Батарея тоже не подведёт – 5000 мАч с быстрой зарядкой 25 Вт обеспечат надёжную работу целый день. Galaxy A56 5G это когда AI делает жизнь проще, а смартфон остаётся мощным, надёжным и удобным.\r\n</p>",
+    "PROP[21][2618:21][VALUE]": "",
+    "PROP_21__2618_21__VALUE__TYPE_": "html",
+    "PROP_21__2618_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t Samsung Galaxy A56\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 128 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t «Розовый»\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Samsung Exynos 1580<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t 6.7<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 2340×1080<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Плотность пикселей на дюйм\r\n\t</td>\r\n\t<td>\r\n\t\t 385&nbsp;пикс/дюйм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t super AMOLED<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение камеры\r\n\t</td>\r\n\t<td>\r\n\t\t 50 Мп + 12&nbsp;Мп + 5&nbsp;Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип объектива\r\n\t</td>\r\n\t<td>\r\n\t\t Основной / Сверхширокоугольный / Телефото\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Диафрагма\r\n\t</td>\r\n\t<td>\r\n\t\t Основная камера - F/1.8, Сверхширокоугольная - F/2.2, Телефонно - F/2.4\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стабилизация изображения\r\n\t</td>\r\n\t<td>\r\n\t\t Оптическая стабилизация изображения\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции камеры\r\n\t</td>\r\n\t<td>\r\n\t\t автофокусировка, замедленная съемка,&nbsp;оптическая стабилизация, основная камера, фронтальная камера<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Связь и подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Стандарт связи\r\n\t</td>\r\n\t<td>\r\n\t\t 2G, 3G, 4G LTE, 5G<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Беспроводные интерфейсы<br>\r\n\t</td>\r\n\t<td>\r\n\t\t Bluetooth, NFC, Wi-Fi<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стандарт Wi-Fi<br>\r\n\t</td>\r\n\t<td>\r\n\t\t 802.11a<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Поддержка NFC<br>\r\n\t</td>\r\n\t<td>\r\n\t\t Есть\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Емкость аккумулятора<br>\r\n\t</td>\r\n\t<td>\r\n\t\t 5000 мА⋅ч<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t От сети / От компьютера&nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Время работы\r\n\t</td>\r\n\t<td>\r\n\t\t Воспроизведение видео\r\n\t</td>\r\n\t<td>\r\n\t\t До 29&nbsp;часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции зарядки<br>\r\n\t</td>\r\n\t<td>\r\n\t\t быстрая зарядка<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Аккумулятор<br>\r\n\t</td>\r\n\t<td>\r\n\t\t несъёмный\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал\r\n\t</td>\r\n\t<td>\r\n\t\t Металл и стекло\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Высота\r\n\t</td>\r\n\t<td>\r\n\t\t 162,2&nbsp;мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ширина\r\n\t</td>\r\n\t<td>\r\n\t\t 77,5&nbsp;мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Толщина\r\n\t</td>\r\n\t<td>\r\n\t\t 7,4&nbsp;мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t 198&nbsp;г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Датчики<br>\r\n\t</td>\r\n\t<td>\r\n <br>\r\n\t\t<li>датчик ориентации дисплея</li>\r\n\t\t<li>датчик освещенности</li>\r\n\t\t<li>датчик отпечатка пальцев</li>\r\n\t\t<li>датчик приближения</li>\r\n\t\t<li>функция распознания по лицу</li>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t USB кабель; Инструкция; Ключ-скрепка\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][2618:29]": "44",
+    "PROP[31][2618:31]": "1418",
+    "PROP[32][3824383]": "2615",
+    "PROP[32][3824384]": "2616",
+    "PROP[32][3824385]": "2617",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][3824382]": "2622",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8697066][VALUE][price]": "34,990",
+    "PROP[78][8697066][VALUE][city]": "2316",
+    "PROP[78][8697066][VALUE][old_price]": "38,990",
+    "PROP[78][8697067][VALUE][price]": "нет",
+    "PROP[78][8697067][VALUE][city]": "2315",
+    "PROP[78][8697067][VALUE][old_price]": "#VALUE!",
+    "PROP[78][8697068][VALUE][price]": "���",
+    "PROP[78][8697068][VALUE][city]": "2347",
+    "PROP[78][8697068][VALUE][old_price]": "#����!",
+    "PROP[78][8697069][VALUE][price]": "30990",
+    "PROP[78][8697069][VALUE][city]": "2346",
+    "PROP[78][8697069][VALUE][old_price]": "33990",
+    "PROP[78][8697070][VALUE][price]": "���",
+    "PROP[78][8697070][VALUE][city]": "2349",
+    "PROP[78][8697070][VALUE][old_price]": "#����!",
+    "PROP[78][8697071][VALUE][price]": "���",
+    "PROP[78][8697071][VALUE][city]": "2344",
+    "PROP[78][8697071][VALUE][old_price]": "#����!",
+    "PROP[78][8697072][VALUE][price]": "нет",
+    "PROP[78][8697072][VALUE][city]": "3012",
+    "PROP[78][8697072][VALUE][old_price]": "#VALUE!",
+    "PROP[78][8697073][VALUE][price]": "нет",
+    "PROP[78][8697073][VALUE][city]": "3108",
+    "PROP[78][8697073][VALUE][old_price]": "#VALUE!",
+    "PROP[78][8697074][VALUE][price]": "���",
+    "PROP[78][8697074][VALUE][city]": "3319",
+    "PROP[78][8697074][VALUE][old_price]": "#����!",
+    "PROP[78][8697075][VALUE][price]": "37990",
+    "PROP[78][8697075][VALUE][city]": "2350",
+    "PROP[78][8697075][VALUE][old_price]": "41990",
+    "PROP[78][8697076][VALUE][price]": "37990",
+    "PROP[78][8697076][VALUE][city]": "1372",
+    "PROP[78][8697076][VALUE][old_price]": "41990",
+    "PROP[78][8697077][VALUE][price]": "37990",
+    "PROP[78][8697077][VALUE][city]": "3182",
+    "PROP[78][8697077][VALUE][old_price]": "41990",
+    "PROP[78][8697078][VALUE][price]": "37990",
+    "PROP[78][8697078][VALUE][city]": "2752",
+    "PROP[78][8697078][VALUE][old_price]": "41990",
+    "PROP[78][8697079][VALUE][price]": "37990",
+    "PROP[78][8697079][VALUE][city]": "3054",
+    "PROP[78][8697079][VALUE][old_price]": "41990",
+    "PROP[78][8697080][VALUE][price]": "37990",
+    "PROP[78][8697080][VALUE][city]": "2314",
+    "PROP[78][8697080][VALUE][old_price]": "41990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Samsung Galaxy A56 5G 8/128GB Pink (Розовый) купить в Альметьевске | Магазин RBS",
+      "Samsung Galaxy A56 5G 8/128GB Pink (Розовый) купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Samsung Galaxy A56 5G 8/128 ГБ в розовом цвете (Pink) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Samsung Galaxy A56 5G 8/128 ГБ в розовом цвете (Pink) в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Samsung Galaxy A56 5G 8/128 ГБ Pink (Розовый)",
+      "Samsung Galaxy A56 5G 8/128 ГБ Pink (Розовый)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Samsung Galaxy A56 5G Pink 8/128GB | RBS Альметьевск",
+      "Samsung Galaxy A56 5G Pink 8/128GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "samsung-galaxy-a56-5g-pink-8-128gb-#ELEMENT_ID#",
+      "samsung-galaxy-a56-5g-pink-8-128gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Samsung Galaxy A56 5G Pink 8/128GB | RBS Альметьевск",
+      "Samsung Galaxy A56 5G Pink 8/128GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "samsung-galaxy-a56-5g-pink-8-128gb-#ELEMENT_ID#",
+      "samsung-galaxy-a56-5g-pink-8-128gb-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "261",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "261",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "2618",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__2618_20__VALUE__TEXT_": {
+      "raw_html": "<h3>AI, который делает жизнь проще</h3>\r\n<p>\r\n\t Зачем тратить время на рутину, если смартфон может всё сделать за вас? Samsung активно прокачивает искусственный интеллект, и Galaxy A56 5G – яркое тому подтверждение. AI-фишки тут на каждом шагу: смартфон сам настраивает систему под ваш стиль использования, оптимизирует заряд, чтобы батарея жила дольше, и даже помогает в съёмке. Да-да, теперь вы можете сделать крутой кадр даже в спешке, ведь AI всё подправит, улучшит и сделает так, будто снимал профи.\r\n</p>\r\n<h3>Камеры творят магию</h3>\r\n<p>\r\n\t В A-серии камеры всегда были хорошими, но в A56 их вывели на новый уровень. Основной сенсор на 50 МП с оптической стабилизацией делает чёткие снимки даже на бегу. Вспомните, как обычно выходят фото с движущимися объектами – размазанные силуэты, словно из фильма ужасов. Здесь такого не будет! AI подтянет детализацию, добавит чёткости и вытянет цвета, даже если вы снимаете в ночном клубе или на закате. А фронталка? 12 МП и умные алгоритмы, которые сглаживают кожу, убирают шумы и подстраивают освещение, чтобы селфи выглядели естественно, а не как пластмассовая маска.\r\n</p>\r\n<h3>Хочется листать бесконечно</h3>\r\n<p>\r\n\t 6,7 дюймов, FHD+, Super AMOLED и 120 Гц – просто идеальный дисплей. Гладкий, яркий, с глубокими цветами и мгновенным откликом. Скроллить соцсети? Легко. Смотреть видео? Картинка шикарная. Играть? Плавность на высшем уровне. А если добавить сюда стереодинамики с Dolby Atmos, то можно забыть про наушники и наслаждаться объёмным звуком прямо со смартфона.\r\n</p>\r\n<h3>Фирменная безопасность Samsung</h3>\r\n<p>\r\n\t Samsung знает, как защитить ваши данные: Knox блокирует любые попытки взлома, а Secure Folder хранит личные файлы и приложения под дополнительной защитой. Но безопасность тут не только программная! Смартфон получил IP67, а значит, ему не страшны брызги, дождь и даже случайное падение в воду. Батарея тоже не подведёт – 5000 мАч с быстрой зарядкой 25 Вт обеспечат надёжную работу целый день. Galaxy A56 5G это когда AI делает жизнь проще, а смартфон остаётся мощным, надёжным и удобным.\r\n</p>",
+      "clean_text": "AI, который делает жизнь проще\nЗачем тратить время на рутину, если смартфон может всё сделать за вас? Samsung активно прокачивает искусственный интеллект, и Galaxy A56 5G – яркое тому подтверждение. AI-фишки тут на каждом шагу: смартфон сам настраивает систему под ваш стиль использования, оптимизирует заряд, чтобы батарея жила дольше, и даже помогает в съёмке. Да-да, теперь вы можете сделать крутой кадр даже в спешке, ведь AI всё подправит, улучшит и сделает так, будто снимал профи.\nКамеры творят магию\nВ A-серии камеры всегда были хорошими, но в A56 их вывели на новый уровень. Основной сенсор на 50 МП с оптической стабилизацией делает чёткие снимки даже на бегу. Вспомните, как обычно выходят фото с движущимися объектами – размазанные силуэты, словно из фильма ужасов. Здесь такого не будет! AI подтянет детализацию, добавит чёткости и вытянет цвета, даже если вы снимаете в ночном клубе или на закате. А фронталка? 12 МП и умные алгоритмы, которые сглаживают кожу, убирают шумы и подстраивают освещение, чтобы селфи выглядели естественно, а не как пластмассовая маска.\nХочется листать бесконечно\n6,7 дюймов, FHD+, Super AMOLED и 120 Гц – просто идеальный дисплей. Гладкий, яркий, с глубокими цветами и мгновенным откликом. Скроллить соцсети? Легко. Смотреть видео? Картинка шикарная. Играть? Плавность на высшем уровне. А если добавить сюда стереодинамики с Dolby Atmos, то можно забыть про наушники и наслаждаться объёмным звуком прямо со смартфона.\nФирменная безопасность Samsung\nSamsung знает, как защитить ваши данные: Knox блокирует любые попытки взлома, а Secure Folder хранит личные файлы и приложения под дополнительной защитой. Но безопасность тут не только программная! Смартфон получил IP67, а значит, ему не страшны брызги, дождь и даже случайное падение в воду. Батарея тоже не подведёт – 5000 мАч с быстрой зарядкой 25 Вт обеспечат надёжную работу целый день. Galaxy A56 5G это когда AI делает жизнь проще, а смартфон остаётся мощным, надёжным и удобным."
+    },
+    "PROP_21__2618_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Серия\r\n\t</td>\r\n\t<td>\r\n\t\t Samsung Galaxy A56\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 128 ГБ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t «Розовый»\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Samsung Exynos 1580<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t 6.7<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 2340×1080<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Плотность пикселей на дюйм\r\n\t</td>\r\n\t<td>\r\n\t\t 385&nbsp;пикс/дюйм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t super AMOLED<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Разрешение камеры\r\n\t</td>\r\n\t<td>\r\n\t\t 50 Мп + 12&nbsp;Мп + 5&nbsp;Мп\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип объектива\r\n\t</td>\r\n\t<td>\r\n\t\t Основной / Сверхширокоугольный / Телефото\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Диафрагма\r\n\t</td>\r\n\t<td>\r\n\t\t Основная камера - F/1.8, Сверхширокоугольная - F/2.2, Телефонно - F/2.4\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стабилизация изображения\r\n\t</td>\r\n\t<td>\r\n\t\t Оптическая стабилизация изображения\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции камеры\r\n\t</td>\r\n\t<td>\r\n\t\t автофокусировка, замедленная съемка,&nbsp;оптическая стабилизация, основная камера, фронтальная камера<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Связь и подключение\r\n\t</td>\r\n\t<td>\r\n\t\t Стандарт связи\r\n\t</td>\r\n\t<td>\r\n\t\t 2G, 3G, 4G LTE, 5G<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Беспроводные интерфейсы<br>\r\n\t</td>\r\n\t<td>\r\n\t\t Bluetooth, NFC, Wi-Fi<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Стандарт Wi-Fi<br>\r\n\t</td>\r\n\t<td>\r\n\t\t 802.11a<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Поддержка NFC<br>\r\n\t</td>\r\n\t<td>\r\n\t\t Есть\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Питание\r\n\t</td>\r\n\t<td>\r\n\t\t Емкость аккумулятора<br>\r\n\t</td>\r\n\t<td>\r\n\t\t 5000 мА⋅ч<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t От сети / От компьютера&nbsp;\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Время работы\r\n\t</td>\r\n\t<td>\r\n\t\t Воспроизведение видео\r\n\t</td>\r\n\t<td>\r\n\t\t До 29&nbsp;часов\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Функции зарядки<br>\r\n\t</td>\r\n\t<td>\r\n\t\t быстрая зарядка<br>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Аккумулятор<br>\r\n\t</td>\r\n\t<td>\r\n\t\t несъёмный\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Материал\r\n\t</td>\r\n\t<td>\r\n\t\t Металл и стекло\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Высота\r\n\t</td>\r\n\t<td>\r\n\t\t 162,2&nbsp;мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ширина\r\n\t</td>\r\n\t<td>\r\n\t\t 77,5&nbsp;мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Толщина\r\n\t</td>\r\n\t<td>\r\n\t\t 7,4&nbsp;мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t 198&nbsp;г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Датчики<br>\r\n\t</td>\r\n\t<td>\r\n <br>\r\n\t\t<li>датчик ориентации дисплея</li>\r\n\t\t<li>датчик освещенности</li>\r\n\t\t<li>датчик отпечатка пальцев</li>\r\n\t\t<li>датчик приближения</li>\r\n\t\t<li>функция распознания по лицу</li>\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Комплектация\r\n\t</td>\r\n\t<td>\r\n\t\t В комплекте\r\n\t</td>\r\n\t<td>\r\n\t\t USB кабель; Инструкция; Ключ-скрепка\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nСерия\nSamsung Galaxy A56\nПамять\n128 ГБ\nЦвет\n«Розовый»\nПроцессор\nПроцессор\nSamsung Exynos 1580\nДисплей\nДиагональ\n6.7\nРазрешение\n2340×1080\nПлотность пикселей на дюйм\n385 пикс/дюйм\nТип дисплея\nsuper AMOLED\nКамера\nРазрешение камеры\n50 Мп + 12 Мп + 5 Мп\nТип объектива\nОсновной / Сверхширокоугольный / Телефото\nДиафрагма\nОсновная камера - F/1.8, Сверхширокоугольная - F/2.2, Телефонно - F/2.4\nСтабилизация изображения\nОптическая стабилизация изображения\nФункции камеры\nавтофокусировка, замедленная съемка, оптическая стабилизация, основная камера, фронтальная камера\nСвязь и подключение\nСтандарт связи\n2G, 3G, 4G LTE, 5G\nБеспроводные интерфейсы\nBluetooth, NFC, Wi-Fi\nСтандарт Wi-Fi\n802.11a\nПоддержка NFC\nЕсть\nПитание\nЕмкость аккумулятора\n5000 мА⋅ч\nЗарядка\nОт сети / От компьютера\nВремя работы\nВоспроизведение видео\nДо 29 часов\nФункции зарядки\nбыстрая зарядка\nАккумулятор\nнесъёмный\nКорпус\nМатериал\nМеталл и стекло\nВысота\n162,2 мм\nШирина\n77,5 мм\nТолщина\n7,4 мм\nВес\n198 г\nДополнительно\nДатчики\nдатчик ориентации дисплея\nдатчик освещенности\nдатчик отпечатка пальцев\nдатчик приближения\nфункция распознания по лицу\nКомплектация\nВ комплекте\nUSB кабель; Инструкция; Ключ-скрепка"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "8729",
+          "name": "Снимок экрана 2025-04-14 в 03.25.48.png",
+          "description": "",
+          "type": "image/png",
+          "size": "223346",
+          "width": "738",
+          "height": "718",
+          "input_name": "PROP[15][3824300]",
+          "real_url": "https://rbs-store.ru/upload/iblock/86e/ldrh2vkb0z9ruqwcmekkltzaq694lfwv.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/86e/200_200_1/ldrh2vkb0z9ruqwcmekkltzaq694lfwv.png"
+        },
+        {
+          "file_id": "8730",
+          "name": "Снимок экрана 2025-04-14 в 03.25.51.png",
+          "description": "",
+          "type": "image/png",
+          "size": "79283",
+          "width": "738",
+          "height": "718",
+          "input_name": "PROP[15][3824301]",
+          "real_url": "https://rbs-store.ru/upload/iblock/e2b/i70sp0q7xmmz55xvdl97e6dturnm26r1.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/e2b/200_200_1/i70sp0q7xmmz55xvdl97e6dturnm26r1.png"
+        },
+        {
+          "file_id": "8731",
+          "name": "Снимок экрана 2025-04-14 в 03.25.53.png",
+          "description": "",
+          "type": "image/png",
+          "size": "187616",
+          "width": "738",
+          "height": "718",
+          "input_name": "PROP[15][3824302]",
+          "real_url": "https://rbs-store.ru/upload/iblock/b8e/j7d3s0egl1b3c36bzxyb6u78blrg682m.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/b8e/200_200_1/j7d3s0egl1b3c36bzxyb6u78blrg682m.png"
+        },
+        {
+          "file_id": "8732",
+          "name": "Снимок экрана 2025-04-14 в 03.25.56.png",
+          "description": "",
+          "type": "image/png",
+          "size": "181569",
+          "width": "738",
+          "height": "718",
+          "input_name": "PROP[15][3824303]",
+          "real_url": "https://rbs-store.ru/upload/iblock/0ee/nqza6zau4emgf7szzzi59vcbh9qdiap2.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/0ee/200_200_1/nqza6zau4emgf7szzzi59vcbh9qdiap2.png"
+        },
+        {
+          "file_id": "8733",
+          "name": "Снимок экрана 2025-04-14 в 03.25.59.png",
+          "description": "",
+          "type": "image/png",
+          "size": "171512",
+          "width": "738",
+          "height": "718",
+          "input_name": "PROP[15][3824304]",
+          "real_url": "https://rbs-store.ru/upload/iblock/d67/y0j9ppg0yyvrthzv3c16kr1ozxgzkxmy.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/d67/200_200_1/y0j9ppg0yyvrthzv3c16kr1ozxgzkxmy.png"
+        },
+        {
+          "file_id": "8734",
+          "name": "Снимок экрана 2025-04-14 в 03.26.02.png",
+          "description": "",
+          "type": "image/png",
+          "size": "92296",
+          "width": "738",
+          "height": "718",
+          "input_name": "PROP[15][3824305]",
+          "real_url": "https://rbs-store.ru/upload/iblock/def/uczfmz7m9w0u03e71olbvqzqqeqr1a03.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/def/200_200_1/uczfmz7m9w0u03e71olbvqzqqeqr1a03.png"
+        },
+        {
+          "file_id": "8735",
+          "name": "Снимок экрана 2025-04-14 в 03.26.06.png",
+          "description": "",
+          "type": "image/png",
+          "size": "88112",
+          "width": "738",
+          "height": "718",
+          "input_name": "PROP[15][3824306]",
+          "real_url": "https://rbs-store.ru/upload/iblock/a04/93h1gqs9njr2vl89qb7plnb5mslbyvd4.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/a04/200_200_1/93h1gqs9njr2vl89qb7plnb5mslbyvd4.png"
+        },
+        {
+          "file_id": "8736",
+          "name": "Снимок экрана 2025-04-14 в 03.26.12.png",
+          "description": "",
+          "type": "image/png",
+          "size": "49897",
+          "width": "738",
+          "height": "718",
+          "input_name": "PROP[15][3824307]",
+          "real_url": "https://rbs-store.ru/upload/iblock/eba/m5zx5on9djw2f500u3xctxmttyu27c1r.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/eba/200_200_1/m5zx5on9djw2f500u3xctxmttyu27c1r.png"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "8729",
+          "name": "Снимок экрана 2025-04-14 в 03.25.48.png",
+          "description": "",
+          "type": "image/png",
+          "size": "223346",
+          "width": "738",
+          "height": "718",
+          "input_name": "PROP[15][3824300]",
+          "real_url": "https://rbs-store.ru/upload/iblock/86e/ldrh2vkb0z9ruqwcmekkltzaq694lfwv.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/86e/200_200_1/ldrh2vkb0z9ruqwcmekkltzaq694lfwv.png",
+          "local_path": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-14 в 03.25.48.png"
+        },
+        {
+          "file_id": "8730",
+          "name": "Снимок экрана 2025-04-14 в 03.25.51.png",
+          "description": "",
+          "type": "image/png",
+          "size": "79283",
+          "width": "738",
+          "height": "718",
+          "input_name": "PROP[15][3824301]",
+          "real_url": "https://rbs-store.ru/upload/iblock/e2b/i70sp0q7xmmz55xvdl97e6dturnm26r1.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/e2b/200_200_1/i70sp0q7xmmz55xvdl97e6dturnm26r1.png",
+          "local_path": "photos/tr_PROPERTY_15/002_Снимок экрана 2025-04-14 в 03.25.51.png"
+        },
+        {
+          "file_id": "8731",
+          "name": "Снимок экрана 2025-04-14 в 03.25.53.png",
+          "description": "",
+          "type": "image/png",
+          "size": "187616",
+          "width": "738",
+          "height": "718",
+          "input_name": "PROP[15][3824302]",
+          "real_url": "https://rbs-store.ru/upload/iblock/b8e/j7d3s0egl1b3c36bzxyb6u78blrg682m.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/b8e/200_200_1/j7d3s0egl1b3c36bzxyb6u78blrg682m.png",
+          "local_path": "photos/tr_PROPERTY_15/003_Снимок экрана 2025-04-14 в 03.25.53.png"
+        },
+        {
+          "file_id": "8732",
+          "name": "Снимок экрана 2025-04-14 в 03.25.56.png",
+          "description": "",
+          "type": "image/png",
+          "size": "181569",
+          "width": "738",
+          "height": "718",
+          "input_name": "PROP[15][3824303]",
+          "real_url": "https://rbs-store.ru/upload/iblock/0ee/nqza6zau4emgf7szzzi59vcbh9qdiap2.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/0ee/200_200_1/nqza6zau4emgf7szzzi59vcbh9qdiap2.png",
+          "local_path": "photos/tr_PROPERTY_15/004_Снимок экрана 2025-04-14 в 03.25.56.png"
+        },
+        {
+          "file_id": "8733",
+          "name": "Снимок экрана 2025-04-14 в 03.25.59.png",
+          "description": "",
+          "type": "image/png",
+          "size": "171512",
+          "width": "738",
+          "height": "718",
+          "input_name": "PROP[15][3824304]",
+          "real_url": "https://rbs-store.ru/upload/iblock/d67/y0j9ppg0yyvrthzv3c16kr1ozxgzkxmy.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/d67/200_200_1/y0j9ppg0yyvrthzv3c16kr1ozxgzkxmy.png",
+          "local_path": "photos/tr_PROPERTY_15/005_Снимок экрана 2025-04-14 в 03.25.59.png"
+        },
+        {
+          "file_id": "8734",
+          "name": "Снимок экрана 2025-04-14 в 03.26.02.png",
+          "description": "",
+          "type": "image/png",
+          "size": "92296",
+          "width": "738",
+          "height": "718",
+          "input_name": "PROP[15][3824305]",
+          "real_url": "https://rbs-store.ru/upload/iblock/def/uczfmz7m9w0u03e71olbvqzqqeqr1a03.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/def/200_200_1/uczfmz7m9w0u03e71olbvqzqqeqr1a03.png",
+          "local_path": "photos/tr_PROPERTY_15/006_Снимок экрана 2025-04-14 в 03.26.02.png"
+        },
+        {
+          "file_id": "8735",
+          "name": "Снимок экрана 2025-04-14 в 03.26.06.png",
+          "description": "",
+          "type": "image/png",
+          "size": "88112",
+          "width": "738",
+          "height": "718",
+          "input_name": "PROP[15][3824306]",
+          "real_url": "https://rbs-store.ru/upload/iblock/a04/93h1gqs9njr2vl89qb7plnb5mslbyvd4.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/a04/200_200_1/93h1gqs9njr2vl89qb7plnb5mslbyvd4.png",
+          "local_path": "photos/tr_PROPERTY_15/007_Снимок экрана 2025-04-14 в 03.26.06.png"
+        },
+        {
+          "file_id": "8736",
+          "name": "Снимок экрана 2025-04-14 в 03.26.12.png",
+          "description": "",
+          "type": "image/png",
+          "size": "49897",
+          "width": "738",
+          "height": "718",
+          "input_name": "PROP[15][3824307]",
+          "real_url": "https://rbs-store.ru/upload/iblock/eba/m5zx5on9djw2f500u3xctxmttyu27c1r.png",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/eba/200_200_1/m5zx5on9djw2f500u3xctxmttyu27c1r.png",
+          "local_path": "photos/tr_PROPERTY_15/008_Снимок экрана 2025-04-14 в 03.26.12.png"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/86e/ldrh2vkb0z9ruqwcmekkltzaq694lfwv.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/86e/ldrh2vkb0z9ruqwcmekkltzaq694lfwv.png",
+      "name": "Снимок экрана 2025-04-14 в 03.25.48.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-14 в 03.25.48.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/e2b/i70sp0q7xmmz55xvdl97e6dturnm26r1.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/e2b/i70sp0q7xmmz55xvdl97e6dturnm26r1.png",
+      "name": "Снимок экрана 2025-04-14 в 03.25.51.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_Снимок экрана 2025-04-14 в 03.25.51.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/b8e/j7d3s0egl1b3c36bzxyb6u78blrg682m.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/b8e/j7d3s0egl1b3c36bzxyb6u78blrg682m.png",
+      "name": "Снимок экрана 2025-04-14 в 03.25.53.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_Снимок экрана 2025-04-14 в 03.25.53.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/0ee/nqza6zau4emgf7szzzi59vcbh9qdiap2.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/0ee/nqza6zau4emgf7szzzi59vcbh9qdiap2.png",
+      "name": "Снимок экрана 2025-04-14 в 03.25.56.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_Снимок экрана 2025-04-14 в 03.25.56.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/d67/y0j9ppg0yyvrthzv3c16kr1ozxgzkxmy.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/d67/y0j9ppg0yyvrthzv3c16kr1ozxgzkxmy.png",
+      "name": "Снимок экрана 2025-04-14 в 03.25.59.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/005_Снимок экрана 2025-04-14 в 03.25.59.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/def/uczfmz7m9w0u03e71olbvqzqqeqr1a03.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/def/uczfmz7m9w0u03e71olbvqzqqeqr1a03.png",
+      "name": "Снимок экрана 2025-04-14 в 03.26.02.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/006_Снимок экрана 2025-04-14 в 03.26.02.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/a04/93h1gqs9njr2vl89qb7plnb5mslbyvd4.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/a04/93h1gqs9njr2vl89qb7plnb5mslbyvd4.png",
+      "name": "Снимок экрана 2025-04-14 в 03.26.06.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/007_Снимок экрана 2025-04-14 в 03.26.06.png"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/eba/m5zx5on9djw2f500u3xctxmttyu27c1r.png",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/eba/m5zx5on9djw2f500u3xctxmttyu27c1r.png",
+      "name": "Снимок экрана 2025-04-14 в 03.26.12.png",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/008_Снимок экрана 2025-04-14 в 03.26.12.png"
+    }
+  ],
+  "page_photo_candidates": []
+}

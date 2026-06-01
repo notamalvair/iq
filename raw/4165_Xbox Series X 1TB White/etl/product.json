@@ -1,0 +1,279 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4165&WF=Y&find_section_section=317&lang=ru&type=catalog",
+    "product_id": "4165",
+    "fetched_at": "2026-04-02T11:17:40.194951+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Xbox Series X 1TB White - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Xbox Series X 1TB White - Редактирование",
+    "product_dir": "bitrix_export_output\\4165_Xbox Series X 1TB White"
+  },
+  "stats": {
+    "field_count": 110,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 1
+  },
+  "fields": {
+    "autosave_id": "23249e01846da9d79a1c6175ef0b62b04",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Xbox Series X 1TB White",
+    "CODE": "xbox-series-x-1tb-white",
+    "SORT": "500",
+    "PROP[15][7657704]": "10528",
+    "PROP[19][n0]": "",
+    "PROP[16][4165:16]": "Xbox Series X 1TB White",
+    "PROP[20][4165:20][VALUE]": "",
+    "PROP_20__4165_20__VALUE__TYPE_": "html",
+    "PROP_20__4165_20__VALUE__TEXT_": "<p>\r\n\t Xbox Series X 1TB White — стационарная игровая консоль нового поколения, предназначенная для запуска современных игр с высокой производительностью и стабильной графикой. Устройство ориентировано на работу с разрешением до 4K и поддерживает повышенную частоту кадров, что обеспечивает плавный игровой процесс.\r\n</p>\r\n<p>\r\n\t Консоль оснащена высокоскоростным твердотельным накопителем объёмом 1 ТБ, который сокращает время загрузки игр и ускоряет работу системы. Аппаратная платформа построена на базе процессора и графического ускорителя с архитектурой AMD, оптимизированных для современных игровых задач.\r\n</p>\r\n<p>\r\n\t Xbox Series X поддерживает цифровые и физические носители, совместима с играми предыдущих поколений Xbox и интегрируется с онлайн-сервисами экосистемы Microsoft. Белое цветовое исполнение корпуса придаёт устройству сдержанный и универсальный внешний вид, подходящий для различных интерьеров.\r\n</p>",
+    "PROP[21][4165:21][VALUE]": "",
+    "PROP_21__4165_21__VALUE__TYPE_": "html",
+    "PROP_21__4165_21__VALUE__TEXT_": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tXbox Series X\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWhite\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Тип устройства</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tИгровая консоль\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t8-ядерный AMD Zen 2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Графический процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAMD RDNA 2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Оперативная память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t16 ГБ GDDR6\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Встроенный накопитель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t1 ТБ SSD\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Разрешение</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tДо 4K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Частота кадров</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tДо 120 кадров/с\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Поддержка HDR</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tHDR10\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Оптический привод</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tUltra HD Blu-ray\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Сетевые возможности</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tEthernet, Wi-Fi\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Беспроводные интерфейсы</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tBluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Порты</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tHDMI, USB\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Совместимость</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tИгры Xbox One, Xbox 360 и оригинального Xbox\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Комплектация</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tКонсоль Xbox Series X, беспроводной контроллер, кабель питания, кабель HDMI\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8700577][VALUE][price]": "65990",
+    "PROP[78][8700577][VALUE][city]": "2350",
+    "PROP[78][8700577][VALUE][old_price]": "79990",
+    "PROP[78][8700578][VALUE][price]": "65990",
+    "PROP[78][8700578][VALUE][city]": "1372",
+    "PROP[78][8700578][VALUE][old_price]": "79990",
+    "PROP[78][8700579][VALUE][price]": "65990",
+    "PROP[78][8700579][VALUE][city]": "3182",
+    "PROP[78][8700579][VALUE][old_price]": "79990",
+    "PROP[78][8700580][VALUE][price]": "65990",
+    "PROP[78][8700580][VALUE][city]": "2752",
+    "PROP[78][8700580][VALUE][old_price]": "79990",
+    "PROP[78][8700581][VALUE][price]": "65990",
+    "PROP[78][8700581][VALUE][city]": "3054",
+    "PROP[78][8700581][VALUE][old_price]": "79990",
+    "PROP[78][8700582][VALUE][price]": "65990",
+    "PROP[78][8700582][VALUE][city]": "2314",
+    "PROP[78][8700582][VALUE][old_price]": "79990",
+    "PROP[78][8700583][VALUE][price]": "65990",
+    "PROP[78][8700583][VALUE][city]": "2345",
+    "PROP[78][8700583][VALUE][old_price]": "75990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Xbox Series X 1TB White купить в Альметьевске | Магазин RBS",
+      "Xbox Series X 1TB White купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить игровую консоль Xbox Series X 1 ТБ в белом цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить игровую консоль Xbox Series X 1 ТБ в белом цвете в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Xbox Series X 1TB White (Белый)",
+      "Xbox Series X 1TB White (Белый)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Xbox Series X 1TB White | RBS Альметьевск",
+      "Xbox Series X 1TB White | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "xbox-series-x-1tb-white-#ELEMENT_ID#",
+      "xbox-series-x-1tb-white-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Xbox Series X 1TB White | RBS Альметьевск",
+      "Xbox Series X 1TB White | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "xbox-series-x-1tb-white-#ELEMENT_ID#",
+      "xbox-series-x-1tb-white-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "317",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "317",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "4165",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__4165_20__VALUE__TEXT_": {
+      "raw_html": "<p>\r\n\t Xbox Series X 1TB White — стационарная игровая консоль нового поколения, предназначенная для запуска современных игр с высокой производительностью и стабильной графикой. Устройство ориентировано на работу с разрешением до 4K и поддерживает повышенную частоту кадров, что обеспечивает плавный игровой процесс.\r\n</p>\r\n<p>\r\n\t Консоль оснащена высокоскоростным твердотельным накопителем объёмом 1 ТБ, который сокращает время загрузки игр и ускоряет работу системы. Аппаратная платформа построена на базе процессора и графического ускорителя с архитектурой AMD, оптимизированных для современных игровых задач.\r\n</p>\r\n<p>\r\n\t Xbox Series X поддерживает цифровые и физические носители, совместима с играми предыдущих поколений Xbox и интегрируется с онлайн-сервисами экосистемы Microsoft. Белое цветовое исполнение корпуса придаёт устройству сдержанный и универсальный внешний вид, подходящий для различных интерьеров.\r\n</p>",
+      "clean_text": "Xbox Series X 1TB White — стационарная игровая консоль нового поколения, предназначенная для запуска современных игр с высокой производительностью и стабильной графикой. Устройство ориентировано на работу с разрешением до 4K и поддерживает повышенную частоту кадров, что обеспечивает плавный игровой процесс.\nКонсоль оснащена высокоскоростным твердотельным накопителем объёмом 1 ТБ, который сокращает время загрузки игр и ускоряет работу системы. Аппаратная платформа построена на базе процессора и графического ускорителя с архитектурой AMD, оптимизированных для современных игровых задач.\nXbox Series X поддерживает цифровые и физические носители, совместима с играми предыдущих поколений Xbox и интегрируется с онлайн-сервисами экосистемы Microsoft. Белое цветовое исполнение корпуса придаёт устройству сдержанный и универсальный внешний вид, подходящий для различных интерьеров."
+    },
+    "PROP_21__4165_21__VALUE__TEXT_": {
+      "raw_html": "<table class=\"product-specs\">\r\n<tbody>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Модель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tXbox Series X\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Цвет</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tWhite\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Тип устройства</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tИгровая консоль\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t8-ядерный AMD Zen 2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Графический процессор</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tAMD RDNA 2\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Оперативная память</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t16 ГБ GDDR6\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Встроенный накопитель</strong>\r\n\t</td>\r\n\t<td>\r\n\t\t1 ТБ SSD\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Разрешение</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tДо 4K\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Частота кадров</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tДо 120 кадров/с\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Поддержка HDR</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tHDR10\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Оптический привод</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tUltra HD Blu-ray\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Сетевые возможности</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tEthernet, Wi-Fi\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Беспроводные интерфейсы</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tBluetooth\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Порты</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tHDMI, USB\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Совместимость</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tИгры Xbox One, Xbox 360 и оригинального Xbox\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t<strong>Комплектация</strong>\r\n\t</td>\r\n\t<td>\r\n\t\tКонсоль Xbox Series X, беспроводной контроллер, кабель питания, кабель HDMI\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Модель\nXbox Series X\nЦвет\nWhite\nТип устройства\nИгровая консоль\nПроцессор\n8-ядерный AMD Zen 2\nГрафический процессор\nAMD RDNA 2\nОперативная память\n16 ГБ GDDR6\nВстроенный накопитель\n1 ТБ SSD\nРазрешение\nДо 4K\nЧастота кадров\nДо 120 кадров/с\nПоддержка HDR\nHDR10\nОптический привод\nUltra HD Blu-ray\nСетевые возможности\nEthernet, Wi-Fi\nБеспроводные интерфейсы\nBluetooth\nПорты\nHDMI, USB\nСовместимость\nИгры Xbox One, Xbox 360 и оригинального Xbox\nКомплектация\nКонсоль Xbox Series X, беспроводной контроллер, кабель питания, кабель HDMI"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10528",
+          "name": "22c8f2203a304c5c87a58be07503ab1c.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "35709",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7657704]",
+          "real_url": "https://rbs-store.ru/upload/iblock/cc6/70w7ivmlhvjnf7nvicbiujrt5slteu3v.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/cc6/200_200_1/70w7ivmlhvjnf7nvicbiujrt5slteu3v.jpg"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10528",
+          "name": "22c8f2203a304c5c87a58be07503ab1c.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "35709",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][7657704]",
+          "real_url": "https://rbs-store.ru/upload/iblock/cc6/70w7ivmlhvjnf7nvicbiujrt5slteu3v.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/cc6/200_200_1/70w7ivmlhvjnf7nvicbiujrt5slteu3v.jpg",
+          "local_path": "photos/tr_PROPERTY_15/001_22c8f2203a304c5c87a58be07503ab1c.jpg"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/cc6/70w7ivmlhvjnf7nvicbiujrt5slteu3v.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/cc6/70w7ivmlhvjnf7nvicbiujrt5slteu3v.jpg",
+      "name": "22c8f2203a304c5c87a58be07503ab1c.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_22c8f2203a304c5c87a58be07503ab1c.jpg"
+    }
+  ],
+  "page_photo_candidates": []
+}

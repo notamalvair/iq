@@ -1,0 +1,306 @@
+{
+  "product_id": 4176,
+  "product_key": "4176_Nintendo Switch 2",
+  "name": "Nintendo Switch 2",
+  "code": "nintendo-switch-2",
+  "active": true,
+  "sort": 500,
+  "description": "Nintendo Switch 2 - игровая консоль следующего поколения от Nintendo, сочетающая портативный и стационарный режимы. Устройство предлагает более крупный и качественный дисплей, улучшенную графику и расширенные игровые возможности по сравнению с предыдущими моделями Switch. Консоль оснащена переработанными контроллерами и обновлённой платформой, что обеспечивает комфортную игру дома и на ходу.\nTom's Guide\n+1\nNintendo Switch 2 совместима с играми предыдущего поколения, а также поддерживает новые тайтлы с улучшенной производительностью и визуальными эффектами. Поддержка режима 4K при подключении к телевизору позволяет выводить контент высокого разрешения, а встроенные функции сетевого взаимодействия расширяют возможности онлайн-игры и общения между игроками.",
+  "specifications_text": "Модель: Nintendo Switch 2\nТип устройства: Игровая консоль гибридного типа (портативная + стационарная)\nЭкран: 7.9″ LCD, 1080p, HDR, 120 Гц\nРазрешение при подключении к ТВ: До 4K при 60 fps\nПроцессор: Специальный Nvidia чип (кастом-решение)\nОперативная память: 12 ГБ LPDDR5X (примерно)\nВстроенная память: 256 ГБ UFS 3.1\nИнтерфейсы: 2× USB-C, 1× HDMI (в док-станции)\nБеспроводные интерфейсы: Wi-Fi 6, Bluetooth\nКонтроллеры: Joy-Con 2 с магнитным креплением и режимом «мыши» (в поддерживаемых играх)\nЗащита и конструкция: Съёмные контроллеры, встроенные элементы управления\nСовместимость: Поддержка игр Nintendo Switch и новых Switch 2\nФункции: Online-функции, GameChat, GameShare",
+  "specifications": [
+    {
+      "section": "",
+      "name": "Модель",
+      "value": "Nintendo Switch 2"
+    },
+    {
+      "section": "",
+      "name": "Тип устройства",
+      "value": "Игровая консоль гибридного типа (портативная + стационарная)"
+    },
+    {
+      "section": "",
+      "name": "Экран",
+      "value": "7.9″ LCD, 1080p, HDR, 120 Гц"
+    },
+    {
+      "section": "",
+      "name": "Разрешение при подключении к ТВ",
+      "value": "До 4K при 60 fps"
+    },
+    {
+      "section": "",
+      "name": "Процессор",
+      "value": "Специальный Nvidia чип (кастом-решение)"
+    },
+    {
+      "section": "",
+      "name": "Оперативная память",
+      "value": "12 ГБ LPDDR5X (примерно)"
+    },
+    {
+      "section": "",
+      "name": "Встроенная память",
+      "value": "256 ГБ UFS 3.1"
+    },
+    {
+      "section": "",
+      "name": "Интерфейсы",
+      "value": "2× USB-C, 1× HDMI (в док-станции)"
+    },
+    {
+      "section": "",
+      "name": "Беспроводные интерфейсы",
+      "value": "Wi-Fi 6, Bluetooth"
+    },
+    {
+      "section": "",
+      "name": "Контроллеры",
+      "value": "Joy-Con 2 с магнитным креплением и режимом «мыши» (в поддерживаемых играх)"
+    },
+    {
+      "section": "",
+      "name": "Защита и конструкция",
+      "value": "Съёмные контроллеры, встроенные элементы управления"
+    },
+    {
+      "section": "",
+      "name": "Совместимость",
+      "value": "Поддержка игр Nintendo Switch и новых Switch 2"
+    },
+    {
+      "section": "",
+      "name": "Функции",
+      "value": "Online-функции, GameChat, GameShare"
+    }
+  ],
+  "category_path": [
+    "Игры",
+    "Игровые консоли",
+    "Nintendo Switch"
+  ],
+  "categories": [
+    "Игры > Игровые консоли > Nintendo Switch"
+  ],
+  "prices": [
+    {
+      "city_id": "2350",
+      "price": 49990,
+      "old_price": 49990
+    },
+    {
+      "city_id": "1372",
+      "price": 49990,
+      "old_price": 49990
+    },
+    {
+      "city_id": "3182",
+      "price": 49990,
+      "old_price": 49990
+    },
+    {
+      "city_id": "2752",
+      "price": 49990,
+      "old_price": 49990
+    },
+    {
+      "city_id": "3054",
+      "price": 49990,
+      "old_price": 49990
+    },
+    {
+      "city_id": "2314",
+      "price": 49990,
+      "old_price": 49990
+    },
+    {
+      "city_id": "2345",
+      "price": 49990,
+      "old_price": 59990
+    }
+  ],
+  "relations": {
+    "property_29_id": null,
+    "property_31_id": null,
+    "property_30_ids": [],
+    "property_32_ids": []
+  },
+  "photos": [
+    "photos/tr_PROPERTY_15/001_6255c660f6834e9ca6bbe78ef7e7ec9e.jpg",
+    "photos/tr_PROPERTY_15/002_cbd360af6bcb4d7d8152c3b9b74e9417.jpg",
+    "photos/tr_PROPERTY_15/003_3b2661c5f73a492fa41b18e810bb7fd1.jpg",
+    "photos/tr_PROPERTY_15/004_57534ede1bee44eeb79c81efa9108fb1.jpg",
+    "photos/tr_PROPERTY_15/005_4746d2b6eb9a4df9a55660a9f6272d76.jpg",
+    "photos/tr_PROPERTY_15/006_ce53d7cbfe6a44aa8acb9678765b2bf1.jpg",
+    "photos/tr_PROPERTY_15/007_020cce3850234b7ea19f3ff2c7eadde9.jpg"
+  ],
+  "source": {
+    "product_json_path": "4176_Nintendo Switch 2\\etl\\product.json",
+    "page_html_path": "4176_Nintendo Switch 2\\raw\\page.html"
+  },
+  "woocommerce": {
+    "name": "Nintendo Switch 2",
+    "description": "Nintendo Switch 2 - игровая консоль следующего поколения от Nintendo, сочетающая портативный и стационарный режимы. Устройство предлагает более крупный и качественный дисплей, улучшенную графику и расширенные игровые возможности по сравнению с предыдущими моделями Switch. Консоль оснащена переработанными контроллерами и обновлённой платформой, что обеспечивает комфортную игру дома и на ходу.\nTom's Guide\n+1\nNintendo Switch 2 совместима с играми предыдущего поколения, а также поддерживает новые тайтлы с улучшенной производительностью и визуальными эффектами. Поддержка режима 4K при подключении к телевизору позволяет выводить контент высокого разрешения, а встроенные функции сетевого взаимодействия расширяют возможности онлайн-игры и общения между игроками.",
+    "short_description": "Nintendo Switch 2 - игровая консоль следующего поколения от Nintendo, сочетающая портативный и стационарный режимы. Устройство предлагает более крупный и качественный дисплей, улучшенную графику и расширенные игровые возможности по сравнению с предыдущими моделями Switch. Консоль оснащена переработанными контроллерами и обновлённой платформой, что обеспечивает комфортную игру дома и на ходу.",
+    "regular_price": "49990",
+    "sale_price": null,
+    "sku": "nintendo-switch-2",
+    "stock_quantity": null,
+    "categories": [
+      "Игры > Игровые консоли > Nintendo Switch"
+    ],
+    "image": "photos/tr_PROPERTY_15/001_6255c660f6834e9ca6bbe78ef7e7ec9e.jpg",
+    "gallery": [
+      "photos/tr_PROPERTY_15/002_cbd360af6bcb4d7d8152c3b9b74e9417.jpg",
+      "photos/tr_PROPERTY_15/003_3b2661c5f73a492fa41b18e810bb7fd1.jpg",
+      "photos/tr_PROPERTY_15/004_57534ede1bee44eeb79c81efa9108fb1.jpg",
+      "photos/tr_PROPERTY_15/005_4746d2b6eb9a4df9a55660a9f6272d76.jpg",
+      "photos/tr_PROPERTY_15/006_ce53d7cbfe6a44aa8acb9678765b2bf1.jpg",
+      "photos/tr_PROPERTY_15/007_020cce3850234b7ea19f3ff2c7eadde9.jpg"
+    ],
+    "attributes": [
+      {
+        "name": "Модель",
+        "options": [
+          "Nintendo Switch 2"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 1
+      },
+      {
+        "name": "Тип устройства",
+        "options": [
+          "Игровая консоль гибридного типа (портативная + стационарная)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 2
+      },
+      {
+        "name": "Экран",
+        "options": [
+          "7.9″ LCD, 1080p, HDR, 120 Гц"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 3
+      },
+      {
+        "name": "Разрешение при подключении к ТВ",
+        "options": [
+          "До 4K при 60 fps"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 4
+      },
+      {
+        "name": "Процессор",
+        "options": [
+          "Специальный Nvidia чип (кастом-решение)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 5
+      },
+      {
+        "name": "Оперативная память",
+        "options": [
+          "12 ГБ LPDDR5X (примерно)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 6
+      },
+      {
+        "name": "Встроенная память",
+        "options": [
+          "256 ГБ UFS 3.1"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 7
+      },
+      {
+        "name": "Интерфейсы",
+        "options": [
+          "2× USB-C, 1× HDMI (в док-станции)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 8
+      },
+      {
+        "name": "Беспроводные интерфейсы",
+        "options": [
+          "Wi-Fi 6, Bluetooth"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 9
+      },
+      {
+        "name": "Контроллеры",
+        "options": [
+          "Joy-Con 2 с магнитным креплением и режимом «мыши» (в поддерживаемых играх)"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 10
+      },
+      {
+        "name": "Защита и конструкция",
+        "options": [
+          "Съёмные контроллеры, встроенные элементы управления"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 11
+      },
+      {
+        "name": "Совместимость",
+        "options": [
+          "Поддержка игр Nintendo Switch и новых Switch 2"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 12
+      },
+      {
+        "name": "Функции",
+        "options": [
+          "Online-функции, GameChat, GameShare"
+        ],
+        "visible": true,
+        "variation": false,
+        "position": 13
+      }
+    ],
+    "meta": [
+      {
+        "key": "source_product_id",
+        "value": 4176
+      },
+      {
+        "key": "product_key",
+        "value": "4176_Nintendo Switch 2"
+      },
+      {
+        "key": "source_product_json_path",
+        "value": "4176_Nintendo Switch 2\\etl\\product.json"
+      },
+      {
+        "key": "source_page_html_path",
+        "value": "4176_Nintendo Switch 2\\raw\\page.html"
+      }
+    ],
+    "tags": [],
+    "status": "publish",
+    "weight": null,
+    "length": null,
+    "width": null,
+    "height": null,
+    "mapping_source": "mapping.php"
+  }
+}

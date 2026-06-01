@@ -1,0 +1,317 @@
+{
+  "name": "Смарт-часы Apple Watch SE 2 (GPS) 40mm Midnight Aluminum Case with Midnight Sport Band (Темная ночь)",
+  "description": "Партнер по тренировкам, который всегда рядом\nТренируйтесь как никогда раньше с помощью приложения Workout, содержащего расширенные показатели и представления, которые помогут вам управлять вашими тренировками. Приложения Карты и Компас помогут вам оставаться на правильном пути.\nВ приложении Активность вы можете установить цели Движения, Упражнений и много другого с помощью колец Activity. И как личный тренер на запястье, Apple Watch будут мотивировать вас закрывать кольца каждый день.\nИдеальны для плавания\nApple Watch SE имеют рейтинг водонепроницаемости, позволяющий погружаться на глубину до 50 метров. Отслеживайте свои тренировки в бассейне. Составьте маршрут в открытом водоеме. Независимо от того, плаваете ли вы или занимаетесь серфингом, за попадание воды можно не переживать.\nСледите за своими эмоциями\nСледите за эмоциональным состоянием и устойчивостью к негативным факторам с помощью приложения Осознанность. Выберите, как вы себя чувствуете в данный момент или в течение дня. Все хранится конфиденциально на ваших Apple Watch. А затем используйте приложение Здоровье на iPhone, чтобы отслеживать тенденции с течением времени.\nОпределение аварий. Надеемся, вам никогда не пригодится\nApple Watch SE могут понять, если вы попали в серьезную автомобильную аварию. Новая функция Определение аварий может автоматически подключить вас к экстренным службам, сообщить диспетчерам ваше местоположение и уведомить ваши контакты в критических ситуациях.\nОтслеживайте здоровье своего сердца, не пропуская ни одного стука.\nПроверьте частоту сердечных сокращений в любое время с помощью приложения Сердце. И получайте уведомления о высоком или низком пульсе или нерегулярном ритме.\nСледите за сном\nПриложение Сон отслеживает ваш сон, работая с вашим iPhone, чтобы помочь вам создать расписание и режим сна для достижения ваших целей. Посмотрите, сколько времени вы провели на разных этапах сна. Отслеживайте тенденции сна, чтобы увидеть, насколько последовательно вы достигаете своих целей. Единственное, чего часы не сделают - не посчитают овец за вас.",
+  "short_description": "Партнер по тренировкам, который всегда рядом",
+  "regular_price": "24990",
+  "sale_price": "21990",
+  "sku": "smart-chasy-apple-watch-se-2-gps-40mm-midnight-aluminum-case-with-midnight-sport-band-temnaya-noch",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Смартфоны > Apple > iPhone"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-07 в 01.18.13.png",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_Снимок экрана 2025-04-07 в 01.18.25.png",
+    "photos/tr_PROPERTY_15/003_Снимок экрана 2025-04-07 в 01.18.33.png",
+    "photos/tr_PROPERTY_15/004_Снимок экрана 2025-04-07 в 01.18.57.png"
+  ],
+  "attributes": [
+    {
+      "name": "Серия",
+      "options": [
+        "Watch SE 2023"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "«Тёмная ночь»"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Циферблат",
+      "options": [
+        "40 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Размер ремешка",
+      "options": [
+        "130-180 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Датчики",
+      "options": [
+        "Оптический датчик сердечного ритма (2-го поколения) / Компас / Всегда включённый высотомер / Гироскоп / Акселерометр / Датчик внешней освещённости / Голосовой помощник (Siri) / Обнаружение падения / Экстренные вызовы"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Уведомления",
+      "options": [
+        "Входящие вызовы / Пропущенные вызовы / SMS/MMS / Электронная почта / События в календаре / Уровень зарядки телефона / О нерегулярном ритме сердца"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Модель процессора",
+      "options": [
+        "S8"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Беспроводная сеть и сотовая связь",
+      "options": [
+        "Wi-Fi (802.11b/g/n, 2,4 ГГц и 5 ГГц) / Bluetooth 5.3"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Тип дисплея",
+      "options": [
+        "OLED LTPO с технологией Retina"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Сенсорный дисплей",
+      "options": [
+        "Да"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Яркость",
+      "options": [
+        "1000 кд/м²"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Разрешение",
+      "options": [
+        "324×394 Пикс"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Стекло",
+      "options": [
+        "Ion-X"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Тип аккумулятора",
+      "options": [
+        "Li-Ion"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Время автономной работы",
+      "options": [
+        "До 18 часов"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Поддержка беспроводной зарядки AirPower",
+      "options": [
+        "Да"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Материал ремешка",
+      "options": [
+        "Нейлон"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    },
+    {
+      "name": "Тип застёжки",
+      "options": [
+        "Pin-and-tuck"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 18
+    },
+    {
+      "name": "Цвет корпуса",
+      "options": [
+        "«Тёмная ночь»"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 19
+    },
+    {
+      "name": "Материал корпуса",
+      "options": [
+        "Алюминий"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 20
+    },
+    {
+      "name": "Материал задней панели",
+      "options": [
+        "Композитный нейлон и сапфирное стекло"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 21
+    },
+    {
+      "name": "Длина",
+      "options": [
+        "4 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 22
+    },
+    {
+      "name": "Ширина",
+      "options": [
+        "3,4 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 23
+    },
+    {
+      "name": "Толщина",
+      "options": [
+        "10,7 мм"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 24
+    },
+    {
+      "name": "Вес",
+      "options": [
+        "26,4 г"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 25
+    },
+    {
+      "name": "Защита",
+      "options": [
+        "Водонепроницаемость на глубине до 50 м"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 26
+    },
+    {
+      "name": "В комплекте",
+      "options": [
+        "Кабель для зарядки с магнитным креплением"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 27
+    },
+    {
+      "name": "Страна производителя",
+      "options": [
+        "Китай"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 28
+    },
+    {
+      "name": "Срок службы",
+      "options": [
+        "12 мес"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 29
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 2507
+    },
+    {
+      "key": "product_key",
+      "value": "2507_Смарт-часы Apple Watch SE 2 _GPS_ 40mm Midnight Aluminum Case with Midnight Sport Band _Темная ночь"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "2507_Смарт-часы Apple Watch SE 2 _GPS_ 40mm Midnight Aluminum Case with Midnight Sport Band _Темная ночь\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "2507_Смарт-часы Apple Watch SE 2 _GPS_ 40mm Midnight Aluminum Case with Midnight Sport Band _Темная ночь\\raw\\page.html"
+    },
+    {
+      "key": "property_31_id",
+      "value": 1429
+    },
+    {
+      "key": "property_32_ids",
+      "value": [
+        2509,
+        2508
+      ]
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": "26,4 г",
+  "length": "4 мм",
+  "width": "3,4 мм",
+  "height": null,
+  "mapping_source": "mapping.php"
+}

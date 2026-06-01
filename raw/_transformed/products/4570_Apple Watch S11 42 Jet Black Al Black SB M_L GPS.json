@@ -1,0 +1,435 @@
+{
+  "product_id": 4570,
+  "name": "Apple Watch S11 42 Jet Black Al Black SB M/L GPS",
+  "code": "apple-watch-s11-42-jet-black-al-black-sb-m-l-gps",
+  "active": true,
+  "sort": 500,
+  "product_key": "4570_Apple Watch S11 42 Jet Black Al Black SB M_L GPS",
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4570&WF=Y&find_section_section=313&lang=ru&type=catalog",
+    "fetched_at": "2026-04-02T11:25:02.883875+00:00",
+    "raw_html_path": "raw/page.html",
+    "product_dir": "bitrix_export_output\\4570_Apple Watch S11 42 Jet Black Al Black SB M_L GPS"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Apple Watch S11 42 Jet Black Al Black SB M/L GPS - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Apple Watch S11 42 Jet Black Al Black SB M/L GPS - Редактирование"
+  },
+  "sections": {
+    "section_ids": [
+      313
+    ],
+    "primary_section_id": 0,
+    "find_section_section": 313
+  },
+  "content": {
+    "preview_text": "",
+    "preview_text_type": "text",
+    "detail_text": "",
+    "detail_text_type": "text",
+    "marketing_html": "Apple Watch Series 11 42 мм Jet Black с ремешком S/M. Смарт‑часы с ярким OLED Always‑On дисплеем, расширенными функциями здоровья и активности, интегрированной GPS и поддержкой уведомлений, звонков и приложений при подключении к iPhone. Водонепроницаемость до 50 м, устойчивы к пыли (IP6X). До 24 ч автономной работы в обычном режиме, дополнительное энергосбережение до ~38 ч. Современный чип S10 и 64 GB памяти для smooth‑работы интерфейса и приложений.",
+    "marketing_text": "Apple Watch Series 11 42 мм Jet Black с ремешком S/M. Смарт‑часы с ярким OLED Always‑On дисплеем, расширенными функциями здоровья и активности, интегрированной GPS и поддержкой уведомлений, звонков и приложений при подключении к iPhone. Водонепроницаемость до 50 м, устойчивы к пыли (IP6X). До 24 ч автономной работы в обычном режиме, дополнительное энергосбережение до ~38 ч. Современный чип S10 и 64 GB памяти для smooth‑работы интерфейса и приложений.",
+    "specs_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\tОсновные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\tСерия\r\n\t</td>\r\n\t<td>\r\n\t\tWatch Series 11 2025\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет\r\n\t</td>\r\n\t<td>\r\n\t\tJet Black\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦиферблат\r\n\t</td>\r\n\t<td>\r\n\t\t42 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазмер ремешка\r\n\t</td>\r\n\t<td>\r\n\t\tS/M (130–200 мм)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tОбщие\r\n\t</td>\r\n\t<td>\r\n\t\tДатчики\r\n\t</td>\r\n\t<td>\r\n\t\tОптический датчик сердечного ритма 3‑го поколения / Электрический датчик сердечного ритма (ECG) / Датчик SpO₂ / Температурный датчик / Высотомер / Компас / Гироскоп / Акселерометр / Световой датчик / Обнаружение падения / SOS / Siri\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tУведомления\r\n\t</td>\r\n\t<td>\r\n\t\tВходящие/пропущенные вызовы / SMS / Почта / Календарь / Сообщения приложений / Уровень заряда iPhone\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tПроцессор\r\n\t</td>\r\n\t<td>\r\n\t\tМодель процессора\r\n\t</td>\r\n\t<td>\r\n\t\tS10 (64‑bit dual‑core, Neural Engine)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tСвязь\r\n\t</td>\r\n\t<td>\r\n\t\tБеспроводная связь\r\n\t</td>\r\n\t<td>\r\n\t\tWi‑Fi / Bluetooth 5.3 / GPS / GNSS / NFC / Опционально LTE (в модели Cellular)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\tДисплей\r\n\t</td>\r\n\t<td>\r\n\t\tТип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\tOLED LTPO3 Always‑On Retina\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСенсорный дисплей\r\n\t</td>\r\n\t<td>\r\n\t\tДа\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЯркость\r\n\t</td>\r\n\t<td>\r\n\t\tДо 2000 нит\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазрешение\r\n\t</td>\r\n\t<td>\r\n\t\t374×446 пикселей\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСтекло\r\n\t</td>\r\n\t<td>\r\n\t\tIon‑X с повышенной устойчивостью кцарапинам\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tПитание\r\n\t</td>\r\n\t<td>\r\n\t\tТип аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\tLi‑Ion встроенный\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВремя автономной работы\r\n\t</td>\r\n\t<td>\r\n\t\tДо 24 ч (обычное) / до ~38 ч (режим энергосбережения)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tБыстрая зарядка\r\n\t</td>\r\n\t<td>\r\n\t\tДа (~8 ч зарядки после ~15 мин)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"9\">\r\n\t\tКорпус\r\n\t</td>\r\n\t<td>\r\n\t\tМатериал ремешка\r\n\t</td>\r\n\t<td>\r\n\t\tФлюороэластомер (спортивный ремешок)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТип застёжки\r\n\t</td>\r\n\t<td>\r\n\t\tPin‑and‑tuck\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет корпуса\r\n\t</td>\r\n\t<td>\r\n\t\tJet Black (чёрный)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМатериал корпуса\r\n\t</td>\r\n\t<td>\r\n\t\tАлюминий\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМатериал задней панели\r\n\t</td>\r\n\t<td>\r\n\t\tКомпозит / сапфирное стекло (несколько сенсоров)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tДлина\r\n\t</td>\r\n\t<td>\r\n\t\t42 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tШирина\r\n\t</td>\r\n\t<td>\r\n\t\t36 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТолщина\r\n\t</td>\r\n\t<td>\r\n\t\t9.7 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t~30.3 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tДополнительно\r\n\t</td>\r\n\t<td>\r\n\t\tЗащита\r\n\t</td>\r\n\t<td>\r\n\t\tВодонепроницаемость до 50 м / IP6X пылезащита\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tКомплектация\r\n\t</td>\r\n\t<td>\r\n\t\tВ комплекте\r\n\t</td>\r\n\t<td>\r\n\t\tApple Watch / Спортивный ремешок / Магнитный зарядный кабель USB‑C / Документация\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tЗаводские данные\r\n\t</td>\r\n\t<td>\r\n\t\tСтрана производителя\r\n\t</td>\r\n\t<td>\r\n\t\tКитай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСрок службы\r\n\t</td>\r\n\t<td>\r\n\t\t12 мес\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "specs_text": "Основные характеристики\nСерия\nWatch Series 11 2025\nЦвет\nJet Black\nЦиферблат\n42 мм\nРазмер ремешка\nS/M (130–200 мм)\nОбщие\nДатчики\nОптический датчик сердечного ритма 3‑го поколения / Электрический датчик сердечного ритма (ECG) / Датчик SpO₂ / Температурный датчик / Высотомер / Компас / Гироскоп / Акселерометр / Световой датчик / Обнаружение падения / SOS / Siri\nУведомления\nВходящие/пропущенные вызовы / SMS / Почта / Календарь / Сообщения приложений / Уровень заряда iPhone\nПроцессор\nМодель процессора\nS10 (64‑bit dual‑core, Neural Engine)\nСвязь\nБеспроводная связь\nWi‑Fi / Bluetooth 5.3 / GPS / GNSS / NFC / Опционально LTE (в модели Cellular)\nДисплей\nТип дисплея\nOLED LTPO3 Always‑On Retina\nСенсорный дисплей\nДа\nЯркость\nДо 2000 нит\nРазрешение\n374×446 пикселей\nСтекло\nIon‑X с повышенной устойчивостью кцарапинам\nПитание\nТип аккумулятора\nLi‑Ion встроенный\nВремя автономной работы\nДо 24 ч (обычное) / до ~38 ч (режим энергосбережения)\nБыстрая зарядка\nДа (~8 ч зарядки после ~15 мин)\nКорпус\nМатериал ремешка\nФлюороэластомер (спортивный ремешок)\nТип застёжки\nPin‑and‑tuck\nЦвет корпуса\nJet Black (чёрный)\nМатериал корпуса\nАлюминий\nМатериал задней панели\nКомпозит / сапфирное стекло (несколько сенсоров)\nДлина\n42 мм\nШирина\n36 мм\nТолщина\n9.7 мм\nВес\n~30.3 г\nДополнительно\nЗащита\nВодонепроницаемость до 50 м / IP6X пылезащита\nКомплектация\nВ комплекте\nApple Watch / Спортивный ремешок / Магнитный зарядный кабель USB‑C / Документация\nЗаводские данные\nСтрана производителя\nКитай\nСрок службы\n12 мес",
+    "spec_rows": [
+      {
+        "section": "Основные характеристики",
+        "name": "Серия",
+        "value": "Watch Series 11 2025"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "Цвет",
+        "value": "Jet Black"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "Циферблат",
+        "value": "42 мм"
+      },
+      {
+        "section": "Основные характеристики",
+        "name": "Размер ремешка",
+        "value": "S/M (130–200 мм)"
+      },
+      {
+        "section": "Общие",
+        "name": "Датчики",
+        "value": "Оптический датчик сердечного ритма 3‑го поколения / Электрический датчик сердечного ритма (ECG) / Датчик SpO₂ / Температурный датчик / Высотомер / Компас / Гироскоп / Акселерометр / Световой датчик / Обнаружение падения / SOS / Siri"
+      },
+      {
+        "section": "Общие",
+        "name": "Уведомления",
+        "value": "Входящие/пропущенные вызовы / SMS / Почта / Календарь / Сообщения приложений / Уровень заряда iPhone"
+      },
+      {
+        "section": "Процессор",
+        "name": "Модель процессора",
+        "value": "S10 (64‑bit dual‑core, Neural Engine)"
+      },
+      {
+        "section": "Связь",
+        "name": "Беспроводная связь",
+        "value": "Wi‑Fi / Bluetooth 5.3 / GPS / GNSS / NFC / Опционально LTE (в модели Cellular)"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Тип дисплея",
+        "value": "OLED LTPO3 Always‑On Retina"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Сенсорный дисплей",
+        "value": "Да"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Яркость",
+        "value": "До 2000 нит"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Разрешение",
+        "value": "374×446 пикселей"
+      },
+      {
+        "section": "Дисплей",
+        "name": "Стекло",
+        "value": "Ion‑X с повышенной устойчивостью кцарапинам"
+      },
+      {
+        "section": "Питание",
+        "name": "Тип аккумулятора",
+        "value": "Li‑Ion встроенный"
+      },
+      {
+        "section": "Питание",
+        "name": "Время автономной работы",
+        "value": "До 24 ч (обычное) / до ~38 ч (режим энергосбережения)"
+      },
+      {
+        "section": "Питание",
+        "name": "Быстрая зарядка",
+        "value": "Да (~8 ч зарядки после ~15 мин)"
+      },
+      {
+        "section": "Корпус",
+        "name": "Материал ремешка",
+        "value": "Флюороэластомер (спортивный ремешок)"
+      },
+      {
+        "section": "Корпус",
+        "name": "Тип застёжки",
+        "value": "Pin‑and‑tuck"
+      },
+      {
+        "section": "Корпус",
+        "name": "Цвет корпуса",
+        "value": "Jet Black (чёрный)"
+      },
+      {
+        "section": "Корпус",
+        "name": "Материал корпуса",
+        "value": "Алюминий"
+      },
+      {
+        "section": "Корпус",
+        "name": "Материал задней панели",
+        "value": "Композит / сапфирное стекло (несколько сенсоров)"
+      },
+      {
+        "section": "Корпус",
+        "name": "Длина",
+        "value": "42 мм"
+      },
+      {
+        "section": "Корпус",
+        "name": "Ширина",
+        "value": "36 мм"
+      },
+      {
+        "section": "Корпус",
+        "name": "Толщина",
+        "value": "9.7 мм"
+      },
+      {
+        "section": "Корпус",
+        "name": "Вес",
+        "value": "~30.3 г"
+      },
+      {
+        "section": "Дополнительно",
+        "name": "Защита",
+        "value": "Водонепроницаемость до 50 м / IP6X пылезащита"
+      },
+      {
+        "section": "Комплектация",
+        "name": "В комплекте",
+        "value": "Apple Watch / Спортивный ремешок / Магнитный зарядный кабель USB‑C / Документация"
+      },
+      {
+        "section": "Заводские данные",
+        "name": "Страна производителя",
+        "value": "Китай"
+      },
+      {
+        "section": "Заводские данные",
+        "name": "Срок службы",
+        "value": "12 мес"
+      }
+    ]
+  },
+  "seo": {
+    "meta_title": "Apple Watch Series 11 42mm GPS Jet Black (Черный) Black Sport Band купить в Альметьевске | Магазин RBS",
+    "meta_keywords": null,
+    "meta_description": "Купить Apple Watch Series 11 (GPS) 42 мм в корпусе Jet Black (черный) с черным спортивным ремешком в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+    "page_title": "Apple Watch Series 11 (GPS) 42 мм Jet Black (Черный) с черным спортивным ремешком M/L",
+    "tags": ""
+  },
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/fed/mp9kgx2l83zqqax55pbc4r318kkg3v10.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/fed/mp9kgx2l83zqqax55pbc4r318kkg3v10.jpg",
+      "name": "4557a47686f348ccb3e967fd35e3cabb.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_4557a47686f348ccb3e967fd35e3cabb.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/083/1y0cilzto2wgcsxe822felxqwyigzdr6.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/083/1y0cilzto2wgcsxe822felxqwyigzdr6.jpg",
+      "name": "74f0589ca3c4435a99693dcf7ffe7c59.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_74f0589ca3c4435a99693dcf7ffe7c59.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/d6b/y05stbrpb8kz0cmrcc3qm7h61zvdxzgs.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/d6b/y05stbrpb8kz0cmrcc3qm7h61zvdxzgs.jpg",
+      "name": "73cbbfc2df2e4fa5ae8edcd4f0825c34.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_73cbbfc2df2e4fa5ae8edcd4f0825c34.jpg"
+    }
+  ],
+  "photo_file_ids": [
+    10745,
+    10746,
+    10747
+  ],
+  "pricing": {
+    "offers": [
+      {
+        "row_key": "8714126",
+        "city_id": 2350,
+        "price": 38990,
+        "old_price": 45990,
+        "discount": 7000
+      },
+      {
+        "row_key": "8714127",
+        "city_id": 1372,
+        "price": 38990,
+        "old_price": 45990,
+        "discount": 7000
+      },
+      {
+        "row_key": "8714128",
+        "city_id": 3182,
+        "price": 38990,
+        "old_price": 45990,
+        "discount": 7000
+      },
+      {
+        "row_key": "8714129",
+        "city_id": 2752,
+        "price": 38990,
+        "old_price": 45990,
+        "discount": 7000
+      },
+      {
+        "row_key": "8714130",
+        "city_id": 3054,
+        "price": 38990,
+        "old_price": 45990,
+        "discount": 7000
+      },
+      {
+        "row_key": "8714131",
+        "city_id": 2314,
+        "price": 38990,
+        "old_price": 45990,
+        "discount": 7000
+      }
+    ],
+    "min_price": 38990,
+    "max_price": 38990,
+    "cities": [
+      1372,
+      2314,
+      2350,
+      2752,
+      3054,
+      3182
+    ]
+  },
+  "relations": {
+    "property_30_ids": [],
+    "property_32_ids": [],
+    "property_29_id": null,
+    "property_31_id": null
+  },
+  "flags": {
+    "property_18": [
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "properties": {
+    "html": {
+      "20": {
+        "type": "html",
+        "text": "Apple Watch Series 11 42 мм Jet Black с ремешком S/M. Смарт‑часы с ярким OLED Always‑On дисплеем, расширенными функциями здоровья и активности, интегрированной GPS и поддержкой уведомлений, звонков и приложений при подключении к iPhone. Водонепроницаемость до 50 м, устойчивы к пыли (IP6X). До 24 ч автономной работы в обычном режиме, дополнительное энергосбережение до ~38 ч. Современный чип S10 и 64 GB памяти для smooth‑работы интерфейса и приложений.",
+        "clean_text": "Apple Watch Series 11 42 мм Jet Black с ремешком S/M. Смарт‑часы с ярким OLED Always‑On дисплеем, расширенными функциями здоровья и активности, интегрированной GPS и поддержкой уведомлений, звонков и приложений при подключении к iPhone. Водонепроницаемость до 50 м, устойчивы к пыли (IP6X). До 24 ч автономной работы в обычном режиме, дополнительное энергосбережение до ~38 ч. Современный чип S10 и 64 GB памяти для smooth‑работы интерфейса и приложений."
+      },
+      "21": {
+        "type": "html",
+        "text": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\tОсновные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\tСерия\r\n\t</td>\r\n\t<td>\r\n\t\tWatch Series 11 2025\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет\r\n\t</td>\r\n\t<td>\r\n\t\tJet Black\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦиферблат\r\n\t</td>\r\n\t<td>\r\n\t\t42 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазмер ремешка\r\n\t</td>\r\n\t<td>\r\n\t\tS/M (130–200 мм)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tОбщие\r\n\t</td>\r\n\t<td>\r\n\t\tДатчики\r\n\t</td>\r\n\t<td>\r\n\t\tОптический датчик сердечного ритма 3‑го поколения / Электрический датчик сердечного ритма (ECG) / Датчик SpO₂ / Температурный датчик / Высотомер / Компас / Гироскоп / Акселерометр / Световой датчик / Обнаружение падения / SOS / Siri\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tУведомления\r\n\t</td>\r\n\t<td>\r\n\t\tВходящие/пропущенные вызовы / SMS / Почта / Календарь / Сообщения приложений / Уровень заряда iPhone\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tПроцессор\r\n\t</td>\r\n\t<td>\r\n\t\tМодель процессора\r\n\t</td>\r\n\t<td>\r\n\t\tS10 (64‑bit dual‑core, Neural Engine)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tСвязь\r\n\t</td>\r\n\t<td>\r\n\t\tБеспроводная связь\r\n\t</td>\r\n\t<td>\r\n\t\tWi‑Fi / Bluetooth 5.3 / GPS / GNSS / NFC / Опционально LTE (в модели Cellular)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\tДисплей\r\n\t</td>\r\n\t<td>\r\n\t\tТип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\tOLED LTPO3 Always‑On Retina\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСенсорный дисплей\r\n\t</td>\r\n\t<td>\r\n\t\tДа\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЯркость\r\n\t</td>\r\n\t<td>\r\n\t\tДо 2000 нит\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазрешение\r\n\t</td>\r\n\t<td>\r\n\t\t374×446 пикселей\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСтекло\r\n\t</td>\r\n\t<td>\r\n\t\tIon‑X с повышенной устойчивостью кцарапинам\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tПитание\r\n\t</td>\r\n\t<td>\r\n\t\tТип аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\tLi‑Ion встроенный\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВремя автономной работы\r\n\t</td>\r\n\t<td>\r\n\t\tДо 24 ч (обычное) / до ~38 ч (режим энергосбережения)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tБыстрая зарядка\r\n\t</td>\r\n\t<td>\r\n\t\tДа (~8 ч зарядки после ~15 мин)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"9\">\r\n\t\tКорпус\r\n\t</td>\r\n\t<td>\r\n\t\tМатериал ремешка\r\n\t</td>\r\n\t<td>\r\n\t\tФлюороэластомер (спортивный ремешок)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТип застёжки\r\n\t</td>\r\n\t<td>\r\n\t\tPin‑and‑tuck\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет корпуса\r\n\t</td>\r\n\t<td>\r\n\t\tJet Black (чёрный)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМатериал корпуса\r\n\t</td>\r\n\t<td>\r\n\t\tАлюминий\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМатериал задней панели\r\n\t</td>\r\n\t<td>\r\n\t\tКомпозит / сапфирное стекло (несколько сенсоров)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tДлина\r\n\t</td>\r\n\t<td>\r\n\t\t42 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tШирина\r\n\t</td>\r\n\t<td>\r\n\t\t36 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТолщина\r\n\t</td>\r\n\t<td>\r\n\t\t9.7 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t~30.3 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tДополнительно\r\n\t</td>\r\n\t<td>\r\n\t\tЗащита\r\n\t</td>\r\n\t<td>\r\n\t\tВодонепроницаемость до 50 м / IP6X пылезащита\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tКомплектация\r\n\t</td>\r\n\t<td>\r\n\t\tВ комплекте\r\n\t</td>\r\n\t<td>\r\n\t\tApple Watch / Спортивный ремешок / Магнитный зарядный кабель USB‑C / Документация\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tЗаводские данные\r\n\t</td>\r\n\t<td>\r\n\t\tСтрана производителя\r\n\t</td>\r\n\t<td>\r\n\t\tКитай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСрок службы\r\n\t</td>\r\n\t<td>\r\n\t\t12 мес\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+        "clean_text": "Основные характеристики\nСерия\nWatch Series 11 2025\nЦвет\nJet Black\nЦиферблат\n42 мм\nРазмер ремешка\nS/M (130–200 мм)\nОбщие\nДатчики\nОптический датчик сердечного ритма 3‑го поколения / Электрический датчик сердечного ритма (ECG) / Датчик SpO₂ / Температурный датчик / Высотомер / Компас / Гироскоп / Акселерометр / Световой датчик / Обнаружение падения / SOS / Siri\nУведомления\nВходящие/пропущенные вызовы / SMS / Почта / Календарь / Сообщения приложений / Уровень заряда iPhone\nПроцессор\nМодель процессора\nS10 (64‑bit dual‑core, Neural Engine)\nСвязь\nБеспроводная связь\nWi‑Fi / Bluetooth 5.3 / GPS / GNSS / NFC / Опционально LTE (в модели Cellular)\nДисплей\nТип дисплея\nOLED LTPO3 Always‑On Retina\nСенсорный дисплей\nДа\nЯркость\nДо 2000 нит\nРазрешение\n374×446 пикселей\nСтекло\nIon‑X с повышенной устойчивостью кцарапинам\nПитание\nТип аккумулятора\nLi‑Ion встроенный\nВремя автономной работы\nДо 24 ч (обычное) / до ~38 ч (режим энергосбережения)\nБыстрая зарядка\nДа (~8 ч зарядки после ~15 мин)\nКорпус\nМатериал ремешка\nФлюороэластомер (спортивный ремешок)\nТип застёжки\nPin‑and‑tuck\nЦвет корпуса\nJet Black (чёрный)\nМатериал корпуса\nАлюминий\nМатериал задней панели\nКомпозит / сапфирное стекло (несколько сенсоров)\nДлина\n42 мм\nШирина\n36 мм\nТолщина\n9.7 мм\nВес\n~30.3 г\nДополнительно\nЗащита\nВодонепроницаемость до 50 м / IP6X пылезащита\nКомплектация\nВ комплекте\nApple Watch / Спортивный ремешок / Магнитный зарядный кабель USB‑C / Документация\nЗаводские данные\nСтрана производителя\nКитай\nСрок службы\n12 мес"
+      }
+    },
+    "generic": {
+      "16": [
+        "Apple Watch S11 42 Jet Black Al Black SB M/L GPS"
+      ]
+    },
+    "raw_field_count": 109
+  },
+  "system_fields": {
+    "autosave_id": "2f9e33e6fedef9f38930e17aeaecbf269",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Apple Watch Series 11 42mm GPS Jet Black (Черный) Black Sport Band купить в Альметьевске | Магазин RBS",
+      "Apple Watch Series 11 42mm GPS Jet Black (Черный) Black Sport Band купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Apple Watch Series 11 (GPS) 42 мм в корпусе Jet Black (черный) с черным спортивным ремешком в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Apple Watch Series 11 (GPS) 42 мм в корпусе Jet Black (черный) с черным спортивным ремешком в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Apple Watch Series 11 (GPS) 42 мм Jet Black (Черный) с черным спортивным ремешком M/L",
+      "Apple Watch Series 11 (GPS) 42 мм Jet Black (Черный) с черным спортивным ремешком M/L"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple Watch Series 11 42mm GPS Jet Black Black Sport Band | RBS Альметьевск",
+      "Apple Watch Series 11 42mm GPS Jet Black Black Sport Band | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-watch-series-11-42mm-gps-jet-black-black-sport-band-#ELEMENT_ID#",
+      "apple-watch-series-11-42mm-gps-jet-black-black-sport-band-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple Watch Series 11 42mm GPS Jet Black Black Sport Band | RBS Альметьевск",
+      "Apple Watch Series 11 42mm GPS Jet Black Black Sport Band | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-watch-series-11-42mm-gps-jet-black-black-sport-band-#ELEMENT_ID#",
+      "apple-watch-series-11-42mm-gps-jet-black-black-sport-band-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "ck_TAGS": false,
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "TMP_ID": "0"
+  },
+  "summary": {
+    "photo_count": 3,
+    "price_count": 6,
+    "generic_property_count": 1,
+    "spec_row_count": 29
+  }
+}

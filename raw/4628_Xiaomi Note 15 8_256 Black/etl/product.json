@@ -1,0 +1,346 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4628&WF=Y&find_section_section=359&lang=ru&type=catalog",
+    "product_id": "4628",
+    "fetched_at": "2026-04-02T11:28:01.236593+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Xiaomi Note 15 8/256 Black - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Xiaomi Note 15 8/256 Black - Редактирование",
+    "product_dir": "bitrix_export_output\\4628_Xiaomi Note 15 8_256 Black"
+  },
+  "stats": {
+    "field_count": 109,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 3
+  },
+  "fields": {
+    "autosave_id": "253abf1a886022f502dedaf9165391413",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Xiaomi Note 15 8/256 Black",
+    "CODE": "xiaomi-note-15-8-256-black",
+    "SORT": "500",
+    "PROP[15][8717332]": "10796",
+    "PROP[15][8717333]": "10797",
+    "PROP[15][8717334]": "10798",
+    "PROP[19][n0]": "",
+    "PROP[16][4628:16]": "Xiaomi Note 15 8/256  Black",
+    "PROP[20][4628:20][VALUE]": "",
+    "PROP_20__4628_20__VALUE__TYPE_": "html",
+    "PROP_20__4628_20__VALUE__TEXT_": "Стильный и мощный смартфон с упором на производительность и автономность. Redmi Note 15 в классическом чёрном цвете — это универсальное решение для работы, развлечений и повседневного использования.<br>\r\n <br>\r\n Большой AMOLED-дисплей с высокой частотой обновления обеспечивает яркое и плавное изображение — идеально для видео, игр и соцсетей. Модель получила производительный процессор, благодаря которому приложения запускаются быстро и работают стабильно даже при нагрузке.&nbsp;<br>\r\n <br>\r\n Конфигурация 8 ГБ оперативной памяти и 256 ГБ встроенного хранилища даёт запас мощности и пространства для любых задач — от многозадачности до хранения фото и видео. При необходимости память можно расширить.&nbsp;<br>\r\n <br>\r\nКамера на 108 МП позволяет получать детализированные снимки с хорошей резкостью, а ёмкий аккумулятор на 6000 мАч обеспечивает длительную работу без частой подзарядки.&nbsp;",
+    "PROP[21][4628:21][VALUE]": "",
+    "PROP_21__4628_21__VALUE__TYPE_": "html",
+    "PROP_21__4628_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Модель\r\n\t</td>\r\n\t<td>\r\n\t\t Xiaomi Redmi Note 15\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Black\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 8 ГБ ОЗУ / 256 ГБ ПЗУ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t SIM\r\n\t</td>\r\n\t<td>\r\n\t\t Dual SIM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t 6.77\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t AMOLED\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 2392 × 1080 (FHD+)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота обновления\r\n\t</td>\r\n\t<td>\r\n\t\t 120 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Чипсет\r\n\t</td>\r\n\t<td>\r\n\t\t MediaTek Helio G100-Ultra\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ядер\r\n\t</td>\r\n\t<td>\r\n\t\t 8\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота\r\n\t</td>\r\n\t<td>\r\n\t\t до 2.2 ГГц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Основная\r\n\t</td>\r\n\t<td>\r\n\t\t 108 МП + 2 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Фронтальная\r\n\t</td>\r\n\t<td>\r\n\t\t 20 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Видео\r\n\t</td>\r\n\t<td>\r\n\t\t Full HD\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Сеть\r\n\t</td>\r\n\t<td>\r\n\t\t 4G LTE\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Интерфейсы\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi, Bluetooth 5.3, NFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Аккумулятор\r\n\t</td>\r\n\t<td>\r\n\t\t Ёмкость\r\n\t</td>\r\n\t<td>\r\n\t\t 6000 мАч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Быстрая зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t 33W\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t ~184 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t IP64 (пыле- и влагозащита)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Сканер отпечатка в экране, Face Unlock, microSD до 2 ТБ\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8719179][VALUE][price]": "18990",
+    "PROP[78][8719179][VALUE][city]": "2350",
+    "PROP[78][8719179][VALUE][old_price]": "18990",
+    "PROP[78][8719180][VALUE][price]": "18990",
+    "PROP[78][8719180][VALUE][city]": "1372",
+    "PROP[78][8719180][VALUE][old_price]": "18990",
+    "PROP[78][8719181][VALUE][price]": "18990",
+    "PROP[78][8719181][VALUE][city]": "3182",
+    "PROP[78][8719181][VALUE][old_price]": "18990",
+    "PROP[78][8719182][VALUE][price]": "18990",
+    "PROP[78][8719182][VALUE][city]": "2752",
+    "PROP[78][8719182][VALUE][old_price]": "18990",
+    "PROP[78][8719183][VALUE][price]": "18990",
+    "PROP[78][8719183][VALUE][city]": "3054",
+    "PROP[78][8719183][VALUE][old_price]": "18990",
+    "PROP[78][8719184][VALUE][price]": "18990",
+    "PROP[78][8719184][VALUE][city]": "2314",
+    "PROP[78][8719184][VALUE][old_price]": "18990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Xiaomi Redmi Note 15 8/256GB Black купить в Альметьевске | Магазин RBS",
+      "Xiaomi Redmi Note 15 8/256GB Black купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Xiaomi Redmi Note 15 8/256 ГБ в черном цвете (Black) в магазине RBS в Альметьевске. Мощный процессор, отличная камера, огромная память. Гарантия. Лучшая цена.",
+      "Купить Xiaomi Redmi Note 15 8/256 ГБ в черном цвете (Black) в магазине RBS в Альметьевске. Мощный процессор, отличная камера, огромная память. Гарантия. Лучшая цена."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Xiaomi Redmi Note 15 8/256 ГБ Black (Черный)",
+      "Xiaomi Redmi Note 15 8/256 ГБ Black (Черный)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Xiaomi Note 15 Black 8/256GB | RBS Альметьевск",
+      "Xiaomi Note 15 Black 8/256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "xiaomi-note-15-black-#ELEMENT_ID#",
+      "xiaomi-note-15-black-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Xiaomi Note 15 Black 8/256GB | RBS Альметьевск",
+      "Xiaomi Note 15 Black 8/256GB | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "xiaomi-note-15-black-#ELEMENT_ID#",
+      "xiaomi-note-15-black-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "359",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "359",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "4628",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__4628_20__VALUE__TEXT_": {
+      "raw_html": "Стильный и мощный смартфон с упором на производительность и автономность. Redmi Note 15 в классическом чёрном цвете — это универсальное решение для работы, развлечений и повседневного использования.<br>\r\n <br>\r\n Большой AMOLED-дисплей с высокой частотой обновления обеспечивает яркое и плавное изображение — идеально для видео, игр и соцсетей. Модель получила производительный процессор, благодаря которому приложения запускаются быстро и работают стабильно даже при нагрузке.&nbsp;<br>\r\n <br>\r\n Конфигурация 8 ГБ оперативной памяти и 256 ГБ встроенного хранилища даёт запас мощности и пространства для любых задач — от многозадачности до хранения фото и видео. При необходимости память можно расширить.&nbsp;<br>\r\n <br>\r\nКамера на 108 МП позволяет получать детализированные снимки с хорошей резкостью, а ёмкий аккумулятор на 6000 мАч обеспечивает длительную работу без частой подзарядки.&nbsp;",
+      "clean_text": "Стильный и мощный смартфон с упором на производительность и автономность. Redmi Note 15 в классическом чёрном цвете — это универсальное решение для работы, развлечений и повседневного использования.\nБольшой AMOLED-дисплей с высокой частотой обновления обеспечивает яркое и плавное изображение — идеально для видео, игр и соцсетей. Модель получила производительный процессор, благодаря которому приложения запускаются быстро и работают стабильно даже при нагрузке.\nКонфигурация 8 ГБ оперативной памяти и 256 ГБ встроенного хранилища даёт запас мощности и пространства для любых задач — от многозадачности до хранения фото и видео. При необходимости память можно расширить.\nКамера на 108 МП позволяет получать детализированные снимки с хорошей резкостью, а ёмкий аккумулятор на 6000 мАч обеспечивает длительную работу без частой подзарядки."
+    },
+    "PROP_21__4628_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Основные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\t Модель\r\n\t</td>\r\n\t<td>\r\n\t\t Xiaomi Redmi Note 15\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Цвет\r\n\t</td>\r\n\t<td>\r\n\t\t Black\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Память\r\n\t</td>\r\n\t<td>\r\n\t\t 8 ГБ ОЗУ / 256 ГБ ПЗУ\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t SIM\r\n\t</td>\r\n\t<td>\r\n\t\t Dual SIM\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\t Дисплей\r\n\t</td>\r\n\t<td>\r\n\t\t Диагональ\r\n\t</td>\r\n\t<td>\r\n\t\t 6.77\"\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Тип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\t AMOLED\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Разрешение\r\n\t</td>\r\n\t<td>\r\n\t\t 2392 × 1080 (FHD+)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота обновления\r\n\t</td>\r\n\t<td>\r\n\t\t 120 Гц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Процессор\r\n\t</td>\r\n\t<td>\r\n\t\t Чипсет\r\n\t</td>\r\n\t<td>\r\n\t\t MediaTek Helio G100-Ultra\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Ядер\r\n\t</td>\r\n\t<td>\r\n\t\t 8\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Частота\r\n\t</td>\r\n\t<td>\r\n\t\t до 2.2 ГГц\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\t Камера\r\n\t</td>\r\n\t<td>\r\n\t\t Основная\r\n\t</td>\r\n\t<td>\r\n\t\t 108 МП + 2 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Фронтальная\r\n\t</td>\r\n\t<td>\r\n\t\t 20 МП\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Видео\r\n\t</td>\r\n\t<td>\r\n\t\t Full HD\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Связь\r\n\t</td>\r\n\t<td>\r\n\t\t Сеть\r\n\t</td>\r\n\t<td>\r\n\t\t 4G LTE\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Интерфейсы\r\n\t</td>\r\n\t<td>\r\n\t\t Wi-Fi, Bluetooth 5.3, NFC\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Аккумулятор\r\n\t</td>\r\n\t<td>\r\n\t\t Ёмкость\r\n\t</td>\r\n\t<td>\r\n\t\t 6000 мАч\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Быстрая зарядка\r\n\t</td>\r\n\t<td>\r\n\t\t 33W\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\t Корпус\r\n\t</td>\r\n\t<td>\r\n\t\t Вес\r\n\t</td>\r\n\t<td>\r\n\t\t ~184 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\t Защита\r\n\t</td>\r\n\t<td>\r\n\t\t IP64 (пыле- и влагозащита)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\t Дополнительно\r\n\t</td>\r\n\t<td>\r\n\t\t Особенности\r\n\t</td>\r\n\t<td>\r\n\t\t Сканер отпечатка в экране, Face Unlock, microSD до 2 ТБ\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nМодель\nXiaomi Redmi Note 15\nЦвет\nBlack\nПамять\n8 ГБ ОЗУ / 256 ГБ ПЗУ\nSIM\nDual SIM\nДисплей\nДиагональ\n6.77\"\nТип дисплея\nAMOLED\nРазрешение\n2392 × 1080 (FHD+)\nЧастота обновления\n120 Гц\nПроцессор\nЧипсет\nMediaTek Helio G100-Ultra\nЯдер\n8\nЧастота\nдо 2.2 ГГц\nКамера\nОсновная\n108 МП + 2 МП\nФронтальная\n20 МП\nВидео\nFull HD\nСвязь\nСеть\n4G LTE\nИнтерфейсы\nWi-Fi, Bluetooth 5.3, NFC\nАккумулятор\nЁмкость\n6000 мАч\nБыстрая зарядка\n33W\nКорпус\nВес\n~184 г\nЗащита\nIP64 (пыле- и влагозащита)\nДополнительно\nОсобенности\nСканер отпечатка в экране, Face Unlock, microSD до 2 ТБ"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10796",
+          "name": "9ab3124254e5a2b7f05f16890550a2f2c215662de1cede2daede85f055799db3.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "511198",
+          "width": "1880",
+          "height": "1995",
+          "input_name": "PROP[15][8717332]",
+          "real_url": "https://rbs-store.ru/upload/iblock/0f1/2118g9385jbrs6wbr1j6ruy4livm1jrb.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/0f1/200_200_1/2118g9385jbrs6wbr1j6ruy4livm1jrb.webp"
+        },
+        {
+          "file_id": "10797",
+          "name": "5ae289c686feec751fba84bed31a1cfe06f9392b55a90948191523eb7a0e71fe.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "475414",
+          "width": "928",
+          "height": "2000",
+          "input_name": "PROP[15][8717333]",
+          "real_url": "https://rbs-store.ru/upload/iblock/4a2/15f5vnclxmboghq75x1ldl99jikzb3kh.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/4a2/200_200_1/15f5vnclxmboghq75x1ldl99jikzb3kh.webp"
+        },
+        {
+          "file_id": "10798",
+          "name": "dde6ce70a73821446fb296758c12b4a43e43f14459cd09a47068aa2df70e321f.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "51490",
+          "width": "934",
+          "height": "2000",
+          "input_name": "PROP[15][8717334]",
+          "real_url": "https://rbs-store.ru/upload/iblock/bd0/pp4lw43lp37f7kelhq0w1wd8ebr793hp.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/bd0/200_200_1/pp4lw43lp37f7kelhq0w1wd8ebr793hp.webp"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10796",
+          "name": "9ab3124254e5a2b7f05f16890550a2f2c215662de1cede2daede85f055799db3.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "511198",
+          "width": "1880",
+          "height": "1995",
+          "input_name": "PROP[15][8717332]",
+          "real_url": "https://rbs-store.ru/upload/iblock/0f1/2118g9385jbrs6wbr1j6ruy4livm1jrb.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/0f1/200_200_1/2118g9385jbrs6wbr1j6ruy4livm1jrb.webp",
+          "local_path": "photos/tr_PROPERTY_15/001_9ab3124254e5a2b7f05f16890550a2f2c215662de1cede2daede85f055799db3.jpg.webp"
+        },
+        {
+          "file_id": "10797",
+          "name": "5ae289c686feec751fba84bed31a1cfe06f9392b55a90948191523eb7a0e71fe.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "475414",
+          "width": "928",
+          "height": "2000",
+          "input_name": "PROP[15][8717333]",
+          "real_url": "https://rbs-store.ru/upload/iblock/4a2/15f5vnclxmboghq75x1ldl99jikzb3kh.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/4a2/200_200_1/15f5vnclxmboghq75x1ldl99jikzb3kh.webp",
+          "local_path": "photos/tr_PROPERTY_15/002_5ae289c686feec751fba84bed31a1cfe06f9392b55a90948191523eb7a0e71fe.jpg.webp"
+        },
+        {
+          "file_id": "10798",
+          "name": "dde6ce70a73821446fb296758c12b4a43e43f14459cd09a47068aa2df70e321f.jpg.webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "51490",
+          "width": "934",
+          "height": "2000",
+          "input_name": "PROP[15][8717334]",
+          "real_url": "https://rbs-store.ru/upload/iblock/bd0/pp4lw43lp37f7kelhq0w1wd8ebr793hp.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/bd0/200_200_1/pp4lw43lp37f7kelhq0w1wd8ebr793hp.webp",
+          "local_path": "photos/tr_PROPERTY_15/003_dde6ce70a73821446fb296758c12b4a43e43f14459cd09a47068aa2df70e321f.jpg.webp"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/0f1/2118g9385jbrs6wbr1j6ruy4livm1jrb.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/0f1/2118g9385jbrs6wbr1j6ruy4livm1jrb.webp",
+      "name": "9ab3124254e5a2b7f05f16890550a2f2c215662de1cede2daede85f055799db3.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_9ab3124254e5a2b7f05f16890550a2f2c215662de1cede2daede85f055799db3.jpg.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/4a2/15f5vnclxmboghq75x1ldl99jikzb3kh.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/4a2/15f5vnclxmboghq75x1ldl99jikzb3kh.webp",
+      "name": "5ae289c686feec751fba84bed31a1cfe06f9392b55a90948191523eb7a0e71fe.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_5ae289c686feec751fba84bed31a1cfe06f9392b55a90948191523eb7a0e71fe.jpg.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/bd0/pp4lw43lp37f7kelhq0w1wd8ebr793hp.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/bd0/pp4lw43lp37f7kelhq0w1wd8ebr793hp.webp",
+      "name": "dde6ce70a73821446fb296758c12b4a43e43f14459cd09a47068aa2df70e321f.jpg.webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_dde6ce70a73821446fb296758c12b4a43e43f14459cd09a47068aa2df70e321f.jpg.webp"
+    }
+  ],
+  "page_photo_candidates": []
+}

@@ -1,0 +1,326 @@
+{
+  "product_id": 3279,
+  "name": "Пылесос Dyson v15s Detect Absolute беспроводной Yellow/Blue (Реплика)",
+  "code": "pylesos-dyson-v15s-detect-absolute-besprovodnoy-yellow-blue-",
+  "active": true,
+  "sort": 500,
+  "product_key": "3279_Пылесос Dyson v15s Detect Absolute беспроводной Yellow_Blue _Реплика",
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=3279&WF=Y&find_section_section=306&lang=ru&type=catalog",
+    "fetched_at": "2026-04-02T11:09:31.851549+00:00",
+    "raw_html_path": "raw/page.html",
+    "product_dir": "bitrix_export_output\\3279_Пылесос Dyson v15s Detect Absolute беспроводной Yellow_Blue _Реплика"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Пылесос Dyson v15s Detect Absolute беспроводной Yellow/Blue (Реплика) - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Пылесос Dyson v15s Detect Absolute беспроводной Yellow/Blue (Реплика) - Редактирование"
+  },
+  "sections": {
+    "section_ids": [
+      306
+    ],
+    "primary_section_id": 0,
+    "find_section_section": 306
+  },
+  "content": {
+    "preview_text": "",
+    "preview_text_type": "text",
+    "detail_text": "",
+    "detail_text_type": "text",
+    "marketing_html": "Усовершенствованный V15s с дуометром для анализа пыли. Автоматическая адаптация режимов, время работы 60 минут, желто-синий дизайн, полный набор насадок.",
+    "marketing_text": "Усовершенствованный V15s с дуометром для анализа пыли. Автоматическая адаптация режимов, время работы 60 минут, желто-синий дизайн, полный набор насадок.",
+    "specs_html": "Тип уборки :Сухая\r\nМакс. уровень шума : 89 дБ\r\nПотребляемая мощность :660 Bт\r\nВес :3,5 кг\r\nВремя зарядки аккумулятора :270 мин\r\nВремя работы от аккумулятора :60 мин\r\nМощность всасывания :220 Вт\r\nОбъем пылесборника :0,76 л\r\nГабариты (ДхШхВ) :250 х 266 х 1260 мм",
+    "specs_text": "Тип уборки :Сухая\r\nМакс. уровень шума : 89 дБ\r\nПотребляемая мощность :660 Bт\r\nВес :3,5 кг\r\nВремя зарядки аккумулятора :270 мин\r\nВремя работы от аккумулятора :60 мин\r\nМощность всасывания :220 Вт\r\nОбъем пылесборника :0,76 л\r\nГабариты (ДхШхВ) :250 х 266 х 1260 мм",
+    "spec_rows": []
+  },
+  "seo": {
+    "meta_title": "Пылесос Dyson V15s Detect Absolute беспроводной Yellow Blue купить в Альметьевске | Магазин RBS",
+    "meta_keywords": null,
+    "meta_description": "Купить беспроводной пылесос Dyson V15s Detect Absolute в цвете Yellow/Blue в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+    "page_title": "Dyson V15s Detect Absolute беспроводной Yellow / Blue (Желтый / Синий)",
+    "tags": ""
+  },
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/b85/o0bz7015rs9dr2gd90nvkjo2cip3107a.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/b85/o0bz7015rs9dr2gd90nvkjo2cip3107a.jpg",
+      "name": "1_19.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_1_19.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/de6/lnjww74jy7kd4vmclozqb64bh70exgw5.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/de6/lnjww74jy7kd4vmclozqb64bh70exgw5.jpg",
+      "name": "06.11_2_.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_06.11_2_.jpg"
+    }
+  ],
+  "photo_file_ids": [
+    10220,
+    10221
+  ],
+  "pricing": {
+    "offers": [
+      {
+        "row_key": "8713588",
+        "city_id": null,
+        "price": 30990,
+        "old_price": 45990,
+        "discount": 15000
+      },
+      {
+        "row_key": "8713589",
+        "city_id": 2350,
+        "price": 35990,
+        "old_price": 40990,
+        "discount": 5000
+      },
+      {
+        "row_key": "8713590",
+        "city_id": 1372,
+        "price": 35990,
+        "old_price": 40990,
+        "discount": 5000
+      },
+      {
+        "row_key": "8713591",
+        "city_id": 3182,
+        "price": 35990,
+        "old_price": 40990,
+        "discount": 5000
+      },
+      {
+        "row_key": "8713592",
+        "city_id": 2752,
+        "price": 35990,
+        "old_price": 40990,
+        "discount": 5000
+      },
+      {
+        "row_key": "8713593",
+        "city_id": 3054,
+        "price": 35990,
+        "old_price": 40990,
+        "discount": 5000
+      },
+      {
+        "row_key": "8713594",
+        "city_id": 2314,
+        "price": 35990,
+        "old_price": 40990,
+        "discount": 5000
+      },
+      {
+        "row_key": "8713595",
+        "city_id": 2345,
+        "price": 40990,
+        "old_price": 50990,
+        "discount": 10000
+      },
+      {
+        "row_key": "8713596",
+        "city_id": 3319,
+        "price": 34990,
+        "old_price": 45990,
+        "discount": 11000
+      },
+      {
+        "row_key": "8713597",
+        "city_id": 2344,
+        "price": 34990,
+        "old_price": 45990,
+        "discount": 11000
+      },
+      {
+        "row_key": "8713598",
+        "city_id": 2347,
+        "price": 29990,
+        "old_price": 45990,
+        "discount": 16000
+      },
+      {
+        "row_key": "8713599",
+        "city_id": 2349,
+        "price": 34990,
+        "old_price": 45990,
+        "discount": 11000
+      }
+    ],
+    "min_price": 29990,
+    "max_price": 40990,
+    "cities": [
+      1372,
+      2314,
+      2344,
+      2345,
+      2347,
+      2349,
+      2350,
+      2752,
+      3054,
+      3182,
+      3319
+    ]
+  },
+  "relations": {
+    "property_30_ids": [],
+    "property_32_ids": [],
+    "property_29_id": null,
+    "property_31_id": null
+  },
+  "flags": {
+    "property_18": [
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "properties": {
+    "html": {
+      "20": {
+        "type": "text",
+        "text": "Усовершенствованный V15s с дуометром для анализа пыли. Автоматическая адаптация режимов, время работы 60 минут, желто-синий дизайн, полный набор насадок.",
+        "clean_text": "Усовершенствованный V15s с дуометром для анализа пыли. Автоматическая адаптация режимов, время работы 60 минут, желто-синий дизайн, полный набор насадок."
+      },
+      "21": {
+        "type": "text",
+        "text": "Тип уборки :Сухая\r\nМакс. уровень шума : 89 дБ\r\nПотребляемая мощность :660 Bт\r\nВес :3,5 кг\r\nВремя зарядки аккумулятора :270 мин\r\nВремя работы от аккумулятора :60 мин\r\nМощность всасывания :220 Вт\r\nОбъем пылесборника :0,76 л\r\nГабариты (ДхШхВ) :250 х 266 х 1260 мм",
+        "clean_text": "Тип уборки :Сухая\r\nМакс. уровень шума : 89 дБ\r\nПотребляемая мощность :660 Bт\r\nВес :3,5 кг\r\nВремя зарядки аккумулятора :270 мин\r\nВремя работы от аккумулятора :60 мин\r\nМощность всасывания :220 Вт\r\nОбъем пылесборника :0,76 л\r\nГабариты (ДхШхВ) :250 х 266 х 1260 мм"
+      }
+    },
+    "generic": {
+      "16": [
+        "Пылесос Dyson v15s Detect Absolute беспроводной Yellow/Blue  (Реплика)"
+      ]
+    },
+    "raw_field_count": 126
+  },
+  "system_fields": {
+    "autosave_id": "28c53b6153d12e2fb6d1f8a84bd8e7906",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Пылесос Dyson V15s Detect Absolute беспроводной Yellow Blue купить в Альметьевске | Магазин RBS",
+      "Пылесос Dyson V15s Detect Absolute беспроводной Yellow Blue купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить беспроводной пылесос Dyson V15s Detect Absolute в цвете Yellow/Blue в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить беспроводной пылесос Dyson V15s Detect Absolute в цвете Yellow/Blue в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Dyson V15s Detect Absolute беспроводной Yellow / Blue (Желтый / Синий)",
+      "Dyson V15s Detect Absolute беспроводной Yellow / Blue (Желтый / Синий)"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Dyson V15s Detect Absolute беспроводной Yellow Blue | RBS Альметьевск",
+      "Dyson V15s Detect Absolute беспроводной Yellow Blue | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "dyson-v15s-detect-absolute-cordless-yellow-blue-#ELEMENT_ID#",
+      "dyson-v15s-detect-absolute-cordless-yellow-blue-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Dyson V15s Detect Absolute беспроводной Yellow Blue | RBS Альметьевск",
+      "Dyson V15s Detect Absolute беспроводной Yellow Blue | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "dyson-v15s-detect-absolute-cordless-yellow-blue-#ELEMENT_ID#",
+      "dyson-v15s-detect-absolute-cordless-yellow-blue-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "ck_TAGS": false,
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "TMP_ID": "0"
+  },
+  "summary": {
+    "photo_count": 2,
+    "price_count": 12,
+    "generic_property_count": 1,
+    "spec_row_count": 0
+  }
+}

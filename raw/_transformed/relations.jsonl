@@ -1,0 +1,507 @@
+{"product_id": 1832, "name": "Apple iPhone 16 Pro Max 256GB Desert Titanium", "property_30_ids": [1836, 2370], "property_32_ids": [1833, 1834, 1835], "property_29_id": 45, "property_31_id": 1813}
+{"product_id": 1833, "name": "Apple iPhone 16 Pro Max 256GB Natural Titanium", "property_30_ids": [2367, 2387], "property_32_ids": [1832, 1834, 1835], "property_29_id": 45, "property_31_id": 924}
+{"product_id": 1834, "name": "Apple iPhone 16 Pro Max 256GB White Titanium", "property_30_ids": [2366, 2372], "property_32_ids": [1832, 1833, 1835], "property_29_id": 45, "property_31_id": 1417}
+{"product_id": 1835, "name": "Apple iPhone 16 Pro Max 256GB Black Titanium", "property_30_ids": [2365, 2369], "property_32_ids": [1832, 1833, 1834], "property_29_id": 45, "property_31_id": 127}
+{"product_id": 1836, "name": "Apple iPhone 16 Pro Max 512GB Desert Titanium", "property_30_ids": [1832, 2370], "property_32_ids": [2365, 2366, 2367], "property_29_id": 46, "property_31_id": 1813}
+{"product_id": 2365, "name": "Apple iPhone 16 Pro Max 512GB Black Titanium", "property_30_ids": [1835, 2369], "property_32_ids": [1836, 2366, 2367], "property_29_id": 46, "property_31_id": 127}
+{"product_id": 2366, "name": "Apple iPhone 16 Pro Max 512GB White Titanium", "property_30_ids": [1834, 2372], "property_32_ids": [1836, 2365, 2367], "property_29_id": 46, "property_31_id": 1417}
+{"product_id": 2367, "name": "Apple iPhone 16 Pro Max 512GB Natural Titanium", "property_30_ids": [1833, 2371], "property_32_ids": [1836, 2365, 2366], "property_29_id": 46, "property_31_id": 924}
+{"product_id": 2369, "name": "Apple iPhone 16 Pro Max 1TB Black Titanium", "property_30_ids": [1835, 2365], "property_32_ids": [2370, 2371, 2372], "property_29_id": 47, "property_31_id": 1443}
+{"product_id": 2370, "name": "Apple iPhone 16 Pro Max 1TB Desert Titanium", "property_30_ids": [1832, 1836], "property_32_ids": [2369, 2371, 2372], "property_29_id": 47, "property_31_id": 1813}
+{"product_id": 2371, "name": "Apple iPhone 16 Pro Max 1TB Natural Titanium", "property_30_ids": [1833, 2367], "property_32_ids": [2369, 2370, 2372], "property_29_id": 47, "property_31_id": 924}
+{"product_id": 2372, "name": "Apple iPhone 16 Pro Max 1TB White Titanium", "property_30_ids": [1834, 2366], "property_32_ids": [2369, 2370, 2371], "property_29_id": 47, "property_31_id": 1417}
+{"product_id": 2373, "name": "Apple iPhone 16 Pro 128GB Black Titanium", "property_30_ids": [2377, 2381, 2385], "property_32_ids": [2374, 2375, 2376], "property_29_id": 44, "property_31_id": 127}
+{"product_id": 2374, "name": "Apple iPhone 16 Pro 128GB Desert Titanium", "property_30_ids": [2378, 2382, 2386], "property_32_ids": [2373, 2375, 2376], "property_29_id": 44, "property_31_id": 1813}
+{"product_id": 2375, "name": "Apple iPhone 16 Pro 128GB Natural Titanium", "property_30_ids": [2379, 2383, 2387], "property_32_ids": [2373, 2374, 2376], "property_29_id": 44, "property_31_id": 924}
+{"product_id": 2376, "name": "Apple iPhone 16 Pro 128GB White Titanium", "property_30_ids": [2380, 2384, 2388], "property_32_ids": [2373, 2374, 2375], "property_29_id": 44, "property_31_id": 1417}
+{"product_id": 2377, "name": "Apple iPhone 16 Pro 256GB Black Titanium", "property_30_ids": [2373, 2381, 2385], "property_32_ids": [2378, 2379, 2380], "property_29_id": 45, "property_31_id": 1450}
+{"product_id": 2378, "name": "Apple iPhone 16 Pro 256GB Desert Titanium", "property_30_ids": [2374, 2382, 2386], "property_32_ids": [2377, 2379, 2380], "property_29_id": 45, "property_31_id": 1813}
+{"product_id": 2379, "name": "Apple iPhone 16 Pro 256GB Natural Titanium", "property_30_ids": [2375, 2383, 2387], "property_32_ids": [2377, 2378, 2380], "property_29_id": 45, "property_31_id": 924}
+{"product_id": 2380, "name": "Apple iPhone 16 Pro 256GB White Titanium", "property_30_ids": [2376, 2384, 2388], "property_32_ids": [2377, 2378, 2379], "property_29_id": 45, "property_31_id": 1412}
+{"product_id": 2381, "name": "Apple iPhone 16 Pro 512GB Black Titanium", "property_30_ids": [2373, 2377, 2385], "property_32_ids": [2382, 2383, 2384], "property_29_id": 46, "property_31_id": 1450}
+{"product_id": 2382, "name": "Apple iPhone 16 Pro 512GB Desert Titanium", "property_30_ids": [2374, 2378, 2386], "property_32_ids": [2381, 2383, 2384], "property_29_id": 46, "property_31_id": 1813}
+{"product_id": 2383, "name": "Apple iPhone 16 Pro 512GB Natural Titanium", "property_30_ids": [2375, 2379, 2387], "property_32_ids": [2381, 2382, 2384], "property_29_id": 46, "property_31_id": 924}
+{"product_id": 2384, "name": "Apple iPhone 16 Pro 512GB White Titanium", "property_30_ids": [2376, 2380, 2388], "property_32_ids": [2381, 2382, 2383], "property_29_id": 46, "property_31_id": 1412}
+{"product_id": 2385, "name": "Apple iPhone 16 Pro 1TB Black Titanium", "property_30_ids": [2373, 2377, 2381], "property_32_ids": [2386, 2387, 2388], "property_29_id": 47, "property_31_id": 127}
+{"product_id": 2386, "name": "Apple iPhone 16 Pro 1TB Desert Titanium", "property_30_ids": [2378, 2382, 2386], "property_32_ids": [2385, 2387, 2388], "property_29_id": 47, "property_31_id": 1813}
+{"product_id": 2387, "name": "Apple iPhone 16 Pro 1TB Natural Titanium", "property_30_ids": [2374, 2378, 2382], "property_32_ids": [2385, 2386, 2388], "property_29_id": 47, "property_31_id": 924}
+{"product_id": 2388, "name": "Apple iPhone 16 Pro 1TB White Titanium", "property_30_ids": [2376, 2380, 2384], "property_32_ids": [2385, 2386, 2387], "property_29_id": 47, "property_31_id": 1412}
+{"product_id": 2389, "name": "Apple iPhone 16 128GB Black", "property_30_ids": [2394, 2399], "property_32_ids": [2390, 2391, 2392, 2393], "property_29_id": 44, "property_31_id": 1427}
+{"product_id": 2390, "name": "Apple iPhone 16 128GB Teal", "property_30_ids": [2395, 2400], "property_32_ids": [2389, 2391, 2392, 2393], "property_29_id": 44, "property_31_id": 1782}
+{"product_id": 2391, "name": "Apple iPhone 16 128GB Pink", "property_30_ids": [2396, 2402], "property_32_ids": [2389, 2390, 2392, 2393], "property_29_id": 44, "property_31_id": 1784}
+{"product_id": 2392, "name": "Apple iPhone 16 128GB White", "property_30_ids": [2397, 2401], "property_32_ids": [2389, 2390, 2391, 2393], "property_29_id": 44, "property_31_id": 1442}
+{"product_id": 2393, "name": "Apple iPhone 16 128GB Ultramarine", "property_30_ids": [2398, 2403], "property_32_ids": [2389, 2390, 2391, 2392], "property_29_id": 44, "property_31_id": 1769}
+{"product_id": 2394, "name": "Apple iPhone 16 256GB Black", "property_30_ids": [2389, 2399], "property_32_ids": [2395, 2396, 2397, 2398], "property_29_id": 45, "property_31_id": 1427}
+{"product_id": 2395, "name": "Apple iPhone 16 256GB Teal", "property_30_ids": [2390, 2400], "property_32_ids": [2394, 2396, 2397, 2398], "property_29_id": 45, "property_31_id": 1782}
+{"product_id": 2396, "name": "Apple iPhone 16 256GB Pink", "property_30_ids": [2391, 2402], "property_32_ids": [2394, 2395, 2397, 2398], "property_29_id": 45, "property_31_id": 1784}
+{"product_id": 2397, "name": "Apple iPhone 16 256GB White", "property_30_ids": [2392, 2401], "property_32_ids": [2394, 2395, 2396, 2398], "property_29_id": 45, "property_31_id": 1442}
+{"product_id": 2398, "name": "Apple iPhone 16 256GB Ultramarine", "property_30_ids": [2393, 2403], "property_32_ids": [2394, 2395, 2396, 2397], "property_29_id": 45, "property_31_id": 1769}
+{"product_id": 2399, "name": "Apple iPhone 16 512GB Black", "property_30_ids": [2389, 2394], "property_32_ids": [2400, 2401, 2402, 2403], "property_29_id": 46, "property_31_id": 1427}
+{"product_id": 2400, "name": "Apple iPhone 16 512GB Teal", "property_30_ids": [2390, 2395], "property_32_ids": [2399, 2401, 2402, 2403], "property_29_id": 46, "property_31_id": 1782}
+{"product_id": 2401, "name": "Apple iPhone 16 512GB White", "property_30_ids": [2392, 2397], "property_32_ids": [2399, 2400, 2402, 2403], "property_29_id": 46, "property_31_id": 1442}
+{"product_id": 2402, "name": "Apple iPhone 16 512GB Pink", "property_30_ids": [2391, 2396], "property_32_ids": [2399, 2400, 2401, 2403], "property_29_id": 46, "property_31_id": 1784}
+{"product_id": 2403, "name": "Apple iPhone 16 512GB Ultramarine", "property_30_ids": [2393, 2398], "property_32_ids": [2399, 2400, 2401, 2402], "property_29_id": 46, "property_31_id": 1769}
+{"product_id": 2404, "name": "Apple iPhone 15 128GB Black", "property_30_ids": [2409], "property_32_ids": [2405, 2406, 2407, 2408], "property_29_id": 44, "property_31_id": 1427}
+{"product_id": 2405, "name": "Apple iPhone 15 128GB Green", "property_30_ids": [2410], "property_32_ids": [2404, 2406, 2407, 2408], "property_29_id": 44, "property_31_id": 1441}
+{"product_id": 2406, "name": "Apple iPhone 15 128GB Pink", "property_30_ids": [2411], "property_32_ids": [2404, 2405, 2407, 2408], "property_29_id": 44, "property_31_id": 1418}
+{"product_id": 2407, "name": "Apple iPhone 15 128GB Yellow", "property_30_ids": [2412], "property_32_ids": [2404, 2405, 2406, 2408], "property_29_id": 44, "property_31_id": 1454}
+{"product_id": 2408, "name": "Apple iPhone 15 128GB Blue", "property_30_ids": [2413], "property_32_ids": [2404, 2405, 2406, 2407], "property_29_id": 44, "property_31_id": 1432}
+{"product_id": 2409, "name": "Apple iPhone 15 256GB Black", "property_30_ids": [2404], "property_32_ids": [2410, 2411, 2412, 2413], "property_29_id": 45, "property_31_id": 1443}
+{"product_id": 2410, "name": "Apple iPhone 15 256GB Green", "property_30_ids": [2405], "property_32_ids": [2409, 2411, 2412, 2413], "property_29_id": 45, "property_31_id": 1441}
+{"product_id": 2411, "name": "Apple iPhone 15 256GB Pink", "property_30_ids": [2406], "property_32_ids": [2409, 2410, 2412, 2413], "property_29_id": 45, "property_31_id": 1418}
+{"product_id": 2412, "name": "Apple iPhone 15 256GB Yellow", "property_30_ids": [2407], "property_32_ids": [2409, 2410, 2411, 2413], "property_29_id": 45, "property_31_id": 1454}
+{"product_id": 2413, "name": "Apple iPhone 15 256GB Blue", "property_30_ids": [2408], "property_32_ids": [2409, 2410, 2411, 2412], "property_29_id": 45, "property_31_id": 1432}
+{"product_id": 2414, "name": "Apple iPhone 13 128GB Midnight", "property_30_ids": [], "property_32_ids": [2417, 2418], "property_29_id": 44, "property_31_id": 1429}
+{"product_id": 2417, "name": "Apple iPhone 13 128GB Starlight", "property_30_ids": [], "property_32_ids": [2414, 2418], "property_29_id": 44, "property_31_id": 1428}
+{"product_id": 2418, "name": "Apple iPhone 13 128GB Blue", "property_30_ids": [], "property_32_ids": [2414, 2417], "property_29_id": 44, "property_31_id": 1455}
+{"product_id": 2424, "name": "Apple iPhone 14 128GB Midnight", "property_30_ids": [], "property_32_ids": [2425, 2426, 2427], "property_29_id": 44, "property_31_id": 1429}
+{"product_id": 2425, "name": "Apple iPhone 14 128GB Purple", "property_30_ids": [], "property_32_ids": [2424, 2426, 2427], "property_29_id": 44, "property_31_id": 1456}
+{"product_id": 2426, "name": "Apple iPhone 14 128GB Blue", "property_30_ids": [], "property_32_ids": [2424, 2425, 2427], "property_29_id": 44, "property_31_id": 1432}
+{"product_id": 2427, "name": "Apple iPhone 14 128GB Starlight", "property_30_ids": [], "property_32_ids": [2424, 2425, 2426], "property_29_id": 44, "property_31_id": 1428}
+{"product_id": 2429, "name": "Apple iPhone 16 Plus 128GB Black", "property_30_ids": [2434], "property_32_ids": [2430, 2431, 2432, 2433], "property_29_id": 44, "property_31_id": 1427}
+{"product_id": 2430, "name": "Apple iPhone 16 Plus 128GB White", "property_30_ids": [2435], "property_32_ids": [2429, 2431, 2432, 2433], "property_29_id": 44, "property_31_id": 1442}
+{"product_id": 2431, "name": "Apple iPhone 16 Plus 128GB Teal", "property_30_ids": [2436], "property_32_ids": [2429, 2430, 2432, 2433], "property_29_id": 44, "property_31_id": 1782}
+{"product_id": 2432, "name": "Apple iPhone 16 Plus 128GB Ultramarine", "property_30_ids": [2437], "property_32_ids": [2429, 2430, 2431, 2433], "property_29_id": 44, "property_31_id": 1769}
+{"product_id": 2433, "name": "Apple iPhone 16 Plus 128GB Pink", "property_30_ids": [2438], "property_32_ids": [2429, 2430, 2431, 2432], "property_29_id": 44, "property_31_id": 1784}
+{"product_id": 2434, "name": "Apple iPhone 16 Plus 256GB Black", "property_30_ids": [2429], "property_32_ids": [2435, 2436, 2437, 2438], "property_29_id": 45, "property_31_id": 1443}
+{"product_id": 2435, "name": "Apple iPhone 16 Plus 256GB White", "property_30_ids": [2430], "property_32_ids": [2434, 2436, 2437, 2438], "property_29_id": 45, "property_31_id": 1442}
+{"product_id": 2436, "name": "Apple iPhone 16 Plus 256GB Teal", "property_30_ids": [2431], "property_32_ids": [2434, 2435, 2437, 2438], "property_29_id": 45, "property_31_id": 1782}
+{"product_id": 2437, "name": "Apple iPhone 16 Plus 256GB Ultramarine", "property_30_ids": [2432], "property_32_ids": [2434, 2435, 2436, 2438], "property_29_id": 45, "property_31_id": 1769}
+{"product_id": 2438, "name": "Apple iPhone 16 Plus 256GB Pink", "property_30_ids": [2433], "property_32_ids": [2434, 2435, 2436, 2437], "property_29_id": 45, "property_31_id": 1784}
+{"product_id": 2444, "name": "Apple iPhone 16e 128GB Black", "property_30_ids": [2446], "property_32_ids": [2445], "property_29_id": 44, "property_31_id": 1443}
+{"product_id": 2445, "name": "Apple iPhone 16e 128GB White", "property_30_ids": [2447], "property_32_ids": [2444], "property_29_id": 44, "property_31_id": 1442}
+{"product_id": 2446, "name": "Apple iPhone 16e 256GB Black", "property_30_ids": [2444], "property_32_ids": [2447], "property_29_id": 45, "property_31_id": 1443}
+{"product_id": 2447, "name": "Apple iPhone 16e 256GB White", "property_30_ids": [2445], "property_32_ids": [2446], "property_29_id": 45, "property_31_id": 1442}
+{"product_id": 2479, "name": "Apple MacBook Air 13.6 M3 8/256GB Midnight (MRXV3)", "property_30_ids": [2483], "property_32_ids": [2480, 2481, 2482], "property_29_id": 45, "property_31_id": 1429}
+{"product_id": 2480, "name": "Apple MacBook Air 13.6 M3 8/256GB Space Gray (MRXN3)", "property_30_ids": [2485], "property_32_ids": [2479, 2481, 2482], "property_29_id": 45, "property_31_id": 1446}
+{"product_id": 2481, "name": "Apple MacBook Air 13.6 M3 8/256GB Starlight (MRXT3)", "property_30_ids": [2486], "property_32_ids": [2479, 2480, 2482], "property_29_id": 45, "property_31_id": 1428}
+{"product_id": 2482, "name": "Apple MacBook Air 13.6 M3 8/256GB Silver (MRXQ3)", "property_30_ids": [2487], "property_32_ids": [2479, 2480, 2481], "property_29_id": 45, "property_31_id": 1445}
+{"product_id": 2483, "name": "Apple MacBook Air 13.6 M3 8/512GB Midnight (MRXW3)", "property_30_ids": [2479], "property_32_ids": [2485, 2486, 2487], "property_29_id": 46, "property_31_id": 1429}
+{"product_id": 2485, "name": "Apple MacBook Air 13.6 M3 8/512GB Space Gray (MRXP3)", "property_30_ids": [2480], "property_32_ids": [2483, 2486, 2487], "property_29_id": 46, "property_31_id": 1446}
+{"product_id": 2486, "name": "Apple MacBook Air 13.6 M3 8/512GB Starlight (MRXU3)", "property_30_ids": [2481], "property_32_ids": [2483, 2485, 2487], "property_29_id": 46, "property_31_id": 1447}
+{"product_id": 2487, "name": "Apple MacBook Air 13.6 M3 8/512GB Silver (MRXR3)", "property_30_ids": [2482], "property_32_ids": [2483, 2485, 2486], "property_29_id": 46, "property_31_id": 1445}
+{"product_id": 2488, "name": "Apple MacBook Air 15 M3 8/512GB Midnight (MRYU3)", "property_30_ids": [2492], "property_32_ids": [2489, 2490, 2491], "property_29_id": 46, "property_31_id": 1429}
+{"product_id": 2489, "name": "Apple MacBook Air 15 M3 8/512GB Space Gray (MRYN3)", "property_30_ids": [2492], "property_32_ids": [2488, 2490, 2491], "property_29_id": 46, "property_31_id": 1446}
+{"product_id": 2490, "name": "Apple MacBook Air 15 M3 8/512GB Starlight (MRYT3)", "property_30_ids": [2494], "property_32_ids": [2488, 2489, 2491], "property_29_id": 46, "property_31_id": 1447}
+{"product_id": 2491, "name": "Apple MacBook Air 15 M3 8/512GB Silver (MRYQ3)", "property_30_ids": [2495], "property_32_ids": [2488, 2489, 2490], "property_29_id": 46, "property_31_id": 1445}
+{"product_id": 2492, "name": "Apple MacBook Air 15 M3 8/256GB Midnight (MRYU3)", "property_30_ids": [2488], "property_32_ids": [2493, 2494, 2495], "property_29_id": 45, "property_31_id": 1429}
+{"product_id": 2493, "name": "Apple MacBook Air 15 M3 8/256GB Space Gray (MRYM3)", "property_30_ids": [2489], "property_32_ids": [2492, 2494, 2495], "property_29_id": 45, "property_31_id": 1446}
+{"product_id": 2494, "name": "Apple MacBook Air 15 M3 8/256GB Starlight (MRYR3)", "property_30_ids": [2490], "property_32_ids": [2492, 2493, 2495], "property_29_id": 45, "property_31_id": 1447}
+{"product_id": 2495, "name": "Apple MacBook Air 15 M3 8/256GB Silver (MRYP3)", "property_30_ids": [2491], "property_32_ids": [2492, 2493, 2494], "property_29_id": 45, "property_31_id": 1445}
+{"product_id": 2497, "name": "Наушники Apple AirPods 4", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 1445}
+{"product_id": 2498, "name": "Наушники Apple AirPods 4 (с функцией активного шумоподавления)", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 1445}
+{"product_id": 2502, "name": "Наушники Apple AirPods Max Midnight (Темная ночь) (2024)", "property_30_ids": [], "property_32_ids": [2504, 2505, 2506], "property_29_id": null, "property_31_id": 1429}
+{"product_id": 2504, "name": "Наушники Apple AirPods Max Starlight (Сияющая звезда) (2024)", "property_30_ids": [], "property_32_ids": [2502, 2505, 2506], "property_29_id": null, "property_31_id": 1447}
+{"product_id": 2505, "name": "Наушники Apple AirPods Max Purple (Фиолетовый) (2024)", "property_30_ids": [], "property_32_ids": [2502, 2504, 2506], "property_29_id": null, "property_31_id": 1431}
+{"product_id": 2506, "name": "Наушники Apple AirPods Max Blue (Синий) (2024)", "property_30_ids": [], "property_32_ids": [2502, 2504, 2505], "property_29_id": null, "property_31_id": 1432}
+{"product_id": 2507, "name": "Смарт-часы Apple Watch SE 2 (GPS) 40mm Midnight Aluminum Case with Midnight Sport Band (Темная ночь)", "property_30_ids": [], "property_32_ids": [2508, 2509], "property_29_id": null, "property_31_id": 1429}
+{"product_id": 2508, "name": "Смарт-часы Apple Watch SE 2 (GPS) 40mm Starlight Aluminum Case with Starlight Sport Band (Сияющая звезда)", "property_30_ids": [], "property_32_ids": [2507, 2509], "property_29_id": null, "property_31_id": 1447}
+{"product_id": 2509, "name": "Смарт-часы Apple Watch SE 2 (GPS) 40mm Silver Aluminum Case with Storm Blue Sport Band (Серебристый)", "property_30_ids": [], "property_32_ids": [2507, 2508], "property_29_id": null, "property_31_id": 1445}
+{"product_id": 2510, "name": "Смарт-часы Apple Watch SE 2 (GPS) 44mm Midnight Aluminum Case with Midnight Sport Band (Темная ночь)", "property_30_ids": [], "property_32_ids": [2511, 2512], "property_29_id": null, "property_31_id": 1429}
+{"product_id": 2511, "name": "Смарт-часы Apple Watch SE 2 (GPS) 44mm Starlight Aluminum Case with Starlight Sport Band (Сияющая звезда)", "property_30_ids": [], "property_32_ids": [2510, 2512], "property_29_id": null, "property_31_id": 1447}
+{"product_id": 2512, "name": "Смарт-часы Apple Watch SE 2 (GPS) 44mm Silver Aluminum Case with Storm Blue Sport Band (Серебристый)", "property_30_ids": [], "property_32_ids": [2510, 2511], "property_29_id": null, "property_31_id": 1445}
+{"product_id": 2513, "name": "Смарт-часы Apple Watch Series 10 (GPS) 42mm Jet Black Aluminum Case with Black Sport Band (Черный)", "property_30_ids": [], "property_32_ids": [2514, 2515], "property_29_id": null, "property_31_id": 1856}
+{"product_id": 2514, "name": "Смарт-часы Apple Watch Series 10 (GPS) 42mm Silver Aluminum Case with Denim Sport Band (Серебристый)", "property_30_ids": [], "property_32_ids": [2513, 2515], "property_29_id": null, "property_31_id": 1445}
+{"product_id": 2515, "name": "Смарт-часы Apple Watch Series 10 (GPS) 42mm Rose Gold Aluminum Case with Light Blush Sport Band (Розовое золото)", "property_30_ids": [], "property_32_ids": [2513, 2514], "property_29_id": null, "property_31_id": 1857}
+{"product_id": 2519, "name": "Смарт-часы Apple Watch Series 10 (GPS) 46mm Jet Black Aluminum Case with Black Sport Band (Черный)", "property_30_ids": [], "property_32_ids": [2520, 2521], "property_29_id": null, "property_31_id": 1856}
+{"product_id": 2520, "name": "Смарт-часы Apple Watch Series 10 (GPS) 46mm Rose Gold Aluminum Case with Light Blush Sport Band (Розовое золото)", "property_30_ids": [], "property_32_ids": [2519, 2521], "property_29_id": null, "property_31_id": 1857}
+{"product_id": 2521, "name": "Смарт-часы Apple Watch Series 10 (GPS) 46mm Silver Aluminum Case with Denim Sport Band (Серебристый)", "property_30_ids": [], "property_32_ids": [2519, 2520], "property_29_id": null, "property_31_id": 1445}
+{"product_id": 2525, "name": "Sony PlayStation 5 Slim Digital Edition 1TB (без дисковода)", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 1445}
+{"product_id": 2526, "name": "Игровая консоль Sony Playstation 5 Slim 1TB (с дисководом)", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 1445}
+{"product_id": 2527, "name": "Игровая консоль Sony Playstation 5 Pro 2TB", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 1445}
+{"product_id": 2568, "name": "Samsung Galaxy S25 5G 12/256Gb Global Navy", "property_30_ids": [], "property_32_ids": [2570, 2571, 2572], "property_29_id": 45, "property_31_id": 1491}
+{"product_id": 2570, "name": "Samsung Galaxy S25 5G 12/256Gb Global Silver Shadow", "property_30_ids": [], "property_32_ids": [2568, 2571, 2572], "property_29_id": 45, "property_31_id": 1445}
+{"product_id": 2571, "name": "Samsung Galaxy S25 5G 12/256Gb Global Iceblue", "property_30_ids": [], "property_32_ids": [2568, 2570, 2572], "property_29_id": 45, "property_31_id": 1432}
+{"product_id": 2572, "name": "Samsung Galaxy S25 5G 12/256Gb Global Mint", "property_30_ids": [], "property_32_ids": [2568, 2570, 2571], "property_29_id": 45, "property_31_id": 1441}
+{"product_id": 2575, "name": "Samsung Galaxy S25 Ultra 12/256Gb Global Titanium Black", "property_30_ids": [2581, 2587], "property_32_ids": [2576, 2577, 2578], "property_29_id": 45, "property_31_id": 1427}
+{"product_id": 2576, "name": "Samsung Galaxy S25 Ultra 12/256Gb Global Titanium Silver", "property_30_ids": [2582, 2588], "property_32_ids": [2575, 2577, 2578], "property_29_id": 45, "property_31_id": 1445}
+{"product_id": 2577, "name": "Samsung Galaxy S25 Ultra 12/256Gb Global Titanium Gray", "property_30_ids": [2583, 2589], "property_32_ids": [2575, 2576, 2578], "property_29_id": 45, "property_31_id": 2071}
+{"product_id": 2578, "name": "Samsung Galaxy S25 Ultra 12/256Gb Global Titanium Blue", "property_30_ids": [2584, 2590], "property_32_ids": [2575, 2576, 2577], "property_29_id": 45, "property_31_id": 1432}
+{"product_id": 2581, "name": "Samsung Galaxy S25 Ultra 12/512Gb Global Titanium Black", "property_30_ids": [2575, 2587], "property_32_ids": [2582, 2583, 2584], "property_29_id": 46, "property_31_id": 1427}
+{"product_id": 2582, "name": "Samsung Galaxy S25 Ultra 12/512Gb Global Titanium Silver", "property_30_ids": [2576, 2588], "property_32_ids": [2581, 2583, 2584], "property_29_id": 46, "property_31_id": 1445}
+{"product_id": 2583, "name": "Samsung Galaxy S25 Ultra 12/512Gb Global Titanium Gray", "property_30_ids": [2577, 2589], "property_32_ids": [2581, 2582, 2584], "property_29_id": 46, "property_31_id": 2071}
+{"product_id": 2584, "name": "Samsung Galaxy S25 Ultra 12/512Gb Global Titanium Blue", "property_30_ids": [2578, 2590], "property_32_ids": [2581, 2582, 2583], "property_29_id": 46, "property_31_id": 1432}
+{"product_id": 2587, "name": "Samsung Galaxy S25 Ultra 12/1Tb Global Titanium Black", "property_30_ids": [2575, 2581], "property_32_ids": [2588, 2589, 2590], "property_29_id": 47, "property_31_id": 1427}
+{"product_id": 2588, "name": "Samsung Galaxy S25 Ultra 12/1Tb Global Titanium Silver", "property_30_ids": [2576, 2582], "property_32_ids": [2587, 2589, 2590], "property_29_id": 47, "property_31_id": 1445}
+{"product_id": 2589, "name": "Samsung Galaxy S25 Ultra 12/1Tb Global Titanium Gray", "property_30_ids": [2577, 2583], "property_32_ids": [2587, 2588, 2590], "property_29_id": 47, "property_31_id": 2071}
+{"product_id": 2590, "name": "Samsung Galaxy S25 Ultra 12/1Tb Global Titanium Blue", "property_30_ids": [2578, 2584], "property_32_ids": [2587, 2588, 2589], "property_29_id": 47, "property_31_id": 1432}
+{"product_id": 2593, "name": "Samsung Galaxy S25+ 12/256Gb Global Navy", "property_30_ids": [2600], "property_32_ids": [2595, 2596, 2597], "property_29_id": 45, "property_31_id": 1491}
+{"product_id": 2595, "name": "Samsung Galaxy S25+ 12/256Gb Global Silver Shadow", "property_30_ids": [2602], "property_32_ids": [2593, 2596, 2597], "property_29_id": 45, "property_31_id": 1445}
+{"product_id": 2596, "name": "Samsung Galaxy S25+ 12/256Gb Global Iceblue", "property_30_ids": [2603], "property_32_ids": [2593, 2595, 2597], "property_29_id": 45, "property_31_id": 1432}
+{"product_id": 2597, "name": "Samsung Galaxy S25+ 12/256Gb Global Mint", "property_30_ids": [2604], "property_32_ids": [2593, 2595, 2596], "property_29_id": 45, "property_31_id": 1441}
+{"product_id": 2600, "name": "Samsung Galaxy S25+ 12/512Gb Global Navy", "property_30_ids": [2593], "property_32_ids": [2602, 2603, 2604], "property_29_id": 46, "property_31_id": 1491}
+{"product_id": 2602, "name": "Samsung Galaxy S25+ 12/512Gb Global Silver Shadow", "property_30_ids": [2595], "property_32_ids": [2600, 2603, 2604], "property_29_id": 46, "property_31_id": 1445}
+{"product_id": 2603, "name": "Samsung Galaxy S25+ 12/512Gb Global Iceblue", "property_30_ids": [2596], "property_32_ids": [2600, 2602, 2604], "property_29_id": 46, "property_31_id": 1432}
+{"product_id": 2604, "name": "Samsung Galaxy S25+ 12/512Gb Global Mint", "property_30_ids": [2597], "property_32_ids": [2600, 2602, 2603], "property_29_id": 46, "property_31_id": 1441}
+{"product_id": 2607, "name": "Samsung Galaxy A36 8/128Gb Global Black", "property_30_ids": [2611], "property_32_ids": [2608, 2609, 2610], "property_29_id": 44, "property_31_id": 1443}
+{"product_id": 2608, "name": "Samsung Galaxy A36 8/128Gb Global Gray", "property_30_ids": [2612], "property_32_ids": [2607, 2609, 2610], "property_29_id": 44, "property_31_id": 2071}
+{"product_id": 2609, "name": "Samsung Galaxy A36 8/128Gb Global Lavender", "property_30_ids": [2613], "property_32_ids": [2607, 2608, 2610], "property_29_id": 44, "property_31_id": 1456}
+{"product_id": 2610, "name": "Samsung Galaxy A36 8/128Gb Global Lime", "property_30_ids": [2614], "property_32_ids": [2607, 2608, 2609], "property_29_id": 44, "property_31_id": 1441}
+{"product_id": 2611, "name": "Samsung Galaxy A36 8/256Gb Global Black", "property_30_ids": [2607], "property_32_ids": [2612, 2613, 2614], "property_29_id": 45, "property_31_id": 1443}
+{"product_id": 2612, "name": "Samsung Galaxy A36 8/256Gb Global Gray", "property_30_ids": [2608], "property_32_ids": [2611, 2613, 2614], "property_29_id": 45, "property_31_id": 2071}
+{"product_id": 2613, "name": "Samsung Galaxy A36 8/256Gb Global Lavender", "property_30_ids": [2609], "property_32_ids": [2611, 2612, 2614], "property_29_id": 45, "property_31_id": 1456}
+{"product_id": 2614, "name": "Samsung Galaxy A36 8/256Gb Global Lime", "property_30_ids": [2610], "property_32_ids": [2611, 2612, 2613], "property_29_id": 45, "property_31_id": 1441}
+{"product_id": 2615, "name": "Samsung Galaxy A56 8/128Gb Global Graphite", "property_30_ids": [2619], "property_32_ids": [2616, 2617, 2618], "property_29_id": 44, "property_31_id": 1427}
+{"product_id": 2616, "name": "Samsung Galaxy A56 8/128Gb Global Light Gray", "property_30_ids": [2620], "property_32_ids": [2615, 2617, 2618], "property_29_id": 44, "property_31_id": 2071}
+{"product_id": 2617, "name": "Samsung Galaxy A56 8/128Gb Global Olive", "property_30_ids": [2621], "property_32_ids": [2615, 2616, 2618], "property_29_id": 44, "property_31_id": 1421}
+{"product_id": 2618, "name": "Samsung Galaxy A56 8/128Gb Global Pink", "property_30_ids": [2622], "property_32_ids": [2615, 2616, 2617], "property_29_id": 44, "property_31_id": 1418}
+{"product_id": 2619, "name": "Samsung Galaxy A56 8/256Gb Global Graphite", "property_30_ids": [2615], "property_32_ids": [2620, 2621, 2622], "property_29_id": 45, "property_31_id": 1443}
+{"product_id": 2620, "name": "Samsung Galaxy A56 8/256Gb Global Light Gray", "property_30_ids": [2616], "property_32_ids": [2619, 2621, 2622], "property_29_id": 45, "property_31_id": 2071}
+{"product_id": 2621, "name": "Samsung Galaxy A56 8/256Gb Global Olive", "property_30_ids": [2617], "property_32_ids": [2619, 2620, 2622], "property_29_id": 45, "property_31_id": 1421}
+{"product_id": 2622, "name": "Samsung Galaxy A56 8/256Gb Global Pink", "property_30_ids": [2618], "property_32_ids": [2619, 2620, 2621], "property_29_id": 45, "property_31_id": 1418}
+{"product_id": 2642, "name": "Apple iPad Air (2025) M3 11\" Wi-Fi 128 ГБ, «серый космос»", "property_30_ids": [2646, 2650], "property_32_ids": [2643, 2644, 2645], "property_29_id": 44, "property_31_id": 1446}
+{"product_id": 2643, "name": "Apple iPad Air (2025) M3 11\" Wi-Fi 128 ГБ, голубой", "property_30_ids": [2647, 2651], "property_32_ids": [2642, 2644, 2645], "property_29_id": 44, "property_31_id": 1432}
+{"product_id": 2644, "name": "Apple iPad Air (2025) M3 11\" Wi-Fi 128 ГБ, фиолетовый", "property_30_ids": [2648, 2652], "property_32_ids": [2642, 2643, 2645], "property_29_id": 44, "property_31_id": 1456}
+{"product_id": 2645, "name": "Apple iPad Air (2025) M3 11\" Wi-Fi 128 ГБ, «сияющая звезда»", "property_30_ids": [2649, 2653], "property_32_ids": [2642, 2643, 2644], "property_29_id": 44, "property_31_id": 1447}
+{"product_id": 2646, "name": "Apple iPad Air (2025) M3 11\" Wi-Fi 256 ГБ, «серый космос»", "property_30_ids": [2642, 2650], "property_32_ids": [2647, 2648, 2649], "property_29_id": 45, "property_31_id": 1446}
+{"product_id": 2647, "name": "Apple iPad Air (2025) M3 11\" Wi-Fi 256 ГБ, голубой", "property_30_ids": [2643, 2651], "property_32_ids": [2646, 2648, 2649], "property_29_id": 45, "property_31_id": 1432}
+{"product_id": 2648, "name": "Apple iPad Air (2025) M3 11\" Wi-Fi 256 ГБ, фиолетовый", "property_30_ids": [2644, 2652], "property_32_ids": [2646, 2647, 2649], "property_29_id": 45, "property_31_id": 1456}
+{"product_id": 2649, "name": "Apple iPad Air (2025) M3 11\" Wi-Fi 256 ГБ, «сияющая звезда»", "property_30_ids": [2645, 2653], "property_32_ids": [2646, 2647, 2648], "property_29_id": 45, "property_31_id": 1447}
+{"product_id": 2650, "name": "Apple iPad Air (2025) M3 11\" Wi-Fi 512 ГБ, «серый космос»", "property_30_ids": [2642, 2646], "property_32_ids": [2651, 2652, 2653], "property_29_id": 46, "property_31_id": 1446}
+{"product_id": 2651, "name": "Apple iPad Air (2025) M3 11\" Wi-Fi 512 ГБ, голубой", "property_30_ids": [2643, 2647], "property_32_ids": [2650, 2652, 2653], "property_29_id": 46, "property_31_id": 1432}
+{"product_id": 2652, "name": "Apple iPad Air (2025) M3 11\" Wi-Fi 512 ГБ, фиолетовый", "property_30_ids": [2644, 2648], "property_32_ids": [2650, 2651, 2653], "property_29_id": 46, "property_31_id": 1456}
+{"product_id": 2653, "name": "Apple iPad Air (2025) M3 11\" Wi-Fi 512 ГБ, «сияющая звезда»", "property_30_ids": [2645, 2649], "property_32_ids": [2650, 2651, 2652], "property_29_id": 46, "property_31_id": 1447}
+{"product_id": 2654, "name": "Apple iPad Air (2025) M3 13\" Wi-Fi 128 ГБ, «серый космос»", "property_30_ids": [2658], "property_32_ids": [2655, 2656, 2657], "property_29_id": 44, "property_31_id": 1446}
+{"product_id": 2655, "name": "Apple iPad Air (2025) M3 13\" Wi-Fi 128 ГБ, голубой", "property_30_ids": [2659], "property_32_ids": [2654, 2656, 2657], "property_29_id": 44, "property_31_id": 1432}
+{"product_id": 2656, "name": "Apple iPad Air (2025) M3 13\" Wi-Fi 128 ГБ, фиолетовый", "property_30_ids": [2660], "property_32_ids": [2654, 2655, 2657], "property_29_id": 44, "property_31_id": 1456}
+{"product_id": 2657, "name": "Apple iPad Air (2025) M3 13\" Wi-Fi 128 ГБ, «сияющая звезда»", "property_30_ids": [2661], "property_32_ids": [2654, 2655, 2656], "property_29_id": 44, "property_31_id": 1447}
+{"product_id": 2658, "name": "Apple iPad Air (2025) M3 13\" Wi-Fi 256 ГБ, «серый космос»", "property_30_ids": [2654], "property_32_ids": [2659, 2660, 2661], "property_29_id": 45, "property_31_id": 1446}
+{"product_id": 2659, "name": "Apple iPad Air (2025) M3 13\" Wi-Fi 256 ГБ, голубой", "property_30_ids": [2655], "property_32_ids": [2658, 2660, 2661], "property_29_id": 45, "property_31_id": 1432}
+{"product_id": 2660, "name": "Apple iPad Air (2025) M3 13\" Wi-Fi 256 ГБ, фиолетовый", "property_30_ids": [2656], "property_32_ids": [2658, 2659, 2661], "property_29_id": 45, "property_31_id": 1456}
+{"product_id": 2661, "name": "Apple iPad Air (2025) M3 13\" Wi-Fi 256 ГБ, «сияющая звезда»", "property_30_ids": [2657], "property_32_ids": [2658, 2659, 2660], "property_29_id": 45, "property_31_id": 1447}
+{"product_id": 2666, "name": "Apple iPad Pro (M4, 2024) 11\" Wi-Fi 256 ГБ, «черный космос»", "property_30_ids": [2669, 2671], "property_32_ids": [2667], "property_29_id": 45, "property_31_id": 1443}
+{"product_id": 2667, "name": "Apple iPad Pro (M4, 2024) 11\" Wi-Fi 256 ГБ, «серебристый»", "property_30_ids": [2668, 2670], "property_32_ids": [2666], "property_29_id": 45, "property_31_id": 1445}
+{"product_id": 2668, "name": "Apple iPad Pro (M4, 2024) 11\" Wi-Fi 512 ГБ, «черный космос»", "property_30_ids": [2666, 2670], "property_32_ids": [2669], "property_29_id": 46, "property_31_id": 1443}
+{"product_id": 2669, "name": "Apple iPad Pro (M4, 2024) 11\" Wi-Fi 512 ГБ, «серебристый»", "property_30_ids": [2667, 2671], "property_32_ids": [2668], "property_29_id": 46, "property_31_id": 1445}
+{"product_id": 2670, "name": "Apple iPad Pro (M4, 2024) 11\" Wi-Fi 1TБ, «черный космос»", "property_30_ids": [2666, 2668], "property_32_ids": [2671], "property_29_id": 47, "property_31_id": 1443}
+{"product_id": 2671, "name": "Apple iPad Pro (M4, 2024) 11\" Wi-Fi 1TБ, «серебристый»", "property_30_ids": [2667, 2669], "property_32_ids": [2670], "property_29_id": 47, "property_31_id": 1445}
+{"product_id": 2672, "name": "Apple iPad Pro (M4, 2024) 13\" Wi-Fi 256 ГБ, «черный космос»", "property_30_ids": [2676, 2678], "property_32_ids": [2675], "property_29_id": 45, "property_31_id": 1443}
+{"product_id": 2675, "name": "Apple iPad Pro (M4, 2024) 13\" Wi-Fi 256 ГБ, «серебристый»", "property_30_ids": [2677, 2679], "property_32_ids": [2672], "property_29_id": 45, "property_31_id": 1445}
+{"product_id": 2676, "name": "Apple iPad Pro (M4, 2024) 13\" Wi-Fi 512 ГБ, «черный космос»", "property_30_ids": [2672, 2678], "property_32_ids": [2677], "property_29_id": 46, "property_31_id": 1443}
+{"product_id": 2677, "name": "Apple iPad Pro (M4, 2024) 13\" Wi-Fi 512 ГБ, «серебристый»", "property_30_ids": [2675, 2679], "property_32_ids": [2676], "property_29_id": 46, "property_31_id": 1445}
+{"product_id": 2678, "name": "Apple iPad Pro (M4, 2024) 13\" Wi-Fi 1TБ, «черный космос»", "property_30_ids": [2672, 2676], "property_32_ids": [2679], "property_29_id": 47, "property_31_id": 1443}
+{"product_id": 2679, "name": "Apple iPad Pro (M4, 2024) 13\" Wi-Fi 1TБ, «серебристый»", "property_30_ids": [2675, 2677], "property_32_ids": [2678], "property_29_id": 47, "property_31_id": 1445}
+{"product_id": 2680, "name": "Apple iPad 11 (2025) 128Gb Wi-Fi Silver", "property_30_ids": [2688, 2692], "property_32_ids": [2681, 2682, 2683], "property_29_id": 44, "property_31_id": 1445}
+{"product_id": 2681, "name": "Apple iPad 11 (2025) 128Gb Wi-Fi Blue", "property_30_ids": [2685, 2689], "property_32_ids": [2680, 2682, 2683], "property_29_id": 44, "property_31_id": 1432}
+{"product_id": 2682, "name": "Apple iPad 11 (2025) 128Gb Wi-Fi Pink", "property_30_ids": [2686, 2690], "property_32_ids": [2680, 2681, 2683], "property_29_id": 44, "property_31_id": 1453}
+{"product_id": 2683, "name": "Apple iPad 11 (2025) 128Gb Wi-Fi Yellow", "property_30_ids": [2687, 2691], "property_32_ids": [2680, 2681, 2682], "property_29_id": 44, "property_31_id": 1454}
+{"product_id": 2685, "name": "Apple iPad 11 (2025) 256Gb Wi-Fi Blue", "property_30_ids": [2681, 2689], "property_32_ids": [2686, 2687, 2692], "property_29_id": 45, "property_31_id": 1432}
+{"product_id": 2686, "name": "Apple iPad 11 (2025) 256Gb Wi-Fi Pink", "property_30_ids": [2682, 2690], "property_32_ids": [2685, 2687, 2692], "property_29_id": 45, "property_31_id": 1453}
+{"product_id": 2687, "name": "Apple iPad 11 (2025) 256Gb Wi-Fi Yellow", "property_30_ids": [2683, 2691], "property_32_ids": [2685, 2686, 2692], "property_29_id": 45, "property_31_id": 1454}
+{"product_id": 2688, "name": "Apple iPad 11 (2025) 512Gb Wi-Fi Silver", "property_30_ids": [2680, 2692], "property_32_ids": [2689, 2690, 2691], "property_29_id": 46, "property_31_id": 1445}
+{"product_id": 2689, "name": "Apple iPad 11 (2025) 512Gb Wi-Fi Blue", "property_30_ids": [2681, 2685], "property_32_ids": [2688, 2690, 2691], "property_29_id": 46, "property_31_id": 1432}
+{"product_id": 2690, "name": "Apple iPad 11 (2025) 512Gb Wi-Fi Pink", "property_30_ids": [2682, 2686], "property_32_ids": [2688, 2689, 2691], "property_29_id": 46, "property_31_id": 1453}
+{"product_id": 2691, "name": "Apple iPad 11 (2025) 512Gb Wi-Fi Yellow", "property_30_ids": [2683, 2687], "property_32_ids": [2688, 2689, 2690], "property_29_id": 46, "property_31_id": 1454}
+{"product_id": 2692, "name": "Apple iPad 11 (2025) 256Gb Wi-Fi Silver", "property_30_ids": [2680, 2688], "property_32_ids": [2685, 2686, 2687], "property_29_id": 45, "property_31_id": 1445}
+{"product_id": 2693, "name": "Apple MacBook Pro 14\" 2023, MTL73 (M3, RAM 8 ГБ, SSD 512 ГБ), Space Gray", "property_30_ids": [2695], "property_32_ids": [2694], "property_29_id": 46, "property_31_id": 1446}
+{"product_id": 2694, "name": "Apple MacBook Pro 14\" 2023, MR7J3 (M3, RAM 8 ГБ, SSD 512 ГБ), Silver", "property_30_ids": [2696], "property_32_ids": [2693], "property_29_id": 46, "property_31_id": 1445}
+{"product_id": 2695, "name": "Apple MacBook Pro 14\" 2023, MTL83 (M3, RAM 8 ГБ, SSD 1 ТБ), Space Gray", "property_30_ids": [2693], "property_32_ids": [2696], "property_29_id": 47, "property_31_id": 1446}
+{"product_id": 2696, "name": "Apple MacBook Pro 14\" 2023, MR7K3 (M3, RAM 8 ГБ, SSD 1 ТБ), Silver", "property_30_ids": [2694], "property_32_ids": [2695], "property_29_id": 47, "property_31_id": 1445}
+{"product_id": 2697, "name": "Apple MacBook Pro 14\" 2023, MRX33 (M3 Pro, RAM 18 ГБ, SSD 512 ГБ), Space Gray", "property_30_ids": [2699], "property_32_ids": [2698], "property_29_id": 46, "property_31_id": 1446}
+{"product_id": 2698, "name": "Apple MacBook Pro 14\" 2023, MRX63 (M3 Pro, RAM 18 ГБ, SSD 512 ГБ), Silver", "property_30_ids": [2700], "property_32_ids": [2697], "property_29_id": 46, "property_31_id": 1445}
+{"product_id": 2699, "name": "Apple MacBook Pro 14\" 2023, MRX43 (M3 Pro, RAM 18 ГБ, SSD 1 ТБ), Space Gray", "property_30_ids": [2697], "property_32_ids": [2700], "property_29_id": 47, "property_31_id": 1446}
+{"product_id": 2700, "name": "Apple MacBook Pro 14\" 2023, MRX73 (M3 Pro, RAM 18 ГБ, SSD 1 ТБ), Silver", "property_30_ids": [2698], "property_32_ids": [2699], "property_29_id": 47, "property_31_id": 1445}
+{"product_id": 2701, "name": "Apple MacBook Pro 14\" M4 (2024), Черный, 10 CPU/10 GPU, 16 RAM 512 ГБ SSD, (MW2U3)", "property_30_ids": [2703], "property_32_ids": [2702], "property_29_id": 46, "property_31_id": 1450}
+{"product_id": 2702, "name": "Apple MacBook Pro 14\" M4 (2024), Серебряный, 10 CPU/10 GPU, 16 RAM 512 ГБ SSD, (MW2W3)", "property_30_ids": [2704], "property_32_ids": [2701], "property_29_id": 46, "property_31_id": 1445}
+{"product_id": 2703, "name": "Apple MacBook Pro 14\" M4 (2024), Черный, 10 CPU/10 GPU, 16 RAM 1 ТБ SSD, (MW2V3)", "property_30_ids": [2701], "property_32_ids": [2704], "property_29_id": 47, "property_31_id": 1450}
+{"product_id": 2704, "name": "Apple MacBook Pro 14\" M4 (2024), Серебряный, 10 CPU/10 GPU, 16 RAM 1 ТБ SSD, (MW2X3)", "property_30_ids": [2702], "property_32_ids": [2703], "property_29_id": 47, "property_31_id": 1445}
+{"product_id": 2705, "name": "Apple MacBook Pro 14\" M4 Pro (2024), Черный, 12 CPU/16 GPU, 24 RAM 512 ГБ SSD, (MX2H3)", "property_30_ids": [2709], "property_32_ids": [2706], "property_29_id": 46, "property_31_id": 1450}
+{"product_id": 2706, "name": "Apple MacBook Pro 14\" M4 Pro (2024), Серебряный, 12 CPU/16 GPU, 24 RAM 512 ГБ SSD, (MX2E3)", "property_30_ids": [2710], "property_32_ids": [2705], "property_29_id": 46, "property_31_id": 1445}
+{"product_id": 2709, "name": "Apple MacBook Pro 14\" M4 Pro (2024), Черный, 14 CPU/20 GPU, 24 RAM 1 TБ SSD, (MX2J3)", "property_30_ids": [2705], "property_32_ids": [2710], "property_29_id": 47, "property_31_id": 1450}
+{"product_id": 2710, "name": "Apple MacBook Pro 14\" M4 Pro (2024), Серебряный, 14 CPU/20 GPU, 24 RAM 1 TБ SSD, (MX2F3)", "property_30_ids": [2706], "property_32_ids": [2709], "property_29_id": 47, "property_31_id": 1445}
+{"product_id": 2711, "name": "Apple MacBook Pro 16\" M4 Pro (2024), Черный, 14 CPU/20 GPU, 24 RAM 512 ГБ SSD, (MX2X3)", "property_30_ids": [2713], "property_32_ids": [2712], "property_29_id": 46, "property_31_id": 1450}
+{"product_id": 2712, "name": "Apple MacBook Pro 16\" M4 Pro (2024), Серебряный, 14 CPU/20 GPU, 24 RAM 512 ГБ SSD, (MX2T3)", "property_30_ids": [2714], "property_32_ids": [2711], "property_29_id": 46, "property_31_id": 1445}
+{"product_id": 2713, "name": "Apple MacBook Pro 16\" M4 Pro (2024), Черный, 14 CPU/20 GPU, 24 RAM 1 ТБ SSD, кастомный", "property_30_ids": [2711], "property_32_ids": [2714], "property_29_id": 47, "property_31_id": 1450}
+{"product_id": 2714, "name": "Apple MacBook Pro 16\" M4 Pro (2024), Серебряный, 14 CPU/20 GPU, 24 RAM 1 ТБ SSD, кастомный", "property_30_ids": [2712], "property_32_ids": [2713], "property_29_id": 47, "property_31_id": 1445}
+{"product_id": 2715, "name": "Apple MacBook Pro 16\" M4 Max (2024), Черный, 14 CPU/32 GPU, 36 RAM 1 ТБ SSD, (MX303)", "property_30_ids": [], "property_32_ids": [2716], "property_29_id": 47, "property_31_id": 1450}
+{"product_id": 2716, "name": "Apple MacBook Pro 16\" M4 Max (2024), Серебряный, 14 CPU/32 GPU, 36 RAM 1 ТБ SSD, (MX2V3)", "property_30_ids": [], "property_32_ids": [2715], "property_29_id": 47, "property_31_id": 1445}
+{"product_id": 2717, "name": "Apple iPad mini 7 2024 Wi-Fi 128 GB Space Gray", "property_30_ids": [2721, 2725], "property_32_ids": [2718, 2719, 2720], "property_29_id": 44, "property_31_id": 1446}
+{"product_id": 2718, "name": "Apple iPad mini 7 2024 Wi-Fi 128 GB Starlight", "property_30_ids": [2722, 2726], "property_32_ids": [2717, 2719, 2720], "property_29_id": 44, "property_31_id": 1428}
+{"product_id": 2719, "name": "Apple iPad mini 7 2024 Wi-Fi 128 GB Purple", "property_30_ids": [2723, 2727], "property_32_ids": [2717, 2718, 2720], "property_29_id": 44, "property_31_id": 1431}
+{"product_id": 2720, "name": "Apple iPad mini 7 2024 Wi-Fi 128 GB Blue", "property_30_ids": [2724, 2728], "property_32_ids": [2717, 2718, 2719], "property_29_id": 44, "property_31_id": 1432}
+{"product_id": 2721, "name": "Apple iPad mini 7 2024 Wi-Fi 256 GB Space Gray", "property_30_ids": [2717, 2725], "property_32_ids": [2722, 2723, 2724], "property_29_id": 45, "property_31_id": 1446}
+{"product_id": 2722, "name": "Apple iPad mini 7 2024 Wi-Fi 256 GB Starlight", "property_30_ids": [2718, 2726], "property_32_ids": [2721, 2723, 2724], "property_29_id": 45, "property_31_id": 1428}
+{"product_id": 2723, "name": "Apple iPad mini 7 2024 Wi-Fi 256 GB Purple", "property_30_ids": [2719, 2727], "property_32_ids": [2721, 2722, 2724], "property_29_id": 45, "property_31_id": 1431}
+{"product_id": 2724, "name": "Apple iPad mini 7 2024 Wi-Fi 256 GB Blue", "property_30_ids": [2720, 2728], "property_32_ids": [2721, 2722, 2723], "property_29_id": 45, "property_31_id": 1432}
+{"product_id": 2725, "name": "Apple iPad mini 7 2024 Wi-Fi 512 GB Space Gray", "property_30_ids": [2717, 2721], "property_32_ids": [2726, 2727, 2728], "property_29_id": 46, "property_31_id": 1446}
+{"product_id": 2726, "name": "Apple iPad mini 7 2024 Wi-Fi 512 GB Starlight", "property_30_ids": [2718, 2722], "property_32_ids": [2725, 2727, 2728], "property_29_id": 46, "property_31_id": 1428}
+{"product_id": 2727, "name": "Apple iPad mini 7 2024 Wi-Fi 512 GB Purple", "property_30_ids": [2719, 2723], "property_32_ids": [2725, 2726, 2728], "property_29_id": 46, "property_31_id": 1431}
+{"product_id": 2728, "name": "Apple iPad mini 7 2024 Wi-Fi 512 GB Blue", "property_30_ids": [2720, 2724], "property_32_ids": [2725, 2726, 2727], "property_29_id": 46, "property_31_id": 1432}
+{"product_id": 2729, "name": "Наушники Marshall Major V чёрные", "property_30_ids": [], "property_32_ids": [2730, 2731], "property_29_id": null, "property_31_id": 1427}
+{"product_id": 2730, "name": "Наушники Marshall Major V коричневые", "property_30_ids": [], "property_32_ids": [2729, 2731], "property_29_id": null, "property_31_id": 2159}
+{"product_id": 2731, "name": "Наушники Marshall Major V кремовые", "property_30_ids": [], "property_32_ids": [2729, 2730], "property_29_id": null, "property_31_id": 1447}
+{"product_id": 2732, "name": "Экшн-камера GoPro HERO12 Black, 1720 мА·ч, черный", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 1427}
+{"product_id": 2733, "name": "Экшн-камера GoPro HERO13, 1900 мА·ч, черный", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 1427}
+{"product_id": 2734, "name": "Беспроводные наушники Marshall Minor IV, черный", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 1427}
+{"product_id": 2735, "name": "Наушники Marshall Major 4 чёрные", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 1427}
+{"product_id": 2736, "name": "Наушники Marshall Major 4 коричневые", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 2159}
+{"product_id": 2737, "name": "Xiaomi Redmi Note 14 Pro 4G 8/256GB Midnight Black", "property_30_ids": [2740], "property_32_ids": [2738, 2739], "property_29_id": 45, "property_31_id": 1429}
+{"product_id": 2738, "name": "Xiaomi Redmi Note 14 Pro 4G 8/256GB Ocean Blue", "property_30_ids": [2741], "property_32_ids": [2737, 2739], "property_29_id": 45, "property_31_id": 1434}
+{"product_id": 2739, "name": "Xiaomi Redmi Note 14 Pro 4G 8/256GB Aurora Purple", "property_30_ids": [2742], "property_32_ids": [2737, 2738], "property_29_id": 45, "property_31_id": 1456}
+{"product_id": 2740, "name": "Xiaomi Redmi Note 14 Pro 4G 12/512GB Midnight Black", "property_30_ids": [2737], "property_32_ids": [2741, 2742], "property_29_id": 46, "property_31_id": 1427}
+{"product_id": 2741, "name": "Xiaomi Redmi Note 14 Pro 4G 12/512GB Ocean Blue", "property_30_ids": [2738], "property_32_ids": [2740, 2742], "property_29_id": 46, "property_31_id": 1434}
+{"product_id": 2742, "name": "Xiaomi Redmi Note 14 Pro 4G 12/512GB Aurora Purple", "property_30_ids": [2739], "property_32_ids": [2740, 2741], "property_29_id": 46, "property_31_id": 1456}
+{"product_id": 2743, "name": "Xiaomi Redmi Note 14 Pro Plus 5G 8/256GB Midnight Black", "property_30_ids": [], "property_32_ids": [2744, 2745], "property_29_id": 45, "property_31_id": 1429}
+{"product_id": 2744, "name": "Xiaomi Redmi Note 14 Pro Plus 5G 8/256GB Frost Blue", "property_30_ids": [], "property_32_ids": [2743, 2745], "property_29_id": 45, "property_31_id": 1434}
+{"product_id": 2745, "name": "Xiaomi Redmi Note 14 Pro Plus 5G 8/256GB Lavender Purple", "property_30_ids": [], "property_32_ids": [2743, 2744], "property_29_id": 45, "property_31_id": 1456}
+{"product_id": 2746, "name": "Xiaomi Poco F7 Pro 12/256GB Black", "property_30_ids": [2748], "property_32_ids": [2747], "property_29_id": 45, "property_31_id": 1427}
+{"product_id": 2747, "name": "Xiaomi Poco F7 Pro 12/256GB Silver", "property_30_ids": [2749], "property_32_ids": [2746], "property_29_id": 45, "property_31_id": 1445}
+{"product_id": 2748, "name": "Xiaomi Poco F7 Pro 12/512GB Black", "property_30_ids": [2746], "property_32_ids": [2749], "property_29_id": 46, "property_31_id": 1427}
+{"product_id": 2749, "name": "Xiaomi Poco F7 Pro 12/512GB Silver", "property_30_ids": [2747], "property_32_ids": [2748], "property_29_id": 46, "property_31_id": 1445}
+{"product_id": 2757, "name": "Xiaomi Poco F7 Ultra 5G 12/256Gb Black", "property_30_ids": [2759], "property_32_ids": [2758], "property_29_id": 45, "property_31_id": 1427}
+{"product_id": 2758, "name": "Xiaomi Poco F7 Ultra 5G 12/256Gb Yellow", "property_30_ids": [2760], "property_32_ids": [2757], "property_29_id": 45, "property_31_id": 1454}
+{"product_id": 2759, "name": "Xiaomi Poco F7 Ultra 5G 16/512Gb Black", "property_30_ids": [2757], "property_32_ids": [2760], "property_29_id": 46, "property_31_id": 1427}
+{"product_id": 2760, "name": "Xiaomi Poco F7 Ultra 5G 16/512Gb Yellow", "property_30_ids": [2758], "property_32_ids": [2759], "property_29_id": 46, "property_31_id": 1454}
+{"product_id": 2761, "name": "Xiaomi Poco X7 5G 8/256Gb Black", "property_30_ids": [2764], "property_32_ids": [2762, 2763], "property_29_id": 45, "property_31_id": 1427}
+{"product_id": 2762, "name": "Xiaomi Poco X7 5G 8/256Gb Silver", "property_30_ids": [2765], "property_32_ids": [2761, 2763], "property_29_id": 45, "property_31_id": 1445}
+{"product_id": 2763, "name": "Xiaomi Poco X7 5G 8/256Gb Green", "property_30_ids": [2766], "property_32_ids": [2761, 2762], "property_29_id": 45, "property_31_id": 1441}
+{"product_id": 2764, "name": "Xiaomi Poco X7 5G 12/512Gb Black", "property_30_ids": [2761], "property_32_ids": [2765, 2766], "property_29_id": 46, "property_31_id": 1427}
+{"product_id": 2765, "name": "Xiaomi Poco X7 5G 12/512Gb Silver", "property_30_ids": [2762], "property_32_ids": [2764, 2766], "property_29_id": 46, "property_31_id": 1445}
+{"product_id": 2766, "name": "Xiaomi Poco X7 5G 12/512Gb Green", "property_30_ids": [2763], "property_32_ids": [2764, 2765], "property_29_id": 46, "property_31_id": 1441}
+{"product_id": 2767, "name": "Xiaomi Poco X7 Pro 5G 8/256Gb Black", "property_30_ids": [2770], "property_32_ids": [2768, 2769], "property_29_id": 45, "property_31_id": 1427}
+{"product_id": 2768, "name": "Xiaomi Poco X7 Pro 5G 8/256Gb Green", "property_30_ids": [2771], "property_32_ids": [2767, 2769], "property_29_id": 45, "property_31_id": 1441}
+{"product_id": 2769, "name": "Xiaomi Poco X7 Pro 5G 8/256Gb Yellow", "property_30_ids": [2772], "property_32_ids": [2767, 2768], "property_29_id": 45, "property_31_id": 1454}
+{"product_id": 2770, "name": "Xiaomi Poco X7 Pro 5G 12/512Gb Black", "property_30_ids": [2767], "property_32_ids": [2771, 2772], "property_29_id": 46, "property_31_id": 1427}
+{"product_id": 2771, "name": "Xiaomi Poco X7 Pro 5G 12/512Gb Green", "property_30_ids": [2768], "property_32_ids": [2770, 2772], "property_29_id": 46, "property_31_id": 1441}
+{"product_id": 2772, "name": "Xiaomi Poco X7 Pro 5G 12/512Gb Yellow", "property_30_ids": [2769], "property_32_ids": [2770, 2771], "property_29_id": 46, "property_31_id": 1454}
+{"product_id": 2782, "name": "Xiaomi Mi 14T 12/512GB Titan Black Leica", "property_30_ids": [], "property_32_ids": [2783, 2784, 2785], "property_29_id": 46, "property_31_id": 1427}
+{"product_id": 2783, "name": "Xiaomi Mi 14T 12/512Gb Titan Grey Leica", "property_30_ids": [], "property_32_ids": [2782, 2784, 2785], "property_29_id": 46, "property_31_id": 2071}
+{"product_id": 2784, "name": "Xiaomi Mi 14T 12/512Gb Lemon Green Leica", "property_30_ids": [], "property_32_ids": [2782, 2783, 2785], "property_29_id": 46, "property_31_id": 1441}
+{"product_id": 2785, "name": "Xiaomi Mi 14T 12/512Gb Titan Blue Leica", "property_30_ids": [], "property_32_ids": [2782, 2783, 2784], "property_29_id": 46, "property_31_id": 1455}
+{"product_id": 2786, "name": "Xiaomi Mi 14T Pro 12/256GB Titan Black Leica", "property_30_ids": [2789], "property_32_ids": [2787, 2788], "property_29_id": 45, "property_31_id": 1427}
+{"product_id": 2787, "name": "Xiaomi Mi 14T Pro 12/256GB Titan Grey Leica", "property_30_ids": [2790], "property_32_ids": [2786, 2788], "property_29_id": 45, "property_31_id": 2071}
+{"product_id": 2788, "name": "Xiaomi Mi 14T Pro 12/256GB Titan Blue Leica", "property_30_ids": [2791], "property_32_ids": [2786, 2787], "property_29_id": 45, "property_31_id": 1455}
+{"product_id": 2789, "name": "Xiaomi Mi 14T Pro 12/512GB Titan Black Leica", "property_30_ids": [2786], "property_32_ids": [2790, 2791], "property_29_id": 46, "property_31_id": 1427}
+{"product_id": 2790, "name": "Xiaomi Mi 14T Pro 12/512GB Titan Grey Leica", "property_30_ids": [2787], "property_32_ids": [2789, 2791], "property_29_id": 46, "property_31_id": 2071}
+{"product_id": 2791, "name": "Xiaomi Mi 14T Pro 12/512GB Titan Blue Leica", "property_30_ids": [2788], "property_32_ids": [2786, 2787], "property_29_id": 46, "property_31_id": 1455}
+{"product_id": 2792, "name": "Xiaomi Mi 15 Ultra 16/512GB Black", "property_30_ids": [2795], "property_32_ids": [2793, 2794], "property_29_id": 46, "property_31_id": 1427}
+{"product_id": 2793, "name": "Xiaomi Mi 15 Ultra 16/512GB Silver Chrome", "property_30_ids": [2796], "property_32_ids": [2792, 2794], "property_29_id": 46, "property_31_id": 1445}
+{"product_id": 2794, "name": "Xiaomi Mi 15 Ultra 16/512GB White", "property_30_ids": [2797], "property_32_ids": [2792, 2793], "property_29_id": 46, "property_31_id": 1442}
+{"product_id": 2795, "name": "Xiaomi Mi 15 Ultra 16/1TB Black", "property_30_ids": [2792], "property_32_ids": [2796, 2797], "property_29_id": 47, "property_31_id": 1427}
+{"product_id": 2796, "name": "Xiaomi Mi 15 Ultra 16/1TB Silver Chrome", "property_30_ids": [2793], "property_32_ids": [2795, 2797], "property_29_id": 47, "property_31_id": 1445}
+{"product_id": 2797, "name": "Xiaomi Mi 15 Ultra 16/1TB White", "property_30_ids": [2794], "property_32_ids": [2795, 2796], "property_29_id": 47, "property_31_id": 1442}
+{"product_id": 2798, "name": "Xiaomi Mi 15 12/256Gb Black", "property_30_ids": [2803, 2808], "property_32_ids": [2799, 2800, 2801, 2802], "property_29_id": 45, "property_31_id": 1427}
+{"product_id": 2799, "name": "Xiaomi Mi 15 12/256Gb Liquid Silver", "property_30_ids": [2804, 2809], "property_32_ids": [2798, 2800, 2801, 2802], "property_29_id": 45, "property_31_id": 1445}
+{"product_id": 2800, "name": "Xiaomi Mi 15 12/256Gb White", "property_30_ids": [2805, 2810], "property_32_ids": [2798, 2799, 2801, 2802], "property_29_id": 45, "property_31_id": 1442}
+{"product_id": 2801, "name": "Xiaomi Mi 15 12/256Gb Green", "property_30_ids": [2806, 2811], "property_32_ids": [2798, 2799, 2800, 2802], "property_29_id": 45, "property_31_id": 1441}
+{"product_id": 2802, "name": "Xiaomi Mi 15 12/256Gb Lilac", "property_30_ids": [2807, 2812], "property_32_ids": [2798, 2799, 2800, 2801], "property_29_id": 45, "property_31_id": 1431}
+{"product_id": 2803, "name": "Xiaomi Mi 15 12/512Gb Black", "property_30_ids": [2798, 2808], "property_32_ids": [2804, 2805, 2806, 2807], "property_29_id": 46, "property_31_id": 1427}
+{"product_id": 2804, "name": "Xiaomi Mi 15 12/512Gb Liquid Silver", "property_30_ids": [2799, 2809], "property_32_ids": [2803, 2805, 2806, 2807], "property_29_id": 46, "property_31_id": 1445}
+{"product_id": 2805, "name": "Xiaomi Mi 15 12/512Gb White", "property_30_ids": [2800, 2810], "property_32_ids": [2803, 2804, 2806, 2807], "property_29_id": 46, "property_31_id": 1442}
+{"product_id": 2806, "name": "Xiaomi Mi 15 12/512Gb Green", "property_30_ids": [2801, 2811], "property_32_ids": [2803, 2804, 2805, 2807], "property_29_id": 46, "property_31_id": 1441}
+{"product_id": 2807, "name": "Xiaomi Mi 15 12/512Gb Lilac", "property_30_ids": [2802, 2812], "property_32_ids": [2803, 2804, 2805, 2806], "property_29_id": 46, "property_31_id": 1431}
+{"product_id": 2808, "name": "Xiaomi Mi 15 12/1Tb Black", "property_30_ids": [2798, 2803], "property_32_ids": [2809, 2810, 2811, 2812], "property_29_id": 47, "property_31_id": 1427}
+{"product_id": 2809, "name": "Xiaomi Mi 15 12/1Tb Liquid Silver", "property_30_ids": [2799, 2804], "property_32_ids": [2808, 2810, 2811, 2812], "property_29_id": 47, "property_31_id": 1445}
+{"product_id": 2810, "name": "Xiaomi Mi 15 12/1Tb White", "property_30_ids": [2800, 2805], "property_32_ids": [2808, 2809, 2811, 2812], "property_29_id": 47, "property_31_id": 1442}
+{"product_id": 2811, "name": "Xiaomi Mi 15 12/1Tb Green", "property_30_ids": [2801, 2806], "property_32_ids": [2808, 2809, 2810, 2812], "property_29_id": 47, "property_31_id": 1441}
+{"product_id": 2812, "name": "Xiaomi Mi 15 12/1Tb Lilac", "property_30_ids": [2802, 2807], "property_32_ids": [2808, 2809, 2810, 2811], "property_29_id": 47, "property_31_id": 1431}
+{"product_id": 2855, "name": "Fenix 8 43 mm Amoled Silver with Whitestone Silicone", "property_30_ids": [], "property_32_ids": [2856, 2857, 2858], "property_29_id": null, "property_31_id": 1445}
+{"product_id": 2856, "name": "Fenix 8 43 mm Amoled Sapphire Soft Gold with stainless steel", "property_30_ids": [], "property_32_ids": [2855, 2857, 2858], "property_29_id": null, "property_31_id": 1813}
+{"product_id": 2857, "name": "Fenix 8 43 mm Amoled Sapphire Soft Gold with fog Gray/Dark sandstone silicone band", "property_30_ids": [], "property_32_ids": [2855, 2856, 2858], "property_29_id": null, "property_31_id": 1426}
+{"product_id": 2858, "name": "Fenix 8 43 mm Amoled Sapphire Carbon Gray DLC Titanium with black/pebble gray silicone band", "property_30_ids": [], "property_32_ids": [2855, 2856, 2857], "property_29_id": null, "property_31_id": 1427}
+{"product_id": 2859, "name": "Fenix 8 47 mm Solar Sapphire Titanium with AMP yellow/graphite silicone band", "property_30_ids": [], "property_32_ids": [2860, 2861, 2862], "property_29_id": null, "property_31_id": 2071}
+{"product_id": 2860, "name": "Fenix 8 47 mm Amoled Sapphire Titanium with spark orange/graphite silicone band", "property_30_ids": [], "property_32_ids": [2859, 2861, 2862], "property_29_id": null, "property_31_id": 1505}
+{"product_id": 2861, "name": "Fenix 8 47 mm Amoled Sapphire bare Titanium, graphite with titanium band plus graphite silicone band", "property_30_ids": [], "property_32_ids": [2859, 2860, 2862], "property_29_id": null, "property_31_id": 1484}
+{"product_id": 2862, "name": "Fenix 8  47 mm Amoled Sapphire Carbon Gray DLC Titanium with Black/Pebble Gray Silicone Band", "property_30_ids": [], "property_32_ids": [2859, 2860, 2861], "property_29_id": null, "property_31_id": 1427}
+{"product_id": 2863, "name": "Fenix 8 51 mm Amoled Sapphire bare Titanium, black with chestnut leather band plus graphite silicone band", "property_30_ids": [], "property_32_ids": [2864, 2865], "property_29_id": null, "property_31_id": 1484}
+{"product_id": 2864, "name": "Fenix 8 51 mm Amoled Sapphire Titanium with spark orange/graphite silicone band", "property_30_ids": [], "property_32_ids": [2863, 2865], "property_29_id": null, "property_31_id": 1505}
+{"product_id": 2865, "name": "Fenix 8 51 mm Amoled Sapphire Carbon Gray DLC Titanium with Black/Pebble Gray Silicone", "property_30_ids": [], "property_32_ids": [2863, 2864], "property_29_id": null, "property_31_id": 1427}
+{"product_id": 2866, "name": "Vivoactive 5 Ivory/Cream gold", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 1448}
+{"product_id": 2888, "name": "Фен Dyson Supersonic HD15 (Prussian Blue/Copper) (с кейсом)", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 2889, "name": "Фен HD16 Supersonic Nural Ceramic Patina/Topaz (без кейса)", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 2890, "name": "Фен HD17 Supersonic R Pro Ceramic Pink/ Rose Gold (без кейса)", "property_30_ids": [], "property_32_ids": [2891], "property_29_id": null, "property_31_id": 1418}
+{"product_id": 2891, "name": "Фен HD17 Supersonic R Pro Jasper Plum (с кейсом)", "property_30_ids": [], "property_32_ids": [2890], "property_29_id": null, "property_31_id": 1456}
+{"product_id": 2892, "name": "Фен HD18 Supersonic R Pro Vinca Blue /Topaz Orange", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 2893, "name": "Выпрямитель Dyson Airstrait HT01 (Prussian Blue/Rich Copper) (Реплика)", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 2894, "name": "Стайлер HS08 Dyson Airwrap Complete Long Jasper Plum (Реплика)", "property_30_ids": [], "property_32_ids": [2895, 2896], "property_29_id": null, "property_31_id": 1456}
+{"product_id": 2895, "name": "Стайлер HS08 Dyson Airwrap ID Vinca Blue/Topaz Orange (Реплика)", "property_30_ids": [], "property_32_ids": [2894, 2896], "property_29_id": null, "property_31_id": 1491}
+{"product_id": 2896, "name": "Стайлер HS08 Dyson Airwrap ID Ceramic Patina/Topaz Orange (Реплика)", "property_30_ids": [], "property_32_ids": [2894, 2895], "property_29_id": null, "property_31_id": 1662}
+{"product_id": 2897, "name": "Forerunner 265 Music Aqua", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3114, "name": "Labubu Exciting Macaron", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3184, "name": "Apple Watch ULTRA 2, 49mm Black Titanium + ремешок alpine loop Dark Green", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 127}
+{"product_id": 3185, "name": "Apple Watch ULTRA 2, 49mm Black Titanium + ремешок ocean band Black", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 127}
+{"product_id": 3186, "name": "Смартфон Samsung Galaxy Flip7 FE 5G 8/128GB, белый", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 1442}
+{"product_id": 3187, "name": "Смартфон Samsung Galaxy Flip7 FE 5G 8/256GB, белый", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 1442}
+{"product_id": 3188, "name": "Смартфон Samsung Galaxy Flip7 FE 5G 8/128GB, чёрный", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 113}
+{"product_id": 3189, "name": "Смартфон Samsung Galaxy Flip7 FE 5G 8/256GB, чёрный", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 113}
+{"product_id": 3224, "name": "Геймпад DualSense", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 1442}
+{"product_id": 3225, "name": "Наушники Samsung Galaxy Buds 3 (SM-R530) Silver (Серебро)", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3226, "name": "Наушники Samsung Galaxy Buds 3 Pro Silver (серебро) с шумоподавлением", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 1446}
+{"product_id": 3227, "name": "Pixel 7 Pro 12/128 Hazel", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 1438}
+{"product_id": 3228, "name": "Pixel 7 Pro 12/128 Obsidian", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 1420}
+{"product_id": 3230, "name": "Pixel 7 Pro 12/128 Snow", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 1412}
+{"product_id": 3231, "name": "Pixel 7 Pro 12/512 Obsidian", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 1420}
+{"product_id": 3232, "name": "Pixel 7 Pro 12/512 Snow", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 1412}
+{"product_id": 3233, "name": "Pixel 8 Pro 12/128 Obsidian", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 1420}
+{"product_id": 3272, "name": "Расчёска Dyson", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3273, "name": "Набор расчёсок и зажимов Dyson", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3274, "name": "Выпрямитель Dyson Airstrait HT01 (Ceramic Pink) (Реплика)", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3275, "name": "Выпрямитель Dyson Airstrait HT01 (Nickel/Copper) (Реплика)", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3276, "name": "Выпрямитель Dyson Airstrait HT01 (Red Velvet/Gold) (Реплика)", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3277, "name": "Выпрямитель Dyson Airstrait HT01 (Strawberry Bronze/Blush Pink) (Реплика)", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3278, "name": "Выпрямитель Dyson Airstrait HT01 (Jasper Plum) (Реплика)", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3279, "name": "Пылесос Dyson v15s Detect Absolute беспроводной Yellow/Blue (Реплика)", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3306, "name": "Samsung Z Fold 7 F966B 12/256 Blue Shadow", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 921}
+{"product_id": 3307, "name": "Samsung Z Fold 7 F966B 12/256 Jetblack", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3308, "name": "Samsung Z Fold 7 F966B 12/256 Mint", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3309, "name": "Z Fold 7 F966B 12/256 Silver Shadow", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3310, "name": "Samsung Z Fold 7 F966B 12/512 Jetblack", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3311, "name": "Samsung Z Fold 7 F966B 12/512 Silver Shadow", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3313, "name": "iPhone 17 256gb Black", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3314, "name": "iPhone 17 256gb Mist Blue", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3315, "name": "iPhone 17 256gb Lavender", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3316, "name": "iPhone 17 256gb Sage", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3317, "name": "iPhone 17 256gb White", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3320, "name": "iPhone Air 256gb Light Gold", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3321, "name": "iPhone Air 256gb Cloud White", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3322, "name": "iPhone Air 256gb Space Black", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3323, "name": "iPhone Air 256gb Light Blue", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3324, "name": "iPhone Air 512gb Cloud White", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3325, "name": "iPhone Air 512gb Space Black", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3326, "name": "iPhone Air 512gb Light Blue", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3327, "name": "iPhone Air 512gb Light Gold", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3328, "name": "iPhone 17 Pro 256gb Cosmic Orange", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3329, "name": "iPhone 17 Pro 256gb Deep Blue", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3330, "name": "iPhone 17 Pro 256gb Silver", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3331, "name": "iPhone 17 Pro 512gb Cosmic Orange", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3332, "name": "iPhone 17 Pro 512gb Deep Blue", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3333, "name": "iPhone 17 Pro 512gb Silver", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3334, "name": "iPhone 17 Pro 1TB Cosmic Orange", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3335, "name": "iPhone 17 Pro 1TB Deep Blue", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3336, "name": "iPhone 17 Pro 1TB Silver", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3337, "name": "iPhone 17 Pro Max 256gb Silver", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3338, "name": "iPhone 17 Pro Max 256gb Deep Blue", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3340, "name": "iPhone 17 Pro Max 256gb Cosmic Orange", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3342, "name": "iPhone 17 Pro Max 512gb Silver", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3343, "name": "iPhone 17 Pro Max 512gb Deep Blue", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3344, "name": "iPhone 17 Pro Max 512gb Cosmic Orange", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3345, "name": "iPhone 17 Pro Max 1ТБ Silver", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3346, "name": "iPhone 17 Pro Max 1ТБ Deep Blue", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3347, "name": "iPhone 17 Pro Max 1TB Cosmic Orange", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3348, "name": "iPhone 17 Pro Max 2ТБ Silver", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3349, "name": "iPhone 17 Pro Max 2ТБ Deep Blue", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3350, "name": "iPhone 17 Pro Max 2TB Cosmic Orange", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3351, "name": "Яндекс Станция Лайт 2", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3352, "name": "Яндекс Алиса Мини с часами", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3353, "name": "Яндекс Станция Стрит", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3354, "name": "Яндекс станция Макс с Zigbee", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3355, "name": "Умная колонка Яндекс Станция Дуо Макс", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3452, "name": "Apple Watch Ultra 3, 49 мм, Black Titanium Black Ocean Band", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 1427}
+{"product_id": 3453, "name": "Apple Watch Ultra 3, 49 мм, Natural Titanium Anchor Blue Ocean Band", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 1850}
+{"product_id": 3454, "name": "Apple Watch Ultra 3, 49 мм, Natural Titanium Bright Blue Trail Loop M/L", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3455, "name": "Apple Watch Ultra 3, 49 мм, Black Titanium Bl/Charcoal Trail Loop M/L", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 127}
+{"product_id": 3456, "name": "AirPods Pro 3", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 1442}
+{"product_id": 3459, "name": "Apple Pencil Pro 2", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 1442}
+{"product_id": 3460, "name": "Apple Pencil 2 gen", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 1442}
+{"product_id": 3461, "name": "Apple Pencil USB-C", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 1442}
+{"product_id": 3462, "name": "Apple Magic Mouse 3 White", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 1442}
+{"product_id": 3463, "name": "AirTag", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": 1442}
+{"product_id": 3464, "name": "Очиститель воздуха Dyson Purifier PH05 White/Gold (Белый/Золотой)", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3568, "name": "Apple Watch Series 11 Space Gray 42mm", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3570, "name": "Apple Watch Series 11 Space Gray 46mm", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3571, "name": "Apple Watch Series 11 GPS + Cellular 42mm Slate Titanium Case with Black Sport Band", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3572, "name": "Apple Watch Series 11 GPS + Cellular 46mm Slate Titanium Case with Black Sport Band", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3647, "name": "Стайлер HS08 Dyson Airwrap ID Ceramic Patina/Topaz Orange (Оригинал)", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3648, "name": "Стайлер HS08 Dyson Airwrap ID Vinca Blue/Topaz Orange (Оригинал)", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3649, "name": "Стайлер HS08 Dyson Airwrap Complete Long Jasper Plum (Оригинал)", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3650, "name": "Выпрямитель Dyson Airstrait HT01 (Prussian Blue/Rich Copper) (Оригинал)", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3651, "name": "Выпрямитель Dyson Airstrait HT01 (Ceramic Pink) (Оригинал)", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3652, "name": "Выпрямитель Dyson Airstrait HT01 (Nickel/Copper) (Оригинал)", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3653, "name": "Выпрямитель Dyson Airstrait HT01 (Red Velvet/Gold) (Оригинал)", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3654, "name": "Выпрямитель Dyson Airstrait HT01 (Strawberry Bronze/Blush Pink) (Оригинал)", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 3655, "name": "Выпрямитель Dyson Airstrait HT01 (Jasper Plum) (Оригинал)", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4147, "name": "WAYFARER GEN 2 SHINY BLACK G15 GREEN S50 [M]", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4148, "name": "Insta 360 X4", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4149, "name": "Insta 360 X5", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4162, "name": "Nothing Phone 2 16/512 Black", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4163, "name": "Nothing Phone 2 12/512GB White", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4165, "name": "Xbox Series X 1TB White", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4166, "name": "OnePlus 15 12/256 Black", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4167, "name": "OnePlus 15 12/256 Sand", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4168, "name": "OnePlus 15 12/256 Violet", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4169, "name": "OnePlus 15R 12/256 Black", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4170, "name": "OnePlus 15R 12/256 Mint", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4171, "name": "Huawei Pura 80 12/256 White", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4172, "name": "Huawei Pura 80 Pro 12/512 Black", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4173, "name": "Huawei Pura 80 Pro 12/512 Red", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4174, "name": "Huawei Pura 80 Pro 12/512 White", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4176, "name": "Nintendo Switch 2", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4177, "name": "PS Portal Black", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4178, "name": "PS Portal White", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4186, "name": "Xiaomi Pad 7 Pro 8/256 Blue Wi-Fi", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4187, "name": "Xiaomi Pad 7 Pro 8/256 Gray Wi-Fi", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4188, "name": "Xiaomi Pad 7 Pro 12/512 Blue Wi-Fi", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4189, "name": "Xiaomi Pad 7 Pro 12/512 Gray Wi-Fi", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4190, "name": "Xiaomi Pad 7 8/128 Blue Wi-Fi", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4191, "name": "Xiaomi Pad 7 8/128 Green Wi-Fi", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4192, "name": "Xiaomi Pad 7 8/256 Blue Wi-Fi", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4193, "name": "Xiaomi Pad 7 8/256 Green Wi-Fi", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4205, "name": "Canon G7X Mark III", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4268, "name": "Sony WH-ULT900N White", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4269, "name": "Sony WH-1000XM5", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4270, "name": "Sony WH-1000XM6", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4301, "name": "MacBook MW123 Air 13 Midnight (M4, 16GB, 256GB) 2025", "property_30_ids": [], "property_32_ids": [], "property_29_id": 45, "property_31_id": 1443}
+{"product_id": 4302, "name": "MacBook MW0Y3 Air 13 Starlight (M4, 16GB, 256GB) 2025", "property_30_ids": [], "property_32_ids": [], "property_29_id": 45, "property_31_id": 1428}
+{"product_id": 4303, "name": "MacBook MC6T4 Air 13 Sky Blue (M4, 16GB, 256GB) 2025", "property_30_ids": [], "property_32_ids": [], "property_29_id": 45, "property_31_id": null}
+{"product_id": 4304, "name": "MacBook MW133 Air 13 Midnight (M4, 16GB, 512GB) 2025", "property_30_ids": [], "property_32_ids": [], "property_29_id": 46, "property_31_id": null}
+{"product_id": 4305, "name": "MacBook MW0X3 Air 13 Silver (M4, 16GB, 512GB) 2025", "property_30_ids": [], "property_32_ids": [], "property_29_id": 46, "property_31_id": 1445}
+{"product_id": 4306, "name": "MacBook MC6U4 Air 13 Sky Blue (M4, 16GB, 512GB) 2025", "property_30_ids": [], "property_32_ids": [], "property_29_id": 46, "property_31_id": null}
+{"product_id": 4307, "name": "MacBook MC6C4 Air 13 Midnight (M4, 24GB, 512GB) 2025", "property_30_ids": [], "property_32_ids": [], "property_29_id": 46, "property_31_id": null}
+{"product_id": 4308, "name": "MacBook MC6A4 Air 13 Starlight (M4, 24GB, 512GB) 2025", "property_30_ids": [], "property_32_ids": [], "property_29_id": 46, "property_31_id": null}
+{"product_id": 4310, "name": "MacBook MW1L3 Air 15 Midnight (M4, 16GB, 256GB) 2025", "property_30_ids": [], "property_32_ids": [], "property_29_id": 45, "property_31_id": null}
+{"product_id": 4311, "name": "MacBook MW1J3 Air 15 Starlight (M4, 16GB, 256GB) 2025", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4312, "name": "MacBook MC7A4 Air 15 Sky Blue (M4, 16GB, 256GB) 2025", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4313, "name": "MacBook MC6L4 Air 15 Midnight (M4, 24GB, 512GB) 2025", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4314, "name": "MacBook MC6K4 Air 15 Starlight (M4, 24GB, 512GB) 2025", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4315, "name": "MacBook MC7D4 Air 15 Sky Blue (M4, 24GB, 512GB) 2025", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4316, "name": "MacBook MDE54 Pro 14 Silver (M5, 16GB, 1TB) 2025", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4317, "name": "MacBook MDE14 Pro 14 Space Black (M5, 16GB, 1TB) 2025", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4318, "name": "MacBook MDE64 Pro 14 Silver (M5, 24GB, 1TB) 2025", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4319, "name": "MacBook MDE34 Pro 14 Space Black (M5, 24GB, 1TB) 2025", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4566, "name": "Apple Watch SE 3 40 Midnight 2025 S/M", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4567, "name": "Apple Watch SE 3 40 Starlight 2025 S/M", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4568, "name": "Apple Watch SE 3 44 Midnight 2025 S/M", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4569, "name": "Apple Watch SE 3 44 Starlight 2025 S/M", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4570, "name": "Apple Watch S11 42 Jet Black Al Black SB M/L GPS", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4571, "name": "Apple Watch S11 42 Rose Gold Al LB S/M GPS", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4572, "name": "Samsung S26 12/256 Black", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4573, "name": "Samsung S26 12/256 White", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4574, "name": "Samsung Galaxy S26 12/256GB Cobalt Violet", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4575, "name": "Samsung Galaxy S26 12/256GB Silver Shadow", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4576, "name": "Samsung Galaxy S26 12/256GB Sky Blue", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4577, "name": "Samsung Galaxy S26 12/256GB Pink Gold", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4578, "name": "Samsung S26 12/512 Black", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4579, "name": "Samsung S26 12/512 White", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4580, "name": "Samsung Galaxy S26 12/512GB Cobalt Violet", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4582, "name": "Samsung Galaxy S26 12/512 GB Silver Shadow", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4583, "name": "Samsung Galaxy S26 12/512 GB Sky Blue", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4584, "name": "Samsung Galaxy S26 12/512 GB Pink Gold", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4585, "name": "Samsung S26 Plus 12/256 Black", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4586, "name": "Samsung S26 Plus 12/256GB White", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4587, "name": "Samsung S26 Plus 12/256 Blue", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4588, "name": "Samsung S26 Plus 12/256GB Violet", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4589, "name": "Samsung S26 Plus 12/512 Black", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4590, "name": "Samsung S26 Plus 12/512GB White", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4591, "name": "Samsung S26 Plus 12/512 Blue", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4592, "name": "Samsung S26 Plus 12/512GB Violet", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4593, "name": "Samsung S26 Ultra 12/256 Black", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4594, "name": "Samsung S26 Ultra 12/256 White", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4595, "name": "Samsung S26 Ultra 12/256 Blue", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4596, "name": "Samsung S26 Ultra 12/256 Cobalt Violet", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4597, "name": "Samsung S26 Ultra 12/512 Black", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4598, "name": "Samsung S26 Ultra 12/512 White", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4599, "name": "Samsung S26 Ultra 12/512 Blue", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4600, "name": "Samsung S26 Ultra 12/512 Cobalt Violet", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4601, "name": "Samsung S26 Ultra 16/1TB Black", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4602, "name": "Samsung S26 Ultra 16/1TB White", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4603, "name": "Samsung S26 Ultra 16/1TB Blue", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4604, "name": "Samsung S26 Ultra 16/1TB Cobalt Violet", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4625, "name": "Samsung Galaxy A26 128 ГБ Black Arabic", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4626, "name": "Samsung Galaxy A26 128 White Arabic", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4627, "name": "Samsung Galaxy A17 128 ГБ Light Blue", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4628, "name": "Xiaomi Note 15 8/256 Black", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4629, "name": "Xiaomi Note 15 8/256 Purple", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4630, "name": "Xiaomi Note 15 8/256 Glacier Blue", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4658, "name": "iPhone 17E 256GB Black", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4659, "name": "iPhone 17E 256GB White", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}
+{"product_id": 4660, "name": "iPhone 17E 256GB Pink", "property_30_ids": [], "property_32_ids": [], "property_29_id": null, "property_31_id": null}

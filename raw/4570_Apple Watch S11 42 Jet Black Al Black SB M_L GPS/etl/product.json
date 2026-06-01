@@ -1,0 +1,342 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=4570&WF=Y&find_section_section=313&lang=ru&type=catalog",
+    "product_id": "4570",
+    "fetched_at": "2026-04-02T11:25:02.883875+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Apple Watch S11 42 Jet Black Al Black SB M/L GPS - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Apple Watch S11 42 Jet Black Al Black SB M/L GPS - Редактирование",
+    "product_dir": "bitrix_export_output\\4570_Apple Watch S11 42 Jet Black Al Black SB M_L GPS"
+  },
+  "stats": {
+    "field_count": 109,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 3
+  },
+  "fields": {
+    "autosave_id": "2f9e33e6fedef9f38930e17aeaecbf269",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Apple Watch S11 42 Jet Black Al Black SB M/L GPS",
+    "CODE": "apple-watch-s11-42-jet-black-al-black-sb-m-l-gps",
+    "SORT": "500",
+    "PROP[15][8709404]": "10745",
+    "PROP[15][8709405]": "10746",
+    "PROP[15][8709406]": "10747",
+    "PROP[19][n0]": "",
+    "PROP[16][4570:16]": "Apple Watch S11 42 Jet Black Al Black SB M/L GPS",
+    "PROP[20][4570:20][VALUE]": "",
+    "PROP_20__4570_20__VALUE__TYPE_": "html",
+    "PROP_20__4570_20__VALUE__TEXT_": "Apple Watch Series 11 42 мм Jet Black с ремешком S/M. Смарт‑часы с ярким OLED Always‑On дисплеем, расширенными функциями здоровья и активности, интегрированной GPS и поддержкой уведомлений, звонков и приложений при подключении к iPhone. Водонепроницаемость до 50 м, устойчивы к пыли (IP6X). До 24 ч автономной работы в обычном режиме, дополнительное энергосбережение до ~38 ч. Современный чип S10 и 64 GB памяти для smooth‑работы интерфейса и приложений.",
+    "PROP[21][4570:21][VALUE]": "",
+    "PROP_21__4570_21__VALUE__TYPE_": "html",
+    "PROP_21__4570_21__VALUE__TEXT_": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\tОсновные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\tСерия\r\n\t</td>\r\n\t<td>\r\n\t\tWatch Series 11 2025\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет\r\n\t</td>\r\n\t<td>\r\n\t\tJet Black\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦиферблат\r\n\t</td>\r\n\t<td>\r\n\t\t42 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазмер ремешка\r\n\t</td>\r\n\t<td>\r\n\t\tS/M (130–200 мм)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tОбщие\r\n\t</td>\r\n\t<td>\r\n\t\tДатчики\r\n\t</td>\r\n\t<td>\r\n\t\tОптический датчик сердечного ритма 3‑го поколения / Электрический датчик сердечного ритма (ECG) / Датчик SpO₂ / Температурный датчик / Высотомер / Компас / Гироскоп / Акселерометр / Световой датчик / Обнаружение падения / SOS / Siri\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tУведомления\r\n\t</td>\r\n\t<td>\r\n\t\tВходящие/пропущенные вызовы / SMS / Почта / Календарь / Сообщения приложений / Уровень заряда iPhone\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tПроцессор\r\n\t</td>\r\n\t<td>\r\n\t\tМодель процессора\r\n\t</td>\r\n\t<td>\r\n\t\tS10 (64‑bit dual‑core, Neural Engine)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tСвязь\r\n\t</td>\r\n\t<td>\r\n\t\tБеспроводная связь\r\n\t</td>\r\n\t<td>\r\n\t\tWi‑Fi / Bluetooth 5.3 / GPS / GNSS / NFC / Опционально LTE (в модели Cellular)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\tДисплей\r\n\t</td>\r\n\t<td>\r\n\t\tТип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\tOLED LTPO3 Always‑On Retina\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСенсорный дисплей\r\n\t</td>\r\n\t<td>\r\n\t\tДа\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЯркость\r\n\t</td>\r\n\t<td>\r\n\t\tДо 2000 нит\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазрешение\r\n\t</td>\r\n\t<td>\r\n\t\t374×446 пикселей\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСтекло\r\n\t</td>\r\n\t<td>\r\n\t\tIon‑X с повышенной устойчивостью кцарапинам\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tПитание\r\n\t</td>\r\n\t<td>\r\n\t\tТип аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\tLi‑Ion встроенный\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВремя автономной работы\r\n\t</td>\r\n\t<td>\r\n\t\tДо 24 ч (обычное) / до ~38 ч (режим энергосбережения)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tБыстрая зарядка\r\n\t</td>\r\n\t<td>\r\n\t\tДа (~8 ч зарядки после ~15 мин)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"9\">\r\n\t\tКорпус\r\n\t</td>\r\n\t<td>\r\n\t\tМатериал ремешка\r\n\t</td>\r\n\t<td>\r\n\t\tФлюороэластомер (спортивный ремешок)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТип застёжки\r\n\t</td>\r\n\t<td>\r\n\t\tPin‑and‑tuck\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет корпуса\r\n\t</td>\r\n\t<td>\r\n\t\tJet Black (чёрный)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМатериал корпуса\r\n\t</td>\r\n\t<td>\r\n\t\tАлюминий\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМатериал задней панели\r\n\t</td>\r\n\t<td>\r\n\t\tКомпозит / сапфирное стекло (несколько сенсоров)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tДлина\r\n\t</td>\r\n\t<td>\r\n\t\t42 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tШирина\r\n\t</td>\r\n\t<td>\r\n\t\t36 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТолщина\r\n\t</td>\r\n\t<td>\r\n\t\t9.7 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t~30.3 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tДополнительно\r\n\t</td>\r\n\t<td>\r\n\t\tЗащита\r\n\t</td>\r\n\t<td>\r\n\t\tВодонепроницаемость до 50 м / IP6X пылезащита\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tКомплектация\r\n\t</td>\r\n\t<td>\r\n\t\tВ комплекте\r\n\t</td>\r\n\t<td>\r\n\t\tApple Watch / Спортивный ремешок / Магнитный зарядный кабель USB‑C / Документация\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tЗаводские данные\r\n\t</td>\r\n\t<td>\r\n\t\tСтрана производителя\r\n\t</td>\r\n\t<td>\r\n\t\tКитай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСрок службы\r\n\t</td>\r\n\t<td>\r\n\t\t12 мес\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][n0]": "",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8714126][VALUE][price]": "38990",
+    "PROP[78][8714126][VALUE][city]": "2350",
+    "PROP[78][8714126][VALUE][old_price]": "45990",
+    "PROP[78][8714127][VALUE][price]": "38990",
+    "PROP[78][8714127][VALUE][city]": "1372",
+    "PROP[78][8714127][VALUE][old_price]": "45990",
+    "PROP[78][8714128][VALUE][price]": "38990",
+    "PROP[78][8714128][VALUE][city]": "3182",
+    "PROP[78][8714128][VALUE][old_price]": "45990",
+    "PROP[78][8714129][VALUE][price]": "38990",
+    "PROP[78][8714129][VALUE][city]": "2752",
+    "PROP[78][8714129][VALUE][old_price]": "45990",
+    "PROP[78][8714130][VALUE][price]": "38990",
+    "PROP[78][8714130][VALUE][city]": "3054",
+    "PROP[78][8714130][VALUE][old_price]": "45990",
+    "PROP[78][8714131][VALUE][price]": "38990",
+    "PROP[78][8714131][VALUE][city]": "2314",
+    "PROP[78][8714131][VALUE][old_price]": "45990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Apple Watch Series 11 42mm GPS Jet Black (Черный) Black Sport Band купить в Альметьевске | Магазин RBS",
+      "Apple Watch Series 11 42mm GPS Jet Black (Черный) Black Sport Band купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Apple Watch Series 11 (GPS) 42 мм в корпусе Jet Black (черный) с черным спортивным ремешком в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Apple Watch Series 11 (GPS) 42 мм в корпусе Jet Black (черный) с черным спортивным ремешком в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Apple Watch Series 11 (GPS) 42 мм Jet Black (Черный) с черным спортивным ремешком M/L",
+      "Apple Watch Series 11 (GPS) 42 мм Jet Black (Черный) с черным спортивным ремешком M/L"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple Watch Series 11 42mm GPS Jet Black Black Sport Band | RBS Альметьевск",
+      "Apple Watch Series 11 42mm GPS Jet Black Black Sport Band | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-watch-series-11-42mm-gps-jet-black-black-sport-band-#ELEMENT_ID#",
+      "apple-watch-series-11-42mm-gps-jet-black-black-sport-band-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Apple Watch Series 11 42mm GPS Jet Black Black Sport Band | RBS Альметьевск",
+      "Apple Watch Series 11 42mm GPS Jet Black Black Sport Band | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "apple-watch-series-11-42mm-gps-jet-black-black-sport-band-#ELEMENT_ID#",
+      "apple-watch-series-11-42mm-gps-jet-black-black-sport-band-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "313",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "313",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "4570",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_21__4570_21__VALUE__TEXT_": {
+      "raw_html": "<table>\r\n<tbody>\r\n<tr>\r\n\t<td rowspan=\"4\">\r\n\t\tОсновные характеристики\r\n\t</td>\r\n\t<td>\r\n\t\tСерия\r\n\t</td>\r\n\t<td>\r\n\t\tWatch Series 11 2025\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет\r\n\t</td>\r\n\t<td>\r\n\t\tJet Black\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦиферблат\r\n\t</td>\r\n\t<td>\r\n\t\t42 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазмер ремешка\r\n\t</td>\r\n\t<td>\r\n\t\tS/M (130–200 мм)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tОбщие\r\n\t</td>\r\n\t<td>\r\n\t\tДатчики\r\n\t</td>\r\n\t<td>\r\n\t\tОптический датчик сердечного ритма 3‑го поколения / Электрический датчик сердечного ритма (ECG) / Датчик SpO₂ / Температурный датчик / Высотомер / Компас / Гироскоп / Акселерометр / Световой датчик / Обнаружение падения / SOS / Siri\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tУведомления\r\n\t</td>\r\n\t<td>\r\n\t\tВходящие/пропущенные вызовы / SMS / Почта / Календарь / Сообщения приложений / Уровень заряда iPhone\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tПроцессор\r\n\t</td>\r\n\t<td>\r\n\t\tМодель процессора\r\n\t</td>\r\n\t<td>\r\n\t\tS10 (64‑bit dual‑core, Neural Engine)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tСвязь\r\n\t</td>\r\n\t<td>\r\n\t\tБеспроводная связь\r\n\t</td>\r\n\t<td>\r\n\t\tWi‑Fi / Bluetooth 5.3 / GPS / GNSS / NFC / Опционально LTE (в модели Cellular)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"5\">\r\n\t\tДисплей\r\n\t</td>\r\n\t<td>\r\n\t\tТип дисплея\r\n\t</td>\r\n\t<td>\r\n\t\tOLED LTPO3 Always‑On Retina\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСенсорный дисплей\r\n\t</td>\r\n\t<td>\r\n\t\tДа\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЯркость\r\n\t</td>\r\n\t<td>\r\n\t\tДо 2000 нит\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tРазрешение\r\n\t</td>\r\n\t<td>\r\n\t\t374×446 пикселей\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСтекло\r\n\t</td>\r\n\t<td>\r\n\t\tIon‑X с повышенной устойчивостью кцарапинам\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"3\">\r\n\t\tПитание\r\n\t</td>\r\n\t<td>\r\n\t\tТип аккумулятора\r\n\t</td>\r\n\t<td>\r\n\t\tLi‑Ion встроенный\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВремя автономной работы\r\n\t</td>\r\n\t<td>\r\n\t\tДо 24 ч (обычное) / до ~38 ч (режим энергосбережения)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tБыстрая зарядка\r\n\t</td>\r\n\t<td>\r\n\t\tДа (~8 ч зарядки после ~15 мин)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"9\">\r\n\t\tКорпус\r\n\t</td>\r\n\t<td>\r\n\t\tМатериал ремешка\r\n\t</td>\r\n\t<td>\r\n\t\tФлюороэластомер (спортивный ремешок)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТип застёжки\r\n\t</td>\r\n\t<td>\r\n\t\tPin‑and‑tuck\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tЦвет корпуса\r\n\t</td>\r\n\t<td>\r\n\t\tJet Black (чёрный)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМатериал корпуса\r\n\t</td>\r\n\t<td>\r\n\t\tАлюминий\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tМатериал задней панели\r\n\t</td>\r\n\t<td>\r\n\t\tКомпозит / сапфирное стекло (несколько сенсоров)\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tДлина\r\n\t</td>\r\n\t<td>\r\n\t\t42 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tШирина\r\n\t</td>\r\n\t<td>\r\n\t\t36 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tТолщина\r\n\t</td>\r\n\t<td>\r\n\t\t9.7 мм\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tВес\r\n\t</td>\r\n\t<td>\r\n\t\t~30.3 г\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tДополнительно\r\n\t</td>\r\n\t<td>\r\n\t\tЗащита\r\n\t</td>\r\n\t<td>\r\n\t\tВодонепроницаемость до 50 м / IP6X пылезащита\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"1\">\r\n\t\tКомплектация\r\n\t</td>\r\n\t<td>\r\n\t\tВ комплекте\r\n\t</td>\r\n\t<td>\r\n\t\tApple Watch / Спортивный ремешок / Магнитный зарядный кабель USB‑C / Документация\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td rowspan=\"2\">\r\n\t\tЗаводские данные\r\n\t</td>\r\n\t<td>\r\n\t\tСтрана производителя\r\n\t</td>\r\n\t<td>\r\n\t\tКитай\r\n\t</td>\r\n</tr>\r\n<tr>\r\n\t<td>\r\n\t\tСрок службы\r\n\t</td>\r\n\t<td>\r\n\t\t12 мес\r\n\t</td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "clean_text": "Основные характеристики\nСерия\nWatch Series 11 2025\nЦвет\nJet Black\nЦиферблат\n42 мм\nРазмер ремешка\nS/M (130–200 мм)\nОбщие\nДатчики\nОптический датчик сердечного ритма 3‑го поколения / Электрический датчик сердечного ритма (ECG) / Датчик SpO₂ / Температурный датчик / Высотомер / Компас / Гироскоп / Акселерометр / Световой датчик / Обнаружение падения / SOS / Siri\nУведомления\nВходящие/пропущенные вызовы / SMS / Почта / Календарь / Сообщения приложений / Уровень заряда iPhone\nПроцессор\nМодель процессора\nS10 (64‑bit dual‑core, Neural Engine)\nСвязь\nБеспроводная связь\nWi‑Fi / Bluetooth 5.3 / GPS / GNSS / NFC / Опционально LTE (в модели Cellular)\nДисплей\nТип дисплея\nOLED LTPO3 Always‑On Retina\nСенсорный дисплей\nДа\nЯркость\nДо 2000 нит\nРазрешение\n374×446 пикселей\nСтекло\nIon‑X с повышенной устойчивостью кцарапинам\nПитание\nТип аккумулятора\nLi‑Ion встроенный\nВремя автономной работы\nДо 24 ч (обычное) / до ~38 ч (режим энергосбережения)\nБыстрая зарядка\nДа (~8 ч зарядки после ~15 мин)\nКорпус\nМатериал ремешка\nФлюороэластомер (спортивный ремешок)\nТип застёжки\nPin‑and‑tuck\nЦвет корпуса\nJet Black (чёрный)\nМатериал корпуса\nАлюминий\nМатериал задней панели\nКомпозит / сапфирное стекло (несколько сенсоров)\nДлина\n42 мм\nШирина\n36 мм\nТолщина\n9.7 мм\nВес\n~30.3 г\nДополнительно\nЗащита\nВодонепроницаемость до 50 м / IP6X пылезащита\nКомплектация\nВ комплекте\nApple Watch / Спортивный ремешок / Магнитный зарядный кабель USB‑C / Документация\nЗаводские данные\nСтрана производителя\nКитай\nСрок службы\n12 мес"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10745",
+          "name": "4557a47686f348ccb3e967fd35e3cabb.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "82618",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][8709404]",
+          "real_url": "https://rbs-store.ru/upload/iblock/fed/mp9kgx2l83zqqax55pbc4r318kkg3v10.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/fed/200_200_1/mp9kgx2l83zqqax55pbc4r318kkg3v10.jpg"
+        },
+        {
+          "file_id": "10746",
+          "name": "74f0589ca3c4435a99693dcf7ffe7c59.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "42922",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][8709405]",
+          "real_url": "https://rbs-store.ru/upload/iblock/083/1y0cilzto2wgcsxe822felxqwyigzdr6.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/083/200_200_1/1y0cilzto2wgcsxe822felxqwyigzdr6.jpg"
+        },
+        {
+          "file_id": "10747",
+          "name": "73cbbfc2df2e4fa5ae8edcd4f0825c34.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "69853",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][8709406]",
+          "real_url": "https://rbs-store.ru/upload/iblock/d6b/y05stbrpb8kz0cmrcc3qm7h61zvdxzgs.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/d6b/200_200_1/y05stbrpb8kz0cmrcc3qm7h61zvdxzgs.jpg"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10745",
+          "name": "4557a47686f348ccb3e967fd35e3cabb.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "82618",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][8709404]",
+          "real_url": "https://rbs-store.ru/upload/iblock/fed/mp9kgx2l83zqqax55pbc4r318kkg3v10.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/fed/200_200_1/mp9kgx2l83zqqax55pbc4r318kkg3v10.jpg",
+          "local_path": "photos/tr_PROPERTY_15/001_4557a47686f348ccb3e967fd35e3cabb.jpg"
+        },
+        {
+          "file_id": "10746",
+          "name": "74f0589ca3c4435a99693dcf7ffe7c59.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "42922",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][8709405]",
+          "real_url": "https://rbs-store.ru/upload/iblock/083/1y0cilzto2wgcsxe822felxqwyigzdr6.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/083/200_200_1/1y0cilzto2wgcsxe822felxqwyigzdr6.jpg",
+          "local_path": "photos/tr_PROPERTY_15/002_74f0589ca3c4435a99693dcf7ffe7c59.jpg"
+        },
+        {
+          "file_id": "10747",
+          "name": "73cbbfc2df2e4fa5ae8edcd4f0825c34.jpg",
+          "description": "",
+          "type": "image/jpeg",
+          "size": "69853",
+          "width": "1000",
+          "height": "1000",
+          "input_name": "PROP[15][8709406]",
+          "real_url": "https://rbs-store.ru/upload/iblock/d6b/y05stbrpb8kz0cmrcc3qm7h61zvdxzgs.jpg",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/d6b/200_200_1/y05stbrpb8kz0cmrcc3qm7h61zvdxzgs.jpg",
+          "local_path": "photos/tr_PROPERTY_15/003_73cbbfc2df2e4fa5ae8edcd4f0825c34.jpg"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/fed/mp9kgx2l83zqqax55pbc4r318kkg3v10.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/fed/mp9kgx2l83zqqax55pbc4r318kkg3v10.jpg",
+      "name": "4557a47686f348ccb3e967fd35e3cabb.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_4557a47686f348ccb3e967fd35e3cabb.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/083/1y0cilzto2wgcsxe822felxqwyigzdr6.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/083/1y0cilzto2wgcsxe822felxqwyigzdr6.jpg",
+      "name": "74f0589ca3c4435a99693dcf7ffe7c59.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_74f0589ca3c4435a99693dcf7ffe7c59.jpg"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/d6b/y05stbrpb8kz0cmrcc3qm7h61zvdxzgs.jpg",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/d6b/y05stbrpb8kz0cmrcc3qm7h61zvdxzgs.jpg",
+      "name": "73cbbfc2df2e4fa5ae8edcd4f0825c34.jpg",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_73cbbfc2df2e4fa5ae8edcd4f0825c34.jpg"
+    }
+  ],
+  "page_photo_candidates": []
+}

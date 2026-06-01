@@ -1,0 +1,234 @@
+{
+  "name": "Forerunner 265 Music Aqua",
+  "description": "Утренний отчет\nПосле вашего пробуждения получайте параметры сна, перспективы тренировок, состояние вариабельности частоты пульса, прогноз погоды и прочее. Вы можете настраивать этот отчет, чтобы он включал только интересующую вас информацию.\nВиджет соревнований\nПодготовьтесь к следующим соревнованиям (забегу на 10 км или марафону), используя советы, персонализированные ежедневные рекомендованные тренировки и прогноз результата вашего забега, основанные на данных трассы, погодных условиях и ваших показателях.\nЕжедневные рекомендованные тренировки\nПолучайте тренировки, созданные специально для вас. Эти тренировки корректируются после каждой пробежки в соответствии с вашими показателями и состоянием восстановления. Кроме того, данная функция учитывает соревнования, записанные в календаре Garmin ConnectTM.\nГотовность к тренировкам\nПосле вашего пробуждения устройство выдаст баллы готовности к тренировкам, основанные на качестве сна, восстановлению, тренировочной нагрузке и прочим факторам. Таким образом, вы сможете выбрать соответствующую нагрузку для занятий.\nСтатус тренировки\nУстройство использует такие индикаторы, как состояние вариабельности частоты пульса, ваши недавние пробежки и спортивные показатели, для общей оценки вашего тренировочного процесса. Вы сможете определить, проходят ли тренировки продуктивно, находитесь ли вы на пике формы или даете себе слишком высокую нагрузку.\nСостояние вариабельности частоты пульса\nЭтот показатель поможет вам лучше понять общее состояние вашего здоровья, восстановления и эффективности тренировок во время сна. Данные основаны на технологии, разработанной нашей командой Firstbeat AnalyticsTM.",
+  "short_description": "Утренний отчет",
+  "regular_price": "45990",
+  "sale_price": "38990",
+  "sku": "forerunner-265-music-aqua",
+  "stock_quantity": null,
+  "categories": [
+    "Электроника > Смарт-часы > Garmin"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-05-12 в 00.02.46.png",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_Снимок экрана 2025-05-12 в 00.03.00.png",
+    "photos/tr_PROPERTY_15/003_Снимок экрана 2025-05-12 в 00.03.03.png",
+    "photos/tr_PROPERTY_15/004_Снимок экрана 2025-05-12 в 00.03.09.png"
+  ],
+  "attributes": [
+    {
+      "name": "Серия",
+      "options": [
+        "Forerunner 265"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Цвет",
+      "options": [
+        "Бирюзовый"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Размер дисплея",
+      "options": [
+        "1.3”"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Ремешок",
+      "options": [
+        "Силикон"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Датчики",
+      "options": [
+        "GPS, ГЛОНАСС, Galileo, Пульсометр на запястье, Garmin Elevate™, Барометрический альтиметр, Компас, Гироскоп, Акселерометр, Термометр, Пульсоксиметр - насыщение крови кислородом"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Модель процессора",
+      "options": [
+        "Forerunner 265"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Беспроводная сеть и сотовая связь",
+      "options": [
+        "Bluetooth"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Телефонные звонки по Bluetooth",
+      "options": [
+        "Да"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Тип дисплея",
+      "options": [
+        "Amoled"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Сенсорный дисплей",
+      "options": [
+        "Да"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Разрешение",
+      "options": [
+        "416 x 416 Пикс"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Стекло",
+      "options": [
+        "Стекло Corning® Gorilla®"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Время работы без GPS",
+      "options": [
+        "13 дней"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Материал ремешка",
+      "options": [
+        "Силикон"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Цвет корпуса",
+      "options": [
+        "бирюзовый"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Материал корпуса",
+      "options": [
+        "армированный волокнами полимер"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Вес",
+      "options": [
+        "46 г"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    },
+    {
+      "name": "Защита",
+      "options": [
+        "Водонепроницаемость 5 АТМ - 50 м"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 18
+    },
+    {
+      "name": "В комплекте",
+      "options": [
+        "зарядное устройство и документация"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 19
+    },
+    {
+      "name": "Страна производителя",
+      "options": [
+        "Китай"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 20
+    },
+    {
+      "name": "Срок службы",
+      "options": [
+        "12 мес"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 21
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 2897
+    },
+    {
+      "key": "product_key",
+      "value": "2897_Forerunner 265 Music Aqua"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "2897_Forerunner 265 Music Aqua\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "2897_Forerunner 265 Music Aqua\\raw\\page.html"
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": "46 г",
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

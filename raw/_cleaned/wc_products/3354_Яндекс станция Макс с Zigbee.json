@@ -1,0 +1,404 @@
+{
+  "name": "Яндекс станция Макс с Zigbee",
+  "description": "Умная колонка Яндекс.Станция Макс выпускается в пластиковом корпусе, обтянутом перфорированной тканью бежевого цвета. Звук трехполосный, низкие, средние и высокие частоты играют из 5 разных динамиков общей мощностью 65 Вт. Дополнительный среднечастотный динамик создает стереоэффект.\nСтанция работает на базе ОС YaOS X, при подключении к телевизору голосовой помощник Алиса сможет по запросу найти любой фильм, сериал, канал, информацию в интернете. Виртуальный помощник генерирует тексты через нейросеть YandexGPT, Алисе можно задавать вопросы, делать с ее помощью онлайн-покупки, вызывать такси, ставить будильник, выключать свет. При активации функции Шепот переходит в автоматический режим работы. Для работы с Алисой понадобится аккаунт Яндекс.\nВ Яндекс.Станцию Макс встроен хаб управления Zigbee, этот протокол позволяет объединять розетки, выключатели, кондиционер с Zigbee-датчиками в умную экосистему и управлять этими устройствами голосом или через приложение. На лицевой стороне расположен LED-дисплей, показывает время, данные погоды, анимацию и выражает эмоции Алисы. HDMI выход обеспечивает подключение к телевизору. В комплекте идет пульт управления с микрофоном.",
+  "short_description": "Умная колонка Яндекс.Станция Макс выпускается в пластиковом корпусе, обтянутом перфорированной тканью бежевого цвета. Звук трехполосный, низкие, средние и высокие частоты играют из 5 разных динамиков общей мощностью 65 Вт. Дополнительный среднечастотный динамик создает стереоэффект.",
+  "regular_price": "37990",
+  "sale_price": "33990",
+  "sku": "yandeks-stantsiya-maks-s-zigbee",
+  "stock_quantity": null,
+  "categories": [
+    "Умный дом > Умные колонки > Яндекс"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_17f4fccde6149927e46b8a65d03bfd9ccfe4b09e38c3d4e13b5048995567c6d1.jpg.webp",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_2616680dd0808f542c0d73295e71099107ea7c82fe4930cb900ba7185c15207a.jpg.webp"
+  ],
+  "attributes": [
+    {
+      "name": "Модель",
+      "options": [
+        "Яндекс Станция Макс с Zigbee"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Мощность",
+      "options": [
+        "65 Вт (5 динамиков: 2 твитера по 20 мм, 2 среднечастотных по 38 мм, 1 сабвуфер 88 мм + пассивный излучатель)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Цвета",
+      "options": [
+        "Чёрный, бежевый, зелёный, бирюзовый"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Вес",
+      "options": [
+        "2,7 кг"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Тип дисплея",
+      "options": [
+        "Монохромный LED-дисплей (400 сегментов, разрешение 25×16 пикселей)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Отображаемая информация",
+      "options": [
+        "Время, погода, анимации эмоций Алисы, визуализатор музыки"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Управление громкостью",
+      "options": [
+        "Физическое вращающееся кольцо (шайба) на верхней панели"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Пульт ДУ",
+      "options": [
+        "В комплекте (со встроенным микрофоном для голосового управления)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Сенсорное управление",
+      "options": [
+        "Сенсорные кнопки на верхней панели"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    },
+    {
+      "name": "Акустическая система",
+      "options": [
+        "Трёхполосная (5 динамиков + 1 пассивный излучатель)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 10
+    },
+    {
+      "name": "Технологии звука",
+      "options": [
+        "Поддержка Lossless, Dolby Audio, Multiroom"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 11
+    },
+    {
+      "name": "Частотный диапазон",
+      "options": [
+        "Полный спектр с акцентом на низкие частоты"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 12
+    },
+    {
+      "name": "Радионяня",
+      "options": [
+        "Режим радионяни с передачей звука из комнаты на телефон"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 13
+    },
+    {
+      "name": "Внешние подключения",
+      "options": [
+        "Возможность подключения внешней акустики через AUX (3,5 мм)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 14
+    },
+    {
+      "name": "Особенности",
+      "options": [
+        "Адаптация звука под помещение"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 15
+    },
+    {
+      "name": "Количество",
+      "options": [
+        "7 микрофонов (6 по кругу + 1 центральный)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 16
+    },
+    {
+      "name": "Радиус действия",
+      "options": [
+        "До 7 метров"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 17
+    },
+    {
+      "name": "Управление",
+      "options": [
+        "Физическая кнопка отключения микрофонов",
+        "Голосовое управление умным домом через Zigbee"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 18
+    },
+    {
+      "name": "Беспроводные интерфейсы",
+      "options": [
+        "Wi-Fi (2,4/5 ГГц), Bluetooth 4.2 BLE"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 19
+    },
+    {
+      "name": "Протокол умного дома",
+      "options": [
+        "Zigbee 3.0 (встроенный хаб)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 20
+    },
+    {
+      "name": "Разъемы",
+      "options": [
+        "HDMI 2.0, AUX (3,5 мм)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 21
+    },
+    {
+      "name": "Особенности Zigbee",
+      "options": [
+        "Прямое подключение устройств, работа без интернета, быстрое выполнение команд"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 22
+    },
+    {
+      "name": "Телевизор",
+      "options": [
+        "Использование в качестве ТВ-приставки (через HDMI)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 23
+    },
+    {
+      "name": "Тип питания",
+      "options": [
+        "Сетевой адаптер (в комплекте)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 24
+    },
+    {
+      "name": "Разъем питания",
+      "options": [
+        "Специальный разъем (не USB-C)"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 25
+    },
+    {
+      "name": "Мощность адаптера",
+      "options": [
+        "Высокая мощность для обеспечения 65 Вт звука"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 26
+    },
+    {
+      "name": "Операционная система",
+      "options": [
+        "YaOS X"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 27
+    },
+    {
+      "name": "Видео",
+      "options": [
+        "Поддержка видео в 4K"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 28
+    },
+    {
+      "name": "Контент",
+      "options": [
+        "Доступ к тысячам фильмов, сериалов, телеканалов через сквозной поиск"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 29
+    },
+    {
+      "name": "Голосовой помощник",
+      "options": [
+        "Алиса с поддержкой YandexGPT"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 30
+    },
+    {
+      "name": "Мультизадачность",
+      "options": [
+        "Выполнение двух команд одновременно"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 31
+    },
+    {
+      "name": "Звонки",
+      "options": [
+        "Возможность звонков между Станциями и из приложения"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 32
+    },
+    {
+      "name": "Совместимость",
+      "options": [
+        "Тысячи устройств различных брендов"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 33
+    },
+    {
+      "name": "Автоматизация",
+      "options": [
+        "Создание сценариев и расписаний в приложении \"Дом с Алисой\""
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 34
+    },
+    {
+      "name": "Локальная работа",
+      "options": [
+        "Работа умного дома без интернета"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 35
+    },
+    {
+      "name": "Основная",
+      "options": [
+        "Колонка, пульт ДУ, блок питания, документация"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 36
+    },
+    {
+      "name": "Дополнительно",
+      "options": [
+        "Сетевой кабель"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 37
+    },
+    {
+      "name": "Гарантия",
+      "options": [
+        "1 год"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 38
+    },
+    {
+      "name": "Защита",
+      "options": [
+        "IP20"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 39
+    },
+    {
+      "name": "Страна производства",
+      "options": [
+        "Россия"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 40
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 3354
+    },
+    {
+      "key": "product_key",
+      "value": "3354_Яндекс станция Макс с Zigbee"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "3354_Яндекс станция Макс с Zigbee\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "3354_Яндекс станция Макс с Zigbee\\raw\\page.html"
+    }
+  ],
+  "tags": [],
+  "status": "publish",
+  "weight": "2,7 кг",
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

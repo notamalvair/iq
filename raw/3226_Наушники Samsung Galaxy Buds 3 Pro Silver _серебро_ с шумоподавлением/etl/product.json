@@ -1,0 +1,437 @@
+{
+  "source": {
+    "url": "https://rbs-store.ru/bitrix/admin/iblock_element_edit.php?IBLOCK_ID=5&ID=3226&WF=Y&find_section_section=314&lang=ru&type=catalog",
+    "product_id": "3226",
+    "fetched_at": "2026-04-02T11:07:59.406690+00:00",
+    "raw_html_path": "raw/page.html"
+  },
+  "document": {
+    "title": "Каталог: Элемент: Наушники Samsung Galaxy Buds 3 Pro Silver (серебро) с шумоподавлением - Редактирование - rbs-store.ru",
+    "heading": "Каталог: Элемент: Наушники Samsung Galaxy Buds 3 Pro Silver (серебро) с шумоподавлением - Редактирование",
+    "product_dir": "bitrix_export_output\\3226_Наушники Samsung Galaxy Buds 3 Pro Silver _серебро_ с шумоподавлением"
+  },
+  "stats": {
+    "field_count": 132,
+    "file_group_count": 1,
+    "page_photo_candidate_count": 0,
+    "downloaded_photo_count": 5
+  },
+  "fields": {
+    "autosave_id": "202b420ff29189bbf8de92dc75cea6e48",
+    "ACTIVE": [
+      "N",
+      true
+    ],
+    "NAME": "Наушники Samsung Galaxy Buds 3 Pro Silver (серебро) с шумоподавлением",
+    "CODE": "naushniki-samsung-galaxy-buds-3-pro-silver-serebro-s-shumopodavleniem",
+    "SORT": "500",
+    "PROP[15][5499420]": "10157",
+    "PROP[15][5499421]": "10158",
+    "PROP[15][5499422]": "10159",
+    "PROP[15][5499423]": "10160",
+    "PROP[15][5499424]": "10161",
+    "PROP[19][n0]": "",
+    "PROP[16][3226:16]": "Samsung Galaxy Buds 3 Pro Silver",
+    "PROP[20][3226:20][VALUE]": "",
+    "PROP_20__3226_20__VALUE__TYPE_": "text",
+    "PROP_20__3226_20__VALUE__TEXT_": "<br>\r\n Беспроводные наушники Samsung Galaxy Buds 3 Pro Silver (серебро) представляют собой сочетание стильного дизайна, продвинутого шумоподавления и богатого звучания.\r\n Элегантный дизайн наушников выделяется элегантным кейсом с полупрозрачной крышкой и удобной формой. Светодиодные индикаторы на кейсе отображают уровень заряда, добавляя модели особый шарм.\r\n Наушники оснащены продвинутой системой активного шумоподавления, которая работает совместно с AI-алгоритмами для максимальной эффективности. Это позволяет наслаждаться чистым звуком даже в шумных условиях.\r\n Двухканальный усилитель обеспечивает глубокое и объемное звучание, обеспечивая богатое и насыщенное звучание.\r\n Функция Multipoint позволяет одновременно подключать наушники к нескольким устройствам Galaxy, что обеспечивает удобство использования.\r\n Наушники совместимы с смартфонами, поддерживающими Galaxy AI, и предлагают функции, такие как расшифровка речи, перевод телефонных звонков в реальном времени и коммуникация в шумных местах.\r\n Беспроводные наушники поставляются в комплекте с одним наушником, разъемом USB Type-C и версией Global. Цвет товара - серебристый, конструкция - внутриканальные, тип крепления - без крепления, тип - беспроводные наушники, система активного шумоподавления (ANC) - Да, тип акустического оформления - закрытые.<br>",
+    "PROP[21][3226:21][VALUE]": "",
+    "PROP_21__3226_21__VALUE__TYPE_": "html",
+    "PROP_21__3226_21__VALUE__TEXT_": "<br>\r\n <br>\r\n Бренд Samsung<br>\r\n <br>\r\n <br>\r\n <br>\r\n Тип беспроводные наушники<br>\r\n <br>\r\n <br>\r\n <br>\r\n Версия Global<br>\r\n <br>\r\n <br>\r\n <br>\r\n Конструкция внутриканальные<br>\r\n <br>\r\n <br>\r\n <br>\r\n Беспроводные интерфейсы Bluetooth<br>\r\n <br>\r\n <br>\r\n <br>\r\n Максимальная воспроизводимая частота 40000 Гц<br>\r\n <br>\r\n <br>\r\n <br>\r\n Технология динамические<br>\r\n <br>\r\n <br>\r\n <br>\r\n Система активного шумоподавления (ANC) да<br>\r\n <br>\r\n <br>\r\n <br>\r\n Минимальная воспроизводимая частота 20 Гц<br>\r\n <br>\r\n <br>\r\n <br>\r\n Особенности шумоподавление<br>\r\n <br>\r\n <br>\r\n <br>\r\n Игровая гарнитура нет<br>\r\n <br>\r\n <br>\r\n Тип акустического оформлениязакрытые<br>\r\n <br>\r\n <br>\r\n <br>\r\n Тип крепления без крепления<br>\r\n <br>\r\n <br>\r\n <br>\r\n Количество драйверов 2<br>\r\n <br>\r\n <br>\r\n <br>\r\n Класс защиты (IP) IP57<br>\r\n <br>\r\n <br>\r\n <br>\r\n Комплектация Кейс для зарядки; Кабель для зарядки USB Type-C<br>\r\n <br>\r\n <br>\r\n <br>\r\n Разъем штекера USB Type-C<br>\r\n <br>\r\n <br>\r\n <br>\r\n Длина кабеля 1 м<br>\r\n <br>\r\n <br>\r\n <br>\r\n Версия Bluetooth 5.4<br>\r\n <br>\r\n <br>\r\n <br>\r\n Поддерживаемые кодеки AAC, SBC<br>\r\n <br>\r\n <br>\r\n <br>\r\n Количество микрофонов 1<br>\r\n <br>\r\n <br>\r\n <br>\r\n Емкость аккумулятора 48 мА·ч<br>\r\n <br>\r\n <br>\r\n <br>\r\n Время работы 30 ч<br>\r\n <br>\r\n <br>\r\n <br>\r\n Время зарядки 3 ч<br>\r\n <br>\r\n <br>\r\n Время зарядки кейса 3 ч<br>\r\n <br>\r\n <br>\r\n <br>\r\n Тип зарядки кейса USB Type-C, беспроводная зарядка<br>\r\n <br>\r\n <br>\r\n <br>\r\n Вес (одного наушника) 5.4 г<br>\r\n <br>\r\n <br>\r\n <br>\r\n Дополнительная информация беспроводная зарядка<br>\r\n <br>\r\n <br>\r\n <br>",
+    "PROP[18]": "",
+    "PROP[18][]": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "PROP[22][5499428]": "3187",
+    "PROP[22][5499431]": "2590",
+    "PROP[22][5499432]": "2578",
+    "PROP[22][n0]": "",
+    "PROP[22][n1]": "",
+    "PROP[22][n2]": "",
+    "PROP[22][n3]": "",
+    "PROP[22][n4]": "",
+    "PROP[29][n0]": "",
+    "PROP[31][3226:31]": "1446",
+    "PROP[32][n0]": "",
+    "PROP[32][n1]": "",
+    "PROP[32][n2]": "",
+    "PROP[32][n3]": "",
+    "PROP[32][n4]": "",
+    "PROP[71][n0][VALUE]": "",
+    "PROP[30][n0]": "",
+    "PROP[30][n1]": "",
+    "PROP[30][n2]": "",
+    "PROP[30][n3]": "",
+    "PROP[30][n4]": "",
+    "PROP[78][8699655][VALUE][price]": "12990",
+    "PROP[78][8699655][VALUE][city]": "",
+    "PROP[78][8699655][VALUE][old_price]": "18990",
+    "PROP[78][8699656][VALUE][price]": "15990",
+    "PROP[78][8699656][VALUE][city]": "1372",
+    "PROP[78][8699656][VALUE][old_price]": "15990",
+    "PROP[78][8699657][VALUE][price]": "15990",
+    "PROP[78][8699657][VALUE][city]": "3182",
+    "PROP[78][8699657][VALUE][old_price]": "15990",
+    "PROP[78][8699658][VALUE][price]": "15990",
+    "PROP[78][8699658][VALUE][city]": "2752",
+    "PROP[78][8699658][VALUE][old_price]": "15990",
+    "PROP[78][8699659][VALUE][price]": "15990",
+    "PROP[78][8699659][VALUE][city]": "3054",
+    "PROP[78][8699659][VALUE][old_price]": "15990",
+    "PROP[78][8699660][VALUE][price]": "15990",
+    "PROP[78][8699660][VALUE][city]": "2314",
+    "PROP[78][8699660][VALUE][old_price]": "15990",
+    "PROP[78][8699661][VALUE][price]": "15990",
+    "PROP[78][8699661][VALUE][city]": "2350",
+    "PROP[78][8699661][VALUE][old_price]": "15990",
+    "PROP[78][8699662][VALUE][price]": "12990",
+    "PROP[78][8699662][VALUE][city]": "2344",
+    "PROP[78][8699662][VALUE][old_price]": "18990",
+    "PROP[78][8699663][VALUE][price]": "12990",
+    "PROP[78][8699663][VALUE][city]": "3319",
+    "PROP[78][8699663][VALUE][old_price]": "18990",
+    "PROP[78][8699664][VALUE][price]": "12990",
+    "PROP[78][8699664][VALUE][city]": "2347",
+    "PROP[78][8699664][VALUE][old_price]": "18990",
+    "PROP[78][8699665][VALUE][price]": "12990",
+    "PROP[78][8699665][VALUE][city]": "2349",
+    "PROP[78][8699665][VALUE][old_price]": "18990",
+    "PROP[78][8699666][VALUE][price]": "15990",
+    "PROP[78][8699666][VALUE][city]": "2345",
+    "PROP[78][8699666][VALUE][old_price]": "25990",
+    "PROP[78][n0][VALUE][price]": "",
+    "PROP[78][n0][VALUE][city]": "",
+    "PROP[78][n0][VALUE][old_price]": "",
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][TEMPLATE]": [
+      "Samsung Galaxy Buds 3 Pro Silver (Серебристый) с шумоподавлением купить в Альметьевске | Магазин RBS",
+      "Samsung Galaxy Buds 3 Pro Silver (Серебристый) с шумоподавлением купить в Альметьевске | Магазин RBS"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_KEYWORDS][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][TEMPLATE]": [
+      "Купить Samsung Galaxy Buds 3 Pro в серебристом цвете (Silver) с активным шумоподавлением в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование.",
+      "Купить Samsung Galaxy Buds 3 Pro в серебристом цвете (Silver) с активным шумоподавлением в магазине RBS в Альметьевске. Официальная гарантия. Оригинальное оборудование."
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_META_DESCRIPTION][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][TEMPLATE]": [
+      "Samsung Galaxy Buds 3 Pro Silver (Серебристый) с шумоподавлением",
+      "Samsung Galaxy Buds 3 Pro Silver (Серебристый) с шумоподавлением"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PAGE_TITLE][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Samsung Galaxy Buds 3 Pro Silver с шумоподавлением | RBS Альметьевск",
+      "Samsung Galaxy Buds 3 Pro Silver с шумоподавлением | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TEMPLATE]": [
+      "samsung-galaxy-buds-3-pro-silver-#ELEMENT_ID#",
+      "samsung-galaxy-buds-3-pro-silver-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_PREVIEW_PICTURE_FILE_NAME][SPACE]": "-",
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][TEMPLATE]": [
+      "Samsung Galaxy Buds 3 Pro Silver с шумоподавлением | RBS Альметьевск",
+      "Samsung Galaxy Buds 3 Pro Silver с шумоподавлением | RBS Альметьевск"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_ALT][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][TEMPLATE]": [
+      "",
+      ""
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_TITLE][INHERITED]": [
+      "Y",
+      false
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TEMPLATE]": [
+      "samsung-galaxy-buds-3-pro-silver-#ELEMENT_ID#",
+      "samsung-galaxy-buds-3-pro-silver-#ELEMENT_ID#"
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][INHERITED]": [
+      "Y",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][LOWER]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][TRANSLIT]": [
+      "N",
+      true
+    ],
+    "IPROPERTY_TEMPLATES[ELEMENT_DETAIL_PICTURE_FILE_NAME][SPACE]": "-",
+    "TAGS": "",
+    "ck_TAGS": false,
+    "IBLOCK_SECTION[]": [
+      "314",
+      ""
+    ],
+    "save": "Сохранить",
+    "apply": "Применить",
+    "dontsave": "Отменить",
+    "save_and_add": "Сохранить и добавить",
+    "form_element_5_active_tab": "edit1",
+    "sessid": "9fc7ac8ce3dbc95a157a761269bd99e6",
+    "find_section_section": "314",
+    "filter": "Y",
+    "set_filter": "Y",
+    "linked_state": "N",
+    "Update": "Y",
+    "from": "",
+    "WF": "N",
+    "return_url": "",
+    "ID": "3226",
+    "IBLOCK_SECTION_ID": "0",
+    "TMP_ID": "0",
+    "ACTIVE_FROM": "",
+    "ACTIVE_TO": "",
+    "PREVIEW_TEXT": "",
+    "PREVIEW_TEXT_TYPE": "text",
+    "DETAIL_TEXT": "",
+    "DETAIL_TEXT_TYPE": "text"
+  },
+  "html_fields": {
+    "PROP_20__3226_20__VALUE__TEXT_": {
+      "raw_html": "<br>\r\n Беспроводные наушники Samsung Galaxy Buds 3 Pro Silver (серебро) представляют собой сочетание стильного дизайна, продвинутого шумоподавления и богатого звучания.\r\n Элегантный дизайн наушников выделяется элегантным кейсом с полупрозрачной крышкой и удобной формой. Светодиодные индикаторы на кейсе отображают уровень заряда, добавляя модели особый шарм.\r\n Наушники оснащены продвинутой системой активного шумоподавления, которая работает совместно с AI-алгоритмами для максимальной эффективности. Это позволяет наслаждаться чистым звуком даже в шумных условиях.\r\n Двухканальный усилитель обеспечивает глубокое и объемное звучание, обеспечивая богатое и насыщенное звучание.\r\n Функция Multipoint позволяет одновременно подключать наушники к нескольким устройствам Galaxy, что обеспечивает удобство использования.\r\n Наушники совместимы с смартфонами, поддерживающими Galaxy AI, и предлагают функции, такие как расшифровка речи, перевод телефонных звонков в реальном времени и коммуникация в шумных местах.\r\n Беспроводные наушники поставляются в комплекте с одним наушником, разъемом USB Type-C и версией Global. Цвет товара - серебристый, конструкция - внутриканальные, тип крепления - без крепления, тип - беспроводные наушники, система активного шумоподавления (ANC) - Да, тип акустического оформления - закрытые.<br>",
+      "clean_text": "Беспроводные наушники Samsung Galaxy Buds 3 Pro Silver (серебро) представляют собой сочетание стильного дизайна, продвинутого шумоподавления и богатого звучания.\r\n Элегантный дизайн наушников выделяется элегантным кейсом с полупрозрачной крышкой и удобной формой. Светодиодные индикаторы на кейсе отображают уровень заряда, добавляя модели особый шарм.\r\n Наушники оснащены продвинутой системой активного шумоподавления, которая работает совместно с AI-алгоритмами для максимальной эффективности. Это позволяет наслаждаться чистым звуком даже в шумных условиях.\r\n Двухканальный усилитель обеспечивает глубокое и объемное звучание, обеспечивая богатое и насыщенное звучание.\r\n Функция Multipoint позволяет одновременно подключать наушники к нескольким устройствам Galaxy, что обеспечивает удобство использования.\r\n Наушники совместимы с смартфонами, поддерживающими Galaxy AI, и предлагают функции, такие как расшифровка речи, перевод телефонных звонков в реальном времени и коммуникация в шумных местах.\r\n Беспроводные наушники поставляются в комплекте с одним наушником, разъемом USB Type-C и версией Global. Цвет товара - серебристый, конструкция - внутриканальные, тип крепления - без крепления, тип - беспроводные наушники, система активного шумоподавления (ANC) - Да, тип акустического оформления - закрытые."
+    },
+    "PROP_21__3226_21__VALUE__TEXT_": {
+      "raw_html": "<br>\r\n <br>\r\n Бренд Samsung<br>\r\n <br>\r\n <br>\r\n <br>\r\n Тип беспроводные наушники<br>\r\n <br>\r\n <br>\r\n <br>\r\n Версия Global<br>\r\n <br>\r\n <br>\r\n <br>\r\n Конструкция внутриканальные<br>\r\n <br>\r\n <br>\r\n <br>\r\n Беспроводные интерфейсы Bluetooth<br>\r\n <br>\r\n <br>\r\n <br>\r\n Максимальная воспроизводимая частота 40000 Гц<br>\r\n <br>\r\n <br>\r\n <br>\r\n Технология динамические<br>\r\n <br>\r\n <br>\r\n <br>\r\n Система активного шумоподавления (ANC) да<br>\r\n <br>\r\n <br>\r\n <br>\r\n Минимальная воспроизводимая частота 20 Гц<br>\r\n <br>\r\n <br>\r\n <br>\r\n Особенности шумоподавление<br>\r\n <br>\r\n <br>\r\n <br>\r\n Игровая гарнитура нет<br>\r\n <br>\r\n <br>\r\n Тип акустического оформлениязакрытые<br>\r\n <br>\r\n <br>\r\n <br>\r\n Тип крепления без крепления<br>\r\n <br>\r\n <br>\r\n <br>\r\n Количество драйверов 2<br>\r\n <br>\r\n <br>\r\n <br>\r\n Класс защиты (IP) IP57<br>\r\n <br>\r\n <br>\r\n <br>\r\n Комплектация Кейс для зарядки; Кабель для зарядки USB Type-C<br>\r\n <br>\r\n <br>\r\n <br>\r\n Разъем штекера USB Type-C<br>\r\n <br>\r\n <br>\r\n <br>\r\n Длина кабеля 1 м<br>\r\n <br>\r\n <br>\r\n <br>\r\n Версия Bluetooth 5.4<br>\r\n <br>\r\n <br>\r\n <br>\r\n Поддерживаемые кодеки AAC, SBC<br>\r\n <br>\r\n <br>\r\n <br>\r\n Количество микрофонов 1<br>\r\n <br>\r\n <br>\r\n <br>\r\n Емкость аккумулятора 48 мА·ч<br>\r\n <br>\r\n <br>\r\n <br>\r\n Время работы 30 ч<br>\r\n <br>\r\n <br>\r\n <br>\r\n Время зарядки 3 ч<br>\r\n <br>\r\n <br>\r\n Время зарядки кейса 3 ч<br>\r\n <br>\r\n <br>\r\n <br>\r\n Тип зарядки кейса USB Type-C, беспроводная зарядка<br>\r\n <br>\r\n <br>\r\n <br>\r\n Вес (одного наушника) 5.4 г<br>\r\n <br>\r\n <br>\r\n <br>\r\n Дополнительная информация беспроводная зарядка<br>\r\n <br>\r\n <br>\r\n <br>",
+      "clean_text": "Бренд Samsung\nТип беспроводные наушники\nВерсия Global\nКонструкция внутриканальные\nБеспроводные интерфейсы Bluetooth\nМаксимальная воспроизводимая частота 40000 Гц\nТехнология динамические\nСистема активного шумоподавления (ANC) да\nМинимальная воспроизводимая частота 20 Гц\nОсобенности шумоподавление\nИгровая гарнитура нет\nТип акустического оформлениязакрытые\nТип крепления без крепления\nКоличество драйверов 2\nКласс защиты (IP) IP57\nКомплектация Кейс для зарядки; Кабель для зарядки USB Type-C\nРазъем штекера USB Type-C\nДлина кабеля 1 м\nВерсия Bluetooth 5.4\nПоддерживаемые кодеки AAC, SBC\nКоличество микрофонов 1\nЕмкость аккумулятора 48 мА·ч\nВремя работы 30 ч\nВремя зарядки 3 ч\nВремя зарядки кейса 3 ч\nТип зарядки кейса USB Type-C, беспроводная зарядка\nВес (одного наушника) 5.4 г\nДополнительная информация беспроводная зарядка"
+    }
+  },
+  "file_inputs": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10157",
+          "name": "optimize (81).webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "248680",
+          "width": "1970",
+          "height": "2000",
+          "input_name": "PROP[15][5499420]",
+          "real_url": "https://rbs-store.ru/upload/iblock/bd5/vtho0u8jjjxfc0fa1ti31tupex4np59o.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/bd5/200_200_1/vtho0u8jjjxfc0fa1ti31tupex4np59o.webp"
+        },
+        {
+          "file_id": "10158",
+          "name": "optimize (85).webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "58822",
+          "width": "1300",
+          "height": "1300",
+          "input_name": "PROP[15][5499421]",
+          "real_url": "https://rbs-store.ru/upload/iblock/5eb/wzqfb1j60aenezf1l1x21ag7kjd9d3zg.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/5eb/200_200_1/wzqfb1j60aenezf1l1x21ag7kjd9d3zg.webp"
+        },
+        {
+          "file_id": "10159",
+          "name": "optimize (84).webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "36688",
+          "width": "1300",
+          "height": "1300",
+          "input_name": "PROP[15][5499422]",
+          "real_url": "https://rbs-store.ru/upload/iblock/6fe/236gcfbohxofwr7ttozyv3b88zwcase2.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/6fe/200_200_1/236gcfbohxofwr7ttozyv3b88zwcase2.webp"
+        },
+        {
+          "file_id": "10160",
+          "name": "optimize (83).webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "42756",
+          "width": "1300",
+          "height": "1300",
+          "input_name": "PROP[15][5499423]",
+          "real_url": "https://rbs-store.ru/upload/iblock/aa0/9ogbkwfy2w63b9e62sk18j4naj8axma5.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/aa0/200_200_1/9ogbkwfy2w63b9e62sk18j4naj8axma5.webp"
+        },
+        {
+          "file_id": "10161",
+          "name": "optimize (82).webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "40906",
+          "width": "1300",
+          "height": "1300",
+          "input_name": "PROP[15][5499424]",
+          "real_url": "https://rbs-store.ru/upload/iblock/761/cfas7sbu7aq6bi7zatnscplv8elj2fdr.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/761/200_200_1/cfas7sbu7aq6bi7zatnscplv8elj2fdr.webp"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "field_name": "PROP[15][n#IND#]",
+      "row_id": "tr_PROPERTY_15",
+      "title": "tr_PROPERTY_15",
+      "files": [
+        {
+          "file_id": "10157",
+          "name": "optimize (81).webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "248680",
+          "width": "1970",
+          "height": "2000",
+          "input_name": "PROP[15][5499420]",
+          "real_url": "https://rbs-store.ru/upload/iblock/bd5/vtho0u8jjjxfc0fa1ti31tupex4np59o.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/bd5/200_200_1/vtho0u8jjjxfc0fa1ti31tupex4np59o.webp",
+          "local_path": "photos/tr_PROPERTY_15/001_optimize _81_.webp"
+        },
+        {
+          "file_id": "10158",
+          "name": "optimize (85).webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "58822",
+          "width": "1300",
+          "height": "1300",
+          "input_name": "PROP[15][5499421]",
+          "real_url": "https://rbs-store.ru/upload/iblock/5eb/wzqfb1j60aenezf1l1x21ag7kjd9d3zg.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/5eb/200_200_1/wzqfb1j60aenezf1l1x21ag7kjd9d3zg.webp",
+          "local_path": "photos/tr_PROPERTY_15/002_optimize _85_.webp"
+        },
+        {
+          "file_id": "10159",
+          "name": "optimize (84).webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "36688",
+          "width": "1300",
+          "height": "1300",
+          "input_name": "PROP[15][5499422]",
+          "real_url": "https://rbs-store.ru/upload/iblock/6fe/236gcfbohxofwr7ttozyv3b88zwcase2.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/6fe/200_200_1/236gcfbohxofwr7ttozyv3b88zwcase2.webp",
+          "local_path": "photos/tr_PROPERTY_15/003_optimize _84_.webp"
+        },
+        {
+          "file_id": "10160",
+          "name": "optimize (83).webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "42756",
+          "width": "1300",
+          "height": "1300",
+          "input_name": "PROP[15][5499423]",
+          "real_url": "https://rbs-store.ru/upload/iblock/aa0/9ogbkwfy2w63b9e62sk18j4naj8axma5.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/aa0/200_200_1/9ogbkwfy2w63b9e62sk18j4naj8axma5.webp",
+          "local_path": "photos/tr_PROPERTY_15/004_optimize _83_.webp"
+        },
+        {
+          "file_id": "10161",
+          "name": "optimize (82).webp",
+          "description": "",
+          "type": "image/webp",
+          "size": "40906",
+          "width": "1300",
+          "height": "1300",
+          "input_name": "PROP[15][5499424]",
+          "real_url": "https://rbs-store.ru/upload/iblock/761/cfas7sbu7aq6bi7zatnscplv8elj2fdr.webp",
+          "preview_url": "https://rbs-store.ru/upload/resize_cache/iblock/761/200_200_1/cfas7sbu7aq6bi7zatnscplv8elj2fdr.webp",
+          "local_path": "photos/tr_PROPERTY_15/005_optimize _82_.webp"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://rbs-store.ru/upload/iblock/bd5/vtho0u8jjjxfc0fa1ti31tupex4np59o.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/bd5/vtho0u8jjjxfc0fa1ti31tupex4np59o.webp",
+      "name": "optimize (81).webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/001_optimize _81_.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/5eb/wzqfb1j60aenezf1l1x21ag7kjd9d3zg.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/5eb/wzqfb1j60aenezf1l1x21ag7kjd9d3zg.webp",
+      "name": "optimize (85).webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/002_optimize _85_.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/6fe/236gcfbohxofwr7ttozyv3b88zwcase2.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/6fe/236gcfbohxofwr7ttozyv3b88zwcase2.webp",
+      "name": "optimize (84).webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/003_optimize _84_.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/aa0/9ogbkwfy2w63b9e62sk18j4naj8axma5.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/aa0/9ogbkwfy2w63b9e62sk18j4naj8axma5.webp",
+      "name": "optimize (83).webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/004_optimize _83_.webp"
+    },
+    {
+      "url": "https://rbs-store.ru/upload/iblock/761/cfas7sbu7aq6bi7zatnscplv8elj2fdr.webp",
+      "normalized_url": "https://rbs-store.ru/upload/iblock/761/cfas7sbu7aq6bi7zatnscplv8elj2fdr.webp",
+      "name": "optimize (82).webp",
+      "source": "file_input",
+      "group_title": "tr_PROPERTY_15",
+      "field_name": "PROP[15][n#IND#]",
+      "local_path": "photos/tr_PROPERTY_15/005_optimize _82_.webp"
+    }
+  ],
+  "page_photo_candidates": []
+}

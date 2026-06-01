@@ -1,0 +1,132 @@
+{
+  "name": "Sony PlayStation 5 Slim Digital Edition 1TB (без дисковода)",
+  "description": "Приготовьтесь встречать новую PlayStation 5 Slim.\nОна станет улучшенной во многих отношениях версией классической модели PS5, которая сможет предложить высокую скорость работы, более емкий накопитель для хранения игр и иных данных, а также ряд других фишек. Ее главные особенности - новый форм-фактор, который обеспечивает больший выбор и гибкость, а также подключаемый привод Blu-ray Ultra HD и твердотельный накопитель емкостью 1 ТБ. А обновленный дизайн с 4 боковыми панелями позволит легко персонализировать свою консоль и сделать ее неотъемлемой частью игровой зоны. И при этом она сохранит все те преимущества, благодаря которым уже успела завоевать любовь геймеров по всему миру.\nВсе вместе это делает PlayStation 5 Slim привлекательной для игроков настолько, насколько это вообще возможно.",
+  "short_description": "Приготовьтесь встречать новую PlayStation 5 Slim.",
+  "regular_price": "50990",
+  "sale_price": "46990",
+  "sku": "sony-playstation-5-slim-digital-edition-bez-diskovoda",
+  "stock_quantity": null,
+  "categories": [
+    "Игры > Игровые консоли > Sony PlayStation"
+  ],
+  "image": "photos/tr_PROPERTY_15/001_Снимок экрана 2025-04-07 в 02.28.04.png",
+  "gallery": [
+    "photos/tr_PROPERTY_15/002_Снимок экрана 2025-04-07 в 02.28.22.png",
+    "photos/tr_PROPERTY_15/003_Снимок экрана 2025-04-07 в 02.28.36.png",
+    "photos/tr_PROPERTY_15/004_Снимок экрана 2025-04-07 в 02.28.47.png",
+    "photos/tr_PROPERTY_15/005_Снимок экрана 2025-04-07 в 02.29.07.png",
+    "photos/tr_PROPERTY_15/006_Снимок экрана 2025-04-07 в 02.29.25.png"
+  ],
+  "attributes": [
+    {
+      "name": "Цвет",
+      "options": [
+        "Белый"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 1
+    },
+    {
+      "name": "Рекомендуемый возраст",
+      "options": [
+        "12+"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 2
+    },
+    {
+      "name": "Подсветка и индикация",
+      "options": [
+        "Да"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 3
+    },
+    {
+      "name": "Встроенная память",
+      "options": [
+        "825 ГБ"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 4
+    },
+    {
+      "name": "Дополнительные функции",
+      "options": [
+        "Процессор: 8-ядерный AMD 3.50 МГц. Производительность системы: 10.3 терафлоп. Графический процессор: AMD Custom RDNA2. Объем оперативной памяти: 16384 Мб. VRR со спецификацией HDMI версии 2. Поддержка телевизоров 8K. Поддержка 3D."
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 5
+    },
+    {
+      "name": "Встроенный динамик",
+      "options": [
+        "Да"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 6
+    },
+    {
+      "name": "Индикация включения",
+      "options": [
+        "Да"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 7
+    },
+    {
+      "name": "Страна производителя",
+      "options": [
+        "Китай"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 8
+    },
+    {
+      "name": "Гарантия, мес",
+      "options": [
+        "12"
+      ],
+      "visible": true,
+      "variation": false,
+      "position": 9
+    }
+  ],
+  "meta": [
+    {
+      "key": "source_product_id",
+      "value": 2525
+    },
+    {
+      "key": "product_key",
+      "value": "2525_Sony PlayStation 5 Slim Digital Edition 1TB _без дисковода"
+    },
+    {
+      "key": "source_product_json_path",
+      "value": "2525_Sony PlayStation 5 Slim Digital Edition 1TB _без дисковода\\etl\\product.json"
+    },
+    {
+      "key": "source_page_html_path",
+      "value": "2525_Sony PlayStation 5 Slim Digital Edition 1TB _без дисковода\\raw\\page.html"
+    },
+    {
+      "key": "property_31_id",
+      "value": 1445
+    }
+  ],
+  "tags": [],
+  "status": "draft",
+  "weight": null,
+  "length": null,
+  "width": null,
+  "height": null,
+  "mapping_source": "mapping.php"
+}

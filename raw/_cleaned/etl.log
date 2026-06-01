@@ -1,0 +1,1525 @@
+2026-04-08 15:07:27,978 | INFO | Batch started | root=C:\Users\PC\Desktop\raw | files=507 | timeout=5s | inter_file_delay=5s | log=C:\Users\PC\Desktop\raw\_cleaned\etl.log | mapping=C:\Users\PC\Desktop\raw\mapping.php | mapping_keys=41
+2026-04-08 15:07:27,979 | INFO | Processing file 1/507 | product_key=1832_Apple iPhone 16 Pro Max 256GB Desert Titanium
+2026-04-08 15:07:28,381 | INFO | Processed successfully | product_key=1832_Apple iPhone 16 Pro Max 256GB Desert Titanium | product_id=1832 | specs=51 | photos=1
+2026-04-08 15:07:28,382 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:07:33,385 | INFO | Processing file 2/507 | product_key=1833_Apple iPhone 16 Pro Max 256GB Natural Titanium
+2026-04-08 15:07:33,451 | INFO | Processed successfully | product_key=1833_Apple iPhone 16 Pro Max 256GB Natural Titanium | product_id=1833 | specs=51 | photos=1
+2026-04-08 15:07:33,452 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:07:38,459 | INFO | Processing file 3/507 | product_key=1834_Apple iPhone 16 Pro Max 256GB White Titanium
+2026-04-08 15:07:38,524 | INFO | Processed successfully | product_key=1834_Apple iPhone 16 Pro Max 256GB White Titanium | product_id=1834 | specs=51 | photos=1
+2026-04-08 15:07:38,524 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:07:43,525 | INFO | Processing file 4/507 | product_key=1835_Apple iPhone 16 Pro Max 256GB Black Titanium
+2026-04-08 15:07:43,581 | INFO | Processed successfully | product_key=1835_Apple iPhone 16 Pro Max 256GB Black Titanium | product_id=1835 | specs=51 | photos=1
+2026-04-08 15:07:43,582 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:07:48,585 | INFO | Processing file 5/507 | product_key=1836_Apple iPhone 16 Pro Max 512GB Desert Titanium
+2026-04-08 15:07:48,620 | INFO | Processed successfully | product_key=1836_Apple iPhone 16 Pro Max 512GB Desert Titanium | product_id=1836 | specs=51 | photos=1
+2026-04-08 15:07:48,620 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:07:53,624 | INFO | Processing file 6/507 | product_key=2365_Apple iPhone 16 Pro Max 512GB Black Titanium
+2026-04-08 15:07:53,657 | INFO | Processed successfully | product_key=2365_Apple iPhone 16 Pro Max 512GB Black Titanium | product_id=2365 | specs=51 | photos=1
+2026-04-08 15:07:53,658 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:07:58,671 | INFO | Processing file 7/507 | product_key=2366_Apple iPhone 16 Pro Max 512GB White Titanium
+2026-04-08 15:07:58,716 | INFO | Processed successfully | product_key=2366_Apple iPhone 16 Pro Max 512GB White Titanium | product_id=2366 | specs=51 | photos=1
+2026-04-08 15:07:58,717 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:08:03,719 | INFO | Processing file 8/507 | product_key=2367_Apple iPhone 16 Pro Max 512GB Natural Titanium
+2026-04-08 15:08:03,746 | INFO | Processed successfully | product_key=2367_Apple iPhone 16 Pro Max 512GB Natural Titanium | product_id=2367 | specs=51 | photos=1
+2026-04-08 15:08:03,747 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:08:08,782 | INFO | Processing file 9/507 | product_key=2369_Apple iPhone 16 Pro Max 1TB Black Titanium
+2026-04-08 15:08:08,852 | INFO | Processed successfully | product_key=2369_Apple iPhone 16 Pro Max 1TB Black Titanium | product_id=2369 | specs=51 | photos=1
+2026-04-08 15:08:08,852 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:08:13,866 | INFO | Processing file 10/507 | product_key=2370_Apple iPhone 16 Pro Max 1TB Desert Titanium
+2026-04-08 15:08:13,899 | INFO | Processed successfully | product_key=2370_Apple iPhone 16 Pro Max 1TB Desert Titanium | product_id=2370 | specs=51 | photos=1
+2026-04-08 15:08:13,900 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:08:18,912 | INFO | Processing file 11/507 | product_key=2371_Apple iPhone 16 Pro Max 1TB Natural Titanium
+2026-04-08 15:08:18,989 | INFO | Processed successfully | product_key=2371_Apple iPhone 16 Pro Max 1TB Natural Titanium | product_id=2371 | specs=51 | photos=1
+2026-04-08 15:08:18,990 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:08:24,002 | INFO | Processing file 12/507 | product_key=2372_Apple iPhone 16 Pro Max 1TB White Titanium
+2026-04-08 15:08:24,075 | INFO | Processed successfully | product_key=2372_Apple iPhone 16 Pro Max 1TB White Titanium | product_id=2372 | specs=51 | photos=1
+2026-04-08 15:08:24,076 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:08:29,089 | INFO | Processing file 13/507 | product_key=2373_Apple iPhone 16 Pro 128GB Black Titanium
+2026-04-08 15:08:29,130 | INFO | Processed successfully | product_key=2373_Apple iPhone 16 Pro 128GB Black Titanium | product_id=2373 | specs=51 | photos=1
+2026-04-08 15:08:29,131 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:08:34,141 | INFO | Processing file 14/507 | product_key=2374_Apple iPhone 16 Pro 128GB Desert Titanium
+2026-04-08 15:08:34,192 | INFO | Processed successfully | product_key=2374_Apple iPhone 16 Pro 128GB Desert Titanium | product_id=2374 | specs=51 | photos=1
+2026-04-08 15:08:34,192 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:08:39,197 | INFO | Processing file 15/507 | product_key=2375_Apple iPhone 16 Pro 128GB Natural Titanium
+2026-04-08 15:08:39,251 | INFO | Processed successfully | product_key=2375_Apple iPhone 16 Pro 128GB Natural Titanium | product_id=2375 | specs=51 | photos=1
+2026-04-08 15:08:39,252 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:08:44,262 | INFO | Processing file 16/507 | product_key=2376_Apple iPhone 16 Pro 128GB White Titanium
+2026-04-08 15:08:44,318 | INFO | Processed successfully | product_key=2376_Apple iPhone 16 Pro 128GB White Titanium | product_id=2376 | specs=51 | photos=1
+2026-04-08 15:08:44,319 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:08:49,334 | INFO | Processing file 17/507 | product_key=2377_Apple iPhone 16 Pro 256GB Black Titanium
+2026-04-08 15:08:49,392 | INFO | Processed successfully | product_key=2377_Apple iPhone 16 Pro 256GB Black Titanium | product_id=2377 | specs=51 | photos=1
+2026-04-08 15:08:49,393 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:08:54,398 | INFO | Processing file 18/507 | product_key=2378_Apple iPhone 16 Pro 256GB Desert Titanium
+2026-04-08 15:08:54,469 | INFO | Processed successfully | product_key=2378_Apple iPhone 16 Pro 256GB Desert Titanium | product_id=2378 | specs=51 | photos=1
+2026-04-08 15:08:54,470 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:08:59,471 | INFO | Processing file 19/507 | product_key=2379_Apple iPhone 16 Pro 256GB Natural Titanium
+2026-04-08 15:08:59,519 | INFO | Processed successfully | product_key=2379_Apple iPhone 16 Pro 256GB Natural Titanium | product_id=2379 | specs=51 | photos=1
+2026-04-08 15:08:59,519 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:09:04,533 | INFO | Processing file 20/507 | product_key=2380_Apple iPhone 16 Pro 256GB White Titanium
+2026-04-08 15:09:04,562 | INFO | Processed successfully | product_key=2380_Apple iPhone 16 Pro 256GB White Titanium | product_id=2380 | specs=51 | photos=1
+2026-04-08 15:09:04,562 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:09:09,575 | INFO | Processing file 21/507 | product_key=2381_Apple iPhone 16 Pro 512GB Black Titanium
+2026-04-08 15:09:09,625 | INFO | Processed successfully | product_key=2381_Apple iPhone 16 Pro 512GB Black Titanium | product_id=2381 | specs=51 | photos=1
+2026-04-08 15:09:09,625 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:09:14,632 | INFO | Processing file 22/507 | product_key=2382_Apple iPhone 16 Pro 512GB Desert Titanium
+2026-04-08 15:09:14,663 | INFO | Processed successfully | product_key=2382_Apple iPhone 16 Pro 512GB Desert Titanium | product_id=2382 | specs=51 | photos=1
+2026-04-08 15:09:14,664 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:09:19,676 | INFO | Processing file 23/507 | product_key=2383_Apple iPhone 16 Pro 512GB Natural Titanium
+2026-04-08 15:09:19,721 | INFO | Processed successfully | product_key=2383_Apple iPhone 16 Pro 512GB Natural Titanium | product_id=2383 | specs=51 | photos=1
+2026-04-08 15:09:19,721 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:09:24,729 | INFO | Processing file 24/507 | product_key=2384_Apple iPhone 16 Pro 512GB White Titanium
+2026-04-08 15:09:24,760 | INFO | Processed successfully | product_key=2384_Apple iPhone 16 Pro 512GB White Titanium | product_id=2384 | specs=51 | photos=1
+2026-04-08 15:09:24,761 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:09:29,770 | INFO | Processing file 25/507 | product_key=2385_Apple iPhone 16 Pro 1TB Black Titanium
+2026-04-08 15:09:29,843 | INFO | Processed successfully | product_key=2385_Apple iPhone 16 Pro 1TB Black Titanium | product_id=2385 | specs=51 | photos=1
+2026-04-08 15:09:29,843 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:09:34,856 | INFO | Processing file 26/507 | product_key=2386_Apple iPhone 16 Pro 1TB Desert Titanium
+2026-04-08 15:09:34,925 | INFO | Processed successfully | product_key=2386_Apple iPhone 16 Pro 1TB Desert Titanium | product_id=2386 | specs=51 | photos=1
+2026-04-08 15:09:34,926 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:09:39,940 | INFO | Processing file 27/507 | product_key=2387_Apple iPhone 16 Pro 1TB Natural Titanium
+2026-04-08 15:09:39,964 | INFO | Processed successfully | product_key=2387_Apple iPhone 16 Pro 1TB Natural Titanium | product_id=2387 | specs=51 | photos=1
+2026-04-08 15:09:39,965 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:09:44,966 | INFO | Processing file 28/507 | product_key=2388_Apple iPhone 16 Pro 1TB White Titanium
+2026-04-08 15:09:45,010 | INFO | Processed successfully | product_key=2388_Apple iPhone 16 Pro 1TB White Titanium | product_id=2388 | specs=51 | photos=1
+2026-04-08 15:09:45,011 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:09:50,035 | INFO | Processing file 29/507 | product_key=2389_Apple iPhone 16 128GB Black
+2026-04-08 15:09:50,112 | INFO | Processed successfully | product_key=2389_Apple iPhone 16 128GB Black | product_id=2389 | specs=51 | photos=1
+2026-04-08 15:09:50,113 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:09:55,118 | INFO | Processing file 30/507 | product_key=2390_Apple iPhone 16 128GB Teal
+2026-04-08 15:09:55,165 | INFO | Processed successfully | product_key=2390_Apple iPhone 16 128GB Teal | product_id=2390 | specs=51 | photos=1
+2026-04-08 15:09:55,168 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:10:00,181 | INFO | Processing file 31/507 | product_key=2391_Apple iPhone 16 128GB Pink
+2026-04-08 15:10:00,258 | INFO | Processed successfully | product_key=2391_Apple iPhone 16 128GB Pink | product_id=2391 | specs=51 | photos=1
+2026-04-08 15:10:00,259 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:10:05,271 | INFO | Processing file 32/507 | product_key=2392_Apple iPhone 16 128GB White
+2026-04-08 15:10:05,359 | INFO | Processed successfully | product_key=2392_Apple iPhone 16 128GB White | product_id=2392 | specs=51 | photos=1
+2026-04-08 15:10:05,360 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:10:10,369 | INFO | Processing file 33/507 | product_key=2393_Apple iPhone 16 128GB Ultramarine
+2026-04-08 15:10:10,413 | INFO | Processed successfully | product_key=2393_Apple iPhone 16 128GB Ultramarine | product_id=2393 | specs=51 | photos=1
+2026-04-08 15:10:10,414 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:10:15,429 | INFO | Processing file 34/507 | product_key=2394_Apple iPhone 16 256GB Black
+2026-04-08 15:10:15,490 | INFO | Processed successfully | product_key=2394_Apple iPhone 16 256GB Black | product_id=2394 | specs=51 | photos=1
+2026-04-08 15:10:15,491 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:10:20,498 | INFO | Processing file 35/507 | product_key=2395_Apple iPhone 16 256GB Teal
+2026-04-08 15:10:20,566 | INFO | Processed successfully | product_key=2395_Apple iPhone 16 256GB Teal | product_id=2395 | specs=51 | photos=1
+2026-04-08 15:10:20,566 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:10:25,579 | INFO | Processing file 36/507 | product_key=2396_Apple iPhone 16 256GB Pink
+2026-04-08 15:10:25,613 | INFO | Processed successfully | product_key=2396_Apple iPhone 16 256GB Pink | product_id=2396 | specs=51 | photos=1
+2026-04-08 15:10:25,613 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:10:30,627 | INFO | Processing file 37/507 | product_key=2397_Apple iPhone 16 256GB White
+2026-04-08 15:10:30,689 | INFO | Processed successfully | product_key=2397_Apple iPhone 16 256GB White | product_id=2397 | specs=51 | photos=1
+2026-04-08 15:10:30,690 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:10:35,705 | INFO | Processing file 38/507 | product_key=2398_Apple iPhone 16 256GB Ultramarine
+2026-04-08 15:10:35,727 | INFO | Processed successfully | product_key=2398_Apple iPhone 16 256GB Ultramarine | product_id=2398 | specs=51 | photos=1
+2026-04-08 15:10:35,727 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:10:40,736 | INFO | Processing file 39/507 | product_key=2399_Apple iPhone 16 512GB Black
+2026-04-08 15:10:40,763 | INFO | Processed successfully | product_key=2399_Apple iPhone 16 512GB Black | product_id=2399 | specs=51 | photos=1
+2026-04-08 15:10:40,764 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:10:45,766 | INFO | Processing file 40/507 | product_key=2400_Apple iPhone 16 512GB Teal
+2026-04-08 15:10:45,828 | INFO | Processed successfully | product_key=2400_Apple iPhone 16 512GB Teal | product_id=2400 | specs=51 | photos=1
+2026-04-08 15:10:45,828 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:10:50,834 | INFO | Processing file 41/507 | product_key=2401_Apple iPhone 16 512GB White
+2026-04-08 15:10:50,872 | INFO | Processed successfully | product_key=2401_Apple iPhone 16 512GB White | product_id=2401 | specs=51 | photos=1
+2026-04-08 15:10:50,873 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:10:55,879 | INFO | Processing file 42/507 | product_key=2402_Apple iPhone 16 512GB Pink
+2026-04-08 15:10:55,934 | INFO | Processed successfully | product_key=2402_Apple iPhone 16 512GB Pink | product_id=2402 | specs=51 | photos=1
+2026-04-08 15:10:55,934 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:11:00,949 | INFO | Processing file 43/507 | product_key=2403_Apple iPhone 16 512GB Ultramarine
+2026-04-08 15:11:00,986 | INFO | Processed successfully | product_key=2403_Apple iPhone 16 512GB Ultramarine | product_id=2403 | specs=51 | photos=1
+2026-04-08 15:11:00,991 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:11:06,006 | INFO | Processing file 44/507 | product_key=2404_Apple iPhone 15 128GB Black
+2026-04-08 15:11:06,044 | INFO | Processed successfully | product_key=2404_Apple iPhone 15 128GB Black | product_id=2404 | specs=51 | photos=1
+2026-04-08 15:11:06,044 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:11:11,060 | INFO | Processing file 45/507 | product_key=2405_Apple iPhone 15 128GB Green
+2026-04-08 15:11:11,110 | INFO | Processed successfully | product_key=2405_Apple iPhone 15 128GB Green | product_id=2405 | specs=51 | photos=1
+2026-04-08 15:11:11,110 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:11:16,118 | INFO | Processing file 46/507 | product_key=2406_Apple iPhone 15 128GB Pink
+2026-04-08 15:11:16,160 | INFO | Processed successfully | product_key=2406_Apple iPhone 15 128GB Pink | product_id=2406 | specs=51 | photos=1
+2026-04-08 15:11:16,161 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:11:21,169 | INFO | Processing file 47/507 | product_key=2407_Apple iPhone 15 128GB Yellow
+2026-04-08 15:11:21,253 | INFO | Processed successfully | product_key=2407_Apple iPhone 15 128GB Yellow | product_id=2407 | specs=51 | photos=1
+2026-04-08 15:11:21,254 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:11:26,269 | INFO | Processing file 48/507 | product_key=2408_Apple iPhone 15 128GB Blue
+2026-04-08 15:11:26,455 | INFO | Processed successfully | product_key=2408_Apple iPhone 15 128GB Blue | product_id=2408 | specs=51 | photos=1
+2026-04-08 15:11:26,457 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:11:31,464 | INFO | Processing file 49/507 | product_key=2409_Apple iPhone 15 256GB Black
+2026-04-08 15:11:31,663 | INFO | Processed successfully | product_key=2409_Apple iPhone 15 256GB Black | product_id=2409 | specs=51 | photos=1
+2026-04-08 15:11:31,663 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:11:36,675 | INFO | Processing file 50/507 | product_key=2410_Apple iPhone 15 256GB Green
+2026-04-08 15:11:36,728 | INFO | Processed successfully | product_key=2410_Apple iPhone 15 256GB Green | product_id=2410 | specs=51 | photos=1
+2026-04-08 15:11:36,728 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:11:41,743 | INFO | Processing file 51/507 | product_key=2411_Apple iPhone 15 256GB Pink
+2026-04-08 15:11:42,099 | INFO | Processed successfully | product_key=2411_Apple iPhone 15 256GB Pink | product_id=2411 | specs=51 | photos=1
+2026-04-08 15:11:42,106 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:11:47,121 | INFO | Processing file 52/507 | product_key=2412_Apple iPhone 15 256GB Yellow
+2026-04-08 15:11:47,194 | INFO | Processed successfully | product_key=2412_Apple iPhone 15 256GB Yellow | product_id=2412 | specs=51 | photos=1
+2026-04-08 15:11:47,194 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:11:52,202 | INFO | Processing file 53/507 | product_key=2413_Apple iPhone 15 256GB Blue
+2026-04-08 15:11:52,241 | INFO | Processed successfully | product_key=2413_Apple iPhone 15 256GB Blue | product_id=2413 | specs=51 | photos=1
+2026-04-08 15:11:52,241 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:11:57,244 | INFO | Processing file 54/507 | product_key=2414_Apple iPhone 13 128GB Midnight
+2026-04-08 15:11:57,284 | INFO | Processed successfully | product_key=2414_Apple iPhone 13 128GB Midnight | product_id=2414 | specs=51 | photos=1
+2026-04-08 15:11:57,285 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:12:02,317 | INFO | Processing file 55/507 | product_key=2417_Apple iPhone 13 128GB Starlight
+2026-04-08 15:12:02,394 | INFO | Processed successfully | product_key=2417_Apple iPhone 13 128GB Starlight | product_id=2417 | specs=51 | photos=1
+2026-04-08 15:12:02,394 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:12:07,395 | INFO | Processing file 56/507 | product_key=2418_Apple iPhone 13 128GB Blue
+2026-04-08 15:12:07,473 | INFO | Processed successfully | product_key=2418_Apple iPhone 13 128GB Blue | product_id=2418 | specs=51 | photos=1
+2026-04-08 15:12:07,474 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:12:12,483 | INFO | Processing file 57/507 | product_key=2424_Apple iPhone 14 128GB Midnight
+2026-04-08 15:12:12,513 | INFO | Processed successfully | product_key=2424_Apple iPhone 14 128GB Midnight | product_id=2424 | specs=51 | photos=1
+2026-04-08 15:12:12,514 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:12:17,527 | INFO | Processing file 58/507 | product_key=2425_Apple iPhone 14 128GB Purple
+2026-04-08 15:12:17,604 | INFO | Processed successfully | product_key=2425_Apple iPhone 14 128GB Purple | product_id=2425 | specs=51 | photos=1
+2026-04-08 15:12:17,604 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:12:22,620 | INFO | Processing file 59/507 | product_key=2426_Apple iPhone 14 128GB Blue
+2026-04-08 15:12:22,724 | INFO | Processed successfully | product_key=2426_Apple iPhone 14 128GB Blue | product_id=2426 | specs=51 | photos=1
+2026-04-08 15:12:22,724 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:12:27,731 | INFO | Processing file 60/507 | product_key=2427_Apple iPhone 14 128GB Starlight
+2026-04-08 15:12:27,805 | INFO | Processed successfully | product_key=2427_Apple iPhone 14 128GB Starlight | product_id=2427 | specs=51 | photos=1
+2026-04-08 15:12:27,806 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:12:32,812 | INFO | Processing file 61/507 | product_key=2429_Apple iPhone 16 Plus 128GB Black
+2026-04-08 15:12:32,937 | INFO | Processed successfully | product_key=2429_Apple iPhone 16 Plus 128GB Black | product_id=2429 | specs=51 | photos=1
+2026-04-08 15:12:32,937 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:12:37,945 | INFO | Processing file 62/507 | product_key=2430_Apple iPhone 16 Plus 128GB White
+2026-04-08 15:12:37,977 | INFO | Processed successfully | product_key=2430_Apple iPhone 16 Plus 128GB White | product_id=2430 | specs=51 | photos=1
+2026-04-08 15:12:37,978 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:12:42,988 | INFO | Processing file 63/507 | product_key=2431_Apple iPhone 16 Plus 128GB Teal
+2026-04-08 15:12:43,028 | INFO | Processed successfully | product_key=2431_Apple iPhone 16 Plus 128GB Teal | product_id=2431 | specs=51 | photos=1
+2026-04-08 15:12:43,028 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:12:48,031 | INFO | Processing file 64/507 | product_key=2432_Apple iPhone 16 Plus 128GB Ultramarine
+2026-04-08 15:12:48,092 | INFO | Processed successfully | product_key=2432_Apple iPhone 16 Plus 128GB Ultramarine | product_id=2432 | specs=51 | photos=1
+2026-04-08 15:12:48,092 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:12:53,105 | INFO | Processing file 65/507 | product_key=2433_Apple iPhone 16 Plus 128GB Pink
+2026-04-08 15:12:53,169 | INFO | Processed successfully | product_key=2433_Apple iPhone 16 Plus 128GB Pink | product_id=2433 | specs=51 | photos=1
+2026-04-08 15:12:53,170 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:12:58,178 | INFO | Processing file 66/507 | product_key=2434_Apple iPhone 16 Plus 256GB Black
+2026-04-08 15:12:58,226 | INFO | Processed successfully | product_key=2434_Apple iPhone 16 Plus 256GB Black | product_id=2434 | specs=51 | photos=1
+2026-04-08 15:12:58,226 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:13:03,232 | INFO | Processing file 67/507 | product_key=2435_Apple iPhone 16 Plus 256GB White
+2026-04-08 15:13:03,299 | INFO | Processed successfully | product_key=2435_Apple iPhone 16 Plus 256GB White | product_id=2435 | specs=51 | photos=1
+2026-04-08 15:13:03,299 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:13:08,302 | INFO | Processing file 68/507 | product_key=2436_Apple iPhone 16 Plus 256GB Teal
+2026-04-08 15:13:08,328 | INFO | Processed successfully | product_key=2436_Apple iPhone 16 Plus 256GB Teal | product_id=2436 | specs=51 | photos=1
+2026-04-08 15:13:08,329 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:13:13,342 | INFO | Processing file 69/507 | product_key=2437_Apple iPhone 16 Plus 256GB Ultramarine
+2026-04-08 15:13:13,408 | INFO | Processed successfully | product_key=2437_Apple iPhone 16 Plus 256GB Ultramarine | product_id=2437 | specs=51 | photos=1
+2026-04-08 15:13:13,408 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:13:18,424 | INFO | Processing file 70/507 | product_key=2438_Apple iPhone 16 Plus 256GB Pink
+2026-04-08 15:13:18,490 | INFO | Processed successfully | product_key=2438_Apple iPhone 16 Plus 256GB Pink | product_id=2438 | specs=51 | photos=1
+2026-04-08 15:13:18,490 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:13:23,497 | INFO | Processing file 71/507 | product_key=2444_Apple iPhone 16e 128GB Black
+2026-04-08 15:13:23,567 | INFO | Processed successfully | product_key=2444_Apple iPhone 16e 128GB Black | product_id=2444 | specs=51 | photos=1
+2026-04-08 15:13:23,568 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:13:28,577 | INFO | Processing file 72/507 | product_key=2445_Apple iPhone 16e 128GB White
+2026-04-08 15:13:28,601 | INFO | Processed successfully | product_key=2445_Apple iPhone 16e 128GB White | product_id=2445 | specs=51 | photos=1
+2026-04-08 15:13:28,602 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:13:33,614 | INFO | Processing file 73/507 | product_key=2446_Apple iPhone 16e 256GB Black
+2026-04-08 15:13:33,685 | INFO | Processed successfully | product_key=2446_Apple iPhone 16e 256GB Black | product_id=2446 | specs=51 | photos=1
+2026-04-08 15:13:33,686 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:13:38,688 | INFO | Processing file 74/507 | product_key=2447_Apple iPhone 16e 256GB White
+2026-04-08 15:13:38,711 | INFO | Processed successfully | product_key=2447_Apple iPhone 16e 256GB White | product_id=2447 | specs=51 | photos=1
+2026-04-08 15:13:38,712 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:13:43,725 | INFO | Processing file 75/507 | product_key=2479_Apple MacBook Air 13.6 M3 8_256GB Midnight _MRXV3
+2026-04-08 15:13:43,752 | INFO | Processed successfully | product_key=2479_Apple MacBook Air 13.6 M3 8_256GB Midnight _MRXV3 | product_id=2479 | specs=45 | photos=5
+2026-04-08 15:13:43,753 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:13:48,764 | INFO | Processing file 76/507 | product_key=2480_Apple MacBook Air 13.6 M3 8_256GB Space Gray _MRXN3
+2026-04-08 15:13:48,830 | INFO | Processed successfully | product_key=2480_Apple MacBook Air 13.6 M3 8_256GB Space Gray _MRXN3 | product_id=2480 | specs=45 | photos=5
+2026-04-08 15:13:48,831 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:13:53,840 | INFO | Processing file 77/507 | product_key=2481_Apple MacBook Air 13.6 M3 8_256GB Starlight _MRXT3
+2026-04-08 15:13:53,881 | INFO | Processed successfully | product_key=2481_Apple MacBook Air 13.6 M3 8_256GB Starlight _MRXT3 | product_id=2481 | specs=45 | photos=4
+2026-04-08 15:13:53,882 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:13:58,898 | INFO | Processing file 78/507 | product_key=2482_Apple MacBook Air 13.6 M3 8_256GB Silver _MRXQ3
+2026-04-08 15:13:58,925 | INFO | Processed successfully | product_key=2482_Apple MacBook Air 13.6 M3 8_256GB Silver _MRXQ3 | product_id=2482 | specs=45 | photos=4
+2026-04-08 15:13:58,925 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:14:03,929 | INFO | Processing file 79/507 | product_key=2483_Apple MacBook Air 13.6 M3 8_512GB Midnight _MRXW3
+2026-04-08 15:14:03,966 | INFO | Processed successfully | product_key=2483_Apple MacBook Air 13.6 M3 8_512GB Midnight _MRXW3 | product_id=2483 | specs=45 | photos=5
+2026-04-08 15:14:03,967 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:14:08,974 | INFO | Processing file 80/507 | product_key=2485_Apple MacBook Air 13.6 M3 8_512GB Space Gray _MRXP3
+2026-04-08 15:14:09,006 | INFO | Processed successfully | product_key=2485_Apple MacBook Air 13.6 M3 8_512GB Space Gray _MRXP3 | product_id=2485 | specs=45 | photos=4
+2026-04-08 15:14:09,007 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:14:14,019 | INFO | Processing file 81/507 | product_key=2486_Apple MacBook Air 13.6 M3 8_512GB Starlight _MRXU3
+2026-04-08 15:14:14,084 | INFO | Processed successfully | product_key=2486_Apple MacBook Air 13.6 M3 8_512GB Starlight _MRXU3 | product_id=2486 | specs=45 | photos=4
+2026-04-08 15:14:14,111 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:14:19,120 | INFO | Processing file 82/507 | product_key=2487_Apple MacBook Air 13.6 M3 8_512GB Silver _MRXR3
+2026-04-08 15:14:19,170 | INFO | Processed successfully | product_key=2487_Apple MacBook Air 13.6 M3 8_512GB Silver _MRXR3 | product_id=2487 | specs=45 | photos=4
+2026-04-08 15:14:19,170 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:14:24,177 | INFO | Processing file 83/507 | product_key=2488_Apple MacBook Air 15 M3 8_512GB Midnight _MRYU3
+2026-04-08 15:14:24,227 | INFO | Processed successfully | product_key=2488_Apple MacBook Air 15 M3 8_512GB Midnight _MRYU3 | product_id=2488 | specs=45 | photos=4
+2026-04-08 15:14:24,233 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:14:29,247 | INFO | Processing file 84/507 | product_key=2489_Apple MacBook Air 15 M3 8_512GB Space Gray _MRYN3
+2026-04-08 15:14:29,317 | INFO | Processed successfully | product_key=2489_Apple MacBook Air 15 M3 8_512GB Space Gray _MRYN3 | product_id=2489 | specs=45 | photos=4
+2026-04-08 15:14:29,318 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:14:34,330 | INFO | Processing file 85/507 | product_key=2490_Apple MacBook Air 15 M3 8_512GB Starlight _MRYT3
+2026-04-08 15:14:34,367 | INFO | Processed successfully | product_key=2490_Apple MacBook Air 15 M3 8_512GB Starlight _MRYT3 | product_id=2490 | specs=45 | photos=4
+2026-04-08 15:14:34,368 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:14:39,381 | INFO | Processing file 86/507 | product_key=2491_Apple MacBook Air 15 M3 8_512GB Silver _MRYQ3
+2026-04-08 15:14:39,437 | INFO | Processed successfully | product_key=2491_Apple MacBook Air 15 M3 8_512GB Silver _MRYQ3 | product_id=2491 | specs=45 | photos=4
+2026-04-08 15:14:39,437 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:14:44,438 | INFO | Processing file 87/507 | product_key=2492_Apple MacBook Air 15 M3 8_256GB Midnight _MRYU3
+2026-04-08 15:14:44,498 | INFO | Processed successfully | product_key=2492_Apple MacBook Air 15 M3 8_256GB Midnight _MRYU3 | product_id=2492 | specs=45 | photos=4
+2026-04-08 15:14:44,498 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:14:49,513 | INFO | Processing file 88/507 | product_key=2493_Apple MacBook Air 15 M3 8_256GB Space Gray _MRYM3
+2026-04-08 15:14:49,538 | INFO | Processed successfully | product_key=2493_Apple MacBook Air 15 M3 8_256GB Space Gray _MRYM3 | product_id=2493 | specs=45 | photos=4
+2026-04-08 15:14:49,539 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:14:54,543 | INFO | Processing file 89/507 | product_key=2494_Apple MacBook Air 15 M3 8_256GB Starlight _MRYR3
+2026-04-08 15:14:54,565 | INFO | Processed successfully | product_key=2494_Apple MacBook Air 15 M3 8_256GB Starlight _MRYR3 | product_id=2494 | specs=45 | photos=4
+2026-04-08 15:14:54,566 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:14:59,573 | INFO | Processing file 90/507 | product_key=2495_Apple MacBook Air 15 M3 8_256GB Silver _MRYP3
+2026-04-08 15:14:59,596 | INFO | Processed successfully | product_key=2495_Apple MacBook Air 15 M3 8_256GB Silver _MRYP3 | product_id=2495 | specs=45 | photos=4
+2026-04-08 15:14:59,606 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:15:04,607 | INFO | Processing file 91/507 | product_key=2497_Наушники Apple AirPods 4
+2026-04-08 15:15:04,660 | INFO | Processed successfully | product_key=2497_Наушники Apple AirPods 4 | product_id=2497 | specs=15 | photos=3
+2026-04-08 15:15:04,661 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:15:09,667 | INFO | Processing file 92/507 | product_key=2498_Наушники Apple AirPods 4 _с функцией активного шумоподавления
+2026-04-08 15:15:09,696 | INFO | Processed successfully | product_key=2498_Наушники Apple AirPods 4 _с функцией активного шумоподавления | product_id=2498 | specs=15 | photos=3
+2026-04-08 15:15:09,697 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:15:14,702 | INFO | Processing file 93/507 | product_key=2502_Наушники Apple AirPods Max Midnight _Темная ночь_ _2024
+2026-04-08 15:15:14,725 | INFO | Processed successfully | product_key=2502_Наушники Apple AirPods Max Midnight _Темная ночь_ _2024 | product_id=2502 | specs=20 | photos=5
+2026-04-08 15:15:14,726 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:15:19,726 | INFO | Processing file 94/507 | product_key=2504_Наушники Apple AirPods Max Starlight _Сияющая звезда_ _2024
+2026-04-08 15:15:19,746 | INFO | Processed successfully | product_key=2504_Наушники Apple AirPods Max Starlight _Сияющая звезда_ _2024 | product_id=2504 | specs=20 | photos=5
+2026-04-08 15:15:19,747 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:15:24,758 | INFO | Processing file 95/507 | product_key=2505_Наушники Apple AirPods Max Purple _Фиолетовый_ _2024
+2026-04-08 15:15:24,784 | INFO | Processed successfully | product_key=2505_Наушники Apple AirPods Max Purple _Фиолетовый_ _2024 | product_id=2505 | specs=20 | photos=5
+2026-04-08 15:15:24,784 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:15:29,799 | INFO | Processing file 96/507 | product_key=2506_Наушники Apple AirPods Max Blue _Синий_ _2024
+2026-04-08 15:15:29,842 | INFO | Processed successfully | product_key=2506_Наушники Apple AirPods Max Blue _Синий_ _2024 | product_id=2506 | specs=20 | photos=5
+2026-04-08 15:15:29,843 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:15:34,913 | INFO | Processing file 97/507 | product_key=2507_Смарт-часы Apple Watch SE 2 _GPS_ 40mm Midnight Aluminum Case with Midnight Sport Band _Темная ночь
+2026-04-08 15:15:34,963 | INFO | Processed successfully | product_key=2507_Смарт-часы Apple Watch SE 2 _GPS_ 40mm Midnight Aluminum Case with Midnight Sport Band _Темная ночь | product_id=2507 | specs=29 | photos=4
+2026-04-08 15:15:34,964 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:15:39,974 | INFO | Processing file 98/507 | product_key=2508_Смарт-часы Apple Watch SE 2 _GPS_ 40mm Starlight Aluminum Case with Starlight Sport Band _Сияющая звезда
+2026-04-08 15:15:39,994 | INFO | Processed successfully | product_key=2508_Смарт-часы Apple Watch SE 2 _GPS_ 40mm Starlight Aluminum Case with Starlight Sport Band _Сияющая звезда | product_id=2508 | specs=29 | photos=5
+2026-04-08 15:15:39,995 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:15:44,998 | INFO | Processing file 99/507 | product_key=2509_Смарт-часы Apple Watch SE 2 _GPS_ 40mm Silver Aluminum Case with Storm Blue Sport Band _Серебристый
+2026-04-08 15:15:45,051 | INFO | Processed successfully | product_key=2509_Смарт-часы Apple Watch SE 2 _GPS_ 40mm Silver Aluminum Case with Storm Blue Sport Band _Серебристый | product_id=2509 | specs=29 | photos=4
+2026-04-08 15:15:45,052 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:15:50,056 | INFO | Processing file 100/507 | product_key=2510_Смарт-часы Apple Watch SE 2 _GPS_ 44mm Midnight Aluminum Case with Midnight Sport Band _Темная ночь
+2026-04-08 15:15:50,121 | INFO | Processed successfully | product_key=2510_Смарт-часы Apple Watch SE 2 _GPS_ 44mm Midnight Aluminum Case with Midnight Sport Band _Темная ночь | product_id=2510 | specs=29 | photos=4
+2026-04-08 15:15:50,122 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:15:55,133 | INFO | Processing file 101/507 | product_key=2511_Смарт-часы Apple Watch SE 2 _GPS_ 44mm Starlight Aluminum Case with Starlight Sport Band _Сияющая звезда
+2026-04-08 15:15:55,193 | INFO | Processed successfully | product_key=2511_Смарт-часы Apple Watch SE 2 _GPS_ 44mm Starlight Aluminum Case with Starlight Sport Band _Сияющая звезда | product_id=2511 | specs=29 | photos=4
+2026-04-08 15:15:55,193 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:16:00,208 | INFO | Processing file 102/507 | product_key=2512_Смарт-часы Apple Watch SE 2 _GPS_ 44mm Silver Aluminum Case with Storm Blue Sport Band _Серебристый
+2026-04-08 15:16:00,226 | INFO | Processed successfully | product_key=2512_Смарт-часы Apple Watch SE 2 _GPS_ 44mm Silver Aluminum Case with Storm Blue Sport Band _Серебристый | product_id=2512 | specs=29 | photos=4
+2026-04-08 15:16:00,227 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:16:05,234 | INFO | Processing file 103/507 | product_key=2513_Смарт-часы Apple Watch Series 10 _GPS_ 42mm Jet Black Aluminum Case with Black Sport Band _Черный
+2026-04-08 15:16:05,312 | INFO | Processed successfully | product_key=2513_Смарт-часы Apple Watch Series 10 _GPS_ 42mm Jet Black Aluminum Case with Black Sport Band _Черный | product_id=2513 | specs=20 | photos=3
+2026-04-08 15:16:05,315 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:16:10,327 | INFO | Processing file 104/507 | product_key=2514_Смарт-часы Apple Watch Series 10 _GPS_ 42mm Silver Aluminum Case with Denim Sport Band _Серебристый
+2026-04-08 15:16:10,348 | INFO | Processed successfully | product_key=2514_Смарт-часы Apple Watch Series 10 _GPS_ 42mm Silver Aluminum Case with Denim Sport Band _Серебристый | product_id=2514 | specs=20 | photos=3
+2026-04-08 15:16:10,348 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:16:15,353 | INFO | Processing file 105/507 | product_key=2515_Смарт-часы Apple Watch Series 10 _GPS_ 42mm Rose Gold Aluminum Case with Light Blush Sport Band _Розовое золото
+2026-04-08 15:16:15,382 | INFO | Processed successfully | product_key=2515_Смарт-часы Apple Watch Series 10 _GPS_ 42mm Rose Gold Aluminum Case with Light Blush Sport Band _Розовое золото | product_id=2515 | specs=20 | photos=3
+2026-04-08 15:16:15,382 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:16:20,394 | INFO | Processing file 106/507 | product_key=2519_Смарт-часы Apple Watch Series 10 _GPS_ 46mm Jet Black Aluminum Case with Black Sport Band _Черный
+2026-04-08 15:16:20,466 | INFO | Processed successfully | product_key=2519_Смарт-часы Apple Watch Series 10 _GPS_ 46mm Jet Black Aluminum Case with Black Sport Band _Черный | product_id=2519 | specs=20 | photos=3
+2026-04-08 15:16:20,466 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:16:25,473 | INFO | Processing file 107/507 | product_key=2520_Смарт-часы Apple Watch Series 10 _GPS_ 46mm Rose Gold Aluminum Case with Light Blush Sport Band _Розовое золото
+2026-04-08 15:16:25,540 | INFO | Processed successfully | product_key=2520_Смарт-часы Apple Watch Series 10 _GPS_ 46mm Rose Gold Aluminum Case with Light Blush Sport Band _Розовое золото | product_id=2520 | specs=20 | photos=3
+2026-04-08 15:16:25,540 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:16:30,552 | INFO | Processing file 108/507 | product_key=2521_Смарт-часы Apple Watch Series 10 _GPS_ 46mm Silver Aluminum Case with Denim Sport Band _Серебристый
+2026-04-08 15:16:30,580 | INFO | Processed successfully | product_key=2521_Смарт-часы Apple Watch Series 10 _GPS_ 46mm Silver Aluminum Case with Denim Sport Band _Серебристый | product_id=2521 | specs=20 | photos=3
+2026-04-08 15:16:30,581 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:16:35,589 | INFO | Processing file 109/507 | product_key=2525_Sony PlayStation 5 Slim Digital Edition 1TB _без дисковода
+2026-04-08 15:16:35,662 | INFO | Processed successfully | product_key=2525_Sony PlayStation 5 Slim Digital Edition 1TB _без дисковода | product_id=2525 | specs=9 | photos=6
+2026-04-08 15:16:35,663 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:16:40,667 | INFO | Processing file 110/507 | product_key=2526_Игровая консоль Sony Playstation 5 Slim 1TB _с дисководом
+2026-04-08 15:16:40,683 | INFO | Processed successfully | product_key=2526_Игровая консоль Sony Playstation 5 Slim 1TB _с дисководом | product_id=2526 | specs=9 | photos=4
+2026-04-08 15:16:40,683 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:16:45,699 | INFO | Processing file 111/507 | product_key=2527_Игровая консоль Sony Playstation 5 Pro 2TB
+2026-04-08 15:16:45,761 | INFO | Processed successfully | product_key=2527_Игровая консоль Sony Playstation 5 Pro 2TB | product_id=2527 | specs=9 | photos=4
+2026-04-08 15:16:45,762 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:16:50,772 | INFO | Processing file 112/507 | product_key=2568_Samsung Galaxy S25 5G 12_256Gb Global Navy
+2026-04-08 15:16:50,803 | INFO | Processed successfully | product_key=2568_Samsung Galaxy S25 5G 12_256Gb Global Navy | product_id=2568 | specs=36 | photos=6
+2026-04-08 15:16:50,803 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:16:55,815 | INFO | Processing file 113/507 | product_key=2570_Samsung Galaxy S25 5G 12_256Gb Global Silver Shadow
+2026-04-08 15:16:55,936 | INFO | Processed successfully | product_key=2570_Samsung Galaxy S25 5G 12_256Gb Global Silver Shadow | product_id=2570 | specs=36 | photos=6
+2026-04-08 15:16:55,937 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:17:00,938 | INFO | Processing file 114/507 | product_key=2571_Samsung Galaxy S25 5G 12_256Gb Global Iceblue
+2026-04-08 15:17:01,133 | INFO | Processed successfully | product_key=2571_Samsung Galaxy S25 5G 12_256Gb Global Iceblue | product_id=2571 | specs=36 | photos=6
+2026-04-08 15:17:01,134 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:17:06,142 | INFO | Processing file 115/507 | product_key=2572_Samsung Galaxy S25 5G 12_256Gb Global Mint
+2026-04-08 15:17:06,181 | INFO | Processed successfully | product_key=2572_Samsung Galaxy S25 5G 12_256Gb Global Mint | product_id=2572 | specs=36 | photos=6
+2026-04-08 15:17:06,181 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:17:11,190 | INFO | Processing file 116/507 | product_key=2575_Samsung Galaxy S25 Ultra 12_256Gb Global Titanium Black
+2026-04-08 15:17:11,266 | INFO | Processed successfully | product_key=2575_Samsung Galaxy S25 Ultra 12_256Gb Global Titanium Black | product_id=2575 | specs=37 | photos=7
+2026-04-08 15:17:11,266 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:17:16,274 | INFO | Processing file 117/507 | product_key=2576_Samsung Galaxy S25 Ultra 12_256Gb Global Titanium Silver
+2026-04-08 15:17:16,326 | INFO | Processed successfully | product_key=2576_Samsung Galaxy S25 Ultra 12_256Gb Global Titanium Silver | product_id=2576 | specs=37 | photos=6
+2026-04-08 15:17:16,340 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:17:21,347 | INFO | Processing file 118/507 | product_key=2577_Samsung Galaxy S25 Ultra 12_256Gb Global Titanium Gray
+2026-04-08 15:17:21,402 | INFO | Processed successfully | product_key=2577_Samsung Galaxy S25 Ultra 12_256Gb Global Titanium Gray | product_id=2577 | specs=37 | photos=6
+2026-04-08 15:17:21,418 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:17:26,425 | INFO | Processing file 119/507 | product_key=2578_Samsung Galaxy S25 Ultra 12_256Gb Global Titanium Blue
+2026-04-08 15:17:26,469 | INFO | Processed successfully | product_key=2578_Samsung Galaxy S25 Ultra 12_256Gb Global Titanium Blue | product_id=2578 | specs=37 | photos=6
+2026-04-08 15:17:26,470 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:17:31,475 | INFO | Processing file 120/507 | product_key=2581_Samsung Galaxy S25 Ultra 12_512Gb Global Titanium Black
+2026-04-08 15:17:31,499 | INFO | Processed successfully | product_key=2581_Samsung Galaxy S25 Ultra 12_512Gb Global Titanium Black | product_id=2581 | specs=37 | photos=6
+2026-04-08 15:17:31,500 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:17:36,512 | INFO | Processing file 121/507 | product_key=2582_Samsung Galaxy S25 Ultra 12_512Gb Global Titanium Silver
+2026-04-08 15:17:36,554 | INFO | Processed successfully | product_key=2582_Samsung Galaxy S25 Ultra 12_512Gb Global Titanium Silver | product_id=2582 | specs=37 | photos=6
+2026-04-08 15:17:36,555 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:17:41,563 | INFO | Processing file 122/507 | product_key=2583_Samsung Galaxy S25 Ultra 12_512Gb Global Titanium Gray
+2026-04-08 15:17:41,588 | INFO | Processed successfully | product_key=2583_Samsung Galaxy S25 Ultra 12_512Gb Global Titanium Gray | product_id=2583 | specs=37 | photos=6
+2026-04-08 15:17:41,588 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:17:46,602 | INFO | Processing file 123/507 | product_key=2584_Samsung Galaxy S25 Ultra 12_512Gb Global Titanium Blue
+2026-04-08 15:17:46,631 | INFO | Processed successfully | product_key=2584_Samsung Galaxy S25 Ultra 12_512Gb Global Titanium Blue | product_id=2584 | specs=37 | photos=6
+2026-04-08 15:17:46,632 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:17:51,645 | INFO | Processing file 124/507 | product_key=2587_Samsung Galaxy S25 Ultra 12_1Tb Global Titanium Black
+2026-04-08 15:17:51,670 | INFO | Processed successfully | product_key=2587_Samsung Galaxy S25 Ultra 12_1Tb Global Titanium Black | product_id=2587 | specs=37 | photos=6
+2026-04-08 15:17:51,670 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:17:56,674 | INFO | Processing file 125/507 | product_key=2588_Samsung Galaxy S25 Ultra 12_1Tb Global Titanium Silver
+2026-04-08 15:17:56,727 | INFO | Processed successfully | product_key=2588_Samsung Galaxy S25 Ultra 12_1Tb Global Titanium Silver | product_id=2588 | specs=37 | photos=6
+2026-04-08 15:17:56,727 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:18:01,750 | INFO | Processing file 126/507 | product_key=2589_Samsung Galaxy S25 Ultra 12_1Tb Global Titanium Gray
+2026-04-08 15:18:01,835 | INFO | Processed successfully | product_key=2589_Samsung Galaxy S25 Ultra 12_1Tb Global Titanium Gray | product_id=2589 | specs=37 | photos=6
+2026-04-08 15:18:01,836 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:18:06,854 | INFO | Processing file 127/507 | product_key=2590_Samsung Galaxy S25 Ultra 12_1Tb Global Titanium Blue
+2026-04-08 15:18:06,900 | INFO | Processed successfully | product_key=2590_Samsung Galaxy S25 Ultra 12_1Tb Global Titanium Blue | product_id=2590 | specs=37 | photos=6
+2026-04-08 15:18:06,901 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:18:11,909 | INFO | Processing file 128/507 | product_key=2593_Samsung Galaxy S25_ 12_256Gb Global Navy
+2026-04-08 15:18:12,012 | INFO | Processed successfully | product_key=2593_Samsung Galaxy S25_ 12_256Gb Global Navy | product_id=2593 | specs=36 | photos=6
+2026-04-08 15:18:12,013 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:18:17,019 | INFO | Processing file 129/507 | product_key=2595_Samsung Galaxy S25_ 12_256Gb Global Silver Shadow
+2026-04-08 15:18:17,045 | INFO | Processed successfully | product_key=2595_Samsung Galaxy S25_ 12_256Gb Global Silver Shadow | product_id=2595 | specs=36 | photos=6
+2026-04-08 15:18:17,045 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:18:22,059 | INFO | Processing file 130/507 | product_key=2596_Samsung Galaxy S25_ 12_256Gb Global Iceblue
+2026-04-08 15:18:22,094 | INFO | Processed successfully | product_key=2596_Samsung Galaxy S25_ 12_256Gb Global Iceblue | product_id=2596 | specs=36 | photos=6
+2026-04-08 15:18:22,094 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:18:27,096 | INFO | Processing file 131/507 | product_key=2597_Samsung Galaxy S25_ 12_256Gb Global Mint
+2026-04-08 15:18:27,126 | INFO | Processed successfully | product_key=2597_Samsung Galaxy S25_ 12_256Gb Global Mint | product_id=2597 | specs=36 | photos=7
+2026-04-08 15:18:27,126 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:18:32,139 | INFO | Processing file 132/507 | product_key=2600_Samsung Galaxy S25_ 12_512Gb Global Navy
+2026-04-08 15:18:32,205 | INFO | Processed successfully | product_key=2600_Samsung Galaxy S25_ 12_512Gb Global Navy | product_id=2600 | specs=36 | photos=6
+2026-04-08 15:18:32,206 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:18:37,209 | INFO | Processing file 133/507 | product_key=2602_Samsung Galaxy S25_ 12_512Gb Global Silver Shadow
+2026-04-08 15:18:37,234 | INFO | Processed successfully | product_key=2602_Samsung Galaxy S25_ 12_512Gb Global Silver Shadow | product_id=2602 | specs=36 | photos=6
+2026-04-08 15:18:37,234 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:18:42,243 | INFO | Processing file 134/507 | product_key=2603_Samsung Galaxy S25_ 12_512Gb Global Iceblue
+2026-04-08 15:18:42,270 | INFO | Processed successfully | product_key=2603_Samsung Galaxy S25_ 12_512Gb Global Iceblue | product_id=2603 | specs=36 | photos=6
+2026-04-08 15:18:42,271 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:18:47,279 | INFO | Processing file 135/507 | product_key=2604_Samsung Galaxy S25_ 12_512Gb Global Mint
+2026-04-08 15:18:47,301 | INFO | Processed successfully | product_key=2604_Samsung Galaxy S25_ 12_512Gb Global Mint | product_id=2604 | specs=36 | photos=6
+2026-04-08 15:18:47,302 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:18:52,308 | INFO | Processing file 136/507 | product_key=2607_Samsung Galaxy A36 8_128Gb Global Black
+2026-04-08 15:18:52,336 | INFO | Processed successfully | product_key=2607_Samsung Galaxy A36 8_128Gb Global Black | product_id=2607 | specs=29 | photos=8
+2026-04-08 15:18:52,337 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:18:57,341 | INFO | Processing file 137/507 | product_key=2608_Samsung Galaxy A36 8_128Gb Global Gray
+2026-04-08 15:18:57,367 | INFO | Processed successfully | product_key=2608_Samsung Galaxy A36 8_128Gb Global Gray | product_id=2608 | specs=29 | photos=8
+2026-04-08 15:18:57,368 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:19:02,383 | INFO | Processing file 138/507 | product_key=2609_Samsung Galaxy A36 8_128Gb Global Lavender
+2026-04-08 15:19:02,403 | INFO | Processed successfully | product_key=2609_Samsung Galaxy A36 8_128Gb Global Lavender | product_id=2609 | specs=29 | photos=8
+2026-04-08 15:19:02,403 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:19:07,415 | INFO | Processing file 139/507 | product_key=2610_Samsung Galaxy A36 8_128Gb Global Lime
+2026-04-08 15:19:07,438 | INFO | Processed successfully | product_key=2610_Samsung Galaxy A36 8_128Gb Global Lime | product_id=2610 | specs=29 | photos=7
+2026-04-08 15:19:07,438 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:19:12,453 | INFO | Processing file 140/507 | product_key=2611_Samsung Galaxy A36 8_256Gb Global Black
+2026-04-08 15:19:12,484 | INFO | Processed successfully | product_key=2611_Samsung Galaxy A36 8_256Gb Global Black | product_id=2611 | specs=29 | photos=8
+2026-04-08 15:19:12,485 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:19:17,489 | INFO | Processing file 141/507 | product_key=2612_Samsung Galaxy A36 8_256Gb Global Gray
+2026-04-08 15:19:17,547 | INFO | Processed successfully | product_key=2612_Samsung Galaxy A36 8_256Gb Global Gray | product_id=2612 | specs=29 | photos=7
+2026-04-08 15:19:17,547 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:19:22,554 | INFO | Processing file 142/507 | product_key=2613_Samsung Galaxy A36 8_256Gb Global Lavender
+2026-04-08 15:19:22,583 | INFO | Processed successfully | product_key=2613_Samsung Galaxy A36 8_256Gb Global Lavender | product_id=2613 | specs=29 | photos=8
+2026-04-08 15:19:22,584 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:19:27,587 | INFO | Processing file 143/507 | product_key=2614_Samsung Galaxy A36 8_256Gb Global Lime
+2026-04-08 15:19:27,631 | INFO | Processed successfully | product_key=2614_Samsung Galaxy A36 8_256Gb Global Lime | product_id=2614 | specs=29 | photos=8
+2026-04-08 15:19:27,631 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:19:32,657 | INFO | Processing file 144/507 | product_key=2615_Samsung Galaxy A56 8_128Gb Global Graphite
+2026-04-08 15:19:32,720 | INFO | Processed successfully | product_key=2615_Samsung Galaxy A56 8_128Gb Global Graphite | product_id=2615 | specs=29 | photos=8
+2026-04-08 15:19:32,721 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:19:37,733 | INFO | Processing file 145/507 | product_key=2616_Samsung Galaxy A56 8_128Gb Global Light Gray
+2026-04-08 15:19:37,812 | INFO | Processed successfully | product_key=2616_Samsung Galaxy A56 8_128Gb Global Light Gray | product_id=2616 | specs=29 | photos=7
+2026-04-08 15:19:37,813 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:19:42,836 | INFO | Processing file 146/507 | product_key=2617_Samsung Galaxy A56 8_128Gb Global Olive
+2026-04-08 15:19:42,914 | INFO | Processed successfully | product_key=2617_Samsung Galaxy A56 8_128Gb Global Olive | product_id=2617 | specs=29 | photos=8
+2026-04-08 15:19:42,914 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:19:47,925 | INFO | Processing file 147/507 | product_key=2618_Samsung Galaxy A56 8_128Gb Global Pink
+2026-04-08 15:19:47,990 | INFO | Processed successfully | product_key=2618_Samsung Galaxy A56 8_128Gb Global Pink | product_id=2618 | specs=29 | photos=8
+2026-04-08 15:19:47,990 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:19:52,997 | INFO | Processing file 148/507 | product_key=2619_Samsung Galaxy A56 8_256Gb Global Graphite
+2026-04-08 15:19:53,037 | INFO | Processed successfully | product_key=2619_Samsung Galaxy A56 8_256Gb Global Graphite | product_id=2619 | specs=29 | photos=8
+2026-04-08 15:19:53,037 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:19:58,058 | INFO | Processing file 149/507 | product_key=2620_Samsung Galaxy A56 8_256Gb Global Light Gray
+2026-04-08 15:19:58,158 | INFO | Processed successfully | product_key=2620_Samsung Galaxy A56 8_256Gb Global Light Gray | product_id=2620 | specs=29 | photos=8
+2026-04-08 15:19:58,159 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:20:03,161 | INFO | Processing file 150/507 | product_key=2621_Samsung Galaxy A56 8_256Gb Global Olive
+2026-04-08 15:20:03,184 | INFO | Processed successfully | product_key=2621_Samsung Galaxy A56 8_256Gb Global Olive | product_id=2621 | specs=29 | photos=8
+2026-04-08 15:20:03,185 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:20:08,212 | INFO | Processing file 151/507 | product_key=2622_Samsung Galaxy A56 8_256Gb Global Pink
+2026-04-08 15:20:08,266 | INFO | Processed successfully | product_key=2622_Samsung Galaxy A56 8_256Gb Global Pink | product_id=2622 | specs=29 | photos=8
+2026-04-08 15:20:08,266 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:20:13,275 | INFO | Processing file 152/507 | product_key=2642_Apple iPad Air _2025_ M3 11_ Wi-Fi 128 ГБ_ _серый космос
+2026-04-08 15:20:13,313 | INFO | Processed successfully | product_key=2642_Apple iPad Air _2025_ M3 11_ Wi-Fi 128 ГБ_ _серый космос | product_id=2642 | specs=46 | photos=4
+2026-04-08 15:20:13,314 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:20:18,317 | INFO | Processing file 153/507 | product_key=2643_Apple iPad Air _2025_ M3 11_ Wi-Fi 128 ГБ_ голубой
+2026-04-08 15:20:18,363 | INFO | Processed successfully | product_key=2643_Apple iPad Air _2025_ M3 11_ Wi-Fi 128 ГБ_ голубой | product_id=2643 | specs=46 | photos=7
+2026-04-08 15:20:18,364 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:20:23,378 | INFO | Processing file 154/507 | product_key=2644_Apple iPad Air _2025_ M3 11_ Wi-Fi 128 ГБ_ фиолетовый
+2026-04-08 15:20:23,422 | INFO | Processed successfully | product_key=2644_Apple iPad Air _2025_ M3 11_ Wi-Fi 128 ГБ_ фиолетовый | product_id=2644 | specs=46 | photos=5
+2026-04-08 15:20:23,423 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:20:28,437 | INFO | Processing file 155/507 | product_key=2645_Apple iPad Air _2025_ M3 11_ Wi-Fi 128 ГБ_ _сияющая звезда
+2026-04-08 15:20:28,501 | INFO | Processed successfully | product_key=2645_Apple iPad Air _2025_ M3 11_ Wi-Fi 128 ГБ_ _сияющая звезда | product_id=2645 | specs=46 | photos=5
+2026-04-08 15:20:28,501 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:20:33,506 | INFO | Processing file 156/507 | product_key=2646_Apple iPad Air _2025_ M3 11_ Wi-Fi 256 ГБ_ _серый космос
+2026-04-08 15:20:33,574 | INFO | Processed successfully | product_key=2646_Apple iPad Air _2025_ M3 11_ Wi-Fi 256 ГБ_ _серый космос | product_id=2646 | specs=46 | photos=4
+2026-04-08 15:20:33,576 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:20:38,588 | INFO | Processing file 157/507 | product_key=2647_Apple iPad Air _2025_ M3 11_ Wi-Fi 256 ГБ_ голубой
+2026-04-08 15:20:38,646 | INFO | Processed successfully | product_key=2647_Apple iPad Air _2025_ M3 11_ Wi-Fi 256 ГБ_ голубой | product_id=2647 | specs=46 | photos=7
+2026-04-08 15:20:38,647 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:20:43,651 | INFO | Processing file 158/507 | product_key=2648_Apple iPad Air _2025_ M3 11_ Wi-Fi 256 ГБ_ фиолетовый
+2026-04-08 15:20:43,682 | INFO | Processed successfully | product_key=2648_Apple iPad Air _2025_ M3 11_ Wi-Fi 256 ГБ_ фиолетовый | product_id=2648 | specs=46 | photos=5
+2026-04-08 15:20:43,683 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:20:48,694 | INFO | Processing file 159/507 | product_key=2649_Apple iPad Air _2025_ M3 11_ Wi-Fi 256 ГБ_ _сияющая звезда
+2026-04-08 15:20:48,760 | INFO | Processed successfully | product_key=2649_Apple iPad Air _2025_ M3 11_ Wi-Fi 256 ГБ_ _сияющая звезда | product_id=2649 | specs=46 | photos=5
+2026-04-08 15:20:48,760 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:20:53,775 | INFO | Processing file 160/507 | product_key=2650_Apple iPad Air _2025_ M3 11_ Wi-Fi 512 ГБ_ _серый космос
+2026-04-08 15:20:53,825 | INFO | Processed successfully | product_key=2650_Apple iPad Air _2025_ M3 11_ Wi-Fi 512 ГБ_ _серый космос | product_id=2650 | specs=46 | photos=4
+2026-04-08 15:20:53,825 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:20:58,840 | INFO | Processing file 161/507 | product_key=2651_Apple iPad Air _2025_ M3 11_ Wi-Fi 512 ГБ_ голубой
+2026-04-08 15:20:58,872 | INFO | Processed successfully | product_key=2651_Apple iPad Air _2025_ M3 11_ Wi-Fi 512 ГБ_ голубой | product_id=2651 | specs=46 | photos=7
+2026-04-08 15:20:58,872 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:21:03,883 | INFO | Processing file 162/507 | product_key=2652_Apple iPad Air _2025_ M3 11_ Wi-Fi 512 ГБ_ фиолетовый
+2026-04-08 15:21:03,939 | INFO | Processed successfully | product_key=2652_Apple iPad Air _2025_ M3 11_ Wi-Fi 512 ГБ_ фиолетовый | product_id=2652 | specs=46 | photos=5
+2026-04-08 15:21:03,940 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:21:08,941 | INFO | Processing file 163/507 | product_key=2653_Apple iPad Air _2025_ M3 11_ Wi-Fi 512 ГБ_ _сияющая звезда
+2026-04-08 15:21:08,977 | INFO | Processed successfully | product_key=2653_Apple iPad Air _2025_ M3 11_ Wi-Fi 512 ГБ_ _сияющая звезда | product_id=2653 | specs=46 | photos=5
+2026-04-08 15:21:08,978 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:21:13,980 | INFO | Processing file 164/507 | product_key=2654_Apple iPad Air _2025_ M3 13_ Wi-Fi 128 ГБ_ _серый космос
+2026-04-08 15:21:14,013 | INFO | Processed successfully | product_key=2654_Apple iPad Air _2025_ M3 13_ Wi-Fi 128 ГБ_ _серый космос | product_id=2654 | specs=46 | photos=4
+2026-04-08 15:21:14,014 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:21:19,022 | INFO | Processing file 165/507 | product_key=2655_Apple iPad Air _2025_ M3 13_ Wi-Fi 128 ГБ_ голубой
+2026-04-08 15:21:19,059 | INFO | Processed successfully | product_key=2655_Apple iPad Air _2025_ M3 13_ Wi-Fi 128 ГБ_ голубой | product_id=2655 | specs=46 | photos=7
+2026-04-08 15:21:19,060 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:21:24,064 | INFO | Processing file 166/507 | product_key=2656_Apple iPad Air _2025_ M3 13_ Wi-Fi 128 ГБ_ фиолетовый
+2026-04-08 15:21:24,110 | INFO | Processed successfully | product_key=2656_Apple iPad Air _2025_ M3 13_ Wi-Fi 128 ГБ_ фиолетовый | product_id=2656 | specs=46 | photos=5
+2026-04-08 15:21:24,110 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:21:29,112 | INFO | Processing file 167/507 | product_key=2657_Apple iPad Air _2025_ M3 13_ Wi-Fi 128 ГБ_ _сияющая звезда
+2026-04-08 15:21:29,144 | INFO | Processed successfully | product_key=2657_Apple iPad Air _2025_ M3 13_ Wi-Fi 128 ГБ_ _сияющая звезда | product_id=2657 | specs=46 | photos=5
+2026-04-08 15:21:29,145 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:21:34,146 | INFO | Processing file 168/507 | product_key=2658_Apple iPad Air _2025_ M3 13_ Wi-Fi 256 ГБ_ _серый космос
+2026-04-08 15:21:34,214 | INFO | Processed successfully | product_key=2658_Apple iPad Air _2025_ M3 13_ Wi-Fi 256 ГБ_ _серый космос | product_id=2658 | specs=46 | photos=4
+2026-04-08 15:21:34,215 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:21:39,220 | INFO | Processing file 169/507 | product_key=2659_Apple iPad Air _2025_ M3 13_ Wi-Fi 256 ГБ_ голубой
+2026-04-08 15:21:39,248 | INFO | Processed successfully | product_key=2659_Apple iPad Air _2025_ M3 13_ Wi-Fi 256 ГБ_ голубой | product_id=2659 | specs=46 | photos=7
+2026-04-08 15:21:39,248 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:21:44,251 | INFO | Processing file 170/507 | product_key=2660_Apple iPad Air _2025_ M3 13_ Wi-Fi 256 ГБ_ фиолетовый
+2026-04-08 15:21:44,279 | INFO | Processed successfully | product_key=2660_Apple iPad Air _2025_ M3 13_ Wi-Fi 256 ГБ_ фиолетовый | product_id=2660 | specs=46 | photos=5
+2026-04-08 15:21:44,279 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:21:49,287 | INFO | Processing file 171/507 | product_key=2661_Apple iPad Air _2025_ M3 13_ Wi-Fi 256 ГБ_ _сияющая звезда
+2026-04-08 15:21:49,329 | INFO | Processed successfully | product_key=2661_Apple iPad Air _2025_ M3 13_ Wi-Fi 256 ГБ_ _сияющая звезда | product_id=2661 | specs=46 | photos=5
+2026-04-08 15:21:49,330 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:21:54,331 | INFO | Processing file 172/507 | product_key=2666_Apple iPad Pro _M4_ 2024_ 11_ Wi-Fi 256 ГБ_ _черный космос
+2026-04-08 15:21:54,367 | INFO | Processed successfully | product_key=2666_Apple iPad Pro _M4_ 2024_ 11_ Wi-Fi 256 ГБ_ _черный космос | product_id=2666 | specs=50 | photos=7
+2026-04-08 15:21:54,367 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:21:59,382 | INFO | Processing file 173/507 | product_key=2667_Apple iPad Pro _M4_ 2024_ 11_ Wi-Fi 256 ГБ_ _серебристый
+2026-04-08 15:21:59,420 | INFO | Processed successfully | product_key=2667_Apple iPad Pro _M4_ 2024_ 11_ Wi-Fi 256 ГБ_ _серебристый | product_id=2667 | specs=50 | photos=7
+2026-04-08 15:21:59,421 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:22:04,433 | INFO | Processing file 174/507 | product_key=2668_Apple iPad Pro _M4_ 2024_ 11_ Wi-Fi 512 ГБ_ _черный космос
+2026-04-08 15:22:04,460 | INFO | Processed successfully | product_key=2668_Apple iPad Pro _M4_ 2024_ 11_ Wi-Fi 512 ГБ_ _черный космос | product_id=2668 | specs=50 | photos=7
+2026-04-08 15:22:04,460 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:22:09,462 | INFO | Processing file 175/507 | product_key=2669_Apple iPad Pro _M4_ 2024_ 11_ Wi-Fi 512 ГБ_ _серебристый
+2026-04-08 15:22:09,488 | INFO | Processed successfully | product_key=2669_Apple iPad Pro _M4_ 2024_ 11_ Wi-Fi 512 ГБ_ _серебристый | product_id=2669 | specs=50 | photos=7
+2026-04-08 15:22:09,488 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:22:14,516 | INFO | Processing file 176/507 | product_key=2670_Apple iPad Pro _M4_ 2024_ 11_ Wi-Fi 1TБ_ _черный космос
+2026-04-08 15:22:14,559 | INFO | Processed successfully | product_key=2670_Apple iPad Pro _M4_ 2024_ 11_ Wi-Fi 1TБ_ _черный космос | product_id=2670 | specs=50 | photos=7
+2026-04-08 15:22:14,560 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:22:19,562 | INFO | Processing file 177/507 | product_key=2671_Apple iPad Pro _M4_ 2024_ 11_ Wi-Fi 1TБ_ _серебристый
+2026-04-08 15:22:19,622 | INFO | Processed successfully | product_key=2671_Apple iPad Pro _M4_ 2024_ 11_ Wi-Fi 1TБ_ _серебристый | product_id=2671 | specs=50 | photos=7
+2026-04-08 15:22:19,623 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:22:24,638 | INFO | Processing file 178/507 | product_key=2672_Apple iPad Pro _M4_ 2024_ 13_ Wi-Fi 256 ГБ_ _черный космос
+2026-04-08 15:22:24,662 | INFO | Processed successfully | product_key=2672_Apple iPad Pro _M4_ 2024_ 13_ Wi-Fi 256 ГБ_ _черный космос | product_id=2672 | specs=50 | photos=7
+2026-04-08 15:22:24,663 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:22:29,675 | INFO | Processing file 179/507 | product_key=2675_Apple iPad Pro _M4_ 2024_ 13_ Wi-Fi 256 ГБ_ _серебристый
+2026-04-08 15:22:29,707 | INFO | Processed successfully | product_key=2675_Apple iPad Pro _M4_ 2024_ 13_ Wi-Fi 256 ГБ_ _серебристый | product_id=2675 | specs=50 | photos=8
+2026-04-08 15:22:29,707 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:22:34,714 | INFO | Processing file 180/507 | product_key=2676_Apple iPad Pro _M4_ 2024_ 13_ Wi-Fi 512 ГБ_ _черный космос
+2026-04-08 15:22:34,741 | INFO | Processed successfully | product_key=2676_Apple iPad Pro _M4_ 2024_ 13_ Wi-Fi 512 ГБ_ _черный космос | product_id=2676 | specs=50 | photos=6
+2026-04-08 15:22:34,741 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:22:39,750 | INFO | Processing file 181/507 | product_key=2677_Apple iPad Pro _M4_ 2024_ 13_ Wi-Fi 512 ГБ_ _серебристый
+2026-04-08 15:22:39,788 | INFO | Processed successfully | product_key=2677_Apple iPad Pro _M4_ 2024_ 13_ Wi-Fi 512 ГБ_ _серебристый | product_id=2677 | specs=50 | photos=7
+2026-04-08 15:22:39,801 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:22:44,814 | INFO | Processing file 182/507 | product_key=2678_Apple iPad Pro _M4_ 2024_ 13_ Wi-Fi 1TБ_ _черный космос
+2026-04-08 15:22:44,840 | INFO | Processed successfully | product_key=2678_Apple iPad Pro _M4_ 2024_ 13_ Wi-Fi 1TБ_ _черный космос | product_id=2678 | specs=50 | photos=6
+2026-04-08 15:22:44,841 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:22:49,855 | INFO | Processing file 183/507 | product_key=2679_Apple iPad Pro _M4_ 2024_ 13_ Wi-Fi 1TБ_ _серебристый
+2026-04-08 15:22:49,883 | INFO | Processed successfully | product_key=2679_Apple iPad Pro _M4_ 2024_ 13_ Wi-Fi 1TБ_ _серебристый | product_id=2679 | specs=50 | photos=7
+2026-04-08 15:22:49,884 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:22:54,893 | INFO | Processing file 184/507 | product_key=2680_Apple iPad 11 _2025_ 128Gb Wi-Fi Silver
+2026-04-08 15:22:54,923 | INFO | Processed successfully | product_key=2680_Apple iPad 11 _2025_ 128Gb Wi-Fi Silver | product_id=2680 | specs=46 | photos=3
+2026-04-08 15:22:54,923 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:22:59,937 | INFO | Processing file 185/507 | product_key=2681_Apple iPad 11 _2025_ 128Gb Wi-Fi Blue
+2026-04-08 15:22:59,965 | INFO | Processed successfully | product_key=2681_Apple iPad 11 _2025_ 128Gb Wi-Fi Blue | product_id=2681 | specs=46 | photos=3
+2026-04-08 15:22:59,966 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:23:04,981 | INFO | Processing file 186/507 | product_key=2682_Apple iPad 11 _2025_ 128Gb Wi-Fi Pink
+2026-04-08 15:23:05,054 | INFO | Processed successfully | product_key=2682_Apple iPad 11 _2025_ 128Gb Wi-Fi Pink | product_id=2682 | specs=46 | photos=3
+2026-04-08 15:23:05,054 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:23:10,069 | INFO | Processing file 187/507 | product_key=2683_Apple iPad 11 _2025_ 128Gb Wi-Fi Yellow
+2026-04-08 15:23:10,106 | INFO | Processed successfully | product_key=2683_Apple iPad 11 _2025_ 128Gb Wi-Fi Yellow | product_id=2683 | specs=46 | photos=3
+2026-04-08 15:23:10,107 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:23:15,120 | INFO | Processing file 188/507 | product_key=2685_Apple iPad 11 _2025_ 256Gb Wi-Fi Blue
+2026-04-08 15:23:15,172 | INFO | Processed successfully | product_key=2685_Apple iPad 11 _2025_ 256Gb Wi-Fi Blue | product_id=2685 | specs=46 | photos=3
+2026-04-08 15:23:15,173 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:23:20,184 | INFO | Processing file 189/507 | product_key=2686_Apple iPad 11 _2025_ 256Gb Wi-Fi Pink
+2026-04-08 15:23:21,572 | INFO | Processed successfully | product_key=2686_Apple iPad 11 _2025_ 256Gb Wi-Fi Pink | product_id=2686 | specs=46 | photos=3
+2026-04-08 15:23:21,573 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:23:26,583 | INFO | Processing file 190/507 | product_key=2687_Apple iPad 11 _2025_ 256Gb Wi-Fi Yellow
+2026-04-08 15:23:26,681 | INFO | Processed successfully | product_key=2687_Apple iPad 11 _2025_ 256Gb Wi-Fi Yellow | product_id=2687 | specs=46 | photos=3
+2026-04-08 15:23:26,681 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:23:31,685 | INFO | Processing file 191/507 | product_key=2688_Apple iPad 11 _2025_ 512Gb Wi-Fi Silver
+2026-04-08 15:23:31,718 | INFO | Processed successfully | product_key=2688_Apple iPad 11 _2025_ 512Gb Wi-Fi Silver | product_id=2688 | specs=46 | photos=3
+2026-04-08 15:23:31,718 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:23:36,719 | INFO | Processing file 192/507 | product_key=2689_Apple iPad 11 _2025_ 512Gb Wi-Fi Blue
+2026-04-08 15:23:36,767 | INFO | Processed successfully | product_key=2689_Apple iPad 11 _2025_ 512Gb Wi-Fi Blue | product_id=2689 | specs=46 | photos=3
+2026-04-08 15:23:36,767 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:23:41,775 | INFO | Processing file 193/507 | product_key=2690_Apple iPad 11 _2025_ 512Gb Wi-Fi Pink
+2026-04-08 15:23:41,808 | INFO | Processed successfully | product_key=2690_Apple iPad 11 _2025_ 512Gb Wi-Fi Pink | product_id=2690 | specs=46 | photos=3
+2026-04-08 15:23:41,809 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:23:46,815 | INFO | Processing file 194/507 | product_key=2691_Apple iPad 11 _2025_ 512Gb Wi-Fi Yellow
+2026-04-08 15:23:46,854 | INFO | Processed successfully | product_key=2691_Apple iPad 11 _2025_ 512Gb Wi-Fi Yellow | product_id=2691 | specs=46 | photos=3
+2026-04-08 15:23:46,855 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:23:51,859 | INFO | Processing file 195/507 | product_key=2692_Apple iPad 11 _2025_ 256Gb Wi-Fi Silver
+2026-04-08 15:23:51,890 | INFO | Processed successfully | product_key=2692_Apple iPad 11 _2025_ 256Gb Wi-Fi Silver | product_id=2692 | specs=46 | photos=3
+2026-04-08 15:23:51,890 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:23:56,905 | INFO | Processing file 196/507 | product_key=2693_Apple MacBook Pro 14_ 2023_ MTL73 _M3_ RAM 8 ГБ_ SSD 512 ГБ_ Space Gray
+2026-04-08 15:23:56,933 | INFO | Processed successfully | product_key=2693_Apple MacBook Pro 14_ 2023_ MTL73 _M3_ RAM 8 ГБ_ SSD 512 ГБ_ Space Gray | product_id=2693 | specs=45 | photos=3
+2026-04-08 15:23:56,933 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:24:01,945 | INFO | Processing file 197/507 | product_key=2694_Apple MacBook Pro 14_ 2023_ MR7J3 _M3_ RAM 8 ГБ_ SSD 512 ГБ_ Silver
+2026-04-08 15:24:01,972 | INFO | Processed successfully | product_key=2694_Apple MacBook Pro 14_ 2023_ MR7J3 _M3_ RAM 8 ГБ_ SSD 512 ГБ_ Silver | product_id=2694 | specs=45 | photos=3
+2026-04-08 15:24:01,972 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:24:06,986 | INFO | Processing file 198/507 | product_key=2695_Apple MacBook Pro 14_ 2023_ MTL83 _M3_ RAM 8 ГБ_ SSD 1 ТБ_ Space Gray
+2026-04-08 15:24:07,034 | INFO | Processed successfully | product_key=2695_Apple MacBook Pro 14_ 2023_ MTL83 _M3_ RAM 8 ГБ_ SSD 1 ТБ_ Space Gray | product_id=2695 | specs=45 | photos=3
+2026-04-08 15:24:07,035 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:24:12,045 | INFO | Processing file 199/507 | product_key=2696_Apple MacBook Pro 14_ 2023_ MR7K3 _M3_ RAM 8 ГБ_ SSD 1 ТБ_ Silver
+2026-04-08 15:24:12,094 | INFO | Processed successfully | product_key=2696_Apple MacBook Pro 14_ 2023_ MR7K3 _M3_ RAM 8 ГБ_ SSD 1 ТБ_ Silver | product_id=2696 | specs=45 | photos=3
+2026-04-08 15:24:12,095 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:24:17,102 | INFO | Processing file 200/507 | product_key=2697_Apple MacBook Pro 14_ 2023_ MRX33 _M3 Pro_ RAM 18 ГБ_ SSD 512 ГБ_ Space Gray
+2026-04-08 15:24:17,131 | INFO | Processed successfully | product_key=2697_Apple MacBook Pro 14_ 2023_ MRX33 _M3 Pro_ RAM 18 ГБ_ SSD 512 ГБ_ Space Gray | product_id=2697 | specs=45 | photos=3
+2026-04-08 15:24:17,131 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:24:22,142 | INFO | Processing file 201/507 | product_key=2698_Apple MacBook Pro 14_ 2023_ MRX63 _M3 Pro_ RAM 18 ГБ_ SSD 512 ГБ_ Silver
+2026-04-08 15:24:22,172 | INFO | Processed successfully | product_key=2698_Apple MacBook Pro 14_ 2023_ MRX63 _M3 Pro_ RAM 18 ГБ_ SSD 512 ГБ_ Silver | product_id=2698 | specs=45 | photos=3
+2026-04-08 15:24:22,172 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:24:27,175 | INFO | Processing file 202/507 | product_key=2699_Apple MacBook Pro 14_ 2023_ MRX43 _M3 Pro_ RAM 18 ГБ_ SSD 1 ТБ_ Space Gray
+2026-04-08 15:24:27,241 | INFO | Processed successfully | product_key=2699_Apple MacBook Pro 14_ 2023_ MRX43 _M3 Pro_ RAM 18 ГБ_ SSD 1 ТБ_ Space Gray | product_id=2699 | specs=45 | photos=3
+2026-04-08 15:24:27,245 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:24:32,269 | INFO | Processing file 203/507 | product_key=2700_Apple MacBook Pro 14_ 2023_ MRX73 _M3 Pro_ RAM 18 ГБ_ SSD 1 ТБ_ Silver
+2026-04-08 15:24:32,297 | INFO | Processed successfully | product_key=2700_Apple MacBook Pro 14_ 2023_ MRX73 _M3 Pro_ RAM 18 ГБ_ SSD 1 ТБ_ Silver | product_id=2700 | specs=45 | photos=3
+2026-04-08 15:24:32,297 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:24:37,314 | INFO | Processing file 204/507 | product_key=2701_Apple MacBook Pro 14_ M4 _2024_ Черный_ 10 CPU_10 GPU_ 16 RAM 512 ГБ SSD_ _MW2U3
+2026-04-08 15:24:37,351 | INFO | Processed successfully | product_key=2701_Apple MacBook Pro 14_ M4 _2024_ Черный_ 10 CPU_10 GPU_ 16 RAM 512 ГБ SSD_ _MW2U3 | product_id=2701 | specs=45 | photos=6
+2026-04-08 15:24:37,352 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:24:42,358 | INFO | Processing file 205/507 | product_key=2702_Apple MacBook Pro 14_ M4 _2024_ Серебряный_ 10 CPU_10 GPU_ 16 RAM 512 ГБ SSD_ _MW2W3
+2026-04-08 15:24:42,385 | INFO | Processed successfully | product_key=2702_Apple MacBook Pro 14_ M4 _2024_ Серебряный_ 10 CPU_10 GPU_ 16 RAM 512 ГБ SSD_ _MW2W3 | product_id=2702 | specs=45 | photos=6
+2026-04-08 15:24:42,386 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:24:47,400 | INFO | Processing file 206/507 | product_key=2703_Apple MacBook Pro 14_ M4 _2024_ Черный_ 10 CPU_10 GPU_ 16 RAM 1 ТБ SSD_ _MW2V3
+2026-04-08 15:24:47,450 | INFO | Processed successfully | product_key=2703_Apple MacBook Pro 14_ M4 _2024_ Черный_ 10 CPU_10 GPU_ 16 RAM 1 ТБ SSD_ _MW2V3 | product_id=2703 | specs=45 | photos=6
+2026-04-08 15:24:47,450 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:24:52,454 | INFO | Processing file 207/507 | product_key=2704_Apple MacBook Pro 14_ M4 _2024_ Серебряный_ 10 CPU_10 GPU_ 16 RAM 1 ТБ SSD_ _MW2X3
+2026-04-08 15:24:52,509 | INFO | Processed successfully | product_key=2704_Apple MacBook Pro 14_ M4 _2024_ Серебряный_ 10 CPU_10 GPU_ 16 RAM 1 ТБ SSD_ _MW2X3 | product_id=2704 | specs=45 | photos=6
+2026-04-08 15:24:52,509 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:24:57,522 | INFO | Processing file 208/507 | product_key=2705_Apple MacBook Pro 14_ M4 Pro _2024_ Черный_ 12 CPU_16 GPU_ 24 RAM 512 ГБ SSD_ _MX2H3
+2026-04-08 15:24:57,574 | INFO | Processed successfully | product_key=2705_Apple MacBook Pro 14_ M4 Pro _2024_ Черный_ 12 CPU_16 GPU_ 24 RAM 512 ГБ SSD_ _MX2H3 | product_id=2705 | specs=45 | photos=6
+2026-04-08 15:24:57,574 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:25:02,609 | INFO | Processing file 209/507 | product_key=2706_Apple MacBook Pro 14_ M4 Pro _2024_ Серебряный_ 12 CPU_16 GPU_ 24 RAM 512 ГБ SSD_ _MX2E3
+2026-04-08 15:25:02,637 | INFO | Processed successfully | product_key=2706_Apple MacBook Pro 14_ M4 Pro _2024_ Серебряный_ 12 CPU_16 GPU_ 24 RAM 512 ГБ SSD_ _MX2E3 | product_id=2706 | specs=45 | photos=6
+2026-04-08 15:25:02,637 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:25:07,654 | INFO | Processing file 210/507 | product_key=2709_Apple MacBook Pro 14_ M4 Pro _2024_ Черный_ 14 CPU_20 GPU_ 24 RAM 1 TБ SSD_ _MX2J3
+2026-04-08 15:25:07,690 | INFO | Processed successfully | product_key=2709_Apple MacBook Pro 14_ M4 Pro _2024_ Черный_ 14 CPU_20 GPU_ 24 RAM 1 TБ SSD_ _MX2J3 | product_id=2709 | specs=45 | photos=6
+2026-04-08 15:25:07,691 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:25:12,696 | INFO | Processing file 211/507 | product_key=2710_Apple MacBook Pro 14_ M4 Pro _2024_ Серебряный_ 14 CPU_20 GPU_ 24 RAM 1 TБ SSD_ _MX2F3
+2026-04-08 15:25:12,745 | INFO | Processed successfully | product_key=2710_Apple MacBook Pro 14_ M4 Pro _2024_ Серебряный_ 14 CPU_20 GPU_ 24 RAM 1 TБ SSD_ _MX2F3 | product_id=2710 | specs=45 | photos=6
+2026-04-08 15:25:12,746 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:25:17,754 | INFO | Processing file 212/507 | product_key=2711_Apple MacBook Pro 16_ M4 Pro _2024_ Черный_ 14 CPU_20 GPU_ 24 RAM 512 ГБ SSD_ _MX2X3
+2026-04-08 15:25:17,818 | INFO | Processed successfully | product_key=2711_Apple MacBook Pro 16_ M4 Pro _2024_ Черный_ 14 CPU_20 GPU_ 24 RAM 512 ГБ SSD_ _MX2X3 | product_id=2711 | specs=45 | photos=6
+2026-04-08 15:25:17,818 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:25:22,829 | INFO | Processing file 213/507 | product_key=2712_Apple MacBook Pro 16_ M4 Pro _2024_ Серебряный_ 14 CPU_20 GPU_ 24 RAM 512 ГБ SSD_ _MX2T3
+2026-04-08 15:25:22,860 | INFO | Processed successfully | product_key=2712_Apple MacBook Pro 16_ M4 Pro _2024_ Серебряный_ 14 CPU_20 GPU_ 24 RAM 512 ГБ SSD_ _MX2T3 | product_id=2712 | specs=45 | photos=6
+2026-04-08 15:25:22,861 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:25:27,863 | INFO | Processing file 214/507 | product_key=2713_Apple MacBook Pro 16_ M4 Pro _2024_ Черный_ 14 CPU_20 GPU_ 24 RAM 1 ТБ SSD_ кастомный
+2026-04-08 15:25:27,890 | INFO | Processed successfully | product_key=2713_Apple MacBook Pro 16_ M4 Pro _2024_ Черный_ 14 CPU_20 GPU_ 24 RAM 1 ТБ SSD_ кастомный | product_id=2713 | specs=45 | photos=6
+2026-04-08 15:25:27,891 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:25:32,898 | INFO | Processing file 215/507 | product_key=2714_Apple MacBook Pro 16_ M4 Pro _2024_ Серебряный_ 14 CPU_20 GPU_ 24 RAM 1 ТБ SSD_ кастомный
+2026-04-08 15:25:32,928 | INFO | Processed successfully | product_key=2714_Apple MacBook Pro 16_ M4 Pro _2024_ Серебряный_ 14 CPU_20 GPU_ 24 RAM 1 ТБ SSD_ кастомный | product_id=2714 | specs=45 | photos=6
+2026-04-08 15:25:32,930 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:25:37,946 | INFO | Processing file 216/507 | product_key=2715_Apple MacBook Pro 16_ M4 Max _2024_ Черный_ 14 CPU_32 GPU_ 36 RAM 1 ТБ SSD_ _MX303
+2026-04-08 15:25:37,975 | INFO | Processed successfully | product_key=2715_Apple MacBook Pro 16_ M4 Max _2024_ Черный_ 14 CPU_32 GPU_ 36 RAM 1 ТБ SSD_ _MX303 | product_id=2715 | specs=45 | photos=4
+2026-04-08 15:25:37,975 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:25:42,991 | INFO | Processing file 217/507 | product_key=2716_Apple MacBook Pro 16_ M4 Max _2024_ Серебряный_ 14 CPU_32 GPU_ 36 RAM 1 ТБ SSD_ _MX2V3
+2026-04-08 15:25:43,022 | INFO | Processed successfully | product_key=2716_Apple MacBook Pro 16_ M4 Max _2024_ Серебряный_ 14 CPU_32 GPU_ 36 RAM 1 ТБ SSD_ _MX2V3 | product_id=2716 | specs=45 | photos=6
+2026-04-08 15:25:43,023 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:25:48,032 | INFO | Processing file 218/507 | product_key=2717_Apple iPad mini 7 2024 Wi-Fi 128 GB Space Gray
+2026-04-08 15:25:48,074 | INFO | Processed successfully | product_key=2717_Apple iPad mini 7 2024 Wi-Fi 128 GB Space Gray | product_id=2717 | specs=47 | photos=5
+2026-04-08 15:25:48,074 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:25:53,089 | INFO | Processing file 219/507 | product_key=2718_Apple iPad mini 7 2024 Wi-Fi 128 GB Starlight
+2026-04-08 15:25:53,146 | INFO | Processed successfully | product_key=2718_Apple iPad mini 7 2024 Wi-Fi 128 GB Starlight | product_id=2718 | specs=47 | photos=5
+2026-04-08 15:25:53,148 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:25:58,181 | INFO | Processing file 220/507 | product_key=2719_Apple iPad mini 7 2024 Wi-Fi 128 GB Purple
+2026-04-08 15:25:58,254 | INFO | Processed successfully | product_key=2719_Apple iPad mini 7 2024 Wi-Fi 128 GB Purple | product_id=2719 | specs=47 | photos=5
+2026-04-08 15:25:58,256 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:26:03,266 | INFO | Processing file 221/507 | product_key=2720_Apple iPad mini 7 2024 Wi-Fi 128 GB Blue
+2026-04-08 15:26:03,302 | INFO | Processed successfully | product_key=2720_Apple iPad mini 7 2024 Wi-Fi 128 GB Blue | product_id=2720 | specs=47 | photos=5
+2026-04-08 15:26:03,303 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:26:08,311 | INFO | Processing file 222/507 | product_key=2721_Apple iPad mini 7 2024 Wi-Fi 256 GB Space Gray
+2026-04-08 15:26:08,364 | INFO | Processed successfully | product_key=2721_Apple iPad mini 7 2024 Wi-Fi 256 GB Space Gray | product_id=2721 | specs=47 | photos=5
+2026-04-08 15:26:08,365 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:26:13,368 | INFO | Processing file 223/507 | product_key=2722_Apple iPad mini 7 2024 Wi-Fi 256 GB Starlight
+2026-04-08 15:26:13,403 | INFO | Processed successfully | product_key=2722_Apple iPad mini 7 2024 Wi-Fi 256 GB Starlight | product_id=2722 | specs=47 | photos=5
+2026-04-08 15:26:13,403 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:26:18,406 | INFO | Processing file 224/507 | product_key=2723_Apple iPad mini 7 2024 Wi-Fi 256 GB Purple
+2026-04-08 15:26:18,437 | INFO | Processed successfully | product_key=2723_Apple iPad mini 7 2024 Wi-Fi 256 GB Purple | product_id=2723 | specs=47 | photos=5
+2026-04-08 15:26:18,438 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:26:23,453 | INFO | Processing file 225/507 | product_key=2724_Apple iPad mini 7 2024 Wi-Fi 256 GB Blue
+2026-04-08 15:26:23,519 | INFO | Processed successfully | product_key=2724_Apple iPad mini 7 2024 Wi-Fi 256 GB Blue | product_id=2724 | specs=47 | photos=5
+2026-04-08 15:26:23,520 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:26:28,534 | INFO | Processing file 226/507 | product_key=2725_Apple iPad mini 7 2024 Wi-Fi 512 GB Space Gray
+2026-04-08 15:26:28,572 | INFO | Processed successfully | product_key=2725_Apple iPad mini 7 2024 Wi-Fi 512 GB Space Gray | product_id=2725 | specs=47 | photos=5
+2026-04-08 15:26:28,573 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:26:33,574 | INFO | Processing file 227/507 | product_key=2726_Apple iPad mini 7 2024 Wi-Fi 512 GB Starlight
+2026-04-08 15:26:33,603 | INFO | Processed successfully | product_key=2726_Apple iPad mini 7 2024 Wi-Fi 512 GB Starlight | product_id=2726 | specs=47 | photos=5
+2026-04-08 15:26:33,603 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:26:38,618 | INFO | Processing file 228/507 | product_key=2727_Apple iPad mini 7 2024 Wi-Fi 512 GB Purple
+2026-04-08 15:26:38,647 | INFO | Processed successfully | product_key=2727_Apple iPad mini 7 2024 Wi-Fi 512 GB Purple | product_id=2727 | specs=47 | photos=5
+2026-04-08 15:26:38,647 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:26:43,657 | INFO | Processing file 229/507 | product_key=2728_Apple iPad mini 7 2024 Wi-Fi 512 GB Blue
+2026-04-08 15:26:43,730 | INFO | Processed successfully | product_key=2728_Apple iPad mini 7 2024 Wi-Fi 512 GB Blue | product_id=2728 | specs=47 | photos=5
+2026-04-08 15:26:43,773 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:26:48,825 | INFO | Processing file 230/507 | product_key=2729_Наушники Marshall Major V чёрные
+2026-04-08 15:26:48,860 | INFO | Processed successfully | product_key=2729_Наушники Marshall Major V чёрные | product_id=2729 | specs=15 | photos=5
+2026-04-08 15:26:48,860 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:26:53,867 | INFO | Processing file 231/507 | product_key=2730_Наушники Marshall Major V коричневые
+2026-04-08 15:26:53,936 | INFO | Processed successfully | product_key=2730_Наушники Marshall Major V коричневые | product_id=2730 | specs=15 | photos=5
+2026-04-08 15:26:53,937 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:26:58,943 | INFO | Processing file 232/507 | product_key=2731_Наушники Marshall Major V кремовые
+2026-04-08 15:26:58,974 | INFO | Processed successfully | product_key=2731_Наушники Marshall Major V кремовые | product_id=2731 | specs=15 | photos=4
+2026-04-08 15:26:58,975 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:27:03,984 | INFO | Processing file 233/507 | product_key=2732_Экшн-камера GoPro HERO12 Black_ 1720 мА_ч_ черный
+2026-04-08 15:27:04,028 | INFO | Processed successfully | product_key=2732_Экшн-камера GoPro HERO12 Black_ 1720 мА_ч_ черный | product_id=2732 | specs=15 | photos=3
+2026-04-08 15:27:04,029 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:27:09,033 | INFO | Processing file 234/507 | product_key=2733_Экшн-камера GoPro HERO13_ 1900 мА_ч_ черный
+2026-04-08 15:27:09,078 | INFO | Processed successfully | product_key=2733_Экшн-камера GoPro HERO13_ 1900 мА_ч_ черный | product_id=2733 | specs=15 | photos=4
+2026-04-08 15:27:09,079 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:27:14,086 | INFO | Processing file 235/507 | product_key=2734_Беспроводные наушники Marshall Minor IV_ черный
+2026-04-08 15:27:14,160 | INFO | Processed successfully | product_key=2734_Беспроводные наушники Marshall Minor IV_ черный | product_id=2734 | specs=15 | photos=9
+2026-04-08 15:27:14,160 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:27:19,172 | INFO | Processing file 236/507 | product_key=2735_Наушники Marshall Major 4 чёрные
+2026-04-08 15:27:19,256 | INFO | Processed successfully | product_key=2735_Наушники Marshall Major 4 чёрные | product_id=2735 | specs=15 | photos=5
+2026-04-08 15:27:19,256 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:27:24,277 | INFO | Processing file 237/507 | product_key=2736_Наушники Marshall Major 4 коричневые
+2026-04-08 15:27:24,298 | INFO | Processed successfully | product_key=2736_Наушники Marshall Major 4 коричневые | product_id=2736 | specs=15 | photos=3
+2026-04-08 15:27:24,298 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:27:29,302 | INFO | Processing file 238/507 | product_key=2737_Xiaomi Redmi Note 14 Pro 4G 8_256GB Midnight Black
+2026-04-08 15:27:29,389 | INFO | Processed successfully | product_key=2737_Xiaomi Redmi Note 14 Pro 4G 8_256GB Midnight Black | product_id=2737 | specs=34 | photos=6
+2026-04-08 15:27:29,389 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:27:34,400 | INFO | Processing file 239/507 | product_key=2738_Xiaomi Redmi Note 14 Pro 4G 8_256GB Ocean Blue
+2026-04-08 15:27:34,428 | INFO | Processed successfully | product_key=2738_Xiaomi Redmi Note 14 Pro 4G 8_256GB Ocean Blue | product_id=2738 | specs=34 | photos=6
+2026-04-08 15:27:34,428 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:27:39,442 | INFO | Processing file 240/507 | product_key=2739_Xiaomi Redmi Note 14 Pro 4G 8_256GB Aurora Purple
+2026-04-08 15:27:39,470 | INFO | Processed successfully | product_key=2739_Xiaomi Redmi Note 14 Pro 4G 8_256GB Aurora Purple | product_id=2739 | specs=34 | photos=6
+2026-04-08 15:27:39,470 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:27:44,485 | INFO | Processing file 241/507 | product_key=2740_Xiaomi Redmi Note 14 Pro 4G 12_512GB Midnight Black
+2026-04-08 15:27:44,513 | INFO | Processed successfully | product_key=2740_Xiaomi Redmi Note 14 Pro 4G 12_512GB Midnight Black | product_id=2740 | specs=34 | photos=6
+2026-04-08 15:27:44,513 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:27:49,537 | INFO | Processing file 242/507 | product_key=2741_Xiaomi Redmi Note 14 Pro 4G 12_512GB Ocean Blue
+2026-04-08 15:27:49,607 | INFO | Processed successfully | product_key=2741_Xiaomi Redmi Note 14 Pro 4G 12_512GB Ocean Blue | product_id=2741 | specs=34 | photos=6
+2026-04-08 15:27:49,608 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:27:54,622 | INFO | Processing file 243/507 | product_key=2742_Xiaomi Redmi Note 14 Pro 4G 12_512GB Aurora Purple
+2026-04-08 15:27:54,688 | INFO | Processed successfully | product_key=2742_Xiaomi Redmi Note 14 Pro 4G 12_512GB Aurora Purple | product_id=2742 | specs=34 | photos=6
+2026-04-08 15:27:54,688 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:27:59,697 | INFO | Processing file 244/507 | product_key=2743_Xiaomi Redmi Note 14 Pro Plus 5G 8_256GB Midnight Black
+2026-04-08 15:27:59,738 | INFO | Processed successfully | product_key=2743_Xiaomi Redmi Note 14 Pro Plus 5G 8_256GB Midnight Black | product_id=2743 | specs=34 | photos=8
+2026-04-08 15:27:59,739 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:28:04,741 | INFO | Processing file 245/507 | product_key=2744_Xiaomi Redmi Note 14 Pro Plus 5G 8_256GB Frost Blue
+2026-04-08 15:28:04,809 | INFO | Processed successfully | product_key=2744_Xiaomi Redmi Note 14 Pro Plus 5G 8_256GB Frost Blue | product_id=2744 | specs=34 | photos=9
+2026-04-08 15:28:04,809 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:28:09,820 | INFO | Processing file 246/507 | product_key=2745_Xiaomi Redmi Note 14 Pro Plus 5G 8_256GB Lavender Purple
+2026-04-08 15:28:09,890 | INFO | Processed successfully | product_key=2745_Xiaomi Redmi Note 14 Pro Plus 5G 8_256GB Lavender Purple | product_id=2745 | specs=34 | photos=7
+2026-04-08 15:28:09,890 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:28:14,902 | INFO | Processing file 247/507 | product_key=2746_Xiaomi Poco F7 Pro 12_256GB Black
+2026-04-08 15:28:14,934 | INFO | Processed successfully | product_key=2746_Xiaomi Poco F7 Pro 12_256GB Black | product_id=2746 | specs=34 | photos=8
+2026-04-08 15:28:14,934 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:28:19,941 | INFO | Processing file 248/507 | product_key=2747_Xiaomi Poco F7 Pro 12_256GB Silver
+2026-04-08 15:28:19,974 | INFO | Processed successfully | product_key=2747_Xiaomi Poco F7 Pro 12_256GB Silver | product_id=2747 | specs=34 | photos=9
+2026-04-08 15:28:19,974 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:28:24,978 | INFO | Processing file 249/507 | product_key=2748_Xiaomi Poco F7 Pro 12_512GB Black
+2026-04-08 15:28:25,048 | INFO | Processed successfully | product_key=2748_Xiaomi Poco F7 Pro 12_512GB Black | product_id=2748 | specs=34 | photos=8
+2026-04-08 15:28:25,048 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:28:30,058 | INFO | Processing file 250/507 | product_key=2749_Xiaomi Poco F7 Pro 12_512GB Silver
+2026-04-08 15:28:30,123 | INFO | Processed successfully | product_key=2749_Xiaomi Poco F7 Pro 12_512GB Silver | product_id=2749 | specs=34 | photos=9
+2026-04-08 15:28:30,123 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:28:35,130 | INFO | Processing file 251/507 | product_key=2757_Xiaomi Poco F7 Ultra 5G 12_256Gb Black
+2026-04-08 15:28:35,328 | INFO | Processed successfully | product_key=2757_Xiaomi Poco F7 Ultra 5G 12_256Gb Black | product_id=2757 | specs=34 | photos=6
+2026-04-08 15:28:35,328 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:28:40,344 | INFO | Processing file 252/507 | product_key=2758_Xiaomi Poco F7 Ultra 5G 12_256Gb Yellow
+2026-04-08 15:28:40,399 | INFO | Processed successfully | product_key=2758_Xiaomi Poco F7 Ultra 5G 12_256Gb Yellow | product_id=2758 | specs=34 | photos=9
+2026-04-08 15:28:40,399 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:28:45,407 | INFO | Processing file 253/507 | product_key=2759_Xiaomi Poco F7 Ultra 5G 16_512Gb Black
+2026-04-08 15:28:45,461 | INFO | Processed successfully | product_key=2759_Xiaomi Poco F7 Ultra 5G 16_512Gb Black | product_id=2759 | specs=34 | photos=6
+2026-04-08 15:28:45,461 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:28:50,463 | INFO | Processing file 254/507 | product_key=2760_Xiaomi Poco F7 Ultra 5G 16_512Gb Yellow
+2026-04-08 15:28:50,514 | INFO | Processed successfully | product_key=2760_Xiaomi Poco F7 Ultra 5G 16_512Gb Yellow | product_id=2760 | specs=34 | photos=9
+2026-04-08 15:28:50,514 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:28:55,516 | INFO | Processing file 255/507 | product_key=2761_Xiaomi Poco X7 5G 8_256Gb Black
+2026-04-08 15:28:55,564 | INFO | Processed successfully | product_key=2761_Xiaomi Poco X7 5G 8_256Gb Black | product_id=2761 | specs=34 | photos=10
+2026-04-08 15:28:55,565 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:29:00,586 | INFO | Processing file 256/507 | product_key=2762_Xiaomi Poco X7 5G 8_256Gb Silver
+2026-04-08 15:29:00,656 | INFO | Processed successfully | product_key=2762_Xiaomi Poco X7 5G 8_256Gb Silver | product_id=2762 | specs=34 | photos=10
+2026-04-08 15:29:00,657 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:29:05,666 | INFO | Processing file 257/507 | product_key=2763_Xiaomi Poco X7 5G 8_256Gb Green
+2026-04-08 15:29:05,734 | INFO | Processed successfully | product_key=2763_Xiaomi Poco X7 5G 8_256Gb Green | product_id=2763 | specs=34 | photos=10
+2026-04-08 15:29:05,735 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:29:10,747 | INFO | Processing file 258/507 | product_key=2764_Xiaomi Poco X7 5G 12_512Gb Black
+2026-04-08 15:29:10,805 | INFO | Processed successfully | product_key=2764_Xiaomi Poco X7 5G 12_512Gb Black | product_id=2764 | specs=34 | photos=10
+2026-04-08 15:29:10,805 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:29:15,805 | INFO | Processing file 259/507 | product_key=2765_Xiaomi Poco X7 5G 12_512Gb Silver
+2026-04-08 15:29:15,866 | INFO | Processed successfully | product_key=2765_Xiaomi Poco X7 5G 12_512Gb Silver | product_id=2765 | specs=34 | photos=10
+2026-04-08 15:29:15,867 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:29:20,876 | INFO | Processing file 260/507 | product_key=2766_Xiaomi Poco X7 5G 12_512Gb Green
+2026-04-08 15:29:20,919 | INFO | Processed successfully | product_key=2766_Xiaomi Poco X7 5G 12_512Gb Green | product_id=2766 | specs=34 | photos=10
+2026-04-08 15:29:20,920 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:29:25,935 | INFO | Processing file 261/507 | product_key=2767_Xiaomi Poco X7 Pro 5G 8_256Gb Black
+2026-04-08 15:29:26,006 | INFO | Processed successfully | product_key=2767_Xiaomi Poco X7 Pro 5G 8_256Gb Black | product_id=2767 | specs=34 | photos=10
+2026-04-08 15:29:26,007 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:29:31,022 | INFO | Processing file 262/507 | product_key=2768_Xiaomi Poco X7 Pro 5G 8_256Gb Green
+2026-04-08 15:29:31,085 | INFO | Processed successfully | product_key=2768_Xiaomi Poco X7 Pro 5G 8_256Gb Green | product_id=2768 | specs=34 | photos=10
+2026-04-08 15:29:31,086 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:29:36,089 | INFO | Processing file 263/507 | product_key=2769_Xiaomi Poco X7 Pro 5G 8_256Gb Yellow
+2026-04-08 15:29:36,190 | INFO | Processed successfully | product_key=2769_Xiaomi Poco X7 Pro 5G 8_256Gb Yellow | product_id=2769 | specs=34 | photos=10
+2026-04-08 15:29:36,210 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:29:41,218 | INFO | Processing file 264/507 | product_key=2770_Xiaomi Poco X7 Pro 5G 12_512Gb Black
+2026-04-08 15:29:41,275 | INFO | Processed successfully | product_key=2770_Xiaomi Poco X7 Pro 5G 12_512Gb Black | product_id=2770 | specs=34 | photos=10
+2026-04-08 15:29:41,276 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:29:46,291 | INFO | Processing file 265/507 | product_key=2771_Xiaomi Poco X7 Pro 5G 12_512Gb Green
+2026-04-08 15:29:46,368 | INFO | Processed successfully | product_key=2771_Xiaomi Poco X7 Pro 5G 12_512Gb Green | product_id=2771 | specs=34 | photos=10
+2026-04-08 15:29:46,369 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:29:51,380 | INFO | Processing file 266/507 | product_key=2772_Xiaomi Poco X7 Pro 5G 12_512Gb Yellow
+2026-04-08 15:29:51,408 | INFO | Processed successfully | product_key=2772_Xiaomi Poco X7 Pro 5G 12_512Gb Yellow | product_id=2772 | specs=34 | photos=10
+2026-04-08 15:29:51,408 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:29:56,422 | INFO | Processing file 267/507 | product_key=2782_Xiaomi Mi 14T 12_512GB Titan Black Leica
+2026-04-08 15:29:56,475 | INFO | Processed successfully | product_key=2782_Xiaomi Mi 14T 12_512GB Titan Black Leica | product_id=2782 | specs=34 | photos=9
+2026-04-08 15:29:56,476 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:30:01,480 | INFO | Processing file 268/507 | product_key=2783_Xiaomi Mi 14T 12_512Gb Titan Grey Leica
+2026-04-08 15:30:01,510 | INFO | Processed successfully | product_key=2783_Xiaomi Mi 14T 12_512Gb Titan Grey Leica | product_id=2783 | specs=34 | photos=9
+2026-04-08 15:30:01,511 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:30:06,524 | INFO | Processing file 269/507 | product_key=2784_Xiaomi Mi 14T 12_512Gb Lemon Green Leica
+2026-04-08 15:30:06,568 | INFO | Processed successfully | product_key=2784_Xiaomi Mi 14T 12_512Gb Lemon Green Leica | product_id=2784 | specs=34 | photos=9
+2026-04-08 15:30:06,569 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:30:11,582 | INFO | Processing file 270/507 | product_key=2785_Xiaomi Mi 14T 12_512Gb Titan Blue Leica
+2026-04-08 15:30:11,640 | INFO | Processed successfully | product_key=2785_Xiaomi Mi 14T 12_512Gb Titan Blue Leica | product_id=2785 | specs=34 | photos=9
+2026-04-08 15:30:11,643 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:30:16,659 | INFO | Processing file 271/507 | product_key=2786_Xiaomi Mi 14T Pro 12_256GB Titan Black Leica
+2026-04-08 15:30:16,718 | INFO | Processed successfully | product_key=2786_Xiaomi Mi 14T Pro 12_256GB Titan Black Leica | product_id=2786 | specs=34 | photos=9
+2026-04-08 15:30:16,719 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:30:21,721 | INFO | Processing file 272/507 | product_key=2787_Xiaomi Mi 14T Pro 12_256GB Titan Grey Leica
+2026-04-08 15:30:21,750 | INFO | Processed successfully | product_key=2787_Xiaomi Mi 14T Pro 12_256GB Titan Grey Leica | product_id=2787 | specs=34 | photos=9
+2026-04-08 15:30:21,750 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:30:26,764 | INFO | Processing file 273/507 | product_key=2788_Xiaomi Mi 14T Pro 12_256GB Titan Blue Leica
+2026-04-08 15:30:26,808 | INFO | Processed successfully | product_key=2788_Xiaomi Mi 14T Pro 12_256GB Titan Blue Leica | product_id=2788 | specs=34 | photos=9
+2026-04-08 15:30:26,808 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:30:31,808 | INFO | Processing file 274/507 | product_key=2789_Xiaomi Mi 14T Pro 12_512GB Titan Black Leica
+2026-04-08 15:30:31,862 | INFO | Processed successfully | product_key=2789_Xiaomi Mi 14T Pro 12_512GB Titan Black Leica | product_id=2789 | specs=34 | photos=9
+2026-04-08 15:30:31,863 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:30:36,872 | INFO | Processing file 275/507 | product_key=2790_Xiaomi Mi 14T Pro 12_512GB Titan Grey Leica
+2026-04-08 15:30:36,905 | INFO | Processed successfully | product_key=2790_Xiaomi Mi 14T Pro 12_512GB Titan Grey Leica | product_id=2790 | specs=34 | photos=9
+2026-04-08 15:30:36,905 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:30:41,916 | INFO | Processing file 276/507 | product_key=2791_Xiaomi Mi 14T Pro 12_512GB Titan Blue Leica
+2026-04-08 15:30:41,988 | INFO | Processed successfully | product_key=2791_Xiaomi Mi 14T Pro 12_512GB Titan Blue Leica | product_id=2791 | specs=34 | photos=9
+2026-04-08 15:30:41,988 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:30:47,004 | INFO | Processing file 277/507 | product_key=2792_Xiaomi Mi 15 Ultra 16_512GB Black
+2026-04-08 15:30:47,049 | INFO | Processed successfully | product_key=2792_Xiaomi Mi 15 Ultra 16_512GB Black | product_id=2792 | specs=34 | photos=10
+2026-04-08 15:30:47,049 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:30:52,058 | INFO | Processing file 278/507 | product_key=2793_Xiaomi Mi 15 Ultra 16_512GB Silver Chrome
+2026-04-08 15:30:52,130 | INFO | Processed successfully | product_key=2793_Xiaomi Mi 15 Ultra 16_512GB Silver Chrome | product_id=2793 | specs=34 | photos=9
+2026-04-08 15:30:52,131 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:30:57,146 | INFO | Processing file 279/507 | product_key=2794_Xiaomi Mi 15 Ultra 16_512GB White
+2026-04-08 15:30:57,185 | INFO | Processed successfully | product_key=2794_Xiaomi Mi 15 Ultra 16_512GB White | product_id=2794 | specs=34 | photos=10
+2026-04-08 15:30:57,185 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:31:02,190 | INFO | Processing file 280/507 | product_key=2795_Xiaomi Mi 15 Ultra 16_1TB Black
+2026-04-08 15:31:02,246 | INFO | Processed successfully | product_key=2795_Xiaomi Mi 15 Ultra 16_1TB Black | product_id=2795 | specs=34 | photos=10
+2026-04-08 15:31:02,246 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:31:07,246 | INFO | Processing file 281/507 | product_key=2796_Xiaomi Mi 15 Ultra 16_1TB Silver Chrome
+2026-04-08 15:31:07,272 | INFO | Processed successfully | product_key=2796_Xiaomi Mi 15 Ultra 16_1TB Silver Chrome | product_id=2796 | specs=34 | photos=9
+2026-04-08 15:31:07,272 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:31:12,274 | INFO | Processing file 282/507 | product_key=2797_Xiaomi Mi 15 Ultra 16_1TB White
+2026-04-08 15:31:12,308 | INFO | Processed successfully | product_key=2797_Xiaomi Mi 15 Ultra 16_1TB White | product_id=2797 | specs=34 | photos=10
+2026-04-08 15:31:12,309 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:31:17,320 | INFO | Processing file 283/507 | product_key=2798_Xiaomi Mi 15 12_256Gb Black
+2026-04-08 15:31:17,349 | INFO | Processed successfully | product_key=2798_Xiaomi Mi 15 12_256Gb Black | product_id=2798 | specs=34 | photos=9
+2026-04-08 15:31:17,349 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:31:22,357 | INFO | Processing file 284/507 | product_key=2799_Xiaomi Mi 15 12_256Gb Liquid Silver
+2026-04-08 15:31:22,422 | INFO | Processed successfully | product_key=2799_Xiaomi Mi 15 12_256Gb Liquid Silver | product_id=2799 | specs=34 | photos=11
+2026-04-08 15:31:22,422 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:31:27,437 | INFO | Processing file 285/507 | product_key=2800_Xiaomi Mi 15 12_256Gb White
+2026-04-08 15:31:27,491 | INFO | Processed successfully | product_key=2800_Xiaomi Mi 15 12_256Gb White | product_id=2800 | specs=34 | photos=9
+2026-04-08 15:31:27,491 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:31:32,500 | INFO | Processing file 286/507 | product_key=2801_Xiaomi Mi 15 12_256Gb Green
+2026-04-08 15:31:32,549 | INFO | Processed successfully | product_key=2801_Xiaomi Mi 15 12_256Gb Green | product_id=2801 | specs=34 | photos=9
+2026-04-08 15:31:32,550 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:31:37,558 | INFO | Processing file 287/507 | product_key=2802_Xiaomi Mi 15 12_256Gb Lilac
+2026-04-08 15:31:37,604 | INFO | Processed successfully | product_key=2802_Xiaomi Mi 15 12_256Gb Lilac | product_id=2802 | specs=34 | photos=5
+2026-04-08 15:31:37,605 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:31:42,620 | INFO | Processing file 288/507 | product_key=2803_Xiaomi Mi 15 12_512Gb Black
+2026-04-08 15:31:42,650 | INFO | Processed successfully | product_key=2803_Xiaomi Mi 15 12_512Gb Black | product_id=2803 | specs=34 | photos=9
+2026-04-08 15:31:42,650 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:31:47,658 | INFO | Processing file 289/507 | product_key=2804_Xiaomi Mi 15 12_512Gb Liquid Silver
+2026-04-08 15:31:47,719 | INFO | Processed successfully | product_key=2804_Xiaomi Mi 15 12_512Gb Liquid Silver | product_id=2804 | specs=34 | photos=11
+2026-04-08 15:31:47,720 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:31:52,723 | INFO | Processing file 290/507 | product_key=2805_Xiaomi Mi 15 12_512Gb White
+2026-04-08 15:31:52,794 | INFO | Processed successfully | product_key=2805_Xiaomi Mi 15 12_512Gb White | product_id=2805 | specs=34 | photos=9
+2026-04-08 15:31:52,794 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:31:57,808 | INFO | Processing file 291/507 | product_key=2806_Xiaomi Mi 15 12_512Gb Green
+2026-04-08 15:31:57,882 | INFO | Processed successfully | product_key=2806_Xiaomi Mi 15 12_512Gb Green | product_id=2806 | specs=34 | photos=9
+2026-04-08 15:31:57,882 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:32:02,893 | INFO | Processing file 292/507 | product_key=2807_Xiaomi Mi 15 12_512Gb Lilac
+2026-04-08 15:32:02,968 | INFO | Processed successfully | product_key=2807_Xiaomi Mi 15 12_512Gb Lilac | product_id=2807 | specs=34 | photos=5
+2026-04-08 15:32:02,968 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:32:07,974 | INFO | Processing file 293/507 | product_key=2808_Xiaomi Mi 15 12_1Tb Black
+2026-04-08 15:32:08,034 | INFO | Processed successfully | product_key=2808_Xiaomi Mi 15 12_1Tb Black | product_id=2808 | specs=34 | photos=9
+2026-04-08 15:32:08,035 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:32:13,062 | INFO | Processing file 294/507 | product_key=2809_Xiaomi Mi 15 12_1Tb Liquid Silver
+2026-04-08 15:32:13,100 | INFO | Processed successfully | product_key=2809_Xiaomi Mi 15 12_1Tb Liquid Silver | product_id=2809 | specs=34 | photos=11
+2026-04-08 15:32:13,100 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:32:18,103 | INFO | Processing file 295/507 | product_key=2810_Xiaomi Mi 15 12_1Tb White
+2026-04-08 15:32:18,128 | INFO | Processed successfully | product_key=2810_Xiaomi Mi 15 12_1Tb White | product_id=2810 | specs=34 | photos=9
+2026-04-08 15:32:18,129 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:32:23,137 | INFO | Processing file 296/507 | product_key=2811_Xiaomi Mi 15 12_1Tb Green
+2026-04-08 15:32:23,235 | INFO | Processed successfully | product_key=2811_Xiaomi Mi 15 12_1Tb Green | product_id=2811 | specs=34 | photos=9
+2026-04-08 15:32:23,235 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:32:28,244 | INFO | Processing file 297/507 | product_key=2812_Xiaomi Mi 15 12_1Tb Lilac
+2026-04-08 15:32:28,280 | INFO | Processed successfully | product_key=2812_Xiaomi Mi 15 12_1Tb Lilac | product_id=2812 | specs=34 | photos=5
+2026-04-08 15:32:28,280 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:32:33,281 | INFO | Processing file 298/507 | product_key=2855_Fenix 8 43 mm Amoled Silver with Whitestone Silicone
+2026-04-08 15:32:33,323 | INFO | Processed successfully | product_key=2855_Fenix 8 43 mm Amoled Silver with Whitestone Silicone | product_id=2855 | specs=21 | photos=5
+2026-04-08 15:32:33,323 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:32:38,331 | INFO | Processing file 299/507 | product_key=2856_Fenix 8 43 mm Amoled Sapphire Soft Gold with stainless steel
+2026-04-08 15:32:38,354 | INFO | Processed successfully | product_key=2856_Fenix 8 43 mm Amoled Sapphire Soft Gold with stainless steel | product_id=2856 | specs=21 | photos=5
+2026-04-08 15:32:38,354 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:32:43,366 | INFO | Processing file 300/507 | product_key=2857_Fenix 8 43 mm Amoled Sapphire Soft Gold with fog Gray_Dark sandstone silicone band
+2026-04-08 15:32:43,394 | INFO | Processed successfully | product_key=2857_Fenix 8 43 mm Amoled Sapphire Soft Gold with fog Gray_Dark sandstone silicone band | product_id=2857 | specs=21 | photos=12
+2026-04-08 15:32:43,395 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:32:48,396 | INFO | Processing file 301/507 | product_key=2858_Fenix 8 43 mm Amoled Sapphire Carbon Gray DLC Titanium with black_pebble gray silicone band
+2026-04-08 15:32:48,421 | INFO | Processed successfully | product_key=2858_Fenix 8 43 mm Amoled Sapphire Carbon Gray DLC Titanium with black_pebble gray silicone band | product_id=2858 | specs=21 | photos=7
+2026-04-08 15:32:48,421 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:32:53,426 | INFO | Processing file 302/507 | product_key=2859_Fenix 8 47 mm Solar Sapphire Titanium with AMP yellow_graphite silicone band
+2026-04-08 15:32:53,456 | INFO | Processed successfully | product_key=2859_Fenix 8 47 mm Solar Sapphire Titanium with AMP yellow_graphite silicone band | product_id=2859 | specs=21 | photos=10
+2026-04-08 15:32:53,457 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:32:58,470 | INFO | Processing file 303/507 | product_key=2860_Fenix 8 47 mm Amoled Sapphire Titanium with spark orange_graphite silicone band
+2026-04-08 15:32:58,497 | INFO | Processed successfully | product_key=2860_Fenix 8 47 mm Amoled Sapphire Titanium with spark orange_graphite silicone band | product_id=2860 | specs=21 | photos=9
+2026-04-08 15:32:58,497 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:33:03,513 | INFO | Processing file 304/507 | product_key=2861_Fenix 8 47 mm Amoled Sapphire bare Titanium_ graphite with titanium band plus graphite silicone band
+2026-04-08 15:33:03,561 | INFO | Processed successfully | product_key=2861_Fenix 8 47 mm Amoled Sapphire bare Titanium_ graphite with titanium band plus graphite silicone band | product_id=2861 | specs=21 | photos=8
+2026-04-08 15:33:03,577 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:33:08,577 | INFO | Processing file 305/507 | product_key=2862_Fenix 8  47 mm Amoled Sapphire Carbon Gray DLC Titanium with Black_Pebble Gray Silicone Band
+2026-04-08 15:33:08,617 | INFO | Processed successfully | product_key=2862_Fenix 8  47 mm Amoled Sapphire Carbon Gray DLC Titanium with Black_Pebble Gray Silicone Band | product_id=2862 | specs=21 | photos=8
+2026-04-08 15:33:08,618 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:33:13,626 | INFO | Processing file 306/507 | product_key=2863_Fenix 8 51 mm Amoled Sapphire bare Titanium_ black with chestnut leather band plus graphite silicone band
+2026-04-08 15:33:13,663 | INFO | Processed successfully | product_key=2863_Fenix 8 51 mm Amoled Sapphire bare Titanium_ black with chestnut leather band plus graphite silicone band | product_id=2863 | specs=21 | photos=8
+2026-04-08 15:33:13,664 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:33:18,666 | INFO | Processing file 307/507 | product_key=2864_Fenix 8 51 mm Amoled Sapphire Titanium with spark orange_graphite silicone band
+2026-04-08 15:33:18,701 | INFO | Processed successfully | product_key=2864_Fenix 8 51 mm Amoled Sapphire Titanium with spark orange_graphite silicone band | product_id=2864 | specs=21 | photos=8
+2026-04-08 15:33:18,702 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:33:23,707 | INFO | Processing file 308/507 | product_key=2865_Fenix 8 51 mm Amoled Sapphire Carbon Gray DLC Titanium with Black_Pebble Gray Silicone
+2026-04-08 15:33:23,898 | INFO | Processed successfully | product_key=2865_Fenix 8 51 mm Amoled Sapphire Carbon Gray DLC Titanium with Black_Pebble Gray Silicone | product_id=2865 | specs=21 | photos=8
+2026-04-08 15:33:23,899 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:33:28,916 | INFO | Processing file 309/507 | product_key=2866_Vivoactive 5 Ivory_Cream gold
+2026-04-08 15:33:28,989 | INFO | Processed successfully | product_key=2866_Vivoactive 5 Ivory_Cream gold | product_id=2866 | specs=21 | photos=8
+2026-04-08 15:33:28,989 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:33:33,991 | INFO | Processing file 310/507 | product_key=2888_Фен Dyson Supersonic HD15 _Prussian Blue_Copper_ _с кейсом
+2026-04-08 15:33:34,022 | INFO | Processed successfully | product_key=2888_Фен Dyson Supersonic HD15 _Prussian Blue_Copper_ _с кейсом | product_id=2888 | specs=7 | photos=3
+2026-04-08 15:33:34,023 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:33:39,030 | INFO | Processing file 311/507 | product_key=2889_Фен HD16 Supersonic Nural Ceramic Patina_Topaz _без кейса
+2026-04-08 15:33:39,054 | INFO | Processed successfully | product_key=2889_Фен HD16 Supersonic Nural Ceramic Patina_Topaz _без кейса | product_id=2889 | specs=9 | photos=5
+2026-04-08 15:33:39,055 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:33:44,055 | INFO | Processing file 312/507 | product_key=2890_Фен HD17 Supersonic R Pro Ceramic Pink_ Rose Gold _без кейса
+2026-04-08 15:33:44,081 | INFO | Processed successfully | product_key=2890_Фен HD17 Supersonic R Pro Ceramic Pink_ Rose Gold _без кейса | product_id=2890 | specs=7 | photos=3
+2026-04-08 15:33:44,081 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:33:49,094 | INFO | Processing file 313/507 | product_key=2891_Фен HD17 Supersonic R Pro Jasper Plum _с кейсом
+2026-04-08 15:33:49,130 | INFO | Processed successfully | product_key=2891_Фен HD17 Supersonic R Pro Jasper Plum _с кейсом | product_id=2891 | specs=7 | photos=3
+2026-04-08 15:33:49,130 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:33:54,166 | INFO | Processing file 314/507 | product_key=2892_Фен HD18 Supersonic R Pro Vinca Blue _Topaz Orange
+2026-04-08 15:33:54,199 | INFO | Processed successfully | product_key=2892_Фен HD18 Supersonic R Pro Vinca Blue _Topaz Orange | product_id=2892 | specs=7 | photos=4
+2026-04-08 15:33:54,200 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:33:59,211 | INFO | Processing file 315/507 | product_key=2893_Выпрямитель Dyson Airstrait HT01 _Prussian Blue_Rich Copper_ _Реплика
+2026-04-08 15:33:59,251 | INFO | Processed successfully | product_key=2893_Выпрямитель Dyson Airstrait HT01 _Prussian Blue_Rich Copper_ _Реплика | product_id=2893 | specs=7 | photos=1
+2026-04-08 15:33:59,252 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:34:04,257 | INFO | Processing file 316/507 | product_key=2894_Стайлер HS08 Dyson Airwrap Complete Long Jasper Plum _Реплика
+2026-04-08 15:34:04,286 | INFO | Processed successfully | product_key=2894_Стайлер HS08 Dyson Airwrap Complete Long Jasper Plum _Реплика | product_id=2894 | specs=7 | photos=3
+2026-04-08 15:34:04,286 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:34:09,288 | INFO | Processing file 317/507 | product_key=2895_Стайлер HS08 Dyson Airwrap ID Vinca Blue_Topaz Orange _Реплика
+2026-04-08 15:34:09,335 | INFO | Processed successfully | product_key=2895_Стайлер HS08 Dyson Airwrap ID Vinca Blue_Topaz Orange _Реплика | product_id=2895 | specs=7 | photos=2
+2026-04-08 15:34:09,336 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:34:14,378 | INFO | Processing file 318/507 | product_key=2896_Стайлер HS08 Dyson Airwrap ID Ceramic Patina_Topaz Orange _Реплика
+2026-04-08 15:34:14,447 | INFO | Processed successfully | product_key=2896_Стайлер HS08 Dyson Airwrap ID Ceramic Patina_Topaz Orange _Реплика | product_id=2896 | specs=7 | photos=2
+2026-04-08 15:34:14,447 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:34:19,453 | INFO | Processing file 319/507 | product_key=2897_Forerunner 265 Music Aqua
+2026-04-08 15:34:19,505 | INFO | Processed successfully | product_key=2897_Forerunner 265 Music Aqua | product_id=2897 | specs=21 | photos=4
+2026-04-08 15:34:19,505 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:34:24,516 | INFO | Processing file 320/507 | product_key=3114_Labubu Exciting Macaron
+2026-04-08 15:34:24,548 | INFO | Processed successfully | product_key=3114_Labubu Exciting Macaron | product_id=3114 | specs=0 | photos=2
+2026-04-08 15:34:24,548 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:34:29,558 | INFO | Processing file 321/507 | product_key=3184_Apple Watch ULTRA 2_ 49mm Black Titanium _ ремешок alpine loop Dark Green
+2026-04-08 15:34:29,589 | INFO | Processed successfully | product_key=3184_Apple Watch ULTRA 2_ 49mm Black Titanium _ ремешок alpine loop Dark Green | product_id=3184 | specs=20 | photos=3
+2026-04-08 15:34:29,589 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:34:34,597 | INFO | Processing file 322/507 | product_key=3185_Apple Watch ULTRA 2_ 49mm Black Titanium _ ремешок ocean band Black
+2026-04-08 15:34:34,671 | INFO | Processed successfully | product_key=3185_Apple Watch ULTRA 2_ 49mm Black Titanium _ ремешок ocean band Black | product_id=3185 | specs=20 | photos=1
+2026-04-08 15:34:34,699 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:34:39,710 | INFO | Processing file 323/507 | product_key=3186_Смартфон Samsung Galaxy Flip7 FE 5G 8_128GB_ белый
+2026-04-08 15:34:39,786 | INFO | Processed successfully | product_key=3186_Смартфон Samsung Galaxy Flip7 FE 5G 8_128GB_ белый | product_id=3186 | specs=37 | photos=5
+2026-04-08 15:34:39,786 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:34:44,799 | INFO | Processing file 324/507 | product_key=3187_Смартфон Samsung Galaxy Flip7 FE 5G 8_256GB_ белый
+2026-04-08 15:34:44,846 | INFO | Processed successfully | product_key=3187_Смартфон Samsung Galaxy Flip7 FE 5G 8_256GB_ белый | product_id=3187 | specs=37 | photos=5
+2026-04-08 15:34:44,847 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:34:49,861 | INFO | Processing file 325/507 | product_key=3188_Смартфон Samsung Galaxy Flip7 FE 5G 8_128GB_ чёрный
+2026-04-08 15:34:49,921 | INFO | Processed successfully | product_key=3188_Смартфон Samsung Galaxy Flip7 FE 5G 8_128GB_ чёрный | product_id=3188 | specs=37 | photos=6
+2026-04-08 15:34:49,921 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:34:54,923 | INFO | Processing file 326/507 | product_key=3189_Смартфон Samsung Galaxy Flip7 FE 5G 8_256GB_ чёрный
+2026-04-08 15:34:54,998 | INFO | Processed successfully | product_key=3189_Смартфон Samsung Galaxy Flip7 FE 5G 8_256GB_ чёрный | product_id=3189 | specs=37 | photos=6
+2026-04-08 15:34:54,999 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:35:00,006 | INFO | Processing file 327/507 | product_key=3224_Геймпад DualSense
+2026-04-08 15:35:00,070 | INFO | Processed successfully | product_key=3224_Геймпад DualSense | product_id=3224 | specs=0 | photos=3
+2026-04-08 15:35:00,071 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:35:05,085 | INFO | Processing file 328/507 | product_key=3225_Наушники Samsung Galaxy Buds 3 _SM-R530_ Silver _Серебро
+2026-04-08 15:35:05,128 | INFO | Processed successfully | product_key=3225_Наушники Samsung Galaxy Buds 3 _SM-R530_ Silver _Серебро | product_id=3225 | specs=0 | photos=4
+2026-04-08 15:35:05,130 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:35:10,142 | INFO | Processing file 329/507 | product_key=3226_Наушники Samsung Galaxy Buds 3 Pro Silver _серебро_ с шумоподавлением
+2026-04-08 15:35:10,212 | INFO | Processed successfully | product_key=3226_Наушники Samsung Galaxy Buds 3 Pro Silver _серебро_ с шумоподавлением | product_id=3226 | specs=0 | photos=5
+2026-04-08 15:35:10,213 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:35:15,227 | INFO | Processing file 330/507 | product_key=3227_Pixel 7 Pro 12_128 Hazel
+2026-04-08 15:35:15,301 | INFO | Processed successfully | product_key=3227_Pixel 7 Pro 12_128 Hazel | product_id=3227 | specs=29 | photos=3
+2026-04-08 15:35:15,301 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:35:20,306 | INFO | Processing file 331/507 | product_key=3228_Pixel 7 Pro 12_128 Obsidian
+2026-04-08 15:35:20,331 | INFO | Processed successfully | product_key=3228_Pixel 7 Pro 12_128 Obsidian | product_id=3228 | specs=29 | photos=3
+2026-04-08 15:35:20,331 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:35:25,346 | INFO | Processing file 332/507 | product_key=3230_Pixel 7 Pro 12_128 Snow
+2026-04-08 15:35:25,381 | INFO | Processed successfully | product_key=3230_Pixel 7 Pro 12_128 Snow | product_id=3230 | specs=29 | photos=4
+2026-04-08 15:35:25,381 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:35:30,389 | INFO | Processing file 333/507 | product_key=3231_Pixel 7 Pro 12_512 Obsidian
+2026-04-08 15:35:30,414 | INFO | Processed successfully | product_key=3231_Pixel 7 Pro 12_512 Obsidian | product_id=3231 | specs=29 | photos=3
+2026-04-08 15:35:30,414 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:35:35,430 | INFO | Processing file 334/507 | product_key=3232_Pixel 7 Pro 12_512 Snow
+2026-04-08 15:35:35,460 | INFO | Processed successfully | product_key=3232_Pixel 7 Pro 12_512 Snow | product_id=3232 | specs=29 | photos=4
+2026-04-08 15:35:35,460 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:35:40,467 | INFO | Processing file 335/507 | product_key=3233_Pixel 8 Pro 12_128 Obsidian
+2026-04-08 15:35:40,496 | INFO | Processed successfully | product_key=3233_Pixel 8 Pro 12_128 Obsidian | product_id=3233 | specs=29 | photos=3
+2026-04-08 15:35:40,496 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:35:45,509 | INFO | Processing file 336/507 | product_key=3272_Расчёска Dyson
+2026-04-08 15:35:45,569 | INFO | Processed successfully | product_key=3272_Расчёска Dyson | product_id=3272 | specs=0 | photos=2
+2026-04-08 15:35:45,570 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:35:50,570 | INFO | Processing file 337/507 | product_key=3273_Набор расчёсок и зажимов Dyson
+2026-04-08 15:35:50,637 | INFO | Processed successfully | product_key=3273_Набор расчёсок и зажимов Dyson | product_id=3273 | specs=0 | photos=3
+2026-04-08 15:35:50,638 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:35:55,640 | INFO | Processing file 338/507 | product_key=3274_Выпрямитель Dyson Airstrait HT01 _Ceramic Pink_ _Реплика
+2026-04-08 15:35:55,662 | INFO | Processed successfully | product_key=3274_Выпрямитель Dyson Airstrait HT01 _Ceramic Pink_ _Реплика | product_id=3274 | specs=7 | photos=1
+2026-04-08 15:35:55,663 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:36:00,677 | INFO | Processing file 339/507 | product_key=3275_Выпрямитель Dyson Airstrait HT01 _Nickel_Copper_ _Реплика
+2026-04-08 15:36:00,694 | INFO | Processed successfully | product_key=3275_Выпрямитель Dyson Airstrait HT01 _Nickel_Copper_ _Реплика | product_id=3275 | specs=7 | photos=1
+2026-04-08 15:36:00,695 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:36:05,703 | INFO | Processing file 340/507 | product_key=3276_Выпрямитель Dyson Airstrait HT01 _Red Velvet_Gold_ _Реплика
+2026-04-08 15:36:06,897 | INFO | Processed successfully | product_key=3276_Выпрямитель Dyson Airstrait HT01 _Red Velvet_Gold_ _Реплика | product_id=3276 | specs=7 | photos=1
+2026-04-08 15:36:06,898 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:36:11,907 | INFO | Processing file 341/507 | product_key=3277_Выпрямитель Dyson Airstrait HT01 _Strawberry Bronze_Blush Pink_ _Реплика
+2026-04-08 15:36:11,931 | INFO | Processed successfully | product_key=3277_Выпрямитель Dyson Airstrait HT01 _Strawberry Bronze_Blush Pink_ _Реплика | product_id=3277 | specs=7 | photos=1
+2026-04-08 15:36:11,931 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:36:16,941 | INFO | Processing file 342/507 | product_key=3278_Выпрямитель Dyson Airstrait HT01 _Jasper Plum_ _Реплика
+2026-04-08 15:36:16,978 | INFO | Processed successfully | product_key=3278_Выпрямитель Dyson Airstrait HT01 _Jasper Plum_ _Реплика | product_id=3278 | specs=7 | photos=1
+2026-04-08 15:36:16,979 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:36:21,985 | INFO | Processing file 343/507 | product_key=3279_Пылесос Dyson v15s Detect Absolute беспроводной Yellow_Blue _Реплика
+2026-04-08 15:36:22,018 | INFO | Processed successfully | product_key=3279_Пылесос Dyson v15s Detect Absolute беспроводной Yellow_Blue _Реплика | product_id=3279 | specs=0 | photos=2
+2026-04-08 15:36:22,018 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:36:27,027 | INFO | Processing file 344/507 | product_key=3306_Samsung Z Fold 7 F966B 12_256 Blue Shadow
+2026-04-08 15:36:27,066 | INFO | Processed successfully | product_key=3306_Samsung Z Fold 7 F966B 12_256 Blue Shadow | product_id=3306 | specs=35 | photos=5
+2026-04-08 15:36:27,066 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:36:32,095 | INFO | Processing file 345/507 | product_key=3307_Samsung Z Fold 7 F966B 12_256 Jetblack
+2026-04-08 15:36:32,153 | INFO | Processed successfully | product_key=3307_Samsung Z Fold 7 F966B 12_256 Jetblack | product_id=3307 | specs=35 | photos=6
+2026-04-08 15:36:32,154 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:36:37,161 | INFO | Processing file 346/507 | product_key=3308_Samsung Z Fold 7 F966B 12_256 Mint
+2026-04-08 15:36:37,207 | INFO | Processed successfully | product_key=3308_Samsung Z Fold 7 F966B 12_256 Mint | product_id=3308 | specs=35 | photos=5
+2026-04-08 15:36:37,207 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:36:42,217 | INFO | Processing file 347/507 | product_key=3309_Z Fold 7 F966B 12_256 Silver Shadow
+2026-04-08 15:36:42,277 | INFO | Processed successfully | product_key=3309_Z Fold 7 F966B 12_256 Silver Shadow | product_id=3309 | specs=35 | photos=5
+2026-04-08 15:36:42,279 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:36:47,284 | INFO | Processing file 348/507 | product_key=3310_Samsung Z Fold 7 F966B 12_512 Jetblack
+2026-04-08 15:36:47,317 | INFO | Processed successfully | product_key=3310_Samsung Z Fold 7 F966B 12_512 Jetblack | product_id=3310 | specs=35 | photos=5
+2026-04-08 15:36:47,317 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:36:52,328 | INFO | Processing file 349/507 | product_key=3311_Samsung Z Fold 7 F966B 12_512 Silver Shadow
+2026-04-08 15:36:52,390 | INFO | Processed successfully | product_key=3311_Samsung Z Fold 7 F966B 12_512 Silver Shadow | product_id=3311 | specs=35 | photos=5
+2026-04-08 15:36:52,390 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:36:57,390 | INFO | Processing file 350/507 | product_key=3313_iPhone 17 256gb Black
+2026-04-08 15:36:57,424 | INFO | Processed successfully | product_key=3313_iPhone 17 256gb Black | product_id=3313 | specs=51 | photos=1
+2026-04-08 15:36:57,424 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:37:02,431 | INFO | Processing file 351/507 | product_key=3314_iPhone 17 256gb Mist Blue
+2026-04-08 15:37:02,471 | INFO | Processed successfully | product_key=3314_iPhone 17 256gb Mist Blue | product_id=3314 | specs=51 | photos=1
+2026-04-08 15:37:02,471 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:37:07,479 | INFO | Processing file 352/507 | product_key=3315_iPhone 17 256gb Lavender
+2026-04-08 15:37:07,513 | INFO | Processed successfully | product_key=3315_iPhone 17 256gb Lavender | product_id=3315 | specs=51 | photos=1
+2026-04-08 15:37:07,514 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:37:12,522 | INFO | Processing file 353/507 | product_key=3316_iPhone 17 256gb Sage
+2026-04-08 15:37:12,584 | INFO | Processed successfully | product_key=3316_iPhone 17 256gb Sage | product_id=3316 | specs=51 | photos=1
+2026-04-08 15:37:12,585 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:37:17,597 | INFO | Processing file 354/507 | product_key=3317_iPhone 17 256gb White
+2026-04-08 15:37:17,650 | INFO | Processed successfully | product_key=3317_iPhone 17 256gb White | product_id=3317 | specs=51 | photos=1
+2026-04-08 15:37:17,650 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:37:22,665 | INFO | Processing file 355/507 | product_key=3320_iPhone Air 256gb Light Gold
+2026-04-08 15:37:22,739 | INFO | Processed successfully | product_key=3320_iPhone Air 256gb Light Gold | product_id=3320 | specs=43 | photos=1
+2026-04-08 15:37:22,740 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:37:27,749 | INFO | Processing file 356/507 | product_key=3321_iPhone Air 256gb Cloud White
+2026-04-08 15:37:27,812 | INFO | Processed successfully | product_key=3321_iPhone Air 256gb Cloud White | product_id=3321 | specs=43 | photos=1
+2026-04-08 15:37:27,813 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:37:32,815 | INFO | Processing file 357/507 | product_key=3322_iPhone Air 256gb Space Black
+2026-04-08 15:37:32,866 | INFO | Processed successfully | product_key=3322_iPhone Air 256gb Space Black | product_id=3322 | specs=43 | photos=1
+2026-04-08 15:37:32,867 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:37:37,876 | INFO | Processing file 358/507 | product_key=3323_iPhone Air 256gb Light Blue
+2026-04-08 15:37:37,916 | INFO | Processed successfully | product_key=3323_iPhone Air 256gb Light Blue | product_id=3323 | specs=43 | photos=1
+2026-04-08 15:37:37,918 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:37:42,932 | INFO | Processing file 359/507 | product_key=3324_iPhone Air 512gb Cloud White
+2026-04-08 15:37:43,020 | INFO | Processed successfully | product_key=3324_iPhone Air 512gb Cloud White | product_id=3324 | specs=43 | photos=1
+2026-04-08 15:37:43,020 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:37:48,035 | INFO | Processing file 360/507 | product_key=3325_iPhone Air 512gb Space Black
+2026-04-08 15:37:48,064 | INFO | Processed successfully | product_key=3325_iPhone Air 512gb Space Black | product_id=3325 | specs=43 | photos=1
+2026-04-08 15:37:48,064 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:37:53,080 | INFO | Processing file 361/507 | product_key=3326_iPhone Air 512gb Light Blue
+2026-04-08 15:37:53,110 | INFO | Processed successfully | product_key=3326_iPhone Air 512gb Light Blue | product_id=3326 | specs=43 | photos=1
+2026-04-08 15:37:53,111 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:37:58,122 | INFO | Processing file 362/507 | product_key=3327_iPhone Air 512gb Light Gold
+2026-04-08 15:37:58,187 | INFO | Processed successfully | product_key=3327_iPhone Air 512gb Light Gold | product_id=3327 | specs=43 | photos=1
+2026-04-08 15:37:58,188 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:38:03,192 | INFO | Processing file 363/507 | product_key=3328_iPhone 17 Pro 256gb Cosmic Orange
+2026-04-08 15:38:03,263 | INFO | Processed successfully | product_key=3328_iPhone 17 Pro 256gb Cosmic Orange | product_id=3328 | specs=39 | photos=1
+2026-04-08 15:38:03,263 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:38:08,279 | INFO | Processing file 364/507 | product_key=3329_iPhone 17 Pro 256gb Deep Blue
+2026-04-08 15:38:08,349 | INFO | Processed successfully | product_key=3329_iPhone 17 Pro 256gb Deep Blue | product_id=3329 | specs=39 | photos=1
+2026-04-08 15:38:08,350 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:38:13,362 | INFO | Processing file 365/507 | product_key=3330_iPhone 17 Pro 256gb Silver
+2026-04-08 15:38:13,386 | INFO | Processed successfully | product_key=3330_iPhone 17 Pro 256gb Silver | product_id=3330 | specs=39 | photos=1
+2026-04-08 15:38:13,386 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:38:18,392 | INFO | Processing file 366/507 | product_key=3331_iPhone 17 Pro 512gb Cosmic Orange
+2026-04-08 15:38:18,440 | INFO | Processed successfully | product_key=3331_iPhone 17 Pro 512gb Cosmic Orange | product_id=3331 | specs=39 | photos=1
+2026-04-08 15:38:18,440 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:38:23,451 | INFO | Processing file 367/507 | product_key=3332_iPhone 17 Pro 512gb Deep Blue
+2026-04-08 15:38:23,478 | INFO | Processed successfully | product_key=3332_iPhone 17 Pro 512gb Deep Blue | product_id=3332 | specs=39 | photos=1
+2026-04-08 15:38:23,478 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:38:28,480 | INFO | Processing file 368/507 | product_key=3333_iPhone 17 Pro 512gb Silver
+2026-04-08 15:38:28,518 | INFO | Processed successfully | product_key=3333_iPhone 17 Pro 512gb Silver | product_id=3333 | specs=39 | photos=1
+2026-04-08 15:38:28,518 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:38:33,523 | INFO | Processing file 369/507 | product_key=3334_iPhone 17 Pro 1TB Cosmic Orange
+2026-04-08 15:38:33,571 | INFO | Processed successfully | product_key=3334_iPhone 17 Pro 1TB Cosmic Orange | product_id=3334 | specs=39 | photos=1
+2026-04-08 15:38:33,572 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:38:38,574 | INFO | Processing file 370/507 | product_key=3335_iPhone 17 Pro 1TB Deep Blue
+2026-04-08 15:38:38,627 | INFO | Processed successfully | product_key=3335_iPhone 17 Pro 1TB Deep Blue | product_id=3335 | specs=39 | photos=1
+2026-04-08 15:38:38,627 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:38:43,643 | INFO | Processing file 371/507 | product_key=3336_iPhone 17 Pro 1TB Silver
+2026-04-08 15:38:43,695 | INFO | Processed successfully | product_key=3336_iPhone 17 Pro 1TB Silver | product_id=3336 | specs=39 | photos=1
+2026-04-08 15:38:43,695 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:38:48,708 | INFO | Processing file 372/507 | product_key=3337_iPhone 17 Pro Max 256gb Silver
+2026-04-08 15:38:48,769 | INFO | Processed successfully | product_key=3337_iPhone 17 Pro Max 256gb Silver | product_id=3337 | specs=39 | photos=1
+2026-04-08 15:38:48,769 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:38:53,775 | INFO | Processing file 373/507 | product_key=3338_iPhone 17 Pro Max 256gb Deep Blue
+2026-04-08 15:38:53,799 | INFO | Processed successfully | product_key=3338_iPhone 17 Pro Max 256gb Deep Blue | product_id=3338 | specs=39 | photos=1
+2026-04-08 15:38:53,799 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:38:58,809 | INFO | Processing file 374/507 | product_key=3340_iPhone 17 Pro Max 256gb Cosmic Orange
+2026-04-08 15:38:59,010 | INFO | Processed successfully | product_key=3340_iPhone 17 Pro Max 256gb Cosmic Orange | product_id=3340 | specs=39 | photos=1
+2026-04-08 15:38:59,011 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:39:04,021 | INFO | Processing file 375/507 | product_key=3342_iPhone 17 Pro Max 512gb Silver
+2026-04-08 15:39:04,073 | INFO | Processed successfully | product_key=3342_iPhone 17 Pro Max 512gb Silver | product_id=3342 | specs=39 | photos=1
+2026-04-08 15:39:04,074 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:39:09,081 | INFO | Processing file 376/507 | product_key=3343_iPhone 17 Pro Max 512gb Deep Blue
+2026-04-08 15:39:09,168 | INFO | Processed successfully | product_key=3343_iPhone 17 Pro Max 512gb Deep Blue | product_id=3343 | specs=39 | photos=1
+2026-04-08 15:39:09,169 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:39:14,173 | INFO | Processing file 377/507 | product_key=3344_iPhone 17 Pro Max 512gb Cosmic Orange
+2026-04-08 15:39:14,196 | INFO | Processed successfully | product_key=3344_iPhone 17 Pro Max 512gb Cosmic Orange | product_id=3344 | specs=39 | photos=1
+2026-04-08 15:39:14,196 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:39:19,216 | INFO | Processing file 378/507 | product_key=3345_iPhone 17 Pro Max 1ТБ Silver
+2026-04-08 15:39:19,261 | INFO | Processed successfully | product_key=3345_iPhone 17 Pro Max 1ТБ Silver | product_id=3345 | specs=39 | photos=1
+2026-04-08 15:39:19,269 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:39:24,275 | INFO | Processing file 379/507 | product_key=3346_iPhone 17 Pro Max 1ТБ Deep Blue
+2026-04-08 15:39:24,322 | INFO | Processed successfully | product_key=3346_iPhone 17 Pro Max 1ТБ Deep Blue | product_id=3346 | specs=39 | photos=1
+2026-04-08 15:39:24,323 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:39:29,334 | INFO | Processing file 380/507 | product_key=3347_iPhone 17 Pro Max 1TB Cosmic Orange
+2026-04-08 15:39:29,356 | INFO | Processed successfully | product_key=3347_iPhone 17 Pro Max 1TB Cosmic Orange | product_id=3347 | specs=39 | photos=1
+2026-04-08 15:39:29,356 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:39:34,369 | INFO | Processing file 381/507 | product_key=3348_iPhone 17 Pro Max 2ТБ Silver
+2026-04-08 15:39:34,430 | INFO | Processed successfully | product_key=3348_iPhone 17 Pro Max 2ТБ Silver | product_id=3348 | specs=39 | photos=1
+2026-04-08 15:39:34,431 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:39:39,436 | INFO | Processing file 382/507 | product_key=3349_iPhone 17 Pro Max 2ТБ Deep Blue
+2026-04-08 15:39:39,461 | INFO | Processed successfully | product_key=3349_iPhone 17 Pro Max 2ТБ Deep Blue | product_id=3349 | specs=39 | photos=1
+2026-04-08 15:39:39,461 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:39:44,474 | INFO | Processing file 383/507 | product_key=3350_iPhone 17 Pro Max 2TB Cosmic Orange
+2026-04-08 15:39:44,498 | INFO | Processed successfully | product_key=3350_iPhone 17 Pro Max 2TB Cosmic Orange | product_id=3350 | specs=39 | photos=1
+2026-04-08 15:39:44,498 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:39:49,511 | INFO | Processing file 384/507 | product_key=3351_Яндекс Станция Лайт 2
+2026-04-08 15:39:49,564 | INFO | Processed successfully | product_key=3351_Яндекс Станция Лайт 2 | product_id=3351 | specs=36 | photos=6
+2026-04-08 15:39:49,564 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:39:54,568 | INFO | Processing file 385/507 | product_key=3352_Яндекс Алиса Мини с часами
+2026-04-08 15:39:54,625 | INFO | Processed successfully | product_key=3352_Яндекс Алиса Мини с часами | product_id=3352 | specs=30 | photos=3
+2026-04-08 15:39:54,625 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:39:59,633 | INFO | Processing file 386/507 | product_key=3353_Яндекс Станция Стрит
+2026-04-08 15:39:59,659 | INFO | Processed successfully | product_key=3353_Яндекс Станция Стрит | product_id=3353 | specs=45 | photos=3
+2026-04-08 15:39:59,659 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:40:04,670 | INFO | Processing file 387/507 | product_key=3354_Яндекс станция Макс с Zigbee
+2026-04-08 15:40:04,705 | INFO | Processed successfully | product_key=3354_Яндекс станция Макс с Zigbee | product_id=3354 | specs=41 | photos=2
+2026-04-08 15:40:04,705 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:40:09,707 | INFO | Processing file 388/507 | product_key=3355_Умная колонка Яндекс Станция Дуо Макс
+2026-04-08 15:40:09,734 | INFO | Processed successfully | product_key=3355_Умная колонка Яндекс Станция Дуо Макс | product_id=3355 | specs=41 | photos=3
+2026-04-08 15:40:09,735 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:40:14,743 | INFO | Processing file 389/507 | product_key=3452_Apple Watch Ultra 3_ 49 мм_ Black Titanium Black Ocean Band
+2026-04-08 15:40:14,781 | INFO | Processed successfully | product_key=3452_Apple Watch Ultra 3_ 49 мм_ Black Titanium Black Ocean Band | product_id=3452 | specs=20 | photos=3
+2026-04-08 15:40:14,781 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:40:19,806 | INFO | Processing file 390/507 | product_key=3453_Apple Watch Ultra 3_ 49 мм_ Natural Titanium Anchor Blue Ocean Band
+2026-04-08 15:40:19,880 | INFO | Processed successfully | product_key=3453_Apple Watch Ultra 3_ 49 мм_ Natural Titanium Anchor Blue Ocean Band | product_id=3453 | specs=20 | photos=3
+2026-04-08 15:40:19,880 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:40:24,882 | INFO | Processing file 391/507 | product_key=3454_Apple Watch Ultra 3_ 49 мм_ Natural Titanium Bright Blue Trail Loop M_L
+2026-04-08 15:40:24,908 | INFO | Processed successfully | product_key=3454_Apple Watch Ultra 3_ 49 мм_ Natural Titanium Bright Blue Trail Loop M_L | product_id=3454 | specs=20 | photos=3
+2026-04-08 15:40:24,908 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:40:29,911 | INFO | Processing file 392/507 | product_key=3455_Apple Watch Ultra 3_ 49 мм_ Black Titanium Bl_Charcoal Trail Loop M_L
+2026-04-08 15:40:29,938 | INFO | Processed successfully | product_key=3455_Apple Watch Ultra 3_ 49 мм_ Black Titanium Bl_Charcoal Trail Loop M_L | product_id=3455 | specs=20 | photos=3
+2026-04-08 15:40:29,938 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:40:34,947 | INFO | Processing file 393/507 | product_key=3456_AirPods Pro 3
+2026-04-08 15:40:35,015 | INFO | Processed successfully | product_key=3456_AirPods Pro 3 | product_id=3456 | specs=19 | photos=7
+2026-04-08 15:40:35,015 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:40:40,033 | INFO | Processing file 394/507 | product_key=3459_Apple Pencil Pro 2
+2026-04-08 15:40:40,242 | INFO | Processed successfully | product_key=3459_Apple Pencil Pro 2 | product_id=3459 | specs=15 | photos=1
+2026-04-08 15:40:40,243 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:40:45,258 | INFO | Processing file 395/507 | product_key=3460_Apple Pencil 2 gen
+2026-04-08 15:40:45,316 | INFO | Processed successfully | product_key=3460_Apple Pencil 2 gen | product_id=3460 | specs=15 | photos=1
+2026-04-08 15:40:45,317 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:40:50,323 | INFO | Processing file 396/507 | product_key=3461_Apple Pencil USB-C
+2026-04-08 15:40:50,361 | INFO | Processed successfully | product_key=3461_Apple Pencil USB-C | product_id=3461 | specs=13 | photos=1
+2026-04-08 15:40:50,361 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:40:55,372 | INFO | Processing file 397/507 | product_key=3462_Apple Magic Mouse 3 White
+2026-04-08 15:40:55,418 | INFO | Processed successfully | product_key=3462_Apple Magic Mouse 3 White | product_id=3462 | specs=12 | photos=1
+2026-04-08 15:40:55,419 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:41:00,423 | INFO | Processing file 398/507 | product_key=3463_AirTag
+2026-04-08 15:41:00,453 | INFO | Processed successfully | product_key=3463_AirTag | product_id=3463 | specs=14 | photos=1
+2026-04-08 15:41:00,453 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:41:05,463 | INFO | Processing file 399/507 | product_key=3464_Очиститель воздуха Dyson Purifier PH05 White_Gold _Белый_Золотой
+2026-04-08 15:41:05,486 | INFO | Processed successfully | product_key=3464_Очиститель воздуха Dyson Purifier PH05 White_Gold _Белый_Золотой | product_id=3464 | specs=13 | photos=6
+2026-04-08 15:41:05,487 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:41:10,501 | INFO | Processing file 400/507 | product_key=3568_Apple Watch Series 11 Space Gray 42mm
+2026-04-08 15:41:10,568 | INFO | Processed successfully | product_key=3568_Apple Watch Series 11 Space Gray 42mm | product_id=3568 | specs=20 | photos=1
+2026-04-08 15:41:10,569 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:41:15,579 | INFO | Processing file 401/507 | product_key=3570_Apple Watch Series 11 Space Gray 46mm
+2026-04-08 15:41:15,605 | INFO | Processed successfully | product_key=3570_Apple Watch Series 11 Space Gray 46mm | product_id=3570 | specs=20 | photos=1
+2026-04-08 15:41:15,605 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:41:20,617 | INFO | Processing file 402/507 | product_key=3571_Apple Watch Series 11 GPS _ Cellular 42mm Slate Titanium Case with Black Sport Band
+2026-04-08 15:41:20,662 | INFO | Processed successfully | product_key=3571_Apple Watch Series 11 GPS _ Cellular 42mm Slate Titanium Case with Black Sport Band | product_id=3571 | specs=21 | photos=3
+2026-04-08 15:41:20,662 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:41:25,701 | INFO | Processing file 403/507 | product_key=3572_Apple Watch Series 11 GPS _ Cellular 46mm Slate Titanium Case with Black Sport Band
+2026-04-08 15:41:25,746 | INFO | Processed successfully | product_key=3572_Apple Watch Series 11 GPS _ Cellular 46mm Slate Titanium Case with Black Sport Band | product_id=3572 | specs=21 | photos=3
+2026-04-08 15:41:25,747 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:41:30,751 | INFO | Processing file 404/507 | product_key=3647_Стайлер HS08 Dyson Airwrap ID Ceramic Patina_Topaz Orange _Оригинал
+2026-04-08 15:41:30,819 | INFO | Processed successfully | product_key=3647_Стайлер HS08 Dyson Airwrap ID Ceramic Patina_Topaz Orange _Оригинал | product_id=3647 | specs=7 | photos=2
+2026-04-08 15:41:30,820 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:41:35,836 | INFO | Processing file 405/507 | product_key=3648_Стайлер HS08 Dyson Airwrap ID Vinca Blue_Topaz Orange _Оригинал
+2026-04-08 15:41:35,913 | INFO | Processed successfully | product_key=3648_Стайлер HS08 Dyson Airwrap ID Vinca Blue_Topaz Orange _Оригинал | product_id=3648 | specs=7 | photos=2
+2026-04-08 15:41:35,914 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:41:40,916 | INFO | Processing file 406/507 | product_key=3649_Стайлер HS08 Dyson Airwrap Complete Long Jasper Plum _Оригинал
+2026-04-08 15:41:40,941 | INFO | Processed successfully | product_key=3649_Стайлер HS08 Dyson Airwrap Complete Long Jasper Plum _Оригинал | product_id=3649 | specs=7 | photos=3
+2026-04-08 15:41:40,942 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:41:45,953 | INFO | Processing file 407/507 | product_key=3650_Выпрямитель Dyson Airstrait HT01 _Prussian Blue_Rich Copper_ _Оригинал
+2026-04-08 15:41:45,972 | INFO | Processed successfully | product_key=3650_Выпрямитель Dyson Airstrait HT01 _Prussian Blue_Rich Copper_ _Оригинал | product_id=3650 | specs=7 | photos=1
+2026-04-08 15:41:45,972 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:41:50,973 | INFO | Processing file 408/507 | product_key=3651_Выпрямитель Dyson Airstrait HT01 _Ceramic Pink_ _Оригинал
+2026-04-08 15:41:50,995 | INFO | Processed successfully | product_key=3651_Выпрямитель Dyson Airstrait HT01 _Ceramic Pink_ _Оригинал | product_id=3651 | specs=7 | photos=1
+2026-04-08 15:41:50,996 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:41:56,002 | INFO | Processing file 409/507 | product_key=3652_Выпрямитель Dyson Airstrait HT01 _Nickel_Copper_ _Оригинал
+2026-04-08 15:41:56,066 | INFO | Processed successfully | product_key=3652_Выпрямитель Dyson Airstrait HT01 _Nickel_Copper_ _Оригинал | product_id=3652 | specs=7 | photos=1
+2026-04-08 15:41:56,066 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:42:01,093 | INFO | Processing file 410/507 | product_key=3653_Выпрямитель Dyson Airstrait HT01 _Red Velvet_Gold_ _Оригинал
+2026-04-08 15:42:01,132 | INFO | Processed successfully | product_key=3653_Выпрямитель Dyson Airstrait HT01 _Red Velvet_Gold_ _Оригинал | product_id=3653 | specs=7 | photos=1
+2026-04-08 15:42:01,132 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:42:06,133 | INFO | Processing file 411/507 | product_key=3654_Выпрямитель Dyson Airstrait HT01 _Strawberry Bronze_Blush Pink_ _Оригинал
+2026-04-08 15:42:06,197 | INFO | Processed successfully | product_key=3654_Выпрямитель Dyson Airstrait HT01 _Strawberry Bronze_Blush Pink_ _Оригинал | product_id=3654 | specs=7 | photos=1
+2026-04-08 15:42:06,197 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:42:11,201 | INFO | Processing file 412/507 | product_key=3655_Выпрямитель Dyson Airstrait HT01 _Jasper Plum_ _Оригинал
+2026-04-08 15:42:11,268 | INFO | Processed successfully | product_key=3655_Выпрямитель Dyson Airstrait HT01 _Jasper Plum_ _Оригинал | product_id=3655 | specs=7 | photos=1
+2026-04-08 15:42:11,268 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:42:16,277 | INFO | Processing file 413/507 | product_key=4147_WAYFARER GEN 2 SHINY BLACK G15 GREEN S50 _M
+2026-04-08 15:42:16,347 | INFO | Processed successfully | product_key=4147_WAYFARER GEN 2 SHINY BLACK G15 GREEN S50 _M | product_id=4147 | specs=10 | photos=4
+2026-04-08 15:42:16,348 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:42:21,358 | INFO | Processing file 414/507 | product_key=4148_Insta 360 X4
+2026-04-08 15:42:21,442 | INFO | Processed successfully | product_key=4148_Insta 360 X4 | product_id=4148 | specs=13 | photos=4
+2026-04-08 15:42:21,443 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:42:26,449 | INFO | Processing file 415/507 | product_key=4149_Insta 360 X5
+2026-04-08 15:42:26,539 | INFO | Processed successfully | product_key=4149_Insta 360 X5 | product_id=4149 | specs=20 | photos=7
+2026-04-08 15:42:26,544 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:42:31,554 | INFO | Processing file 416/507 | product_key=4162_Nothing Phone 2 16_512 Black
+2026-04-08 15:42:31,591 | INFO | Processed successfully | product_key=4162_Nothing Phone 2 16_512 Black | product_id=4162 | specs=16 | photos=5
+2026-04-08 15:42:31,591 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:42:36,605 | INFO | Processing file 417/507 | product_key=4163_Nothing Phone 2 12_512GB White
+2026-04-08 15:42:36,680 | INFO | Processed successfully | product_key=4163_Nothing Phone 2 12_512GB White | product_id=4163 | specs=20 | photos=5
+2026-04-08 15:42:36,680 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:42:41,689 | INFO | Processing file 418/507 | product_key=4165_Xbox Series X 1TB White
+2026-04-08 15:42:41,764 | INFO | Processed successfully | product_key=4165_Xbox Series X 1TB White | product_id=4165 | specs=16 | photos=1
+2026-04-08 15:42:41,764 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:42:46,776 | INFO | Processing file 419/507 | product_key=4166_OnePlus 15 12_256 Black
+2026-04-08 15:42:46,850 | INFO | Processed successfully | product_key=4166_OnePlus 15 12_256 Black | product_id=4166 | specs=18 | photos=5
+2026-04-08 15:42:46,850 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:42:51,855 | INFO | Processing file 420/507 | product_key=4167_OnePlus 15 12_256 Sand
+2026-04-08 15:42:51,903 | INFO | Processed successfully | product_key=4167_OnePlus 15 12_256 Sand | product_id=4167 | specs=17 | photos=3
+2026-04-08 15:42:51,904 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:42:56,913 | INFO | Processing file 421/507 | product_key=4168_OnePlus 15 12_256 Violet
+2026-04-08 15:42:56,969 | INFO | Processed successfully | product_key=4168_OnePlus 15 12_256 Violet | product_id=4168 | specs=17 | photos=6
+2026-04-08 15:42:56,969 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:43:01,988 | INFO | Processing file 422/507 | product_key=4169_OnePlus 15R 12_256 Black
+2026-04-08 15:43:02,013 | INFO | Processed successfully | product_key=4169_OnePlus 15R 12_256 Black | product_id=4169 | specs=17 | photos=1
+2026-04-08 15:43:02,013 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:43:07,028 | INFO | Processing file 423/507 | product_key=4170_OnePlus 15R 12_256 Mint
+2026-04-08 15:43:07,048 | INFO | Processed successfully | product_key=4170_OnePlus 15R 12_256 Mint | product_id=4170 | specs=17 | photos=2
+2026-04-08 15:43:07,048 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:43:12,054 | INFO | Processing file 424/507 | product_key=4171_Huawei Pura 80 12_256 White
+2026-04-08 15:43:12,101 | INFO | Processed successfully | product_key=4171_Huawei Pura 80 12_256 White | product_id=4171 | specs=16 | photos=1
+2026-04-08 15:43:12,102 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:43:17,104 | INFO | Processing file 425/507 | product_key=4172_Huawei Pura 80 Pro 12_512 Black
+2026-04-08 15:43:17,163 | INFO | Processed successfully | product_key=4172_Huawei Pura 80 Pro 12_512 Black | product_id=4172 | specs=15 | photos=3
+2026-04-08 15:43:17,166 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:43:22,175 | INFO | Processing file 426/507 | product_key=4173_Huawei Pura 80 Pro 12_512 Red
+2026-04-08 15:43:22,194 | INFO | Processed successfully | product_key=4173_Huawei Pura 80 Pro 12_512 Red | product_id=4173 | specs=16 | photos=4
+2026-04-08 15:43:22,194 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:43:27,210 | INFO | Processing file 427/507 | product_key=4174_Huawei Pura 80 Pro 12_512 White
+2026-04-08 15:43:27,412 | INFO | Processed successfully | product_key=4174_Huawei Pura 80 Pro 12_512 White | product_id=4174 | specs=16 | photos=4
+2026-04-08 15:43:27,412 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:43:32,421 | INFO | Processing file 428/507 | product_key=4176_Nintendo Switch 2
+2026-04-08 15:43:32,621 | INFO | Processed successfully | product_key=4176_Nintendo Switch 2 | product_id=4176 | specs=13 | photos=7
+2026-04-08 15:43:32,621 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:43:37,622 | INFO | Processing file 429/507 | product_key=4177_PS Portal Black
+2026-04-08 15:43:37,684 | INFO | Processed successfully | product_key=4177_PS Portal Black | product_id=4177 | specs=10 | photos=4
+2026-04-08 15:43:37,684 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:43:42,691 | INFO | Processing file 430/507 | product_key=4178_PS Portal White
+2026-04-08 15:43:42,769 | INFO | Processed successfully | product_key=4178_PS Portal White | product_id=4178 | specs=10 | photos=3
+2026-04-08 15:43:42,772 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:43:47,806 | INFO | Processing file 431/507 | product_key=4186_Xiaomi Pad 7 Pro 8_256 Blue Wi-Fi
+2026-04-08 15:43:47,842 | INFO | Processed successfully | product_key=4186_Xiaomi Pad 7 Pro 8_256 Blue Wi-Fi | product_id=4186 | specs=17 | photos=1
+2026-04-08 15:43:47,843 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:43:52,852 | INFO | Processing file 432/507 | product_key=4187_Xiaomi Pad 7 Pro 8_256 Gray Wi-Fi
+2026-04-08 15:43:52,875 | INFO | Processed successfully | product_key=4187_Xiaomi Pad 7 Pro 8_256 Gray Wi-Fi | product_id=4187 | specs=17 | photos=1
+2026-04-08 15:43:52,876 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:43:57,891 | INFO | Processing file 433/507 | product_key=4188_Xiaomi Pad 7 Pro 12_512 Blue Wi-Fi
+2026-04-08 15:43:57,945 | INFO | Processed successfully | product_key=4188_Xiaomi Pad 7 Pro 12_512 Blue Wi-Fi | product_id=4188 | specs=17 | photos=1
+2026-04-08 15:43:57,946 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:44:02,949 | INFO | Processing file 434/507 | product_key=4189_Xiaomi Pad 7 Pro 12_512 Gray Wi-Fi
+2026-04-08 15:44:02,971 | INFO | Processed successfully | product_key=4189_Xiaomi Pad 7 Pro 12_512 Gray Wi-Fi | product_id=4189 | specs=17 | photos=1
+2026-04-08 15:44:02,971 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:44:07,981 | INFO | Processing file 435/507 | product_key=4190_Xiaomi Pad 7 8_128 Blue Wi-Fi
+2026-04-08 15:44:08,000 | INFO | Processed successfully | product_key=4190_Xiaomi Pad 7 8_128 Blue Wi-Fi | product_id=4190 | specs=17 | photos=2
+2026-04-08 15:44:08,000 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:44:13,011 | INFO | Processing file 436/507 | product_key=4191_Xiaomi Pad 7 8_128 Green Wi-Fi
+2026-04-08 15:44:13,034 | INFO | Processed successfully | product_key=4191_Xiaomi Pad 7 8_128 Green Wi-Fi | product_id=4191 | specs=17 | photos=2
+2026-04-08 15:44:13,035 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:44:18,051 | INFO | Processing file 437/507 | product_key=4192_Xiaomi Pad 7 8_256 Blue Wi-Fi
+2026-04-08 15:44:18,100 | INFO | Processed successfully | product_key=4192_Xiaomi Pad 7 8_256 Blue Wi-Fi | product_id=4192 | specs=17 | photos=2
+2026-04-08 15:44:18,101 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:44:23,114 | INFO | Processing file 438/507 | product_key=4193_Xiaomi Pad 7 8_256 Green Wi-Fi
+2026-04-08 15:44:23,134 | INFO | Processed successfully | product_key=4193_Xiaomi Pad 7 8_256 Green Wi-Fi | product_id=4193 | specs=17 | photos=2
+2026-04-08 15:44:23,138 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:44:28,142 | INFO | Processing file 439/507 | product_key=4205_Canon G7X Mark III
+2026-04-08 15:44:28,172 | INFO | Processed successfully | product_key=4205_Canon G7X Mark III | product_id=4205 | specs=16 | photos=6
+2026-04-08 15:44:28,172 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:44:33,186 | INFO | Processing file 440/507 | product_key=4268_Sony WH-ULT900N White
+2026-04-08 15:44:33,213 | INFO | Processed successfully | product_key=4268_Sony WH-ULT900N White | product_id=4268 | specs=12 | photos=1
+2026-04-08 15:44:33,214 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:44:38,227 | INFO | Processing file 441/507 | product_key=4269_Sony WH-1000XM5
+2026-04-08 15:44:38,297 | INFO | Processed successfully | product_key=4269_Sony WH-1000XM5 | product_id=4269 | specs=12 | photos=4
+2026-04-08 15:44:38,298 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:44:43,300 | INFO | Processing file 442/507 | product_key=4270_Sony WH-1000XM6
+2026-04-08 15:44:43,320 | INFO | Processed successfully | product_key=4270_Sony WH-1000XM6 | product_id=4270 | specs=12 | photos=3
+2026-04-08 15:44:43,321 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:44:48,323 | INFO | Processing file 443/507 | product_key=4301_MacBook MW123 Air 13 Midnight _M4_ 16GB_ 256GB_ 2025
+2026-04-08 15:44:48,402 | INFO | Processed successfully | product_key=4301_MacBook MW123 Air 13 Midnight _M4_ 16GB_ 256GB_ 2025 | product_id=4301 | specs=16 | photos=6
+2026-04-08 15:44:48,402 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:44:53,412 | INFO | Processing file 444/507 | product_key=4302_MacBook MW0Y3 Air 13 Starlight _M4_ 16GB_ 256GB_ 2025
+2026-04-08 15:44:53,450 | INFO | Processed successfully | product_key=4302_MacBook MW0Y3 Air 13 Starlight _M4_ 16GB_ 256GB_ 2025 | product_id=4302 | specs=17 | photos=6
+2026-04-08 15:44:53,450 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:44:58,461 | INFO | Processing file 445/507 | product_key=4303_MacBook MC6T4 Air 13 Sky Blue _M4_ 16GB_ 256GB_ 2025
+2026-04-08 15:44:58,541 | INFO | Processed successfully | product_key=4303_MacBook MC6T4 Air 13 Sky Blue _M4_ 16GB_ 256GB_ 2025 | product_id=4303 | specs=17 | photos=6
+2026-04-08 15:44:58,542 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:45:03,545 | INFO | Processing file 446/507 | product_key=4304_MacBook MW133 Air 13 Midnight _M4_ 16GB_ 512GB_ 2025
+2026-04-08 15:45:03,611 | INFO | Processed successfully | product_key=4304_MacBook MW133 Air 13 Midnight _M4_ 16GB_ 512GB_ 2025 | product_id=4304 | specs=17 | photos=6
+2026-04-08 15:45:03,612 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:45:08,627 | INFO | Processing file 447/507 | product_key=4305_MacBook MW0X3 Air 13 Silver _M4_ 16GB_ 512GB_ 2025
+2026-04-08 15:45:08,652 | INFO | Processed successfully | product_key=4305_MacBook MW0X3 Air 13 Silver _M4_ 16GB_ 512GB_ 2025 | product_id=4305 | specs=17 | photos=6
+2026-04-08 15:45:08,652 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:45:13,657 | INFO | Processing file 448/507 | product_key=4306_MacBook MC6U4 Air 13 Sky Blue _M4_ 16GB_ 512GB_ 2025
+2026-04-08 15:45:13,696 | INFO | Processed successfully | product_key=4306_MacBook MC6U4 Air 13 Sky Blue _M4_ 16GB_ 512GB_ 2025 | product_id=4306 | specs=17 | photos=6
+2026-04-08 15:45:13,696 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:45:18,711 | INFO | Processing file 449/507 | product_key=4307_MacBook MC6C4 Air 13 Midnight _M4_ 24GB_ 512GB_ 2025
+2026-04-08 15:45:18,732 | INFO | Processed successfully | product_key=4307_MacBook MC6C4 Air 13 Midnight _M4_ 24GB_ 512GB_ 2025 | product_id=4307 | specs=17 | photos=6
+2026-04-08 15:45:18,732 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:45:23,737 | INFO | Processing file 450/507 | product_key=4308_MacBook MC6A4 Air 13 Starlight _M4_ 24GB_ 512GB_ 2025
+2026-04-08 15:45:23,757 | INFO | Processed successfully | product_key=4308_MacBook MC6A4 Air 13 Starlight _M4_ 24GB_ 512GB_ 2025 | product_id=4308 | specs=17 | photos=6
+2026-04-08 15:45:23,757 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:45:28,769 | INFO | Processing file 451/507 | product_key=4310_MacBook MW1L3 Air 15 Midnight _M4_ 16GB_ 256GB_ 2025
+2026-04-08 15:45:28,828 | INFO | Processed successfully | product_key=4310_MacBook MW1L3 Air 15 Midnight _M4_ 16GB_ 256GB_ 2025 | product_id=4310 | specs=17 | photos=6
+2026-04-08 15:45:28,828 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:45:33,836 | INFO | Processing file 452/507 | product_key=4311_MacBook MW1J3 Air 15 Starlight _M4_ 16GB_ 256GB_ 2025
+2026-04-08 15:45:34,331 | INFO | Processed successfully | product_key=4311_MacBook MW1J3 Air 15 Starlight _M4_ 16GB_ 256GB_ 2025 | product_id=4311 | specs=17 | photos=6
+2026-04-08 15:45:34,332 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:45:39,346 | INFO | Processing file 453/507 | product_key=4312_MacBook MC7A4 Air 15 Sky Blue _M4_ 16GB_ 256GB_ 2025
+2026-04-08 15:45:39,373 | INFO | Processed successfully | product_key=4312_MacBook MC7A4 Air 15 Sky Blue _M4_ 16GB_ 256GB_ 2025 | product_id=4312 | specs=17 | photos=6
+2026-04-08 15:45:39,373 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:45:44,384 | INFO | Processing file 454/507 | product_key=4313_MacBook MC6L4 Air 15 Midnight _M4_ 24GB_ 512GB_ 2025
+2026-04-08 15:45:44,449 | INFO | Processed successfully | product_key=4313_MacBook MC6L4 Air 15 Midnight _M4_ 24GB_ 512GB_ 2025 | product_id=4313 | specs=17 | photos=6
+2026-04-08 15:45:44,460 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:45:49,476 | INFO | Processing file 455/507 | product_key=4314_MacBook MC6K4 Air 15 Starlight _M4_ 24GB_ 512GB_ 2025
+2026-04-08 15:45:49,588 | INFO | Processed successfully | product_key=4314_MacBook MC6K4 Air 15 Starlight _M4_ 24GB_ 512GB_ 2025 | product_id=4314 | specs=17 | photos=6
+2026-04-08 15:45:49,589 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:45:54,592 | INFO | Processing file 456/507 | product_key=4315_MacBook MC7D4 Air 15 Sky Blue _M4_ 24GB_ 512GB_ 2025
+2026-04-08 15:45:54,642 | INFO | Processed successfully | product_key=4315_MacBook MC7D4 Air 15 Sky Blue _M4_ 24GB_ 512GB_ 2025 | product_id=4315 | specs=17 | photos=6
+2026-04-08 15:45:54,642 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:45:59,644 | INFO | Processing file 457/507 | product_key=4316_MacBook MDE54 Pro 14 Silver _M5_ 16GB_ 1TB_ 2025
+2026-04-08 15:45:59,686 | INFO | Processed successfully | product_key=4316_MacBook MDE54 Pro 14 Silver _M5_ 16GB_ 1TB_ 2025 | product_id=4316 | specs=16 | photos=1
+2026-04-08 15:45:59,687 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:46:04,702 | INFO | Processing file 458/507 | product_key=4317_MacBook MDE14 Pro 14 Space Black _M5_ 16GB_ 1TB_ 2025
+2026-04-08 15:46:04,727 | INFO | Processed successfully | product_key=4317_MacBook MDE14 Pro 14 Space Black _M5_ 16GB_ 1TB_ 2025 | product_id=4317 | specs=16 | photos=1
+2026-04-08 15:46:04,727 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:46:09,733 | INFO | Processing file 459/507 | product_key=4318_MacBook MDE64 Pro 14 Silver _M5_ 24GB_ 1TB_ 2025
+2026-04-08 15:46:09,812 | INFO | Processed successfully | product_key=4318_MacBook MDE64 Pro 14 Silver _M5_ 24GB_ 1TB_ 2025 | product_id=4318 | specs=16 | photos=1
+2026-04-08 15:46:09,813 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:46:14,818 | INFO | Processing file 460/507 | product_key=4319_MacBook MDE34 Pro 14 Space Black _M5_ 24GB_ 1TB_ 2025
+2026-04-08 15:46:14,874 | INFO | Processed successfully | product_key=4319_MacBook MDE34 Pro 14 Space Black _M5_ 24GB_ 1TB_ 2025 | product_id=4319 | specs=16 | photos=1
+2026-04-08 15:46:14,894 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:46:19,934 | INFO | Processing file 461/507 | product_key=4566_Apple Watch SE 3 40 Midnight 2025 S_M
+2026-04-08 15:46:19,978 | INFO | Processed successfully | product_key=4566_Apple Watch SE 3 40 Midnight 2025 S_M | product_id=4566 | specs=29 | photos=3
+2026-04-08 15:46:19,979 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:46:24,982 | INFO | Processing file 462/507 | product_key=4567_Apple Watch SE 3 40 Starlight 2025 S_M
+2026-04-08 15:46:25,025 | INFO | Processed successfully | product_key=4567_Apple Watch SE 3 40 Starlight 2025 S_M | product_id=4567 | specs=29 | photos=3
+2026-04-08 15:46:25,026 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:46:30,044 | INFO | Processing file 463/507 | product_key=4568_Apple Watch SE 3 44 Midnight 2025 S_M
+2026-04-08 15:46:30,123 | INFO | Processed successfully | product_key=4568_Apple Watch SE 3 44 Midnight 2025 S_M | product_id=4568 | specs=13 | photos=3
+2026-04-08 15:46:30,123 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:46:35,137 | INFO | Processing file 464/507 | product_key=4569_Apple Watch SE 3 44 Starlight 2025 S_M
+2026-04-08 15:46:35,166 | INFO | Processed successfully | product_key=4569_Apple Watch SE 3 44 Starlight 2025 S_M | product_id=4569 | specs=14 | photos=3
+2026-04-08 15:46:35,167 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:46:40,183 | INFO | Processing file 465/507 | product_key=4570_Apple Watch S11 42 Jet Black Al Black SB M_L GPS
+2026-04-08 15:46:40,274 | INFO | Processed successfully | product_key=4570_Apple Watch S11 42 Jet Black Al Black SB M_L GPS | product_id=4570 | specs=29 | photos=3
+2026-04-08 15:46:40,275 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:46:45,288 | INFO | Processing file 466/507 | product_key=4571_Apple Watch S11 42 Rose Gold Al LB S_M GPS
+2026-04-08 15:46:45,318 | INFO | Processed successfully | product_key=4571_Apple Watch S11 42 Rose Gold Al LB S_M GPS | product_id=4571 | specs=29 | photos=3
+2026-04-08 15:46:45,318 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:46:50,321 | INFO | Processing file 467/507 | product_key=4572_Samsung S26 12_256 Black
+2026-04-08 15:46:50,374 | INFO | Processed successfully | product_key=4572_Samsung S26 12_256 Black | product_id=4572 | specs=17 | photos=2
+2026-04-08 15:46:50,386 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:46:55,399 | INFO | Processing file 468/507 | product_key=4573_Samsung S26 12_256 White
+2026-04-08 15:46:55,422 | INFO | Processed successfully | product_key=4573_Samsung S26 12_256 White | product_id=4573 | specs=17 | photos=1
+2026-04-08 15:46:55,423 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:47:00,424 | INFO | Processing file 469/507 | product_key=4574_Samsung Galaxy S26 12_256GB Cobalt Violet
+2026-04-08 15:47:00,531 | INFO | Processed successfully | product_key=4574_Samsung Galaxy S26 12_256GB Cobalt Violet | product_id=4574 | specs=17 | photos=1
+2026-04-08 15:47:00,531 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:47:05,533 | INFO | Processing file 470/507 | product_key=4575_Samsung Galaxy S26 12_256GB Silver Shadow
+2026-04-08 15:47:05,591 | INFO | Processed successfully | product_key=4575_Samsung Galaxy S26 12_256GB Silver Shadow | product_id=4575 | specs=17 | photos=1
+2026-04-08 15:47:05,591 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:47:10,597 | INFO | Processing file 471/507 | product_key=4576_Samsung Galaxy S26 12_256GB Sky Blue
+2026-04-08 15:47:10,617 | INFO | Processed successfully | product_key=4576_Samsung Galaxy S26 12_256GB Sky Blue | product_id=4576 | specs=17 | photos=1
+2026-04-08 15:47:10,617 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:47:15,625 | INFO | Processing file 472/507 | product_key=4577_Samsung Galaxy S26 12_256GB Pink Gold
+2026-04-08 15:47:15,685 | INFO | Processed successfully | product_key=4577_Samsung Galaxy S26 12_256GB Pink Gold | product_id=4577 | specs=17 | photos=1
+2026-04-08 15:47:15,686 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:47:20,701 | INFO | Processing file 473/507 | product_key=4578_Samsung S26 12_512 Black
+2026-04-08 15:47:20,758 | INFO | Processed successfully | product_key=4578_Samsung S26 12_512 Black | product_id=4578 | specs=17 | photos=1
+2026-04-08 15:47:20,759 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:47:25,768 | INFO | Processing file 474/507 | product_key=4579_Samsung S26 12_512 White
+2026-04-08 15:47:25,825 | INFO | Processed successfully | product_key=4579_Samsung S26 12_512 White | product_id=4579 | specs=17 | photos=1
+2026-04-08 15:47:25,825 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:47:30,834 | INFO | Processing file 475/507 | product_key=4580_Samsung Galaxy S26 12_512GB Cobalt Violet
+2026-04-08 15:47:30,864 | INFO | Processed successfully | product_key=4580_Samsung Galaxy S26 12_512GB Cobalt Violet | product_id=4580 | specs=17 | photos=1
+2026-04-08 15:47:30,864 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:47:35,871 | INFO | Processing file 476/507 | product_key=4582_Samsung Galaxy S26 12_512 GB Silver Shadow
+2026-04-08 15:47:35,892 | INFO | Processed successfully | product_key=4582_Samsung Galaxy S26 12_512 GB Silver Shadow | product_id=4582 | specs=17 | photos=1
+2026-04-08 15:47:35,893 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:47:40,905 | INFO | Processing file 477/507 | product_key=4583_Samsung Galaxy S26 12_512 GB Sky Blue
+2026-04-08 15:47:40,927 | INFO | Processed successfully | product_key=4583_Samsung Galaxy S26 12_512 GB Sky Blue | product_id=4583 | specs=17 | photos=1
+2026-04-08 15:47:40,928 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:47:45,940 | INFO | Processing file 478/507 | product_key=4584_Samsung Galaxy S26 12_512 GB Pink Gold
+2026-04-08 15:47:45,964 | INFO | Processed successfully | product_key=4584_Samsung Galaxy S26 12_512 GB Pink Gold | product_id=4584 | specs=17 | photos=1
+2026-04-08 15:47:45,964 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:47:50,965 | INFO | Processing file 479/507 | product_key=4585_Samsung S26 Plus 12_256 Black
+2026-04-08 15:47:51,670 | INFO | Processed successfully | product_key=4585_Samsung S26 Plus 12_256 Black | product_id=4585 | specs=17 | photos=1
+2026-04-08 15:47:51,670 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:47:56,679 | INFO | Processing file 480/507 | product_key=4586_Samsung S26 Plus 12_256GB White
+2026-04-08 15:47:56,721 | INFO | Processed successfully | product_key=4586_Samsung S26 Plus 12_256GB White | product_id=4586 | specs=17 | photos=1
+2026-04-08 15:47:56,722 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:48:01,734 | INFO | Processing file 481/507 | product_key=4587_Samsung S26 Plus 12_256 Blue
+2026-04-08 15:48:01,759 | INFO | Processed successfully | product_key=4587_Samsung S26 Plus 12_256 Blue | product_id=4587 | specs=17 | photos=1
+2026-04-08 15:48:01,759 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:48:06,776 | INFO | Processing file 482/507 | product_key=4588_Samsung S26 Plus 12_256GB Violet
+2026-04-08 15:48:06,840 | INFO | Processed successfully | product_key=4588_Samsung S26 Plus 12_256GB Violet | product_id=4588 | specs=17 | photos=1
+2026-04-08 15:48:06,841 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:48:11,847 | INFO | Processing file 483/507 | product_key=4589_Samsung S26 Plus 12_512 Black
+2026-04-08 15:48:11,897 | INFO | Processed successfully | product_key=4589_Samsung S26 Plus 12_512 Black | product_id=4589 | specs=17 | photos=1
+2026-04-08 15:48:11,899 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:48:16,910 | INFO | Processing file 484/507 | product_key=4590_Samsung S26 Plus 12_512GB White
+2026-04-08 15:48:17,060 | INFO | Processed successfully | product_key=4590_Samsung S26 Plus 12_512GB White | product_id=4590 | specs=17 | photos=1
+2026-04-08 15:48:17,060 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:48:22,071 | INFO | Processing file 485/507 | product_key=4591_Samsung S26 Plus 12_512 Blue
+2026-04-08 15:48:22,095 | INFO | Processed successfully | product_key=4591_Samsung S26 Plus 12_512 Blue | product_id=4591 | specs=17 | photos=1
+2026-04-08 15:48:22,096 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:48:27,112 | INFO | Processing file 486/507 | product_key=4592_Samsung S26 Plus 12_512GB Violet
+2026-04-08 15:48:27,221 | INFO | Processed successfully | product_key=4592_Samsung S26 Plus 12_512GB Violet | product_id=4592 | specs=17 | photos=1
+2026-04-08 15:48:27,222 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:48:32,225 | INFO | Processing file 487/507 | product_key=4593_Samsung S26 Ultra 12_256 Black
+2026-04-08 15:48:32,277 | INFO | Processed successfully | product_key=4593_Samsung S26 Ultra 12_256 Black | product_id=4593 | specs=18 | photos=1
+2026-04-08 15:48:32,278 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:48:37,284 | INFO | Processing file 488/507 | product_key=4594_Samsung S26 Ultra 12_256 White
+2026-04-08 15:48:37,331 | INFO | Processed successfully | product_key=4594_Samsung S26 Ultra 12_256 White | product_id=4594 | specs=18 | photos=1
+2026-04-08 15:48:37,331 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:48:42,346 | INFO | Processing file 489/507 | product_key=4595_Samsung S26 Ultra 12_256 Blue
+2026-04-08 15:48:42,480 | INFO | Processed successfully | product_key=4595_Samsung S26 Ultra 12_256 Blue | product_id=4595 | specs=18 | photos=1
+2026-04-08 15:48:42,481 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:48:47,492 | INFO | Processing file 490/507 | product_key=4596_Samsung S26 Ultra 12_256 Cobalt Violet
+2026-04-08 15:48:47,529 | INFO | Processed successfully | product_key=4596_Samsung S26 Ultra 12_256 Cobalt Violet | product_id=4596 | specs=18 | photos=1
+2026-04-08 15:48:47,530 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:48:52,540 | INFO | Processing file 491/507 | product_key=4597_Samsung S26 Ultra 12_512 Black
+2026-04-08 15:48:52,595 | INFO | Processed successfully | product_key=4597_Samsung S26 Ultra 12_512 Black | product_id=4597 | specs=18 | photos=1
+2026-04-08 15:48:52,595 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:48:57,607 | INFO | Processing file 492/507 | product_key=4598_Samsung S26 Ultra 12_512 White
+2026-04-08 15:48:57,675 | INFO | Processed successfully | product_key=4598_Samsung S26 Ultra 12_512 White | product_id=4598 | specs=18 | photos=1
+2026-04-08 15:48:57,676 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:49:02,683 | INFO | Processing file 493/507 | product_key=4599_Samsung S26 Ultra 12_512 Blue
+2026-04-08 15:49:02,738 | INFO | Processed successfully | product_key=4599_Samsung S26 Ultra 12_512 Blue | product_id=4599 | specs=18 | photos=1
+2026-04-08 15:49:02,739 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:49:07,743 | INFO | Processing file 494/507 | product_key=4600_Samsung S26 Ultra 12_512 Cobalt Violet
+2026-04-08 15:49:07,812 | INFO | Processed successfully | product_key=4600_Samsung S26 Ultra 12_512 Cobalt Violet | product_id=4600 | specs=18 | photos=1
+2026-04-08 15:49:07,812 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:49:12,825 | INFO | Processing file 495/507 | product_key=4601_Samsung S26 Ultra 16_1TB Black
+2026-04-08 15:49:12,853 | INFO | Processed successfully | product_key=4601_Samsung S26 Ultra 16_1TB Black | product_id=4601 | specs=18 | photos=1
+2026-04-08 15:49:12,854 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:49:17,858 | INFO | Processing file 496/507 | product_key=4602_Samsung S26 Ultra 16_1TB White
+2026-04-08 15:49:17,921 | INFO | Processed successfully | product_key=4602_Samsung S26 Ultra 16_1TB White | product_id=4602 | specs=18 | photos=1
+2026-04-08 15:49:17,921 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:49:22,932 | INFO | Processing file 497/507 | product_key=4603_Samsung S26 Ultra 16_1TB Blue
+2026-04-08 15:49:22,961 | INFO | Processed successfully | product_key=4603_Samsung S26 Ultra 16_1TB Blue | product_id=4603 | specs=18 | photos=1
+2026-04-08 15:49:22,962 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:49:27,978 | INFO | Processing file 498/507 | product_key=4604_Samsung S26 Ultra 16_1TB Cobalt Violet
+2026-04-08 15:49:28,006 | INFO | Processed successfully | product_key=4604_Samsung S26 Ultra 16_1TB Cobalt Violet | product_id=4604 | specs=18 | photos=1
+2026-04-08 15:49:28,006 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:49:33,009 | INFO | Processing file 499/507 | product_key=4625_Samsung Galaxy A26 128 ГБ Black Arabic
+2026-04-08 15:49:33,089 | INFO | Processed successfully | product_key=4625_Samsung Galaxy A26 128 ГБ Black Arabic | product_id=4625 | specs=21 | photos=3
+2026-04-08 15:49:33,091 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:49:38,099 | INFO | Processing file 500/507 | product_key=4626_Samsung Galaxy A26 128 White Arabic
+2026-04-08 15:49:38,133 | INFO | Processed successfully | product_key=4626_Samsung Galaxy A26 128 White Arabic | product_id=4626 | specs=21 | photos=3
+2026-04-08 15:49:38,133 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:49:43,135 | INFO | Processing file 501/507 | product_key=4627_Samsung Galaxy A17 128 ГБ Light Blue
+2026-04-08 15:49:43,160 | INFO | Processed successfully | product_key=4627_Samsung Galaxy A17 128 ГБ Light Blue | product_id=4627 | specs=21 | photos=3
+2026-04-08 15:49:43,161 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:49:48,196 | INFO | Processing file 502/507 | product_key=4628_Xiaomi Note 15 8_256 Black
+2026-04-08 15:49:48,292 | INFO | Processed successfully | product_key=4628_Xiaomi Note 15 8_256 Black | product_id=4628 | specs=21 | photos=3
+2026-04-08 15:49:48,292 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:49:53,306 | INFO | Processing file 503/507 | product_key=4629_Xiaomi Note 15 8_256 Purple
+2026-04-08 15:49:53,364 | INFO | Processed successfully | product_key=4629_Xiaomi Note 15 8_256 Purple | product_id=4629 | specs=21 | photos=3
+2026-04-08 15:49:53,365 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:49:58,371 | INFO | Processing file 504/507 | product_key=4630_Xiaomi Note 15 8_256 Glacier Blue
+2026-04-08 15:49:58,444 | INFO | Processed successfully | product_key=4630_Xiaomi Note 15 8_256 Glacier Blue | product_id=4630 | specs=21 | photos=3
+2026-04-08 15:49:58,444 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:50:03,448 | INFO | Processing file 505/507 | product_key=4658_iPhone 17E 256GB Black
+2026-04-08 15:50:03,502 | INFO | Processed successfully | product_key=4658_iPhone 17E 256GB Black | product_id=4658 | specs=21 | photos=3
+2026-04-08 15:50:03,503 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:50:08,509 | INFO | Processing file 506/507 | product_key=4659_iPhone 17E 256GB White
+2026-04-08 15:50:08,584 | INFO | Processed successfully | product_key=4659_iPhone 17E 256GB White | product_id=4659 | specs=21 | photos=3
+2026-04-08 15:50:08,585 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:50:13,605 | INFO | Processing file 507/507 | product_key=4660_iPhone 17E 256GB Pink
+2026-04-08 15:50:13,642 | INFO | Processed successfully | product_key=4660_iPhone 17E 256GB Pink | product_id=4660 | specs=21 | photos=3
+2026-04-08 15:50:13,642 | INFO | Sleeping between files | seconds=5
+2026-04-08 15:50:18,965 | INFO | Worker stopped
+2026-04-08 15:50:27,242 | INFO | Outputs written | products_dir=C:\Users\PC\Desktop\raw\_cleaned\products | wc_products_dir=C:\Users\PC\Desktop\raw\_cleaned\wc_products | products_jsonl=C:\Users\PC\Desktop\raw\_cleaned\products.jsonl | wc_products_jsonl=C:\Users\PC\Desktop\raw\_cleaned\wc_products.jsonl | summary=C:\Users\PC\Desktop\raw\_cleaned\summary.json
+2026-04-08 15:50:27,254 | INFO | Batch finished | processed=507/507 | errors=0
